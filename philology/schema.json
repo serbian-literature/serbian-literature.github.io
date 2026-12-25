@@ -204,7 +204,32 @@
         "string",
         "null"
       ]
-    }
+    },
+    "editionTitle": {},
+    "sourceType": {},
+    "sourceCollation": {},
+    "textURL": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "versionURL": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "versionDate": {},
+    "textVersionScope": {},
+    "needsRecheck": {
+      "type": "boolean"
+    },
+    "translationId": {},
+    "sourceVersionId": {},
+    "reviewStatus": {},
+    "originLanguage": {},
+    "recordVersionEvidence": {}
   },
   "additionalProperties": true
 }
