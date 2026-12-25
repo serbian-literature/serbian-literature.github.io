@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Српска књижевност | Serbian Literature</title><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus и Epistulae."><meta name="theme-color" content="#f8f5ed">
+<title>Српска књижевност | Serbian Literature</title>
+<link rel="icon" type="image/svg+xml" href="sl.svg"><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus и Epistulae."><meta name="theme-color" content="#f8f5ed">
 <style>
 @font-face{font-family:Lora;src:url('/gens/fonts/Lora-Variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:Cormorant;src:url('/epistulae/fonts/CormorantGaramond.woff') format('woff');font-weight:300 700;font-display:swap}.letters h2{font-family:Cormorant,Georgia,serif;font-weight:600}
@@ -30,22 +31,75 @@ header{background:var(--ivory);border-bottom:1px solid var(--line)}.topbar{min-h
 .card.letters .logo-art{background-image:url("/epistulae/assets/art/predic-angelina-1884.jpg");background-size:210%;background-position:50% 48%;border-radius:4px;box-shadow:inset 0 0 0 2px #f7f4ed}
 .card.letters .section-logo{font-family:Cormorant,Georgia,serif;font-weight:600;color:#4d3445;letter-spacing:.025em;font-size:clamp(34px,3.65vw,41px)}
 @media(max-width:680px){.card h2.section-logo{gap:10px}.section-logo .logo-art{width:30px;height:30px;flex-basis:30px}.card.letters .section-logo{font-size:35px}}
+.project-intro{scroll-margin-top:6rem}
+.project-intro.reading-both{display:block}
+.project-intro .sample-note,.project-intro .sample-split{display:inline;padding:0;min-height:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-decoration:underline dotted;text-underline-offset:.22em;cursor:pointer}
+.project-intro .sample-split{text-decoration-style:solid;color:var(--accent2,#774433)}
+.sample-tip{position:fixed;z-index:60;width:min(310px,calc(100vw - 24px));padding:16px;box-sizing:border-box;background:#274638;color:#fffdf7;box-shadow:0 6px 20px #0003;border-radius:7px;font:1rem/1.55 Georgia,serif}
+.sample-back{display:block;margin:0 0 1rem auto;padding:.65rem 1rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px;cursor:pointer}
+.parallel-description{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line,#d6cfc3);border-radius:8px;font:1.07rem/1.7 Lora,Georgia,serif}
+.parallel-description section{padding:clamp(.6rem,2vw,2rem);overflow-wrap:anywhere;min-width:0}
+.parallel-description section+section{border-left:1px solid var(--line,#d6cfc3)}
+.parallel-description h2{font-size:1.2rem}
+@media(max-width:650px){.parallel-description{font-size:.92rem}.sample-tip{inset:auto 12px 14px!important;width:auto;max-height:50dvh;overflow:auto}}
+
+.brand{display:inline-flex;align-items:center;gap:9px}
+#about .project-intro{display:block}
+#about:has(.reading-both){grid-template-columns:1fr}
+#about:has(.reading-both) figure{display:none}
+@media(max-width:420px){.topbar{gap:6px;flex-wrap:wrap}.brand{gap:5px;font-size:9px;letter-spacing:.07em}.brand img{width:23px;height:23px}}
 </style></head>
 <body><a class="skip" href="#main" data-i="skip">Пређи на садржај</a>
-<header><div class="wrap topbar"><a href="/" class="brand">SERBIAN LITERATURE <span class="star">✦</span></a><div class="tools"><a class="about-link" href="#about" data-i="about">О пројекту</a><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div></header>
+<header><div class="wrap topbar"><a href="/" class="brand"><img src="sl.svg" width="29" height="29" alt="">SERBIAN LITERATURE</a><div class="tools"><a class="about-link" href="#about" data-i="about">О пројекту</a><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div></header>
 <main id="main" class="wrap"><section class="intro"><div class="eyebrow" data-i="eyebrow">Дигитални пројекат</div><h1 data-i="title">Српска књижевност</h1><p data-i="intro">Четири целине посвећене читању, истраживању и представљању српске књижевне баштине.</p></section>
 <section class="projects" aria-label="Projects">
 <a class="card live theoria" href="/theoria/"><div class="cardhead"><span class="number">01</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">Theoria</span></h2><p class="kind" data-i="theoriakind">Теоријска проза</p><p class="desc" data-i="theoriadesc">Теоријска дела српских писаца. Укључује најзначајније концепте и полемике.</p><div class="cardfoot"><span id="theoria-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
 <a class="card live gens" href="/gens/"><div class="cardhead"><span class="number">02</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">GENS</span></h2><p class="kind" data-i="genskind">Народна поезија</p><p class="desc" data-i="gensdesc">Епске и лирске песме, ликови, певачи и места из народног предања.</p><div class="cardfoot"><span id="gens-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
 <article class="card soon stilus"><div class="cardhead"><span class="number">03</span><span class="status"><span class="dot"></span><span data-i="soon">У припреми</span></span></div><h2 class="section-logo"><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></article>
 <a class="card live letters" href="/epistulae/"><div class="cardhead"><span class="number">04</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">Epistulae</span></h2><p class="kind" data-i="lettersKind">Преписка</p><p class="desc" data-i="lettersDesc">Преписка српских писаца и интелектуалаца.</p><div class="cardfoot"><span id="epistulae-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
-</section><section class="about" id="about"><div><h2 data-i="about">О пројекту</h2><p data-i="abouttext">Пројекат је покренут ради дигитализације и представљања српске књижевности у свету. Збирке се заснивају на историјским издањима и проверљивим изворима.</p></div><figure class="art"><img src="/gens/art/zetva.jpg" alt="" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) ↗</a></figcaption></figure></section></main>
+</section><section class="about" id="about"><div><h2 data-i="about">О пројекту</h2><div class="project-intro"><p data-i="abouttext">Пројекат је покренут ради дигитализације и представљања српске књижевности у свету. Збирке се заснивају на историјским издањима и проверљивим изворима.</p></div></div><figure class="art"><img src="/gens/art/zetva.jpg" alt="" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) ↗</a></figcaption></figure></section></main>
 <footer><div class="wrap foot"><span>Serbian Literature ✦</span><a href="https://github.com/serbian-literature" target="_blank" rel="noopener">GitHub ↗</a></div></footer>
 <script>
 const cy={skip:'Пређи на садржај',about:'О пројекту',eyebrow:'Дигитални пројекат',title:'Српска књижевност',intro:'Четири целине посвећене читању, истраживању и представљању српске књижевне баштине.',available:'Доступно',theoriakind:'Теоријска проза',theoriadesc:'Теоријска дела српских писаца. Укључује најзначајније концепте и полемике.',genskind:'Народна поезија',gensdesc:'Епске и лирске песме, ликови, певачи и места из народног предања.',visit:'Отвори збирку →',soon:'У припреми',stilusKind:'Стилска анализа',stilusDesc:'Мрежа српских писаца заснована на стилским и језичким сличностима.',letters:'Преписка',lettersKind:'Преписка',lettersDesc:'Преписка српских писаца и интелектуалаца.',coming:'Ускоро',abouttext:'Пројекат је покренут ради дигитализације и представљања српске књижевности у свету. Збирке се заснивају на историјским издањима и проверљивим изворима.',art:'Надежда Петровић · Жетва у Србији (1904.) ↗'};
 const en={skip:'Skip to content',about:'About the project',eyebrow:'Digital project',title:'Serbian literature',intro:'Four projects dedicated to reading, exploring and presenting Serbian literary heritage.',available:'Available',theoriakind:'Theoretical prose',theoriadesc:'Theoretical works by Serbian writers. Includes the most significant concepts and intellectual debates.',genskind:'Folk poetry',gensdesc:'Epic and lyric poetry, characters, singers and places from oral tradition.',visit:'Open collection →',soon:'In development',stilusKind:'Stylistic analysis',stilusDesc:'A network of Serbian writers based on stylistic and linguistic similarities.',letters:'Correspondence',lettersKind:'Correspondence',lettersDesc:'Correspondence of Serbian writers and intellectuals.',coming:'Coming soon',abouttext:'The project was launched to digitise Serbian literature and introduce it to a worldwide readership. The collections are based on historical editions and verifiable sources.',art:'Nadežda Petrović · Harvest in Serbia (1904) ↗'};
 const letters={'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Ђ':'Đ','Е':'E','Ж':'Ž','З':'Z','И':'I','Ј':'J','К':'K','Л':'L','Љ':'Lj','М':'M','Н':'N','Њ':'Nj','О':'O','П':'P','Р':'R','С':'S','Т':'T','Ћ':'Ć','У':'U','Ф':'F','Х':'H','Ц':'C','Ч':'Č','Џ':'Dž','Ш':'Š'};Object.keys(letters).forEach(k=>letters[k.toLowerCase()]=letters[k].toLowerCase());const lat=s=>Array.from(s,c=>letters[c]||c).join('');
 let lang='sr-Cyrl';try{const s=localStorage.getItem('serbian-literature-lang');if(['sr-Cyrl','sr-Latn','en'].includes(s))lang=s}catch{}let counts={};
-function render(){document.documentElement.lang=lang;document.title=lang==='en'?'Serbian Literature':lang==='sr-Latn'?'Srpska književnost | Serbian Literature':'Српска књижевност | Serbian Literature';document.querySelectorAll('[data-i]').forEach(e=>{const key=e.dataset.i,t=lang==='en'?en[key]:lang==='sr-Latn'?lat(cy[key]):cy[key];if(t)e.textContent=t});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));for(const [key,n] of Object.entries(counts)){const one=n%10===1&&n%100!==11,few=n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14);let label=lang==='en'?(key==='gens'?(n===1?'poem':'poems'):key==='epistulae'?(n===1?'letter':'letters'):(n===1?'work':'works')):key==='gens'?(one?'песма':few?'песме':'песама'):key==='epistulae'?(one?'писмо':few?'писма':'писама'):(one?'дело':'дела');if(lang==='sr-Latn')label=lat(label);document.getElementById(key+'-count').textContent=new Intl.NumberFormat(lang==='en'?'en':'sr').format(n)+' '+label}}
+function portalIntro(){
+ const $=q=>document.querySelector(q),english=()=>lang==='en',sr=s=>lang==='sr-Latn'?lat(s):s,t=(a,b)=>english()?b:sr(a),esc=s=>s;
+ // The highlighted words demonstrate the same actions as the reader.
+function projectIntro(copy,picture,footnote){
+ function column(english){
+  const local=(a,b)=>english?b:sr(a);
+  return copy(local)+'<p>'+local('Испробајте ','Try ')+'<button type="button" class="sample-split">'+local('упоредно читање','side-by-side reading')+'</button>'+local(' и отворите ',' and open the ')+'<button type="button" class="sample-note" aria-expanded="false">'+local('фусноту','footnote')+'</button><span class="sample-tip" hidden role="note">'+esc(footnote(local))+'</span>.</p>';
+ }
+ const el=$('.project-intro');
+ function show(split){
+  el.classList.toggle('reading-both',split);
+  el.innerHTML=split?'<button class="sample-back" type="button">'+t('Врати се на нормални приказ','Return to normal view')+'</button><div class="parallel-description">'+[false,true].map(english=>'<section lang="'+(english?'en':sr('С')==='С'?'sr-Cyrl':'sr-Latn')+'"><h2>'+(english?'English':sr('Српски'))+'</h2>'+column(english)+'</section>').join('')+'</div>':'<div class="project-description">'+column(english())+'</div>'+picture;
+  for(const button of el.querySelectorAll('.sample-split,.sample-back'))button.onclick=()=>{show(!split);el.querySelector(split?'.sample-split':'.sample-back')?.focus({preventScroll:true});el.scrollIntoView({block:'start'})};
+  for(const button of el.querySelectorAll('.sample-note')){
+   const tip=button.nextElementSibling;
+   const display=open=>{
+    tip.hidden=!open;button.setAttribute('aria-expanded',open);
+    if(open){
+     const r=button.getBoundingClientRect();
+     tip.style.left=Math.max(10,Math.min(innerWidth-tip.offsetWidth-10,r.left))+'px';
+     tip.style.top=(r.top>tip.offsetHeight+12?r.top-tip.offsetHeight-6:r.bottom+6)+'px';
+    }
+   };
+   button.onmouseenter=()=>{if(matchMedia('(hover:hover)').matches)display(true)};
+   button.onmouseleave=()=>{if(document.activeElement!==button)display(false)};
+   button.onfocus=()=>{if(button.matches(':focus-visible'))display(true)};
+   button.onclick=()=>{const pinned=button.dataset.pinned==='1';button.dataset.pinned=pinned?'0':'1';display(!pinned)};
+   button.onblur=()=>{button.dataset.pinned='0';display(false)};
+   button.onkeydown=e=>{if(e.key==='Escape')button.blur()};
+  }
+ }
+ show(false);
+}
+
+ projectIntro(local=>'<p>'+local(cy.abouttext,en.abouttext)+'</p>','',local=>local('У збиркама су речи са напоменом подвучене тачкастом линијом. На телефону додирните реч да бисте прочитали напомену.','Dotted underlines mark words with a note. On a phone, tap the word to read the note.'));
+}
+function render(){if(document.querySelector('.project-intro')?.dataset.lang!==lang){portalIntro();document.querySelector('.project-intro').dataset.lang=lang}document.documentElement.lang=lang;document.title=lang==='en'?'Serbian Literature':lang==='sr-Latn'?'Srpska književnost | Serbian Literature':'Српска књижевност | Serbian Literature';document.querySelectorAll('[data-i]').forEach(e=>{const key=e.dataset.i,t=lang==='en'?en[key]:lang==='sr-Latn'?lat(cy[key]):cy[key];if(t)e.textContent=t});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));for(const [key,n] of Object.entries(counts)){const one=n%10===1&&n%100!==11,few=n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14);let label=lang==='en'?(key==='gens'?(n===1?'poem':'poems'):key==='epistulae'?(n===1?'letter':'letters'):(n===1?'work':'works')):key==='gens'?(one?'песма':few?'песме':'песама'):key==='epistulae'?(one?'писмо':few?'писма':'писама'):(one?'дело':'дела');if(lang==='sr-Latn')label=lat(label);document.getElementById(key+'-count').textContent=new Intl.NumberFormat(lang==='en'?'en':'sr').format(n)+' '+label}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('serbian-literature-lang',lang)}catch{}render()}));render();const read=p=>fetch(p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});Promise.all([read('/theoria/corpus/catalogue.json'),read('/theoria/corpus/external-works.json')]).then(([a,b])=>{counts.theoria=a.length+b.length;render()}).catch(()=>{});Promise.all([read('/gens/corpus/manifest.json'),read('/gens/corpus/variant-groups.json').catch(()=>({groups:[]}))]).then(([m,v])=>{counts.gens=m.distinct_songs??(m.total-(v.groups||[]).reduce((s,g)=>s+Math.max(0,(g.variant_ids||[]).length-1),0));render()}).catch(()=>{});read('/epistulae/data/letter-batches.json').then(m=>{if(!Number.isInteger(m.count)||m.count<0)throw Error('Invalid count');counts.epistulae=m.count;render()}).catch(()=>read('/epistulae/data/letters.json').then(a=>{counts.epistulae=a.length;render()}).catch(()=>{}));
 </script></body></html>
