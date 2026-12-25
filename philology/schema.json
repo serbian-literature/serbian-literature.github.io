@@ -229,7 +229,65 @@
     "sourceVersionId": {},
     "reviewStatus": {},
     "originLanguage": {},
-    "recordVersionEvidence": {}
+    "recordVersionEvidence": {},
+    "publisher": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "printer": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "publicationPlace": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "printEditor": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "collection": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "volume": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "issue": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "unitNumber": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "recorder": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "performer": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "collector": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "recordingDate": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "recordingLocation": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "corrections": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "correctionNotes": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "reviewNotes": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "sourceWorkTitle": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "titleModern": {
+      "description": "Explicitly documented source metadata only; null means not established."
+    },
+    "titleIsSource": {
+      "type": "boolean",
+      "description": "Only true if the display title is verified as the title from source."
+    }
   },
   "additionalProperties": true
 }
