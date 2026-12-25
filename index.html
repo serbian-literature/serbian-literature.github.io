@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Српска књижевност | Serbian Literature</title>
-<link rel="icon" type="image/svg+xml" href="sl.svg?v=4"><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus и Epistulae."><meta name="theme-color" content="#f8f5ed">
+<link rel="icon" type="image/svg+xml" href="sl.svg?v=5"><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus и Epistulae."><meta name="theme-color" content="#f8f5ed">
 <style>
 @font-face{font-family:Lora;src:url('/gens/fonts/Lora-Variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:Cormorant;src:url('/epistulae/fonts/CormorantGaramond.woff') format('woff');font-weight:300 700;font-display:swap}.letters h2{font-family:Cormorant,Georgia,serif;font-weight:600}
@@ -19,18 +19,18 @@ header{background:var(--ivory);border-bottom:1px solid var(--line)}.topbar{min-h
 @font-face{font-family:'Old Standard TT';src:url('/gens/fonts/OldStandard-Bold.woff') format('woff');font-style:normal;font-weight:600 800;font-display:swap}
 .card h2.section-logo{display:flex;align-items:center;gap:11px;min-width:0;line-height:1.18;margin:9px 0 5px;letter-spacing:0}
 .section-logo .logo-title{display:inline-block;min-width:0}
-.section-logo .logo-art{display:block;width:34px;height:34px;flex:0 0 34px;border:1px solid var(--logo-border);background:var(--section);background-position:center;background-size:cover;background-repeat:no-repeat;box-shadow:inset 0 0 0 2px #f1ece25c}
+
 .card.theoria{--section:#41654b;--logo-border:#626a5e}
-.card.theoria .logo-art{background-image:url("/theoria/art/design/resnik-pigment.jpg")}
+
 .card.theoria .section-logo{font-family:Lora,Georgia,serif;font-weight:600;color:#2d4d35;letter-spacing:.015em}
 .card.gens{--section:#984239;--logo-border:#8e6856}
-.card.gens .logo-art{background-image:url("/gens/art/fragment-epic-court.jpg")}
+
 .card.gens .section-logo{font-family:'Old Standard TT',Lora,Georgia,serif;font-weight:700;color:#743831;letter-spacing:.13em}
 .card.stilus .section-logo{font-family:Lora,Georgia,serif;font-weight:500;color:#53687a;font-style:italic;letter-spacing:.035em}
 .card.letters{--section:#704e65;--logo-border:#c8b6c1}
-.card.letters .logo-art{background-image:url("/epistulae/assets/art/predic-angelina-1884.jpg");background-size:210%;background-position:50% 48%;border-radius:4px;box-shadow:inset 0 0 0 2px #f7f4ed}
+
 .card.letters .section-logo{font-family:Cormorant,Georgia,serif;font-weight:600;color:#4d3445;letter-spacing:.025em;font-size:clamp(34px,3.65vw,41px)}
-@media(max-width:680px){.card h2.section-logo{gap:10px}.section-logo .logo-art{width:30px;height:30px;flex-basis:30px}.card.letters .section-logo{font-size:35px}}
+@media(max-width:680px){.card h2.section-logo{gap:10px}.card.letters .section-logo{font-size:35px}}
 .project-intro{scroll-margin-top:6rem}
 .project-intro.reading-both{display:block}
 .project-intro .sample-note,.project-intro .sample-split{display:inline;padding:0;min-height:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-decoration:underline dotted;text-underline-offset:.22em;cursor:pointer}
@@ -44,20 +44,26 @@ header{background:var(--ivory);border-bottom:1px solid var(--line)}.topbar{min-h
 @media(max-width:650px){.parallel-description{font-size:.92rem}.sample-tip{inset:auto 12px 14px!important;width:auto;max-height:50dvh;overflow:auto}}
 
 .brand{display:inline-flex;align-items:center;gap:8px}
-.brand img{width:30px;height:35px;flex:none;object-fit:contain;mix-blend-mode:multiply}
-@media(max-width:680px){.brand img{width:24px;height:28px}}
+.brand img{width:36px;height:42px;flex:none;object-fit:contain;object-position:center}
+@media(max-width:680px){.brand img{width:30px;height:35px}}
 #about .project-intro{display:block}
 #about:has(.reading-both){grid-template-columns:1fr}
 #about:has(.reading-both) figure{display:none}
 @media(max-width:420px){.topbar{gap:6px;flex-wrap:wrap}.brand{gap:5px;font-size:9px;letter-spacing:.07em}}
+.section-logo .logo-art{display:block;width:36px;height:42px;flex:0 0 36px;border:0;border-radius:0;box-shadow:none;background:transparent var(--initial) center/contain no-repeat}
+@media(max-width:680px){.section-logo .logo-art{width:29px;height:34px;flex-basis:29px}}
+.card.theoria{--initial:url("/theoria/sl.svg?v=5")}
+.card.gens{--initial:url("/gens/sl.svg?v=5")}
+.card.letters{--initial:url("/epistulae/sl.svg?v=5")}
+.card.stilus{--initial:url("sl-stilus.svg?v=5")}
 </style></head>
 <body><a class="skip" href="#main" data-i="skip">Пређи на садржај</a>
-<header><div class="wrap topbar"><a href="/" class="brand"><img src="sl.svg?v=4" width="30" height="35" alt="">SERBIAN LITERATURE</a><div class="tools"><a class="about-link" href="#about" data-i="about">О пројекту</a><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div></header>
+<header><div class="wrap topbar"><a href="/" class="brand"><img src="sl.svg?v=5" width="36" height="42" alt="">SERBIAN LITERATURE</a><div class="tools"><a class="about-link" href="#about" data-i="about">О пројекту</a><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div></header>
 <main id="main" class="wrap"><section class="intro"><div class="eyebrow" data-i="eyebrow">Дигитални пројекат</div><h1 data-i="title">Српска књижевност</h1><p data-i="intro">Четири целине посвећене читању, истраживању и представљању српске књижевне баштине.</p></section>
 <section class="projects" aria-label="Projects">
 <a class="card live theoria" href="/theoria/"><div class="cardhead"><span class="number">01</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">Theoria</span></h2><p class="kind" data-i="theoriakind">Теоријска проза</p><p class="desc" data-i="theoriadesc">Теоријска дела српских писаца. Укључује најзначајније концепте и полемике.</p><div class="cardfoot"><span id="theoria-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
 <a class="card live gens" href="/gens/"><div class="cardhead"><span class="number">02</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">GENS</span></h2><p class="kind" data-i="genskind">Народна поезија</p><p class="desc" data-i="gensdesc">Епске и лирске песме, ликови, певачи и места из народног предања.</p><div class="cardfoot"><span id="gens-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
-<article class="card soon stilus"><div class="cardhead"><span class="number">03</span><span class="status"><span class="dot"></span><span data-i="soon">У припреми</span></span></div><h2 class="section-logo"><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></article>
+<article class="card soon stilus"><div class="cardhead"><span class="number">03</span><span class="status"><span class="dot"></span><span data-i="soon">У припреми</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></article>
 <a class="card live letters" href="/epistulae/"><div class="cardhead"><span class="number">04</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><h2 class="section-logo"><span class="logo-art" aria-hidden="true"></span><span class="logo-title">Epistulae</span></h2><p class="kind" data-i="lettersKind">Преписка</p><p class="desc" data-i="lettersDesc">Преписка српских писаца и интелектуалаца.</p><div class="cardfoot"><span id="epistulae-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></a>
 </section><section class="about" id="about"><div><h2 data-i="about">О пројекту</h2><div class="project-intro"><p data-i="abouttext">Пројекат је покренут ради дигитализације и представљања српске књижевности у свету. Збирке се заснивају на историјским издањима и проверљивим изворима.</p></div></div><figure class="art"><img src="/gens/art/zetva.jpg" alt="" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) ↗</a></figcaption></figure></section></main>
 <footer><div class="wrap foot"><span>Serbian Literature ✦</span><a href="https://github.com/serbian-literature" target="_blank" rel="noopener">GitHub ↗</a></div></footer>
