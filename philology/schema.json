@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Serbian Literature philological dossier 1.1",
+  "type": "object",
+  "required": [
+    "section",
+    "recordId",
+    "title",
+    "status",
+    "completeness",
+    "level"
+  ],
+  "properties": {
+    "section": {
+      "type": "string"
+    },
+    "recordId": {
+      "type": "string"
+    },
+    "workId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "textId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "versionId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {},
+    "author": {},
+    "sourceTitle": {},
+    "sourceURL": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "facsimileURL": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceRevision": {},
+    "sourcePage": {},
+    "editionYear": {},
+    "originatingDate": {},
+    "firstPublicationDate": {},
+    "firstEdition": {},
+    "sourceInstitution": {},
+    "signature": {},
+    "sourceRights": {},
+    "status": {
+      "enum": [
+        "local",
+        "bibliographic",
+        "external",
+        "facsimile"
+      ]
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "incomplete",
+        "fragment",
+        "unchecked"
+      ]
+    },
+    "level": {
+      "enum": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "unknown"
+      ]
+    },
+    "method": {},
+    "script": {},
+    "language": {},
+    "orthography": {
+      "enum": [
+        "original",
+        "adapted",
+        "modernized",
+        "unknown",
+        null
+      ]
+    },
+    "editor": {},
+    "sourceData": {},
+    "treatment": {},
+    "coverage": {},
+    "gaps": {},
+    "verification": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "enum": [
+              "II",
+              "III",
+              "IV"
+            ]
+          },
+          "date": {},
+          "scope": {},
+          "evidence": {},
+          "sourceId": {},
+          "sourceURL": {},
+          "versionId": {},
+          "passed": {
+            "type": "boolean"
+          },
+          "structure": {
+            "type": "boolean"
+          },
+          "reviewer": {},
+          "approved": {
+            "type": "boolean"
+          },
+          "fullScope": {
+            "type": "boolean"
+          },
+          "independent": {
+            "type": "boolean"
+          },
+          "criticalApparatus": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "versions": {
+      "type": "array"
+    },
+    "translations": {
+      "type": "array"
+    },
+    "translationOrigin": {
+      "enum": [
+        "human",
+        "machine",
+        "mixed",
+        "unknown",
+        null
+      ]
+    },
+    "translationReview": {
+      "enum": [
+        "partial",
+        "full",
+        "peer",
+        "unknown",
+        null
+      ]
+    },
+    "originalVersion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceLanguage": {},
+    "intermediateLanguage": {},
+    "targetLanguage": {},
+    "translator": {},
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "analysisVersionId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceTextVersionId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "analysisURL": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}
