@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 362" width="310" height="362">
-<title>С — Српска књижевност</title>
+<title>Оцило — Српска књижевност</title>
 <desc>Е.Л., ornamental Cyrillic initial from N. Kutepov, vol. III, 1896–1911. Public domain. https://commons.wikimedia.org/wiki/File:Kutepov%27s_hunting_V3_-_letter_%D0%A1.jpg</desc>
 <defs>
  <filter id="lapis" color-interpolation-filters="sRGB">
@@ -10,5 +10,27 @@
 
  <rect x="15" y="11" width="280" height="340" rx="8" fill="none" stroke="#bc8738" stroke-width="7"/>
  <ellipse cx="155" cy="181" rx="114" ry="122" fill="#fff7df" stroke="#c09444" stroke-width="6"/>
- <path transform="translate(155 181) scale(1.30) translate(-159 -152)" fill="#881d2a" d="M214 94V133H204C203 111 190 97 169 97C140 97 129 118 129 152C129 188 143 207 169 207C190 207 205 196 214 173L224 178C215 205 194 220 163 220C124 220 94 195 94 153C94 112 124 84 165 84C184 84 195 92 203 92L208 94H214Z"/>
- </svg>
+<!-- Firesteel adapted from lipis/flag-icons flags/4x3/rs.svg, rs-f.
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--><path fill="#881d2a" transform="translate(155 181) scale(4.05) translate(-443.85 -547.65)" stroke="#881d2a" stroke-width=".85" d="M459 567.3V528c-8.4-2.3-29.3-10.6-30.3 7.6-.5 8.4 10.4 14 13.3 6.5 1.4-3.4 0-6-2-6.7-2.4-.8-4.6 1-4 3.6-8.8-4.7 8-14.6 15.5-1.7 2.2 3.7-3.7 7.6-3.7 10.4 0 2.7 5.8 7 3.7 10.3-7.7 12.8-24.3 3-15.5-1.6-.6 2.7 1.6 4.5 4 3.6 2-.8 3.4-3.3 2-6.8-3-7.5-13.8-2-13.3 6.5 1 18.2 22 10 30.4 7.6z"/></svg>
