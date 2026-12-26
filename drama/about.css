@@ -1,0 +1,11 @@
+.drama-about-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:30px;align-items:start;margin-bottom:28px}
+.drama-about-intro figure img{max-width:100%;width:100%;height:auto;display:block;border:1px solid var(--line);padding:6px;background:#fffdf8}
+.drama-about-card{border:1px solid var(--line);border-radius:4px;background:#fffdf8;overflow:hidden;margin:22px 0;box-shadow:0 3px 12px #33221409}
+.drama-about-crop{height:9px;background:var(--tone) url("/gens/art/guslar.jpg") center 58%/cover}
+.drama-about-card:nth-child(3) .drama-about-crop{background-position:center 30%}
+.drama-about-card:nth-child(4) .drama-about-crop{background-position:center 78%}
+.drama-about-body{padding:20px 25px 24px}.drama-about-body h2{margin:0 0 14px}.drama-about-body h3{margin:18px 0 9px}
+.drama-about-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.drama-about-counts span{display:grid;font-size:.85rem;line-height:1.45}.drama-about-counts b{font-size:1.7rem;color:var(--tone);font-weight:600;line-height:1.2}
+.drama-type-example{background:#f7eef1;border-left:3px solid var(--tone);padding:16px 20px;line-height:1.7;font-size:1.2rem}
+@media(max-width:740px){.drama-about-intro{grid-template-columns:1fr;gap:18px}.drama-about-intro figure{max-width:380px}.drama-about-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.drama-about-body{padding:15px 17px 20px}}
