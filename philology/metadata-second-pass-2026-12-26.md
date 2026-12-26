@@ -27,7 +27,7 @@ Prevodi: povezano 23 kandidata za datoteke i 12 istorijskih otisaka; i dalje 284
 Pregledano 6.042 osnovna izvorna zapisa, uz sedam ranije evidentiranih dodatnih položaja.
 
 - **400 → 2.015** veza ka snimcima ili izdanjima za poređenje: 400 pojedinačnih, 1.615 veza na nivou celog toma ili paralelnog istorijskog izdanja. Kod lokalnih tekstova evidentirano je 2.001 takvih veza. Ne predstavljaju se sve kao tačno pregledane strane stvarno korišćenog izdanja.
-- **3.613** datuma beleženja: 3.599 sa preciznošću dana, 3 meseca i 11 godina kao jedinica preciznosti; 10 SANU vrednosti ostalo je neizmenjeno zbog nejasnoća ili odsustva.
+- **3.613** datuma beleženja: 3.599 sa tačno navedenim danom, 3 sa mesecom i godinom, 11 samo sa godinom; 10 SANU vrednosti ostalo je neizmenjeno zbog nejasnoća ili odsustva.
 - **3.776** mesta beleženja, **5.993** podataka o sakupljaču, 18 povezivanja sa zapisivačem i najmanje **3.753** eksplicitne atribucije kazivaču/izvođaču.
 - **4.079** dokumentovanih brojeva jedinica i **4.535** strukturisanih odrednica izdanja.
 - Za 123 Vukove pripovetke ustanovljeno je stvarno štampano izdanje koje je Projekat Rastko koristio: Miroslav Pantić, Prosveta, Beograd 1988, Sabrana dela Vuka Karadžića, knjiga III; elektronsko izdanje 2001. Istorijske knjige 1821, 1853. i 1870. vode se odvojeno. Potvrđeni su izdavački i digitalni urednički podaci, bez automatskog prenošenja filološkog stepena.
