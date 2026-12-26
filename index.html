@@ -227,6 +227,26 @@ main{overflow-x:clip}
 .frieze i:hover{background-position-y:59%}
 .prints svg.current{opacity:1!important}
 }
+/* On narrow screens the text passes beneath the shared picture. */
+.switch-print{display:none}
+@media(max-width:760px){
+.scene-image{z-index:4;background:var(--paper);padding-block:9px;margin:0;scroll-margin-top:0}
+.art-frame{width:100%;max-width:46svh;margin:auto}
+.scene-image .story-img.second{display:block}
+.scene-image.secondActive .first-credit{display:none}
+.scene-image.secondActive .second-credit{display:block}
+.scene-image .story-credit{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:7px 0 0;padding:0;min-height:45px;border-bottom:1px solid var(--line)}
+.switch-print{display:block;flex-shrink:0;min-height:44px;padding:4px;color:var(--accent);font-size:13px;text-decoration:underline;text-underline-offset:4px}
+.scene-image.manual .story-img.second{transition:clip-path .65s cubic-bezier(.22,.68,.22,1)}
+.scene-image .art-frame:before{display:none}
+.scene-image .story-credit a{font-size:11px}
+.story-panel .inklink{scroll-margin-top:52svh}
+@media(min-height:680px) and (prefers-reduced-motion:no-preference){
+.scene-image{position:sticky;top:var(--nav-height,86px)}
+.second-panel{min-height:60svh;justify-content:flex-start;padding-top:8vh}
+.mobile-art{display:none}
+}
+}
 </style></head>
 <body><a class="skip" href="#main" data-i="skip">Пређи на садржај</a>
 <header><div class="wrap topbar"><a href="/" class="brand" aria-label="Почетна"><img src="sl.svg?v=6" width="36" height="42" alt=""></a><div class="tools"><nav><a href="#collections" data-i="collections">Збирке</a><a href="#o-prevodjenju" data-i="trans">О превођењу</a><a class="about-link" href="#about" data-i="about">О пројекту</a></nav><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div><div class="read-progress" aria-hidden="true"></div></header>
@@ -252,7 +272,7 @@ main{overflow-x:clip}
 <section class="story" id="story">
 
 <div class="scene">
-<figure class="scene-image"><div class="art-frame"><img class="story-img first" src="/gens/art/guslar.jpg" alt="" loading="lazy"><img class="story-img second" src="/gens/art/zetva.jpg" alt="" loading="lazy"></div><figcaption class="story-credit"><a class="first-credit" href="https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg" target="_blank" rel="noopener" data-i="guslar">Урош Предић · Деца око гуслара, 1882.</a><a class="second-credit" href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) →</a></figcaption></figure>
+<figure class="scene-image" id="slike"><div class="art-frame"><img class="story-img first" src="/gens/art/guslar.jpg" alt="" loading="lazy"><img class="story-img second" src="/gens/art/zetva.jpg" alt="" loading="lazy"></div><figcaption class="story-credit"><a class="first-credit" href="https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg" target="_blank" rel="noopener" data-i="guslar">Урош Предић · Деца око гуслара, 1882.</a><a class="second-credit" href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) →</a><button class="switch-print" type="button" data-i="swapArt">Промени слику</button></figcaption></figure>
 <div class="passage"><article class="story-panel first-panel"><h2 class="topic rise" data-i="accessTitle">Дигитализација и приступ</h2><p class="rise" data-i="story1"></p><p class="rise" data-i="story2"></p><a href="#o-prevodjenju" class="inklink rise"><span data-i="trans">О превођењу</span> →</a></article><article class="story-panel second-panel"><figure class="mobile-art"><img src="/gens/art/zetva.jpg" alt="" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надեժда Петровић · Жетва у Србији (1904.) →</a></figcaption></figure><h2 class="topic rise" data-i="artTitle">Књижевност и сликарство</h2><p class="rise" data-i="story3"></p><div class="palette-credits rise"><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_Ostrvo_ljubavi%2C_1907.jpg" target="_blank" rel="noopener" data-i="islandCredit">Надежда Петровић · Острво љубави (1907.) →</a></div></article></div></div>
 </section>
 <section class="chapter" id="collections"><div aria-hidden="true" class="frieze"><i style="--panel:0"></i><i style="--panel:1"></i><i style="--panel:2"></i><i style="--panel:3"></i><i style="--panel:4"></i><i style="--panel:5"></i><i style="--panel:6"></i></div><h2 class="rise" data-i="collections">Збирке</h2><p class="rise" data-i="hint"></p></section>
@@ -291,6 +311,8 @@ story2:'Many works have no accessible English translation. Machine translation l
 story3:'Literature and visual art document different aspects of the same culture. A transcription preserves the words of a folk song. Uroš Predić’s drawing Children around the Guslar shows the performer and his audience. We present Serbian art alongside the texts, crediting the artists and linking to the sources.',
 hint:'Choose an illuminated letter. Available collections open in a new tab.',visit:'Open collection →'})
 const pictures=[["Урош Предић", "Деца око гуслара", "Uroš Predić", "Children around the Guslar", "1882", "https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg"],["Новак Радонић", "Девојка с канаринцем", "Novak Radonić", "Girl with a Canary", "1865", "https://commons.wikimedia.org/wiki/File%3ANovak_Radoni%C4%87%2C_Devojka_s_kanarincem%2C_1865%2C_Galerija_Matice_srpske%2C_Novi_Sad.jpg"], ["Ђура Јакшић", "Девојка у плавом", "Đura Jakšić", "Girl in Blue", "1856", "https://commons.wikimedia.org/wiki/File%3A%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom%2C_1856%2C_Narodni_muzej_u_Beogradu%2C_Zbirka_Joce_Vuji%C4%87a.jpg"], ["Надежда Петровић", "Острво љубави", "Nadežda Petrović", "Island of Love", "1907", "https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_Ostrvo_ljubavi%2C_1907.jpg"]];
+cy.swapArt='Промени слику';
+en.swapArt='Switch image';
 let pic=0;
 const get=id=>document.getElementById(id);
 function paintLabel(){
@@ -319,6 +341,19 @@ const drawing=cover.querySelector('svg.painting'),origin=cover.querySelector('.p
   sheet=document.querySelector('.art-frame'),plate=document.querySelector('.scene-image'),
   nextTitle=document.querySelector('.second-panel .topic');
 const clamp=n=>Math.min(1,Math.max(0,n));
+const mobileScroll=matchMedia('(max-width:760px) and (min-height:680px) and (prefers-reduced-motion:no-preference)');
+let manual=null, tappedAt=0;
+const setImage=ratio=>{
+  plate.style.setProperty('--edge',(115-ratio*115)+'%');
+  plate.classList.toggle('secondActive',ratio>.5);
+};
+plate.querySelector('.switch-print').addEventListener('click',()=>{
+  tappedAt=scrollY;
+  manual=plate.classList.contains('secondActive')?0:1;
+  plate.classList.add('manual');
+  setImage(manual);
+});
+const strip=document.querySelector('.frieze');
 function follow(){
   pending=false;
   if(isTranslationRoute())return;
@@ -340,9 +375,20 @@ function follow(){
   cover.style.setProperty('--floating',1-clamp((blend-.35)/.65));
   cover.style.setProperty('--folio-alpha',1-clamp(move*7));
   plate.style.setProperty('--mounted',pic||motion.matches?1:clamp(blend/.65));
-  const peel=small||motion.matches?0:clamp((height*.86-edge)/(height*.52));
-  plate.style.setProperty('--edge',(115-peel*115)+'%');
-  plate.classList.toggle('secondActive',peel>.5);
+  if(!small||Math.abs(scrollY-tappedAt)>75){
+    manual=null;
+    plate.classList.remove('manual');
+  }
+  if(small)plate.style.setProperty('--nav-height',document.querySelector('header').offsetHeight+'px');
+  const peel=motion.matches?0:small?(mobileScroll.matches?clamp((height*.98-edge)/(height*.31)):0):clamp((height*.86-edge)/(height*.52));
+  setImage(manual??peel);
+  if(!CSS.supports('animation-timeline: view()')&&!motion.matches){
+    const box=strip.getBoundingClientRect();
+    const p=(height-box.top)/box.height;
+    Array.from(strip.children).forEach((part,i)=>{
+      part.style.clipPath='inset('+(100-100*clamp((p-i*.04)/.75))+'% 0 0)';
+    });
+  }
   document.documentElement.style.setProperty('--progress',clamp(scrollY/depth)*100+'%');
 }
 function queueFrame(){if(!pending){pending=true;requestAnimationFrame(follow)}}
@@ -374,7 +420,7 @@ function translationRender(){
  const show=isTranslationRoute();document.body.classList.toggle("reading",show);for(const el of document.querySelectorAll('main>.intro,main>.story,main>.chapter,main>.projects,main>.translation-invite,main>.about'))el.hidden=show;document.querySelector('.translation-page').hidden=!show;
  if(show)document.title=translationLabel('О превођењу','About translation')+' | Serbian Literature';
 }
-window.addEventListener('hashchange',()=>{render();if(!isTranslationRoute())document.querySelector(["#about","#collections","#story"].includes(location.hash)?location.hash:"#main").scrollIntoView();if(isTranslationRoute()){const section=location.hash.split('/')[1];if(section&&/^\\d+$/.test(section))document.getElementById('translation-sec-'+section)?.scrollIntoView();else window.scrollTo(0,0)}});
+window.addEventListener('hashchange',()=>{render();if(!isTranslationRoute())document.querySelector(["#about","#collections","#story","#slike"].includes(location.hash)?location.hash:"#main").scrollIntoView();if(isTranslationRoute()){const section=location.hash.split('/')[1];if(section&&/^\\d+$/.test(section))document.getElementById('translation-sec-'+section)?.scrollIntoView();else window.scrollTo(0,0)}});
 
 function portalIntro(){
  const $=q=>document.querySelector(q),english=()=>lang==='en',sr=s=>lang==='sr-Latn'?lat(s):s,t=(a,b)=>english()?b:sr(a),esc=s=>s;
