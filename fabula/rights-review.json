@@ -1,0 +1,122 @@
+[
+  {
+    "id": "SRP18752",
+    "title": "Без оца и мајке",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18752_PeraR_BezOcaMajke.xml",
+    "historical_edition": "Нови Сад, Штампарија А. Пајевића, 1881; COBISS 28937735. Прво објављено у Јавору 1874–1875; издање 1881 ауторски прерађено. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "CC BY 4.0 on exact ELTeC TEI; NBS independently explicitly labels corresponding historical source edition PDM.",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "79c53e1d094cd96e7b381b382260355f7f6ae3489e9d038dc35e768e5cf91413",
+    "gzip_sha256": "55d57918349934324f560357ae05c9af6242358aa17ff8ffc42663896a6a7a52",
+    "gzip_bytes": 77618,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18840",
+    "title": "Из учитељичког живота",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18840_DraginjaG_IzUcitZivota.xml",
+    "historical_edition": "Гавриловић, Драга Из учитељичког живота У: Сабрана дела. Књ. 1, Песме, приповетке Кикинда Књижевна заједница Кикинде 1990 Из учитељичког живота Гавриловић, Драга Јавор : Год. 11(1884), бр. 1-11, стр. 7, 33, 65, 97, 129, 167, 193, 227, 257, 289, 327. Нови Сад 1884 https://sr.wikipedia.org/sr-ec/Драга_Гавриловић",
+    "licence_evidence": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "1702cfb72d0bc712757f930972783628b08e9cb99fc978e3846a104e89afff47",
+    "gzip_sha256": "78ee6065d6b39624abde6c6cf9294d7ff3e6f189cc436fc2f7b213d07d38a40c",
+    "gzip_bytes": 52783,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18921",
+    "title": "Србин и Хрватица или љубав и народност",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18921_DusanR_SrbinHrvatica.xml",
+    "historical_edition": "Београд, Браћа Савића, 1892; COBISS 50893575. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "CC BY 4.0 on exact ELTeC TEI; NBS independently explicitly labels corresponding historical source edition PDM.",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "4e61b975a9e7bef635fcce60ebcce340abb94a6f97d4d250e44bb265baa2c6d4",
+    "gzip_sha256": "fb833b260a372aa35095fc5273100b4a9596101266ba684611da3d51b2df6b37",
+    "gzip_bytes": 30476,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18942",
+    "title": "Синовац",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18942_DimitijeR-Sinovac.xml",
+    "historical_edition": "Вршац, Штампарија М. П. Павловића, 1907; COBISS 512696488. Прво издање Вршац, Касановићева штампарија, 1894; COBISS 31048711. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "CC BY 4.0 on exact ELTeC TEI; NBS independently explicitly labels corresponding historical source edition PDM.",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "24cd43c5319b9dd67af69851e66114335278e4263b21a9b8f0ca315d06df9695",
+    "gzip_sha256": "002e4f1c5fe7d436ea81604356b42a5b21e11e6918ddfeca87b6001856e85017",
+    "gzip_bytes": 105533,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18961",
+    "title": "Неједнака браћа",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18961_StevanM_NejednakaBraca_corr_20201221.xml",
+    "historical_edition": "Нови Сад, Браћа М. Поповића, 1896, св. 1 и 2; COBISS 95064327, 11434503. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "1f9ac2fb3e01668c99c5cbbcd6381f2baddf13eaa8ca8af3ccd3494f2668bd24",
+    "gzip_sha256": "d636704f00296dbc604e3594cc3d3c301c43d577261bf7358171b0c618f1c3e9",
+    "gzip_bytes": 56275,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18962",
+    "title": "Конац дело краси",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP18962_DusanDj_KonacDelo.xml",
+    "historical_edition": "Велика Кикинда, Ј. Радак, 1896; COBISS 181819143. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "1d0b9c642b7f78682a2402e8f31ccae6b5e074476805efa09a30c4516f58f082",
+    "gzip_sha256": "a9e4ea0207bb45a3d9e6e5d51177fab798879b4711638aed7933c418bb5b20b9",
+    "gzip_bytes": 32962,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18970",
+    "title": "Грофица Агнеша Јанковић",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18970_StevanMat_GroficaAgnesa.xml",
+    "historical_edition": "Сремски Карловци, Српска манастирска штампарија, 1897 (прештампано из Бранкова кола); COBISS 40174855. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "befc2f2e180af31cceb48444884389113df0fb939b4d530954cae10d782411d1",
+    "gzip_sha256": "1fca01b35b56b11bb116988b97d2bb52946939ed76ef8d00e8df1c3f6d02a133",
+    "gzip_bytes": 208818,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP18992",
+    "title": "Лутајуће душе",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18992_VelislavJ_LutajuceDuse.xml",
+    "historical_edition": "Београд, Штампарија Савића и компаније, 1899; COBISS 36129287. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "ad0c917877d6ebf64e9e2228045facba1ddf7a6453b0b27a9506d983b27f3de8",
+    "gzip_sha256": "c844f4c1bf9e156031a3f04a8e83ed1c7f04ee3d7f425fe62f3ca3aaf6c8cf43",
+    "gzip_bytes": 89706,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP19024",
+    "title": "Харамбаша Мицко",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19024_MickoHarambasa.xml",
+    "historical_edition": "Београд, Књижара Томе Јовановића и Вујића, 1926, 3 дела; COBISS 155705095. Прво издање, део 1: Београд, Штампарија Мате Јовановића, 1902; COBISS 249056012. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "8d3cdaee7e5e1f0b03505f1f43298a14900867a345dcde88014fe5eb9f34a3e6",
+    "gzip_sha256": "5c0bc9b1434dc534aa594f17d156cc28bc6689ee4024ad4bc4d1cd783f729e62",
+    "gzip_bytes": 162358,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  },
+  {
+    "id": "SRP19200",
+    "title": "Један од многих",
+    "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19200_DragomirS_JedanOd.xml",
+    "historical_edition": "Београд, Свесловенска књижарница, 1920; COBISS 49692423. ELTeC-srp, 2021, CC BY 4.0.",
+    "licence_evidence": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "tei_license": "https://creativecommons.org/licenses/by/4.0/",
+    "tei_sha256": "8c60073e0bc40a5442841e141312b65e27d2d701e7e71f2cd1e9e592f8dede4d",
+    "gzip_sha256": "c8c294457f0fc71f929ee46846e02caf87af29adef74caacacf1ac255e1920cb",
+    "gzip_bytes": 51582,
+    "verification": "Exact pinned source XML, TEI availability licence and text body inspected; no editorial alterations."
+  }
+]
