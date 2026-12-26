@@ -21,7 +21,7 @@ const available=w=>!!(w.parts||w.text||w.tei),uniq=a=>[...new Set(a.filter(Boole
 const external=(url,label,cls='')=>/^https?:\/\/|^\//.test(url)?'<a target="_blank" rel="noopener noreferrer" class="'+cls+'" href="'+e(url)+'">'+label+(vita?'':' ↗︎')+'</a>':'';
 const local=(url,label,cls='')=>external('/'+sec+'/?lang='+lang+'#'+url,label,cls);
 const wiki=rev=>'https://sr.wikisource.org/w/index.php?oldid='+rev;
-function menus(){return {dela:t('Дела','Works'),pisci:t('Писци','Authors'),...(vita?{hronologija:t('Хронологија','Chronology'),mesta:t('Места','Places')}:{...(drama?{lica:t('Лица','Characters')}:{}),acta:drama?t('Критика','Reviews'):t('Периодика','Periodicals')}),sacuvano:t('Сачувано','Saved'),pretraga:t('Претрага','Search'),o:t('О пројекту','About')}}
+function menus(){return {dela:t('Дела','Works'),pisci:t('Писци','Authors'),...(vita?{hronologija:t('Хронологија','Chronology'),mesta:t('Места','Places')}:{...(drama?{lica:t('Лица','Characters')}:{}),acta:drama?t('Критика','Reviews'):t('Периодика','Periodicals')}),...(vita?{}:{sacuvano:t('Сачувано','Saved')}),pretraga:t('Претрага','Search'),o:t('О пројекту','About')}}
 function header(r){
  document.documentElement.lang=lang;document.title=name+' · '+(menus()[r]||t(...sections));
  $('#bar').innerHTML='<a class="back" href="/?lang='+lang+'">← '+t('Српска књижевност','Serbian Literature')+'</a><div class="bar"><a class="brand" href="#dela"><img src="/sl-'+sec+'.svg" alt="">'+name+'</a><nav>'+Object.entries(menus()).map(([k,v])=>'<a href="#'+k+'" '+(k===r?'aria-current="page"':'')+'>'+v+'</a>').join('')+'</nav><div class="lang">'+['sr-Cyrl','sr-Latn','en'].map((l,i)=>'<button data-lang="'+l+'" aria-pressed="'+(l===lang)+'">'+['Ћир','Lat','En'][i]+'</button>').join('')+'</div></div>';
@@ -199,7 +199,7 @@ async function render(){
  }else if(vita&&r==='pisci')view.authors();
  else if(r==='pisci')main.innerHTML=title(menus().pisci)+tiles(uniq(works.map(w=>w.author)),'pisac','author');
  else if(r==='pisac')catalog(works.filter(w=>w.author===id),d(id));
- else if(r==='sacuvano')catalog(works.filter(w=>saved.has(w.id)),menus().sacuvano);
+ else if(r==='sacuvano'){if(vita){location.replace('#dela');return;}catalog(works.filter(w=>saved.has(w.id)),menus().sacuvano);}
  else if(r==='mesta'&&vita){busy();await view.map(token)}
  else if(r==='mesto'&&vita)view.place(id);
  else if(r==='hronologija'&&vita){busy();await view.timeline(token)}

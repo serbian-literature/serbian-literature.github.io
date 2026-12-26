@@ -6,10 +6,10 @@
  border-left-width:1px!important;border-left-color:var(--line,var(--border,#d9d2c5))!important;
 }
 .sl-card-frame:not(.active):not([aria-pressed="true"]){background-color:#fffdf8!important}
-.sl-card-frame{cursor:pointer;transition:box-shadow .18s,border-color .18s,transform .18s}
+.sl-card-frame{cursor:pointer!important;transition:box-shadow .18s,border-color .18s,transform .18s}
 .sl-card-frame:hover,.sl-card-frame:focus-within{box-shadow:0 7px 21px #392d2419!important;border-color:var(--tone,var(--accent,var(--deep,#a79a87)))!important}
 .sl-card-frame:focus-visible,.sl-card-frame:focus-within{outline:2px solid var(--tone,var(--accent,var(--deep,#776d5d)));outline-offset:2px}
-.sl-card-frame :where(h2,h3,h4,p,small,strong,div,span,img){cursor:inherit}
+.sl-card-frame :where(h2,h3,h4,p,small,strong,div,span,img){cursor:inherit!important}
 .sl-card-frame :is(a,button,[role="button"],[role="link"]){cursor:pointer}
 .sl-card-frame :is(input,select,textarea){cursor:auto}
 .sl-card-frame.sl-added-strip,.sl-decorative-frame.sl-added-strip{padding-top:var(--sl-pad-top,14px)!important}
