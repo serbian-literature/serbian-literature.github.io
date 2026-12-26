@@ -36,13 +36,13 @@ const art={fabula:['devojka-plavo','Ђура Јакшић · Девојка у �
 const orderTitles=drama?['Госпођа министарка','Сумњиво лице','Покојник','Родољупци','Покондирена тиква','Тврдица (Кир Јања)','Лажа и Паралажа','Горски вијенац','Ташана','Јовча','Лажни цар Шћепан Мали','Хаџи-Лоја']:['Живот и прикљученија','Мемоари','Аутобиографија','Дневник Матије Ненадовића','Успомене из детињства','Писмо из Рима','Прво писмо из Швајцарске','Писмо с Јонског Мора','Прво писмо из Грчке'];const orderRank=w=>orderTitles.includes(w.title)?orderTitles.indexOf(w.title):orderTitles.length;
 function catalog(list,heading=''){
  const stat=(n,a,b)=>'<span><strong>'+n+'</strong> '+t(a,b)+'</span>';
- main.innerHTML=(vita?view.cover(list,heading):(heading?title(heading):'<section class="intro"><div><div class="tag">'+t('Развојна верзија','Development version')+'</div><h1>'+t(...sections)+'</h1><p>'+t(...sections.slice(2))+'</p><div class="stats">'+stat(list.length,'записа','records')+stat(uniq(list.map(w=>w.author)).length,'аутора','authors')+stat(list.filter(w=>w.parts||w.text).length,'локалних текстова','local texts')+(drama?stat(list.filter(w=>translations[w.id]).length,'енглеских превода','English translations')+stat(list.filter(w=>w.bibliography_only).length,'само библиографски','bibliography only'):'')+'</div></div><figure><img src="/gens/art/'+art[0]+'.jpg" alt=""><figcaption>'+external('https://commons.wikimedia.org/wiki/File%3A'+art[3],t(art[1],art[2]))+'</figcaption></figure></section>'))+
+ main.innerHTML=(vita?view.cover(list,heading):(heading?title(heading):'<section class="intro"><div><div class="tag">'+t('Развојна верзија','Development version')+'</div><h1>'+t(...sections)+'</h1><p>'+t(...sections.slice(2))+'</p><div class="stats">'+stat(list.length,'записа','records')+stat(uniq(list.map(w=>w.author)).length,'аутора','authors')+stat(list.filter(w=>w.parts||w.text||w.local_tei).length,'локалних текстова','local texts')+(drama?stat(list.filter(w=>translations[w.id]).length,'енглеских превода','English translations')+stat(list.filter(w=>w.bibliography_only).length,'само библиографски','bibliography only'):'')+'</div></div><figure><img src="/gens/art/'+art[0]+'.jpg" alt=""><figcaption>'+external('https://commons.wikimedia.org/wiki/File%3A'+art[3],t(art[1],art[2]))+'</figcaption></figure></section>'))+
  '<form class="tools"><input type="search" id="q" aria-label="'+t('Претрага','Search')+'" placeholder="'+t('Наслов или писац','Title or author')+'"><select id="author" aria-label="'+t('Писац','Author')+'"><option value="">'+t('Сви писци','All authors')+'</option>'+options(uniq(list.map(x=>x.author)))+'</select><select id="genre" aria-label="'+t('Жанр','Genre')+'"><option value="">'+t('Сви жанрови','All genres')+'</option>'+options(uniq(list.map(x=>x.genre)),genre)+'</select><select id="order" aria-label="'+t('Редослед','Order')+'">'+(!fab?'<option>'+t('По важности','Editorial priority')+'</option>':'')+'<option>'+t('По наслову','Title')+'</option><option>'+t('По писцу','Author')+'</option><option>'+t('По дужини','Length')+'</option><option>'+t('По години','Year')+'</option></select>'+((fab||drama)?'<select id="scope" aria-label="'+t('Доступност','Availability')+'"><option>'+t('Сви извори','All sources')+'</option><option>'+t('На сајту','On site')+'</option><option>ELTeC · XML</option><option>'+t('Спољни извор','External source')+'</option></select>':'')+(drama?'<select id="trfilter" aria-label="'+t('Превод','Translation')+'"><option>'+t('Сви преводи','All translations')+'</option><option>'+t('Машински превод','Machine translation')+'</option><option>'+t('Без превода','Without translation')+'</option></select>':'')+'<button type="reset">'+t('Поништи','Reset')+'</button></form><div id="rows"></div>';
  let limit=25;
  function apply(){
  const q=norm($('#q').value),a=$('#author').value,g=$('#genre').value,o=$('#order').selectedIndex-(fab?0:1),s=$('#scope')?.selectedIndex||0;
  const tf=$('#trfilter')?.selectedIndex||0;
- const found=list.filter(w=>(!tf||(tf===1?!!translations[w.id]:!translations[w.id]))&&(!a||a===w.author)&&(!g||g===w.genre)&&norm(w.title+' '+w.author).includes(q)&&(!s||[true,w.text||w.parts,w.tei,!available(w)][s])).sort((a,b)=>o===-1?(orderRank(a)-orderRank(b)||a.title.localeCompare(b.title,'sr-Cyrl')):o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
+ const found=list.filter(w=>(!tf||(tf===1?!!translations[w.id]:!translations[w.id]))&&(!a||a===w.author)&&(!g||g===w.genre)&&norm(w.title+' '+w.author).includes(q)&&(!s||[true,w.text||w.parts||w.local_tei,w.tei,!available(w)][s])).sort((a,b)=>o===-1?(orderRank(a)-orderRank(b)||a.title.localeCompare(b.title,'sr-Cyrl')):o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
  $('#rows').innerHTML='<small>'+t('Број записа','Records')+' · '+found.length+'</small>'+(vita?view.cards(found.slice(0,limit)):'<div class="edition-grid">'+found.slice(0,limit).map(row).join('')+'</div>')+(found.length>limit?'<div class="actions"><button id="more">'+t('Прикажи још','Show more')+'</button></div>':'');
  if($('#more'))$('#more').onclick=()=>{limit+=25;apply()}
  }
@@ -51,7 +51,9 @@ function catalog(list,heading=''){
 async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.text()}
 async function lines(w){
  if(cache.has(w.id))return cache.get(w.id);
- const raw=await read(w.tei?w.source_url:w.text||w.id+'.txt');
+ let raw;
+ if(w.tei&&w.local_tei){const response=await fetch(w.local_tei);if(!response.ok)throw Error(w.local_tei);const bytes=new Uint8Array(await response.arrayBuffer());raw=bytes[0]===31&&bytes[1]===139?await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder('utf-8',{fatal:true}).decode(bytes)}
+ else raw=await read(w.tei?w.source_url:w.text||w.id+'.txt');
  let a;
  if(w.tei){
  const xml=new DOMParser().parseFromString(raw,'application/xml'),body=xml.getElementsByTagNameNS('*','body')[0];
@@ -65,12 +67,12 @@ async function lines(w){
   else a.chapters.push([a[i],'',i]);
  }
  }else a=raw.trimEnd().split(/\r?\n/);
- if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');cache.set(w.id,a);return a
+ if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');if(drama&&window.DramaSpeech)await DramaSpeech.prepare(w,raw,a);cache.set(w.id,a);return a
 }
 function pressRow(w){return '<div class="row"><div><h3>'+d(w.title)+'</h3>'+d(w.author||w.printed_attribution)+'<small>'+d('Српски књижевни гласник')+' · 1901 · '+e(w.volume)+' / '+e(w.fascicle)+' · '+e(w.printed_pages)+'</small></div>'+external(fab?'/fabula/periodika.html?lang='+lang+'&id='+code(w.id):'/acta/?lang='+lang+'#prilog/'+w.id,fab?t('Читај','Read'):'Acta','button')+'</div>'}
 function speaker(p){const m=p.trim().match(/^([A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ][A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ .’'-]{0,34}?)\s*(?:\([^)]*\)\s*)?:/u);return m&&!/^(ЛИЦА|Л И Ц А|НАПОМЕНА|НАПОМЕНЕ|ЧИН|СЦЕНА|ПРИЗОР|ОСОБЕ|LICA|NAPOMENA)$/.test(m[1].trim())?m[1].trim().replace(/\.$/,''):''}
 
-function people(a){const result=new Map();a.forEach((p,i)=>{let who=speaker(p);if(who){if(!result.has(who))result.set(who,[]);result.get(who).push(i)}});return result}
+function people(a,w){if(drama&&w&&window.DramaSpeech){const groups=DramaSpeech.groups(w);if(groups)return groups}const result=new Map();a.forEach((p,i)=>{let who=speaker(p);if(who){if(!result.has(who))result.set(who,[]);result.get(who).push(i)}});return result}
 const buttons=(w)=>'<div class="actions"><button id="save">'+(saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save'))+'</button><button id="cite">'+t('Преузми навод','Download citation')+'</button></div>';
 function dates(w){return [[t('Догађаји','Events'),w.events],[t('Писање','Writing'),w.writing],[t('Објављивање','Publication'),w.year]].map(([k,v])=>'<span>'+k+' · '+(v?d(v):t('неутврђено','unverified'))+'</span>').join('<br>')}
 function source(w){
@@ -101,7 +103,7 @@ async function work(w,anchor,token){
   parts=a.flatMap((s,i)=>/^(?:[IVXLCDM]{1,7}\.?|\d{1,3}\.?|(?:ГЛАВА|ДЕО|Глава|Део) .{1,55})$/.test(s.trim())?[[s,'',i]]:[]);
   if(!parts.length||parts[0][2]!==0)parts.unshift([t('Почетак','Opening'),'',0])
  }
- const groups=drama?people(a):new Map();
+ const indexed=drama&&window.DramaSpeech?DramaSpeech.groups(w):null,groups=indexed|| (drama?people(a,w):new Map());
  const pos=/^p\d+$/.test(anchor||'')?Math.min(+anchor.slice(1),a.length-1):0;
  const sel=parts.reduce((v,p,i)=>p[2]<=pos?i:v,0);
  $('#reader').innerHTML='<div class="tools"><select id="part" aria-label="'+t('Целина','Section')+'">'+parts.map((p,i)=>'<option value="'+p[2]+'" '+(i===sel?'selected':'')+'>'+(i+1)+' · '+d(p[0].slice(0,76))+'</option>').join('')+'</select>'+(drama?'<select id="speaker" aria-label="'+menus().lica+'"><option value="">'+t('Сва лица','All characters')+'</option>'+options([...groups.keys()])+'</select>':'')+'<input type="search" id="inside" placeholder="'+t('У тексту','Within text')+'"><button id="find">'+t('Нађи','Find')+'</button></div><div id="hits"></div><div class="actions">'+(w.tei?external(w.source_url,'TEI XML'):'<a download href="'+e(w.text||w.id+'.txt')+'">TXT ↓</a>')+'<button id="alphabet">'+(lang==='sr-Cyrl'?'Lat':'Ћир')+'</button></div>'+(drama&&en?'<div class="drama-translation"><div class="actions" role="group" aria-label="'+t('Начин читања','Reading mode')+'"><button type="button" data-mode="sr" aria-pressed="true">'+t('Изворник','Original')+'</button><button type="button" data-mode="en" aria-pressed="false">'+t('Енглески превод','English translation')+'</button><button type="button" data-mode="both" aria-pressed="false">'+t('Упоредно читање','Compare')+'</button><a download href="'+e(translations[w.id].path)+'">EN TXT ↓</a></div><p class="notice">'+t('Целовит машински превод; проверена покривеност изворника, без људске филолошке ревизије. Превод може садржати грешке.','Complete machine translation; source coverage checked, no human philological review. Translation may contain errors.')+' '+e(translations[w.id].method)+' · '+e(translations[w.id].review_status)+' '+external('/?lang='+lang+'#o-prevodjenju',t('О превођењу','About translation'))+'</p></div>':drama&&translations[w.id]?'<p class="notice">'+t('Превод није учитан или није усклађен са овом верзијом извора.','Translation is unavailable or not aligned to this source revision.')+'</p>':'')+'<article></article><div class="actions" id="paging"></div>';
@@ -114,8 +116,8 @@ async function work(w,anchor,token){
  let h=w.tei?'':'<h2>'+view(parts[sel][0])+'</h2>';
  for(let i=start;i<stop;i++){
   const p=a[i].trim();if(!p)continue;
-  const who=drama?speaker(p):'';
-  let text=(who?'<button class="speaker-link" data-speaker="'+e(who)+'">'+view(who)+'</button>':'')+view(p.slice(who.length));
+  const info=drama&&window.DramaSpeech?DramaSpeech.info(w,i):null,who=drama?(indexed?(info?.name||''):speaker(p)):'',prefix=info?.prefix??who.length;
+  let text=(who?'<button type="button" class="speaker-link" data-speaker="'+e(who)+'">'+view(p.slice(0,prefix))+'</button>':'')+view(p.slice(prefix));
   if(vita)text+=view.passageLetter(w,p);
   if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
   if(drama&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+e(en[i])+'</p></div></div>';
@@ -137,13 +139,13 @@ async function work(w,anchor,token){
  const hits=(who?groups.get(who):a.map((_,i)=>i)).filter(i=>norm(a[i]).includes(q));
  $('#hits').innerHTML='<small>'+t('Погодака','Matches')+' · '+hits.length+'</small>'+hits.slice(0,100).map(i=>'<p>'+local('delo/'+code(w.id)+'/p'+i,(i+1)+' · '+d(a[i].slice(0,140)))+'</p>').join('')+(hits.length>100?'<small>'+t('Приказано првих 100','First 100 shown')+'</small>':'');
  }
- $('#find').onclick=find;$('#inside').onkeydown=ev=>{if(ev.key==='Enter')find()};if($('#speaker'))$('#speaker').onchange=find
+ $('#find').onclick=find;$('#inside').onkeydown=ev=>{if(ev.key==='Enter')find()};if($('#speaker'))$('#speaker').onchange=()=>{if(!$('#speaker').value)find()}
 }
 function tiles(values,route,field){return '<div class="grid">'+values.map(a=>local(route+'/'+code(a),d(a)+'<small>'+t('Записи','Records')+' · '+works.filter(w=>w[field]===a).length+'</small>','tile')).join('')+'</div>'}
 function closeSide(){document.body.classList.remove('edition-split-open');$('#edition-side')?.setAttribute('hidden','')}
 function side(){let el=$('#edition-side');if(!el){el=document.createElement('aside');el.id='edition-side';document.body.append(el)}el.hidden=false;document.body.classList.add('edition-split-open');return el}
 function downloadText(name,content){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
-function showSpeeches(w,a,who){const indices=a.flatMap((x,i)=>speaker(x)?[i]:[]),hits=indices.filter(i=>speaker(a[i])===who),el=side();let limit=40,context=false;
+function showSpeeches(w,a,who){if(drama&&window.DramaSpeech&&DramaSpeech.show(w,a,who,{side,closeSide,t,d,e,code}))return;const indices=a.flatMap((x,i)=>speaker(x)?[i]:[]),hits=indices.filter(i=>speaker(a[i])===who),el=side();let limit=40,context=false;
  const block=i=>{const n=indices.indexOf(i),end=indices[n+1]??a.length;return a.slice(i,end).filter(Boolean).join('\n')};
  const blocks=()=>hits.map(i=>{let n=indices.indexOf(i);return (context&&n>0?block(indices[n-1])+'\n\n':'')+block(i)});
  function draw(){const allBlocks=blocks();el.innerHTML='<div class="side-head"><div><small>'+d(w.title)+'</small><h2>'+d(who)+'</h2></div><button id="side-close" aria-label="'+t('Затвори','Close')+'">×</button></div><p>'+hits.length+' '+t('препознатих реплика','detected speeches')+'</p><p class="meta">'+t('Границе су аутоматски издвојене по ознакама говорника; могу обухватити дидаскалије.','Boundaries follow detected speaker labels; stage directions may be included.')+'</p><label><input type="checkbox" id="speech-context" '+(context?'checked':'')+'> '+t('Укључи претходну реплику','Include preceding speech')+'</label><div class="actions"><button id="speech-txt">TXT ↓</button><button id="speech-pdf">PDF / '+t('Штампа','Print')+'</button></div><div id="speech-list">'+hits.slice(0,limit).map((i,k)=>'<section class="speech-card"><a href="#delo/'+code(w.id)+'/p'+i+'">'+t('Место','Position')+' '+(i+1)+'</a><p>'+d(allBlocks[k])+'</p></section>').join('')+'</div>'+(hits.length>limit?'<button id="speech-more">'+t('Прикажи још','Show more')+'</button>':'');
@@ -152,6 +154,7 @@ function showSpeeches(w,a,who){const indices=a.flatMap((x,i)=>speaker(x)?[i]:[])
 }
 let charData=null;
 async function characters(token){
+ if(drama&&window.DramaSpeech){return DramaSpeech.catalog({main,works,t,d,norm,code,lines,show:showSpeeches,valid:()=>rev===token})}
  if(!charData)try{charData=JSON.parse(await read('/drama/characters.json'))}catch{charData={scanned:0,rows:[]}}
  if(rev!==token)return;const result=charData.rows,byId=new Map(works.map(w=>[w.id,w])),stats=gender=>result.filter(x=>x[5]===gender).length;
  const roles=new Map(),jobs=new Set();result.forEach(x=>{x[6].forEach(j=>jobs.add(j));x[7].forEach(j=>roles.set(j,(roles.get(j)||0)+1))});

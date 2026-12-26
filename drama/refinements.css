@@ -1,0 +1,35 @@
+/* Drama inherits the shared editions/Theoria typography and painting crops. */
+.drama-intro{max-width:82ch;line-height:1.65}
+.character-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:24px 0}
+.character-metrics>div{background:#fffdf8;border:1px solid var(--line);border-radius:4px;padding:16px 12px;display:grid;gap:3px}
+.character-metrics strong{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--tone);font-variant-numeric:tabular-nums}
+.character-metrics span{font-size:.85rem;color:#615b57}
+.role-register{margin:20px 0 26px;background:#fffdf8;border:1px solid var(--line)}
+.role-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:4px 0 12px}
+.role-columns h3{font-size:1.08rem;margin:8px 0}
+.role-columns button{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;background:transparent;border:0;border-bottom:1px solid #e4d9d6;border-radius:0;color:inherit;text-align:left;padding:8px 3px}
+.role-columns button:hover{color:var(--tone);background:#fbf3f5}
+.character-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:10px;align-items:end;margin:24px 0 16px}
+.character-filters .character-search{grid-column:1/-1}.character-filters label{display:grid;gap:5px;min-width:0}
+.character-filters label span{font-size:.8rem;font-weight:600;color:var(--tone)}
+.character-filters input,.character-filters select{width:100%;min-width:0;padding:9px 10px;font:inherit}
+#character-direction{width:42px;height:42px;padding:0;font-size:1.1rem}
+#character-grid .character-card{cursor:pointer;text-align:left;min-width:0;white-space:normal;height:100%}
+#character-grid .character-card:hover,#character-grid .character-card:focus-visible{border-color:var(--tone);box-shadow:0 3px 18px #77253b22}
+#character-grid .edition-card-copy h3{color:var(--tone);line-height:1.3}
+#character-grid .character-card p{white-space:normal;line-height:1.5;overflow-wrap:anywhere}
+#edition-side .speech-card{position:relative;overflow:hidden;background:#fffdf8;border:1px solid #ddcfd1;border-radius:4px;margin:14px 0;padding:22px 16px 16px}
+#edition-side .speech-card:before{content:"";position:absolute;inset:0 0 auto;height:7px;background:#77253b url("/gens/art/guslar.jpg") center 58%/cover}
+.speech-heading{display:flex;justify-content:space-between;align-items:center;color:var(--tone);gap:8px}
+.speech-heading a{font-size:1rem!important;color:#fff!important;background:var(--tone);border-radius:3px;min-width:29px;min-height:29px;display:grid;place-items:center;text-decoration:none}
+.speech-card p{overflow-wrap:anywhere}
+.speech-previous{background:#f1ece8;border-left:2px solid #b68b97;padding:10px 12px;margin:0 0 14px;color:#51474a}
+.speech-controls{padding:10px 0 4px;border-top:1px solid #e5d5d9}
+.speech-controls .actions{margin:10px 0}.speech-controls label{display:block}
+.drama-speech-summary{margin:10px 0}.drama-speech-summary strong{font-size:1.3rem;color:var(--tone)}.drama-speech-summary span{display:block;color:#6d6166;font-size:.83rem;margin-top:5px;line-height:1.5}
+#cast-evidence p{line-height:1.5;margin:10px 0;font-size:.88rem}
+#speech-export-status:empty{display:none}
+article .speaker-link{color:var(--tone);font-weight:700;background:transparent;border:0;box-shadow:none;text-decoration:none;padding:0 3px 0 0;cursor:pointer}
+article .speaker-link:hover{background:#f1e4e8;text-decoration:underline}
+@media(max-width:900px){.character-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.character-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.character-filters #character-direction{justify-self:end}}
+@media(max-width:560px){.character-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.role-columns{grid-template-columns:1fr}.character-filters{gap:8px}#edition-side .speech-card{padding:20px 12px 13px}}
