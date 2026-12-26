@@ -29,7 +29,8 @@ function header(r){
 }
 const title=s=>'<div class="tag">'+name+'</div><h1>'+s+'</h1>';
 const status=w=>w.bibliography_only?t('Библиографски запис · без целог текста','Bibliographic record · no complete text'):w.genre==='Драмски фрагменат'?t('Фрагменат','Fragment'):w.tei?'ELTeC · XML':available(w)?t('Текст','Text'):t('Спољни извор','External source');
-function row(w){return '<div class="row"><div><h3>'+local('delo/'+code(w.id),d(w.title))+'</h3>'+local('pisac/'+code(w.author),d(w.author))+'<small>'+[genre(w.genre),e(w.year),status(w),drama&&translations[w.id]?t('Машински превод · EN','Machine translation · EN'):''].filter(Boolean).join(' · ')+'</small></div>'+local('delo/'+code(w.id),available(w)?t('Читај','Read'):t('Издање','Edition'),'button')+'</div>'}
+function row(w){return '<a class="edition-card" href="#delo/'+code(w.id)+'"><div class="edition-card-art" aria-hidden="true"></div><div class="edition-card-copy"><small>'+genre(w.genre)+(w.year?' · '+e(w.year):'')+'</small><h3>'+d(w.title)+'</h3><p>'+d(w.author)+'</p><small>'+status(w)+(drama&&translations[w.id]?' · '+t('Машински превод · EN','Machine translation · EN'):'')+'</small></div></a>'}
+
 const options=(a,f=d)=>a.map(x=>'<option value="'+e(x)+'">'+f(x)+'</option>').join('');
 const art={fabula:['devojka-plavo','Ђура Јакшић · Девојка у плавом, 1856.','Đura Jakšić · Girl in Blue, 1856','%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom%2C_1856%2C_Narodni_muzej_u_Beogradu%2C_Zbirka_Joce_Vuji%C4%87a.jpg'],drama:['guslar','Урош Предић · Деца око гуслара, 1882.','Uroš Predić · Children around the Guslar, 1882','Uro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg'],vita:['zetva','Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg']}[sec];
 const orderTitles=drama?['Госпођа министарка','Сумњиво лице','Покојник','Родољупци','Покондирена тиква','Тврдица (Кир Јања)','Лажа и Паралажа','Горски вијенац','Ташана','Јовча','Лажни цар Шћепан Мали','Хаџи-Лоја']:['Живот и прикљученија','Мемоари','Аутобиографија','Дневник Матије Ненадовића','Успомене из детињства','Писмо из Рима','Прво писмо из Швајцарске','Писмо с Јонског Мора','Прво писмо из Грчке'];const orderRank=w=>orderTitles.includes(w.title)?orderTitles.indexOf(w.title):orderTitles.length;
@@ -42,7 +43,7 @@ function catalog(list,heading=''){
  const q=norm($('#q').value),a=$('#author').value,g=$('#genre').value,o=$('#order').selectedIndex-(fab?0:1),s=$('#scope')?.selectedIndex||0;
  const tf=$('#trfilter')?.selectedIndex||0;
  const found=list.filter(w=>(!tf||(tf===1?!!translations[w.id]:!translations[w.id]))&&(!a||a===w.author)&&(!g||g===w.genre)&&norm(w.title+' '+w.author).includes(q)&&(!s||[true,w.text||w.parts,w.tei,!available(w)][s])).sort((a,b)=>o===-1?(orderRank(a)-orderRank(b)||a.title.localeCompare(b.title,'sr-Cyrl')):o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
- $('#rows').innerHTML='<small>'+t('Број записа','Records')+' · '+found.length+'</small>'+(vita?view.cards(found.slice(0,limit)):found.slice(0,limit).map(row).join(''))+(found.length>limit?'<div class="actions"><button id="more">'+t('Прикажи још','Show more')+'</button></div>':'');
+ $('#rows').innerHTML='<small>'+t('Број записа','Records')+' · '+found.length+'</small>'+(vita?view.cards(found.slice(0,limit)):'<div class="edition-grid">'+found.slice(0,limit).map(row).join('')+'</div>')+(found.length>limit?'<div class="actions"><button id="more">'+t('Прикажи још','Show more')+'</button></div>':'');
  if($('#more'))$('#more').onclick=()=>{limit+=25;apply()}
  }
  $('form').oninput=()=>{limit=25;apply()};$('form').onreset=()=>setTimeout(apply);$('form').onsubmit=ev=>ev.preventDefault();apply()
@@ -66,8 +67,9 @@ async function lines(w){
  }else a=raw.trimEnd().split(/\r?\n/);
  if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');cache.set(w.id,a);return a
 }
-function pressRow(w){return '<div class="row"><div><h3>'+d(w.title)+'</h3>'+d(w.author||w.printed_attribution)+'<small>'+d('Српски књижевни гласник')+' · 1901 · '+e(w.volume)+' / '+e(w.fascicle)+' · '+e(w.printed_pages)+'</small></div>'+external('/acta/?lang='+lang+'#prilog/'+w.id,'Acta','button')+'</div>'}
-function speaker(p){const m=p.match(/^([А-ЯЉЊЂЋЏЈШЧЖ][А-ЯЉЊЂЋЏЈШЧЖ -]{1,34}?)\s*(?:\([^)]*\)\s*)?:/u);return m&&!/^(ЛИЦА|Л И Ц А|НАПОМЕНА)$/.test(m[1])?m[1].trim():''}
+function pressRow(w){return '<div class="row"><div><h3>'+d(w.title)+'</h3>'+d(w.author||w.printed_attribution)+'<small>'+d('Српски књижевни гласник')+' · 1901 · '+e(w.volume)+' / '+e(w.fascicle)+' · '+e(w.printed_pages)+'</small></div>'+external(fab?'/fabula/periodika.html?lang='+lang+'&id='+code(w.id):'/acta/?lang='+lang+'#prilog/'+w.id,fab?t('Читај','Read'):'Acta','button')+'</div>'}
+function speaker(p){const m=p.trim().match(/^([A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ][A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ .’'-]{0,34}?)\s*(?:\([^)]*\)\s*)?:/u);return m&&!/^(ЛИЦА|Л И Ц А|НАПОМЕНА|НАПОМЕНЕ|ЧИН|СЦЕНА|ПРИЗОР|ОСОБЕ|LICA|NAPOMENA)$/.test(m[1].trim())?m[1].trim().replace(/\.$/,''):''}
+
 function people(a){const result=new Map();a.forEach((p,i)=>{let who=speaker(p);if(who){if(!result.has(who))result.set(who,[]);result.get(who).push(i)}});return result}
 const buttons=(w)=>'<div class="actions"><button id="save">'+(saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save'))+'</button><button id="cite">'+t('Преузми навод','Download citation')+'</button></div>';
 function dates(w){return [[t('Догађаји','Events'),w.events],[t('Писање','Writing'),w.writing],[t('Објављивање','Publication'),w.year]].map(([k,v])=>'<span>'+k+' · '+(v?d(v):t('неутврђено','unverified'))+'</span>').join('<br>')}
@@ -92,6 +94,7 @@ async function work(w,anchor,token){
  $('#save').onclick=()=>{if(saved.has(w.id))saved.delete(w.id);else saved.add(w.id);put(key,JSON.stringify([...saved]));$('#save').textContent=saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save')};
  $('#cite').onclick=()=>{const text=[w.author,w.title,w.year,w.edition,w.source,w.license,name+' · Serbian Literature',location.href,...(w.parts?w.parts.map(p=>wiki(p[1])):[w.source_url])].filter(Boolean).join('\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=w.id+'-citation.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
  if(!a)return;
+ if(vita)await view.ready();if(token!==rev)return;
  let parts=w.parts||a.chapters||[];
  if(parts.length&&parts[0][2]>0)parts=[[t('Почетак','Opening'),'',0],...parts];
  if(!parts.length){
@@ -112,7 +115,8 @@ async function work(w,anchor,token){
  for(let i=start;i<stop;i++){
   const p=a[i].trim();if(!p)continue;
   const who=drama?speaker(p):'';
-  let text=(who?'<b>'+view(who)+'</b>':'')+view(p.slice(who.length));
+  let text=(who?'<button class="speaker-link" data-speaker="'+e(who)+'">'+view(who)+'</button>':'')+view(p.slice(who.length));
+  if(vita)text+=view.passageLetter(w,p);
   if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
   if(drama&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+e(en[i])+'</p></div></div>';
   else h+='<p id="p'+i+'"'+(drama&&en&&readingMode==='en'?' lang="en"':'')+'><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+(drama&&en&&readingMode==='en'?e(en[i]):text)+'</p>';
@@ -123,7 +127,7 @@ async function work(w,anchor,token){
  $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
  if($('#before'))$('#before').onclick=()=>go(parts[sel-1][2]);if($('#after'))$('#after').onclick=()=>go(parts[sel+1][2]);
  }
- draw();if(anchor)requestAnimationFrame(()=>jump(pos));
+ draw();if(drama){$('article').addEventListener('click',ev=>{const b=ev.target.closest('[data-speaker]');if(b)showSpeeches(w,a,b.dataset.speaker)});if($('#speaker'))$('#speaker').addEventListener('change',ev=>{if(ev.target.value)showSpeeches(w,a,ev.target.value)})}if(drama&&en){const margin=document.createElement('div');margin.className='reading-margin';margin.innerHTML='<button data-read="sr" title="'+t('Изворник','Original')+'">SR</button><button data-read="en" title="'+t('Енглески превод','English translation')+'">EN</button><button data-read="both" title="'+t('Упоредно читање','Parallel reading')+'">▥</button>';main.append(margin);margin.onclick=ev=>{const mode=ev.target.closest('[data-read]')?.dataset.read;if(mode){let p=[...$('article').querySelectorAll('[id^=p]')].find(el=>el.getBoundingClientRect().bottom>70)?.id;readingMode=mode;draw();if(p)document.getElementById(p)?.scrollIntoView({block:'center'})}}}if(anchor)requestAnimationFrame(()=>jump(pos));
  if(drama&&en)document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.onclick=()=>{readingMode=b.dataset.mode;draw()});
  $('#alphabet').onclick=()=>{alphabetMode=!alphabetMode;$('#alphabet').textContent=alphabetMode?'Ћир':'Lat';draw()};
  $('#part').onchange=ev=>go(+ev.target.value);
@@ -136,11 +140,26 @@ async function work(w,anchor,token){
  $('#find').onclick=find;$('#inside').onkeydown=ev=>{if(ev.key==='Enter')find()};if($('#speaker'))$('#speaker').onchange=find
 }
 function tiles(values,route,field){return '<div class="grid">'+values.map(a=>local(route+'/'+code(a),d(a)+'<small>'+t('Записи','Records')+' · '+works.filter(w=>w[field]===a).length+'</small>','tile')).join('')+'</div>'}
-async function characters(token){
- const result=[];const localWorks=works.filter(available);for(let i=0;i<localWorks.length;i+=8){if(rev!==token)return;result.push(...(await Promise.all(localWorks.slice(i,i+8).map(async w=>{try{return [w,people(await lines(w))]}catch{return null}}))).filter(Boolean));}
- if(rev!==token)return;
- main.innerHTML=title(menus().lica)+'<p>'+t('Имена су издвојена из ознака говорника. Број означава аутоматски препознате реплике. Различити облици имена могу бити раздвојени.','Speaker labels are extracted automatically. Counts refer to detected speeches. Name variants may appear separately.')+'</p>'+result.map(([w,m])=>'<h2>'+d(w.title)+'</h2><div class="grid">'+[...m].sort((a,b)=>b[1].length-a[1].length).map(([a,hits])=>'<details><summary>'+d(a)+' · '+hits.length+'</summary>'+hits.map(i=>local('delo/'+code(w.id)+'/p'+i,i+1)).join(' · ')+'</details>').join('')+'</div>').join('')
+function closeSide(){document.body.classList.remove('edition-split-open');$('#edition-side')?.setAttribute('hidden','')}
+function side(){let el=$('#edition-side');if(!el){el=document.createElement('aside');el.id='edition-side';document.body.append(el)}el.hidden=false;document.body.classList.add('edition-split-open');return el}
+function downloadText(name,content){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function showSpeeches(w,a,who){const indices=a.flatMap((x,i)=>speaker(x)?[i]:[]),hits=indices.filter(i=>speaker(a[i])===who),el=side();let limit=40,context=false;
+ const block=i=>{const n=indices.indexOf(i),end=indices[n+1]??a.length;return a.slice(i,end).filter(Boolean).join('\n')};
+ const blocks=()=>hits.map(i=>{let n=indices.indexOf(i);return (context&&n>0?block(indices[n-1])+'\n\n':'')+block(i)});
+ function draw(){const allBlocks=blocks();el.innerHTML='<div class="side-head"><div><small>'+d(w.title)+'</small><h2>'+d(who)+'</h2></div><button id="side-close" aria-label="'+t('Затвори','Close')+'">×</button></div><p>'+hits.length+' '+t('препознатих реплика','detected speeches')+'</p><p class="meta">'+t('Границе су аутоматски издвојене по ознакама говорника; могу обухватити дидаскалије.','Boundaries follow detected speaker labels; stage directions may be included.')+'</p><label><input type="checkbox" id="speech-context" '+(context?'checked':'')+'> '+t('Укључи претходну реплику','Include preceding speech')+'</label><div class="actions"><button id="speech-txt">TXT ↓</button><button id="speech-pdf">PDF / '+t('Штампа','Print')+'</button></div><div id="speech-list">'+hits.slice(0,limit).map((i,k)=>'<section class="speech-card"><a href="#delo/'+code(w.id)+'/p'+i+'">'+t('Место','Position')+' '+(i+1)+'</a><p>'+d(allBlocks[k])+'</p></section>').join('')+'</div>'+(hits.length>limit?'<button id="speech-more">'+t('Прикажи још','Show more')+'</button>':'');
+ $('#side-close').onclick=closeSide;$('#speech-context').onchange=ev=>{context=ev.target.checked;draw()};$('#speech-txt').onclick=()=>downloadText(w.id+'-'+who+'.txt',[w.author,w.title,who,context?t('Са претходним репликама','With preceding speeches'):'',...blocks()].join('\n\n'));$('#speech-pdf').onclick=()=>{const win=window.open('','_blank');if(!win)return;win.document.write('<!doctype html><html><head><meta charset="utf-8"><title>'+e(w.title+' — '+who)+'</title><style>body{font:14pt/1.5 Georgia,serif;margin:30px}p{white-space:pre-wrap;break-inside:avoid}h1{font-size:22pt}</style></head><body><h1>'+e(w.title+' — '+who)+'</h1><p>'+e(w.author)+'</p>'+blocks().map(b=>'<p>'+e(b)+'</p>').join('')+'</body></html>');win.document.close();win.focus();setTimeout(()=>win.print(),250)};if($('#speech-more'))$('#speech-more').onclick=()=>{limit+=40;draw()};el.querySelectorAll('a[href^="#delo/"]').forEach(x=>x.onclick=closeSide)}
+ draw();el.scrollTop=0
 }
+let charData=null;
+async function characters(token){
+ if(!charData)try{charData=JSON.parse(await read('/drama/characters.json'))}catch{charData={scanned:0,rows:[]}}
+ if(rev!==token)return;const result=charData.rows,byId=new Map(works.map(w=>[w.id,w])),stats=gender=>result.filter(x=>x[5]===gender).length;
+ const roles=new Map(),jobs=new Set();result.forEach(x=>{x[6].forEach(j=>jobs.add(j));x[7].forEach(j=>roles.set(j,(roles.get(j)||0)+1))});
+ main.innerHTML=title(menus().lica)+'<p>'+t('Имена и реплике издвојени су из ознака говорника. Пол и занимање приказани су само када их опис лица изричито наводи; не нагађамо на основу имена.','Speaker labels identify candidate characters and speeches. Gender and occupations are shown only when explicitly supported by a cast description; names are not used to guess.')+'</p><div class="stats character-stats"><span><strong>'+result.length+'</strong> '+t('ознака лица','speaker labels')+'</span><span><strong>'+charData.scanned+'</strong> '+t('текстова','texts')+'</span><span><strong>'+stats('male')+'</strong> '+t('мушки','male')+'</span><span><strong>'+stats('female')+'</strong> '+t('женски','female')+'</span><span><strong>'+stats('unknown')+'</strong> '+t('неутврђено','unassigned')+'</span></div><details><summary>'+t('Најчешћи породични и друштвени описи','Most frequent family and social descriptions')+'</summary><p>'+[...roles].sort((a,b)=>b[1]-a[1]).map(([k,n])=>d(k)+' · '+n).join(' · ')+'</p></details><form class="tools"><input id="character-q" placeholder="'+t('Име, опис, дело или писац','Name, description, work or author')+'"><select id="character-play"><option value="">'+t('Све драме','All plays')+'</option>'+works.filter(w=>result.some(x=>x[0]===w.id)).map(w=>'<option value="'+e(w.id)+'">'+d(w.title)+'</option>').join('')+'</select><select id="character-gender"><option value="">'+t('Сви полови','All genders')+'</option><option value="male">'+t('Мушки','Male')+'</option><option value="female">'+t('Женски','Female')+'</option><option value="unknown">'+t('Неутврђено','Unknown')+'</option></select><select id="character-job"><option value="">'+t('Сва занимања','All occupations')+'</option>'+options([...jobs].sort())+'</select><select id="character-order"><option value="name">'+t('По имену','Name')+'</option><option value="count">'+t('По броју реплика','Speech count')+'</option></select></form><p id="character-count" role="status"></p><div id="character-grid" class="edition-grid"></div><button id="character-more">'+t('Прикажи још','Show more')+'</button>';
+ let limit=54;function display(){let q=norm($('#character-q').value),play=$('#character-play').value,g=$('#character-gender').value,j=$('#character-job').value,o=$('#character-order').value;let hits=result.filter(x=>{let w=byId.get(x[0]);return w&&(!play||x[0]===play)&&(!g||x[5]===g)&&(!j||x[6].includes(j))&&norm(x[1]+' '+x[4]+' '+w.title+' '+w.author).includes(q)}).sort((a,b)=>o==='count'?b[2]-a[2]:lat(a[1]).localeCompare(lat(b[1]),'sr-Latn'));$('#character-count').textContent=hits.length+' '+t('резултата','results');$('#character-grid').innerHTML=hits.slice(0,limit).map((x,i)=>'<button class="edition-card character-card" data-character="'+i+'"><div class="edition-card-art"></div><div class="edition-card-copy"><small>'+d(byId.get(x[0]).title)+'</small><h3>'+d(x[1])+'</h3><p>'+d(x[4])+'</p><small>'+x[2]+' '+t('реплика','speeches')+'</small></div></button>').join('');$('#character-more').hidden=hits.length<=limit;$('#character-grid').onclick=async ev=>{let b=ev.target.closest('[data-character]');if(!b)return;let x=hits[+b.dataset.character],w=byId.get(x[0]);try{let a=await lines(w);if(rev===token)showSpeeches(w,a,x[1])}catch{console.error('Text unavailable')}}}
+ $('form').oninput=()=>{limit=54;display()};$('form').onsubmit=ev=>ev.preventDefault();$('#character-more').onclick=()=>{limit+=54;display()};display()
+}
+
 function search(){
  main.innerHTML=title(menus().pretraga)+'<p>'+t('Претрага наслова, аутора и локалних текстова. Спољни извори се претражују само по метаподацима.','Search titles, authors and locally hosted texts. External sources are searched by metadata only.')+'</p><form class="tools"><input id="query" type="search" required minlength="2" aria-label="'+menus().pretraga+'"><button class="solid">'+t('Тражи','Search')+'</button></form><div id="matches" aria-live="polite"></div>';
  const node=$('#matches');let run=0;
@@ -171,7 +190,7 @@ function busy(){main.innerHTML='<p role="status">'+t('Учитавање…','Lo
 function error(){main.innerHTML='<p role="alert">'+t('Учитавање није успело.','Unable to load this page.')+'</p><button id="reload">'+t('Покушај поново','Retry')+'</button>';$('#reload').onclick=()=>location.reload()}
 async function render(){
  if(!ready)return;
- const token=++rev;
+ closeSide(); const token=++rev;
  try{
  const [r,id,anchor]=(location.hash.slice(1)||'dela').split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});
  header(r);window.scrollTo(0,0);

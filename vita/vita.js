@@ -107,30 +107,28 @@ function historyLabel(ev){
   return x[0]===x[0].toUpperCase()?v.toUpperCase():v
  }))
 }
+let letters=[];
+let fetching=null;
+const ready=async()=>{if(fetching)return fetching;fetching=(async()=>{try{if(!window.SLSources)await import('/korpus/sources.js');const names=new Set(works.map(w=>w.author));const rows=await window.SLSources.letters();letters=rows.filter(r=>names.has(r.sender_name_sr)&&/^\d{4}/.test(r.date||'')).map(r=>[r.id,r.sender_name_sr,r.recipient_name_sr||r.recipient_id||'',r.date,r.place_sr||'',String(r.text_original||r.text_sr||'').trim().replace(/\s+/g,' ').slice(0,180)]);return letters}catch{return []}})();return fetching};
+
+const letterFind=(author,y)=>letters.filter(r=>r[1]===author&&String(r[3]||'').startsWith(String(y)));
+const letterButton=(w,y)=>letterFind(w.author,y).length?'<button class="epistle-marker" data-letter-author="'+e(w.author)+'" data-letter-year="'+y+'" title="'+t('Писма аутора из исте године','Letters sent by the author in the same year')+'" aria-label="'+t('Писма аутора из исте године','Letters sent by the author in the same year')+'">✎ <span>'+letterFind(w.author,y).length+'</span></button>':'';
+function lettersPanel(author,y){let panel=document.querySelector('#vita-letter-panel');if(!panel){panel=document.createElement('aside');panel.id='vita-letter-panel';document.body.append(panel)}panel.hidden=false;document.body.classList.add('vita-letter-open');const list=letterFind(author,y);panel.innerHTML='<div class="side-head"><div><small>Epistulae</small><h2>'+d(author)+' · '+y+'</h2></div><button id="letter-close">×</button></div><p>'+t('Писма послата исте године. Ово је временска веза, не доказ да се писмо односи на описани догађај.','Letters sent in the same year. This is a temporal connection, not proof that the letter relates to the described event.')+'</p>'+list.map(r=>'<a class="vita-letter-card" href="/epistulae/?lang='+document.documentElement.lang+'#letter/'+code(r[0])+'" target="_blank" rel="noopener"><strong>'+d(r[2]||t('Прималац неутврђен','Recipient unknown'))+'</strong><small>'+d(r[3]||'')+(r[4]?' · '+d(r[4]):'')+'</small><p>'+d(r[5]||t('Почетак писма није доступан.','Letter incipit not available.'))+'</p></a>').join('');$('#letter-close').onclick=()=>{panel.hidden=true;document.body.classList.remove('vita-letter-open')};panel.scrollTop=0}
+main.addEventListener('click',ev=>{const b=ev.target.closest('[data-letter-author]');if(b){ev.preventDefault();lettersPanel(b.dataset.letterAuthor,+b.dataset.letterYear)}});
+window.addEventListener('hashchange',()=>{const p=$('#vita-letter-panel');if(p)p.hidden=true;document.body.classList.remove('vita-letter-open')});
+function passageLetter(w,text){const ys=[...new Set(String(text).match(/\b(?:17|18|19|20)\d{2}\b/g)||[])];return ys.map(y=>letterButton(w,+y)).join('')}
 async function timeline(token){
- const events=await data('/theoria/corpus/historical-events.json').catch(()=>null);if(!active(token))return;
- main.innerHTML=title(menus().hronologija)+'<p>'+t('Дела су поређана по најранијој забележеној години. У градским хроникама то је најранија поменута година, а не датум објављивања.','Works use the earliest recorded year. For urban chronicles this is the earliest year mentioned, not a publication date.')+'</p><div class="tools"><select id="axis" aria-label="'+menus().hronologija+'">'+[t('Сви подаци','All dates'),t('Догађаји и помени','Events and mentions'),kind('writing'),kind('edition')].map(x=>'<option>'+x+'</option>').join('')+'</select><label><input type="checkbox" id="history"> '+t('И године без дела','Include years without works')+'</label>'+external('/theoria/','Theoria ↗')+'</div><div id="years"></div>';
- if(!events)$('#years').before(t('Историјски подаци нису доступни.','Historical events unavailable.'));
- const axis=$('#axis'),extra=$('#history');
- function draw(){
-  const groups=new Map(),mode=axis.selectedIndex;
-  for(const w of works){
-   const rows=refs.filter(r=>r.w===w&&!['edition','travel-edition'].includes(r.kind)&&r.years.length);
-   const opts=rows.map(r=>[Math.min(...r.years),r.kind,r.para??mentions[w.id]?.[Math.min(...r.years)],1]);
-   if(w.id==='autobiografija')opts.push([1864,'birth',54,1]);
-   if(w.writing)opts.push([parseInt(w.writing),'writing',null,2]);
-   if(w.year)opts.push([parseInt(w.year),'edition',null,3]);
-   const [y,k,p]=opts.filter(o=>!mode||mode===o[3]).sort((a,b)=>a[0]-b[0])[0]||[0,'unknown'];
-   if(!groups.has(y))groups.set(y,[]);
-   groups.get(y).push(card(w,kind(k)+(k==='writing'?' · '+d(w.writing):''),p))
-  }
-  if(extra.checked)for(const ev of events||[])if(!groups.has(ev.year))groups.set(ev.year,[]);
-  $('#years').innerHTML=[...groups].sort(([a],[b])=>(a||9999)-(b||9999)).map(([y,cs])=>{
-   const context=(events||[]).filter(x=>x.year===y).map(x=>'<p class="history">'+(x.scope==='sr'?'<img src="/theoria/art/icons/serbia.svg" alt="'+t('Србија','Serbia')+'">':'🌍')+' '+external(x.source_url,historyLabel(x))+'</p>').join('');
-   return '<section class="ty"><div><h3>'+(y?y+'.':kind('unknown'))+'</h3>'+context+'</div><div class="vcards">'+cs.join('')+'</div></section>'
-  }).join('')
- }
- axis.onchange=extra.onchange=draw;draw()
+ const [events]=await Promise.all([data('/theoria/corpus/historical-events.json').catch(()=>[]),ready()]);if(!active(token))return;
+ main.innerHTML=title(menus().hronologija)+'<p>'+t('Два засебна приказа: године објављивања и године које се изричито помињу у биографској, мемоарској и путописној грађи. Године писања се не мешају са објављивањем.','Two distinct views: publication years and years explicitly mentioned in biographical, memoir and travel texts. Composition dates are not treated as publication dates.')+'</p><div class="tools"><button data-axis="publication" aria-pressed="true">'+t('Објављивање дела','Publication')+'</button><button data-axis="events" aria-pressed="false">'+t('Догађаји у текстовима','Events in texts')+'</button><label><input type="checkbox" id="history"> '+t('И године без дела','Include years without works')+'</label></div><div id="years"></div>';let mode='publication';
+ const ranges=s=>[...new Set((String(s||'').match(/\b(?:17|18|19|20)\d{2}\b/g)||[]).map(Number))];
+ function draw(){const groups=new Map(),push=(y,w,note,para)=>{if(!groups.has(y))groups.set(y,[]);if(!groups.get(y).some(x=>x.w.id===w.id&&x.para===para))groups.get(y).push({w,note,para})};
+ for(const w of works){if(mode==='publication'){let ys=ranges(w.year);if(!ys.length)push(0,w,kind('unknown'),null);else ys.forEach(y=>push(y,w,kind('edition'),null));continue}
+ const records=refs.filter(r=>r.w===w&&!['edition','travel-edition'].includes(r.kind));for(let r of records)r.years.forEach(y=>push(y,w,kind(r.kind),r.para??mentions[w.id]?.[y]));ranges(w.events).forEach(y=>push(y,w,kind('mention'),null));if(w.id==='autobiografija')push(1864,w,kind('birth'),54);}
+ if($('#history').checked)for(const ev of events)if(!groups.has(ev.year))groups.set(ev.year,[]);
+ $('#years').innerHTML=[...groups].sort(([a],[b])=>(a||9999)-(b||9999)).map(([y,rs])=>{const known=events.filter(x=>x.year===y),context=y?['sr','world'].map(scope=>{const facts=known.filter(x=>x.scope===scope);return facts.length?facts.map(x=>'<p class="history">'+(scope==='sr'?'<img src="/theoria/art/icons/serbia.svg" alt="Serbia">':'🌍')+' '+external(x.source_url,historyLabel(x))+'</p>').join(''):'<p class="history context-gap">'+(scope==='sr'?t('Српски контекст','Serbian context'):t('Светски контекст','World context'))+' · '+t('извор још није проверен','source pending verification')+'</p>'}).join(''):'';
+ return '<section class="ty"><div><h3>'+(y?y+'.':kind('unknown'))+'</h3>'+context+'</div><div class="vcards">'+rs.map(({w,note,para})=>'<div class="timeline-card">'+card(w,note,para)+(y?letterButton(w,y):'')+'</div>').join('')+'</div></section>'}).join('')||'<p>'+t('Нема документованих догађаја.','No documented events.')+'</p>'}
+ main.querySelectorAll('[data-axis]').forEach(b=>b.onclick=()=>{mode=b.dataset.axis;main.querySelectorAll('[data-axis]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});$('#history').onchange=draw;draw()
 }
-return {authors,cover,art,place,links,cards,map,timeline}
+
+return {authors,cover,art,place,links,cards,map,timeline,ready,passageLetter}
 };
