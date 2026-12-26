@@ -47,3 +47,7 @@ Theoria — zelena; Gens — crvena; Stilus — žuta/zlatna; Poesia — plava; 
 ## Provera pre objave
 
 Proveriti oba pisma i English, desktop i uzak prikaz, povratak na glavni sajt na istom mestu, sortiranje desno, pristupačnost menija, tačne izvore i broj stvarnih zapisa. Proveriti stvarnu objavu na GitHub Pages.
+
+
+### Veza O prevođenju / About translation
+U svim odeljcima učitati zajednički `/translation-link.css?v=1`. Veza uz potvrđeno poreklo mašinskog prevoda, na početnoj i O projektu prikazuje se kao kratka naglašena oznaka u boji odeljka, s belim slovima i ikonom spoljne veze. Otvara se u novom tabu; jezik se prenosi parametrom `lang`. Koristiti postojeće klase `translation-guide` (Theoria), `about-translation-link` (Gens), `ep-translation-link` (Epistulae); za nove odeljke postaviti `--translation-guide-accent` na dovoljno taman ton njihove identitetske boje. Ne označavati ljudske ili prevode nepoznatog porekla kao mašinske.
