@@ -1,0 +1,26 @@
+{
+  "d2-8972d2614ccf2": {
+    "path": "translations/d2-8972d2614ccf2.en.txt",
+    "source_sha256": "60081eaab1cb6a1780db4dc5979962a813252e1a2667fcc93512d9cc7b66145e",
+    "lines": 159,
+    "words": 920,
+    "source_words": 681,
+    "status": "complete",
+    "method": "AI literary translation, line-aligned",
+    "review_status": "AI revised; no human review; metre and rhyme not fully replicated",
+    "segments": 148,
+    "translation_sha256": "33e409816575161675cad60658be21fd155efc8139bc9beb66172f6ba7f04099"
+  },
+  "d2-4064c9b62ed86": {
+    "path": "translations/d2-4064c9b62ed86.en.txt",
+    "source_sha256": "34f524152e5310ca73dbd34fb429a60418956d3549b114138c2b8208ad7b1852",
+    "lines": 91,
+    "words": 645,
+    "source_words": 498,
+    "status": "complete",
+    "method": "AI literary translation, line-aligned",
+    "review_status": "AI revised; no human review; metre not replicated",
+    "segments": 88,
+    "translation_sha256": "00c06b6fb3987b034c9f901807bdfc4c87986413e2c9b518f9fb72afde3445db"
+  }
+}
