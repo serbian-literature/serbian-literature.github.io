@@ -1,26 +1,37 @@
-.sl-illustrated{position:relative;overflow:hidden;border-radius:9px!important}
-.sl-card-art{width:100%;height:clamp(100px,10vw,148px);overflow:hidden;flex:none;margin-bottom:13px;background:#eae3d4}
-.sl-card-art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
-.sl-illustrated:hover .sl-card-art img{transform:scale(1.035)}
-.sl-card-click:after{content:'';position:absolute;inset:0;z-index:1}
-.sl-illustrated .bookmark,.sl-illustrated .card-bookmark,.sl-illustrated .vbase a,.sl-illustrated .va{position:relative;z-index:2}
-.sl-illustrated.row{display:flex;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);padding:0 18px 15px}
-.sl-illustrated.row .button:not([href]),.sl-illustrated.row [data-action]{position:relative;z-index:2}
-.sl-illustrated.row .sl-card-art{width:calc(100% + 36px);margin-inline:-18px}
-.sl-illustrated.vcard .sl-card-art{margin-bottom:0}
-.sl-illustrated .open[href]{position:relative;z-index:2}
-@media(max-width:750px){.sl-card-art{height:108px}}
-
-/* Retain the original paintings; the quiet tint distinguishes the collection. */
-.sl-card-art{position:relative}
-.sl-card-art::after{content:'';position:absolute;inset:0;background:var(--sl-art-tint,transparent);mix-blend-mode:multiply;pointer-events:none}
-.sl-card-art[data-section="theoria"]{--sl-art-tint:#254d3430}
-.sl-card-art[data-section="gens"]{--sl-art-tint:#912d2f26}
-.sl-card-art[data-section="acta"]{--sl-art-tint:#29252225}
-.sl-card-art[data-section="stilus"]{--sl-art-tint:#d7ac3b28}
-.sl-card-art[data-section="fabula"]{--sl-art-tint:#5d47322a}
-.sl-card-art[data-section="drama"]{--sl-art-tint:#772a4230}
-.sl-card-art[data-section="vita"]{--sl-art-tint:#58377924}
-.sl-card-clickable{cursor:pointer}
-.sl-card-clickable :is(button,input,select,textarea,a:not(.sl-card-click),[role="button"]){position:relative;z-index:2}
-.sl-card-clickable:focus-within{outline:2px solid currentColor;outline-offset:2px}
+/* Shared record-card standard: a single, thin crop of genuine artwork.
+   Existing portrait and content images remain independent of the decorative strip. */
+.sl-card-frame,.sl-decorative-frame{
+ position:relative!important;overflow:hidden!important;border-radius:11px!important;
+ border-top:1px solid var(--line,var(--border,#d9d2c5))!important;
+ border-left-width:1px!important;border-left-color:var(--line,var(--border,#d9d2c5))!important;
+}
+.sl-card-frame:not(.active):not([aria-pressed="true"]){background-color:#fffdf8!important}
+.sl-card-frame{cursor:pointer;transition:box-shadow .18s,border-color .18s,transform .18s}
+.sl-card-frame:hover,.sl-card-frame:focus-within{box-shadow:0 7px 21px #392d2419!important;border-color:var(--tone,var(--accent,var(--deep,#a79a87)))!important}
+.sl-card-frame:focus-visible,.sl-card-frame:focus-within{outline:2px solid var(--tone,var(--accent,var(--deep,#776d5d)));outline-offset:2px}
+.sl-card-frame :where(h2,h3,h4,p,small,strong,div,span,img){cursor:inherit}
+.sl-card-frame :is(a,button,[role="button"],[role="link"]){cursor:pointer}
+.sl-card-frame :is(input,select,textarea){cursor:auto}
+.sl-card-frame.sl-added-strip,.sl-decorative-frame.sl-added-strip{padding-top:var(--sl-pad-top,14px)!important}
+.sl-card-frame>.sl-generated-strip,.sl-decorative-frame>.sl-generated-strip{
+ position:absolute!important;inset:0 0 auto!important;z-index:0;height:14px!important;
+ min-height:14px!important;max-height:14px!important;width:100%!important;display:block!important;
+ padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;
+ overflow:hidden!important;pointer-events:none;background-size:cover!important;
+ background-position:center var(--sl-art-position,52%)!important;
+ background-repeat:no-repeat!important;
+}
+.sl-generated-strip::after{content:"";position:absolute;inset:0;background:var(--sl-art-tint,transparent);mix-blend-mode:multiply;pointer-events:none}
+.sl-card-frame .sl-native-strip,.sl-decorative-frame .sl-native-strip,
+.sl-card-frame>.sl-native-strip,.sl-decorative-frame>.sl-native-strip{
+ height:14px!important;min-height:14px!important;max-height:14px!important;flex:0 0 14px!important;
+ width:100%!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;
+ overflow:hidden!important;pointer-events:none;
+}
+.sl-native-strip img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important}
+.sl-pseudo-strip::before{height:14px!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+.sl-art-disabled::before,.sl-overlay-disabled::after{content:none!important;display:none!important}
+.sl-card-frame .pbody,.sl-card-frame .vbody{border-top:0!important}
+.sl-card-frame .sl-primary{position:relative}
+.sl-card-frame .sl-primary:focus-visible{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.sl-card-frame{transition:none!important}.sl-card-frame:hover{transform:none!important}}
