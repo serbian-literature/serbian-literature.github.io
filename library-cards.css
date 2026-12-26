@@ -1,0 +1,12 @@
+.sl-illustrated{position:relative;overflow:hidden;border-radius:9px!important}
+.sl-card-art{width:100%;height:clamp(100px,10vw,148px);overflow:hidden;flex:none;margin-bottom:13px;background:#eae3d4}
+.sl-card-art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.sl-illustrated:hover .sl-card-art img{transform:scale(1.035)}
+.sl-card-click:after{content:'';position:absolute;inset:0;z-index:1}
+.sl-illustrated .bookmark,.sl-illustrated .card-bookmark,.sl-illustrated .vbase a,.sl-illustrated .va{position:relative;z-index:2}
+.sl-illustrated.row{display:flex;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);padding:0 18px 15px}
+.sl-illustrated.row .button{display:none}
+.sl-illustrated.row .sl-card-art{width:calc(100% + 36px);margin-inline:-18px}
+.sl-illustrated.vcard .sl-card-art{margin-bottom:0}
+.sl-illustrated .open{display:none}
+@media(max-width:750px){.sl-card-art{height:108px}}
