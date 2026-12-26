@@ -1,0 +1,22 @@
+/* Shared translation provenance link. Each section retains its visual identity. */
+main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"] {
+  --translation-link-color: var(--translation-guide-accent,#755515);
+  display:inline-flex; align-items:center; gap:.35em; vertical-align:middle;
+  padding:.24em .62em; border-radius:4px; background:var(--translation-link-color);
+  color:#fff !important; text-decoration:none !important; white-space:nowrap;
+  font-weight:600; font-size:.9em; line-height:1.35; letter-spacing:0; text-transform:none;
+  box-shadow:0 1px 2px #0002;
+}
+main a.translation-guide[href$="#o-prevodjenju"]{--translation-link-color:#365b43}
+main a.about-translation-link[href$="#o-prevodjenju"]{--translation-link-color:#8f3c32}
+main a.ep-translation-link[href$="#o-prevodjenju"]{--translation-link-color:#704e65}
+main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"]::after {
+  content:""; display:inline-block; width:.9em; height:.9em; flex:0 0 .9em;
+  background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8.5 2h5.5v5.5M14 2 6.5 9.5M7 3H3a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1V9' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8.5 2h5.5v5.5M14 2 6.5 9.5M7 3H3a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1V9' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"]:hover{filter:brightness(.87);color:#fff !important}
+main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"]:focus-visible{outline:2px solid var(--translation-link-color);outline-offset:3px}
+@media(max-width:460px){main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"]{padding:.24em .52em;max-width:100%}}
+@media(forced-colors:active){main a[href^="https://serbian-literature.github.io/"][href$="#o-prevodjenju"]{border:1px solid LinkText;box-shadow:none;forced-color-adjust:auto}}
