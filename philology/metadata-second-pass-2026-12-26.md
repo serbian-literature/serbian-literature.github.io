@@ -48,9 +48,9 @@ Pregledano 6.042 osnovna izvorna zapisa, uz sedam ranije evidentiranih dodatnih 
 | Štamparija | 0 | 2.724 |
 | Arhivska/fondovska signatura | 0 | 26 |
 | Izvorna institucija | 2.875 | 3.521 |
-| Dokumentovana dataciona konvencija | 97 | 2.375 |
+| Dokumentovana dataciona konvencija | 97 | 2.376 |
 
-Sačuvane su 3.083 postojeće oznake stranica, uvedeno 2.491 direktnih PDF pozicija, 3.166 bibliografskih dokaznih veza i 197 eksplicitno označenih tipova svedočanstva (autograf, prepis, koncept, prema navodu izdanja). 314 zapisa nema utvrđen štampani osnov; 308 su prepoznati digitalni svedoci Tesla Universe i Rastko, za koje se štampani izvor ne nagađa. Potvrđen je način pribavljanja još jednog lokalnog izvornika: stepen I 2.769→2.770, neutvrđen 2→1. Potvrđeno je poreklo jednog istorijskog ljudskog prevoda: 25→26, nepoznato 5→4, 572 mašinska, ukupno 602. Izvorni otisci i granice teksta nisu menjani.
+Sačuvane su 3.083 postojeće oznake stranica, uvedeno 2.491 direktnih PDF pozicija, 3.166 bibliografskih dokaznih veza i 197 eksplicitno označenih tipova svedočanstva (autograf, prepis, koncept, prema navodu izdanja). 314 zapisa nema utvrđen štampani osnov; 308 su prepoznati digitalni svedoci Tesla Universe i Rastko, za koje se štampani izvor ne nagađa. Potvrđen je način pribavljanja oba ranije neutvrđena lokalna izvornika, uključujući Njegoševo pismo od 14. februara 1844. sa tačno upoređenim digitalnim svedočanstvom Rastko: stepen I 2.769→2.771, neutvrđen 2→0. Potvrđeno je poreklo jednog istorijskog ljudskog prevoda: 25→26, nepoznato 5→4, 572 mašinska, ukupno 602. Izvorni otisci i granice teksta nisu menjani.
 
 [Izveštaj o tekstološkom stanju](https://serbian-literature.github.io/epistulae/#about/tekstologija).
 
