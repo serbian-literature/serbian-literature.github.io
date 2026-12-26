@@ -42,6 +42,34 @@
   "source_url": "https://history.state.gov/milestones/1784-1800/french-rev"
  },
  {
+  "year": 1812,
+  "scope": "sr",
+  "event_sr": "Букурешки мир предвиђа унутрашњу самоуправу Србије",
+  "event_en": "Treaty of Bucharest provides for Serbian self-government",
+  "source_url": "https://www.msp.gov.rs/en/ministry/history"
+ },
+ {
+  "year": 1812,
+  "scope": "world",
+  "event_sr": "Наполеонов поход на Русију",
+  "event_en": "Napoleon’s invasion of Russia",
+  "source_url": "https://www.nam.ac.uk/explore/emperors-samovars"
+ },
+ {
+  "year": 1813,
+  "scope": "sr",
+  "event_sr": "Слом Првог српског устанка",
+  "event_en": "Collapse of the First Serbian Uprising",
+  "source_url": "https://publikacije.stat.gov.rs/G2011/PdfE/G20112002.pdf#page=125"
+ },
+ {
+  "year": 1813,
+  "scope": "world",
+  "event_sr": "Битка на језеру Ири",
+  "event_en": "Battle of Lake Erie",
+  "source_url": "https://www.archives.gov/press/press-releases/2013/nr13-135.html"
+ },
+ {
   "year": 1814,
   "scope": "sr",
   "event_sr": "Хаџи Проданова буна",
@@ -82,6 +110,20 @@
   "event_sr": "Смрт Џона Адамса и Томаса Џеферсона",
   "event_en": "Deaths of John Adams and Thomas Jefferson",
   "source_url": "https://www.loc.gov/item/today-in-history/july-04/"
+ },
+ {
+  "year": 1840,
+  "scope": "sr",
+  "event_sr": "Почетак јавног поштанског саобраћаја у Србији",
+  "event_en": "Public postal service begins in Serbia",
+  "source_url": "https://posta.rs/eng/o-nama/korporativni-profil.aspx"
+ },
+ {
+  "year": 1840,
+  "scope": "world",
+  "event_sr": "Потписан Уговор из Ваитангија",
+  "event_en": "Treaty of Waitangi signed",
+  "source_url": "https://nzhistory.govt.nz/the-treaty-of-waitangi-is-signed"
  },
  {
   "year": 1841,
@@ -126,6 +168,20 @@
   "source_url": "https://www.loc.gov/collections/maps-of-liberia-1830-to-1870/articles-and-essays/history-of-liberia/"
  },
  {
+  "year": 1848,
+  "scope": "sr",
+  "event_sr": "Мајска скупштина у Сремским Карловцима",
+  "event_en": "May Assembly in Sremski Karlovci",
+  "source_url": "https://www.skupstinavojvodine.gov.rs/Vesti.aspx?id=6053&s=vesti"
+ },
+ {
+  "year": 1848,
+  "scope": "world",
+  "event_sr": "Фебруарска револуција у Француској",
+  "event_en": "February Revolution in France",
+  "source_url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/monarchie-de-juillet/revolution-de-fevrier"
+ },
+ {
   "year": 1850,
   "scope": "sr",
   "event_sr": "Бечки књижевни договор",
@@ -138,6 +194,20 @@
   "event_sr": "Калифорнија примљена у САД",
   "event_en": "California admitted to the United States",
   "source_url": "https://www.loc.gov/item/today-in-history/september-09/"
+ },
+ {
+  "year": 1855,
+  "scope": "sr",
+  "event_sr": "Увођење телеграфа у Србији",
+  "event_en": "Telegraph introduced in Serbia",
+  "source_url": "https://www.posta.rs/lat/info/vest-detaljnije.aspx?ID=19164"
+ },
+ {
+  "year": 1855,
+  "scope": "world",
+  "event_sr": "Светска изложба у Паризу",
+  "event_en": "Paris World Exhibition",
+  "source_url": "https://site.bie-paris.org/site/en/1855-paris"
  },
  {
   "year": 1861,
@@ -180,6 +250,20 @@
   "event_sr": "Александер Грејам Бел патентира телефон",
   "event_en": "Alexander Graham Bell patents the telephone",
   "source_url": "https://www.archives.gov/milestone-documents/alexander-graham-bells-patent-for-the-telephone"
+ },
+ {
+  "year": 1882,
+  "scope": "sr",
+  "event_sr": "Србија проглашена краљевином",
+  "event_en": "Serbia proclaimed a kingdom",
+  "source_url": "https://www.parlament.gov.rs/upload/documents/kvorum/2014-01%20%282%29.pdf#page=17"
+ },
+ {
+  "year": 1882,
+  "scope": "world",
+  "event_sr": "Едисонова електрана у Њујорку почиње с радом",
+  "event_en": "Edison’s power station opens in New York",
+  "source_url": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm"
  },
  {
   "year": 1886,
