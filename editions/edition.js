@@ -53,7 +53,14 @@ async function lines(w){
  if(w.tei){
  const xml=new DOMParser().parseFromString(raw,'application/xml'),body=xml.getElementsByTagNameNS('*','body')[0];
  if(!body)throw Error('TEI');
- a=Array.from(body.querySelectorAll('head,p,l,stage,speaker,ab')).filter(x=>!x.parentElement.closest('p,l,head,ab')).map(x=>x.textContent.replace(/\s+/g,' ').trim()).filter(Boolean);
+ const units=Array.from(body.querySelectorAll('head,p,l,stage,speaker,ab')).filter(x=>!x.parentElement.closest('p,l,head,ab,stage,speaker')&&x.textContent.trim());
+ a=units.map(x=>x.textContent.replace(/\s+/g,' ').trim());
+ a.chapters=[];
+ for(let i=0;i<units.length;i++){
+  if(units[i].localName!=='head')continue;
+  if(units[i-1]?.localName==='head')a.chapters.at(-1)[0]+=' · '+a[i];
+  else a.chapters.push([a[i],'',i]);
+ }
  }else a=raw.trimEnd().split(/\r?\n/);
  if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');cache.set(w.id,a);return a
 }
@@ -80,7 +87,8 @@ async function work(w,anchor,token){
  $('#save').onclick=()=>{if(saved.has(w.id))saved.delete(w.id);else saved.add(w.id);put(key,JSON.stringify([...saved]));$('#save').textContent=saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save')};
  $('#cite').onclick=()=>{const text=[w.author,w.title,w.year,w.edition,w.source,w.license,name+' · Serbian Literature',location.href,...(w.parts?w.parts.map(p=>wiki(p[1])):[w.source_url])].filter(Boolean).join('\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=w.id+'-citation.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
  if(!a)return;
- let parts=w.parts||[];
+ let parts=w.parts||a.chapters||[];
+ if(parts.length&&parts[0][2]>0)parts=[[t('Почетак','Opening'),'',0],...parts];
  if(!parts.length){
   parts=a.flatMap((s,i)=>/^(?:[IVXLCDM]{1,7}\.?|\d{1,3}\.?|(?:ГЛАВА|ДЕО|Глава|Део) .{1,55})$/.test(s.trim())?[[s,'',i]]:[]);
   if(!parts.length||parts[0][2]!==0)parts.unshift([t('Почетак','Opening'),'',0])
@@ -95,12 +103,12 @@ async function work(w,anchor,token){
  function draw(){
  const start=parts[sel][2],stop=parts[sel+1]?.[2]??a.length;
  const view=s=>e(alphabetMode?lat(s):s);
- let h='<h2>'+view(parts[sel][0])+'</h2>';
+ let h=w.tei?'':'<h2>'+view(parts[sel][0])+'</h2>';
  for(let i=start;i<stop;i++){
   const p=a[i].trim();if(!p)continue;
   const who=drama?speaker(p):'';
   let text=(who?'<b>'+view(who)+'</b>':'')+view(p.slice(who.length));
-  if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
+  if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
   h+='<p id="p'+i+'"><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p>';
  }
  $('article').innerHTML=h;
