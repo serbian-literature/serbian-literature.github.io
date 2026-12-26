@@ -13,8 +13,8 @@ function pic(a,full=false){
  return p?'<img loading="lazy" alt="'+(full?d(a):'')+'" src="'+p[0]+'" style="--focus:'+p[4]+'%">':''
 }
 const source=a=>external('https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(portraits[a][1]),t(...portraits[a].slice(2))+' ↗');
-const labels={'Лајпциг':[127,25],'Беч':[80,52],'Пешта':[205,51],'Београд':[231,83],'Бранковина':[88,86],'Ниш':[250,109],'Призрен':[98,116],'Скопље':[205,150],'Рим':[37,145],'Каиро':[206,253],'Јерусалим':[288,193]};
-const locations={
+const labels={'Алпи':[22,66],'Крф':[132,153],'Делфи':[193,189],'Лајпциг':[127,25],'Беч':[80,52],'Пешта':[205,51],'Београд':[231,83],'Бранковина':[88,86],'Ниш':[250,109],'Призрен':[98,116],'Скопље':[205,150],'Рим':[37,145],'Каиро':[206,253],'Јерусалим':[288,193]};
+const locations={'Алпи':[7.80,46.70],'Крф':[19.92,39.62],'Делфи':[22.50,38.48],
  'Лајпциг':[12.37,51.34],'Пешта':[19.06,47.5],'Беч':[16.37,48.21],'Бранковина':[19.89,44.35],'Београд':[20.46,44.81],'Ниш':[21.9,43.32],'Призрен':[20.74,42.21],'Скопље':[21.43,41.99],'Рим':[12.49,41.9],'Каиро':[31.24,30.04],'Јерусалим':[35.22,31.78]
 };
 const refs=[];
@@ -27,10 +27,10 @@ add('dnevnik','Пешта','entry',[1814],5);
 add('dnevnik','Беч','entry',[1814,1815],8);
 for(const [p,i] of [['Ниш',80],['Призрен',1118],['Скопље',187],['Београд',95]])add('1915',p,'war',[1915],i);
 for(const w of works){
- if(w.genre==='Путопис')add(w.id,w.place,'edition',[+w.year],w.id==='palestina'?1:w.id==='rim'?2:0);
+ if(w.genre==='Путопис'&&locations[w.place])add(w.id,w.place,'travel-edition',[+w.year],w.id==='palestina'?1:w.id==='rim'?2:0);
  if(mentions[w.id])add(w.id,w.place,'mention',Object.keys(mentions[w.id]).map(Number))
 }
-const kind=k=>t(...({edition:['Издање','Publication'],birth:['Рођење','Birth'],entry:['Дневнички запис','Diary entry'],war:['Ратни догађаји','Wartime account'],mention:['Године у тексту','Years mentioned'],writing:['Писање','Writing'],unknown:['Без датума','Undated']})[k]);
+const kind=k=>t(...({edition:['Издање','Publication'],'travel-edition':['Описано место · година издања','Place described · publication year'],birth:['Рођење','Birth'],entry:['Дневнички запис','Diary entry'],war:['Ратни догађаји','Wartime account'],mention:['Године у тексту','Years mentioned'],writing:['Писање','Writing'],unknown:['Без датума','Undated']})[k]);
 const linked=w=>uniq(refs.filter(r=>r.w===w).map(r=>r.place));
 const placeLink=p=>local('mesto/'+code(p),d(p));
 function links(w){return linked(w).length?'<br>'+menus().mesta+' · '+linked(w).map(placeLink).join(' · '):''}
@@ -109,7 +109,7 @@ async function timeline(token){
  function draw(){
   const groups=new Map(),mode=axis.selectedIndex;
   for(const w of works){
-   const rows=refs.filter(r=>r.w===w&&r.kind!=='edition'&&r.years.length);
+   const rows=refs.filter(r=>r.w===w&&!['edition','travel-edition'].includes(r.kind)&&r.years.length);
    const opts=rows.map(r=>[Math.min(...r.years),r.kind,r.para??mentions[w.id]?.[Math.min(...r.years)],1]);
    if(w.id==='autobiografija')opts.push([1864,'birth',54,1]);
    if(w.writing)opts.push([parseInt(w.writing),'writing',null,2]);
