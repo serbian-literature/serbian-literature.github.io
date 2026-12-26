@@ -28,6 +28,20 @@
   "label_en": "Matija Nenadović returns to Brankovina and is ordained"
  },
  {
+  "year": 1812,
+  "id": "v2-8eb5885c6a92f",
+  "para": 8,
+  "label_sr": "Хајдук Вељко закупљује скеле и ђумруке",
+  "label_en": "Hajduk Veljko leases ferry crossings and customs duties"
+ },
+ {
+  "year": 1813,
+  "id": "v2-63d3cf3493cdd",
+  "para": 14,
+  "label_sr": "Карађорђе напушта Србију",
+  "label_en": "Karađorđe leaves Serbia"
+ },
+ {
   "year": 1814,
   "id": "dnevnik",
   "para": 8,
@@ -49,6 +63,27 @@
   "label_en": "Prince Miloš abolishes the excise duty"
  },
  {
+  "year": 1839,
+  "id": "bg-19",
+  "para": 14,
+  "label_sr": "Јеврем Обреновић приређује бал и вечеру",
+  "label_en": "Jevrem Obrenović hosts a ball and dinner"
+ },
+ {
+  "year": 1840,
+  "id": "bg-19",
+  "para": 15,
+  "label_sr": "Први јавни бал у Београду, према Нушићу",
+  "label_en": "Belgrade’s first public ball, according to Nušić"
+ },
+ {
+  "year": 1840,
+  "id": "vita-T474",
+  "para": 6,
+  "label_sr": "Викторија се удаје за принца Алберта",
+  "label_en": "Victoria marries Prince Albert"
+ },
+ {
   "year": 1841,
   "id": "bg-9",
   "para": 3,
@@ -64,10 +99,31 @@
  },
  {
   "year": 1847,
+  "id": "bg-2",
+  "para": 12,
+  "label_sr": "Смрт Јоакима Вујића у Београду",
+  "label_en": "Joakim Vujić dies in Belgrade"
+ },
+ {
+  "year": 1847,
   "id": "bg-9",
   "para": 9,
   "label_sr": "Разматра се набавка брода за саобраћај Београд–Земун",
   "label_en": "A ship for the Belgrade–Zemun service is considered"
+ },
+ {
+  "year": 1848,
+  "id": "v2-3ad9a2aac8b75",
+  "para": 7,
+  "label_sr": "Петар II Његош поздравља бана Јелачића",
+  "label_en": "Petar II Njegoš welcomes Ban Jelačić"
+ },
+ {
+  "year": 1848,
+  "id": "v2-77a7493eaf12c",
+  "para": 23,
+  "label_sr": "Ђура Јакшић се присећа Великог четвртка",
+  "label_en": "Đura Jakšić recalls Maundy Thursday"
  },
  {
   "year": 1849,
@@ -98,18 +154,25 @@
   "label_en": "Belgrade Reading Society’s decision on its exchange-rate list"
  },
  {
+  "year": 1855,
+  "id": "bg-7",
+  "para": 2,
+  "label_sr": "Телеграфска станица у Алексинцу почиње с радом",
+  "label_en": "Aleksinac telegraph station opens"
+ },
+ {
+  "year": 1856,
+  "id": "bg-7",
+  "para": 6,
+  "label_sr": "Новине најављују телеграфску станицу у Јагодини",
+  "label_en": "Newspapers announce a telegraph station in Jagodina"
+ },
+ {
   "year": 1857,
   "id": "bg-12",
   "para": 122,
   "label_sr": "Прајзова позоришна дружина стиже у Београд",
   "label_en": "Praiz’s theatre company arrives in Belgrade"
- },
- {
-  "year": 1859,
-  "id": "bg-4",
-  "para": 5,
-  "label_sr": "Кнежеви Милош и Михаило стижу паробродом у Београд",
-  "label_en": "Princes Miloš and Mihailo arrive in Belgrade by steamship"
  },
  {
   "year": 1859,
@@ -119,11 +182,18 @@
   "label_en": "Prince Miloš initiates the construction of a fountain at Terazije"
  },
  {
-  "year": 1860,
-  "id": "bg-18",
-  "para": 3,
-  "label_sr": "Енглески конзулат усељава се у зграду потоње Реалке",
-  "label_en": "British consulate moves into what becomes the Realka building"
+  "year": 1859,
+  "id": "bg-10",
+  "para": 13,
+  "label_sr": "Уговор о француско-српској пловидби",
+  "label_en": "Franco-Serbian navigation agreement"
+ },
+ {
+  "year": 1859,
+  "id": "bg-4",
+  "para": 5,
+  "label_sr": "Кнежеви Милош и Михаило стижу паробродом у Београд",
+  "label_en": "Princes Miloš and Mihailo arrive in Belgrade by steamship"
  },
  {
   "year": 1860,
@@ -133,6 +203,20 @@
   "label_en": "Chestnut trees are planted at Terazije"
  },
  {
+  "year": 1860,
+  "id": "bg-18",
+  "para": 3,
+  "label_sr": "Енглески конзулат усељава се у зграду потоње Реалке",
+  "label_en": "British consulate moves into what becomes the Realka building"
+ },
+ {
+  "year": 1861,
+  "id": "bg-10",
+  "para": 17,
+  "label_sr": "Француско-српско друштво почиње пловидбу",
+  "label_en": "Franco-Serbian company begins river navigation"
+ },
+ {
   "year": 1861,
   "id": "bg-8",
   "para": 11,
@@ -140,11 +224,25 @@
   "label_en": "The state decides to buy the steamship Deligrad"
  },
  {
+  "year": 1861,
+  "id": "vita-T474",
+  "para": 6,
+  "label_sr": "Смрт принца Алберта",
+  "label_en": "Death of Prince Albert"
+ },
+ {
   "year": 1862,
   "id": "bg-1",
   "para": 18,
   "label_sr": "Руше се градски бедеми у Београду",
   "label_en": "Belgrade’s town ramparts are dismantled"
+ },
+ {
+  "year": 1862,
+  "id": "bg-13",
+  "para": 0,
+  "label_sr": "Потписан први закон о правозаступницима",
+  "label_en": "First law on legal representatives signed"
  },
  {
   "year": 1864,
@@ -161,11 +259,25 @@
   "label_en": "Theatre performances of Mandrović’s company in Belgrade"
  },
  {
+  "year": 1867,
+  "id": "bg-5",
+  "para": 0,
+  "label_sr": "Кнез Михаило прима кључеве Београдске тврђаве",
+  "label_en": "Prince Mihailo receives the keys of Belgrade Fortress"
+ },
+ {
   "year": 1869,
   "id": "bg-14",
   "para": 2,
   "label_sr": "Оснивање Грађанске касине",
   "label_en": "Foundation of the Citizens’ Casino"
+ },
+ {
+  "year": 1872,
+  "id": "bg-21",
+  "para": 3,
+  "label_sr": "Ђура Јакшић постаје коректор Државне штампарије",
+  "label_en": "Đura Jakšić becomes a proofreader at the State Printing House"
  },
  {
   "year": 1874,
@@ -182,10 +294,31 @@
   "label_en": "Meeting to establish the Serbian Red Cross"
  },
  {
+  "year": 1882,
+  "id": "vita-T455",
+  "para": 2,
+  "label_sr": "Почетак и прекид Ничеовог познанства са Лу Саломе",
+  "label_en": "Nietzsche’s acquaintance with Lou Salomé begins and ends"
+ },
+ {
+  "year": 1885,
+  "id": "vita-T455",
+  "para": 10,
+  "label_sr": "Ниче пише Хајнриху Штајну о књигама Реа и Лу Саломе",
+  "label_en": "Nietzsche writes to Heinrich Stein about Rée’s and Lou Salomé’s books"
+ },
+ {
   "year": 1886,
   "id": "bg-6",
   "para": 1,
   "label_sr": "Стојан Новаковић путује у Скопље",
   "label_en": "Stojan Novaković travels to Skopje"
+ },
+ {
+  "year": 1901,
+  "id": "bg-16",
+  "para": 75,
+  "label_sr": "Рушење београдске кафане „Дарданели”",
+  "label_en": "Demolition of Belgrade’s Dardaneli café"
  }
 ]
