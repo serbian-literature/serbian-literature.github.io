@@ -2,8 +2,8 @@
 (()=>{const $=s=>document.querySelector(s),L=()=>document.documentElement.lang||'sr-Cyrl',latin=s=>typeof lat==='function'?lat(s):s,t=(s,e)=>L()==='en'?e:L()==='sr-Latn'?latin(s):s;
 const sections=[['opste','Опште','Overview'],['katalog','Каталог','Catalogue'],['o-prevodjenju','О превођењу','Translation'],['fusnote','О фуснотама','Notes'],['greske','Пријаве грешака','Corrections'],['licence','Лиценце','Licences']];
 const groups=[
- [['metrum','poesia','gens'],'Поезија','Poetry','Ауторска и народна поезија у изворнику и преводима; Мetrum истражује стих у обе збирке.','Authored and folk poetry in the original and in translation; Metrum studies verse in both collections.'],
- [['stilus','metrum'],'Анализа корпуса','Corpus analysis','Стилус пореди језичке и стилске особине текстова са познатим ауторима, а Мetrum грађу по стиховима.','Stilus compares language and style in attributed texts; Metrum examines verse.'],
+ [['metrum','poesia','gens'],'Поезија','Poetry','Ауторска и народна поезија у изворнику и преводима; Metrum истражује стих у обе збирке.','Authored and folk poetry in the original and in translation; Metrum studies verse in both collections.'],
+ [['stilus','metrum'],'Анализа корпуса','Corpus analysis','Stilus пореди језичке и стилске особине текстова са познатим ауторима, а Metrum грађу по стиховима.','Stilus compares language and style in attributed texts; Metrum examines verse.'],
  [['fabula','vita','theoria'],'Проза','Prose','Приповедна, мемоарска, путописна, теоријска и критичка проза имају различите читалачке збирке.','Narrative, memoir, travel, theoretical and critical prose have distinct reading collections.'],
  [['vita','epistulae','acta'],'Животи и књижевна историја','Lives and literary history','Биографска грађа, преписка и периодика повезују дела са писцима, местима и историјским контекстом.','Biography, correspondence and periodicals connect works with their authors, places and historical context.']
 ];

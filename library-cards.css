@@ -5,8 +5,22 @@
 .sl-card-click:after{content:'';position:absolute;inset:0;z-index:1}
 .sl-illustrated .bookmark,.sl-illustrated .card-bookmark,.sl-illustrated .vbase a,.sl-illustrated .va{position:relative;z-index:2}
 .sl-illustrated.row{display:flex;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);padding:0 18px 15px}
-.sl-illustrated.row .button{display:none}
+.sl-illustrated.row .button:not([href]),.sl-illustrated.row [data-action]{position:relative;z-index:2}
 .sl-illustrated.row .sl-card-art{width:calc(100% + 36px);margin-inline:-18px}
 .sl-illustrated.vcard .sl-card-art{margin-bottom:0}
-.sl-illustrated .open{display:none}
+.sl-illustrated .open[href]{position:relative;z-index:2}
 @media(max-width:750px){.sl-card-art{height:108px}}
+
+/* Retain the original paintings; the quiet tint distinguishes the collection. */
+.sl-card-art{position:relative}
+.sl-card-art::after{content:'';position:absolute;inset:0;background:var(--sl-art-tint,transparent);mix-blend-mode:multiply;pointer-events:none}
+.sl-card-art[data-section="theoria"]{--sl-art-tint:#254d3430}
+.sl-card-art[data-section="gens"]{--sl-art-tint:#912d2f26}
+.sl-card-art[data-section="acta"]{--sl-art-tint:#29252225}
+.sl-card-art[data-section="stilus"]{--sl-art-tint:#d7ac3b28}
+.sl-card-art[data-section="fabula"]{--sl-art-tint:#5d47322a}
+.sl-card-art[data-section="drama"]{--sl-art-tint:#772a4230}
+.sl-card-art[data-section="vita"]{--sl-art-tint:#58377924}
+.sl-card-clickable{cursor:pointer}
+.sl-card-clickable :is(button,input,select,textarea,a:not(.sl-card-click),[role="button"]){position:relative;z-index:2}
+.sl-card-clickable:focus-within{outline:2px solid currentColor;outline-offset:2px}
