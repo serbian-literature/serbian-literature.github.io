@@ -1,0 +1,191 @@
+'use strict';
+(()=>{
+const $=s=>document.querySelector(s), main=$('main'),sec=document.documentElement.dataset.section, name=sec[0].toUpperCase()+sec.slice(1),fab=sec==='fabula',vita=sec==='vita',drama=sec==='drama';
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const code=encodeURIComponent;
+const alphabet=Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш').map((x,i)=>[x,'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
+function lat(s){return String(s??'').replace(/[а-яА-ЯђјљњћџЂЈЉЊЋЏ]/gu,(c,i,a)=>{let v=alphabet[c.toLowerCase()];return !v?c:c===c.toLowerCase()?v:/[А-ЯЂЈЉЊЋЏ]/u.test(a[i+1]||'')?v.toUpperCase():v[0].toUpperCase()+v.slice(1)})}
+function norm(s){return lat(s).toLowerCase().replaceAll('đ','dj').normalize('NFD').replace(/\p{M}/gu,'').replace(/\s+/g,' ').trim()}
+const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const key=sec+'.saved';
+let lang=new URLSearchParams(location.search).get('lang')||get('serbian-literature-lang','sr-Cyrl');
+if(!['sr-Cyrl','sr-Latn','en'].includes(lang))lang='sr-Cyrl';
+const script=s=>lang==='sr-Cyrl'?String(s??''):lat(s),t=(s,en)=>lang==='en'?en:script(s),d=s=>e(script(s));
+let works=[],press=[],saved=new Set(),rev=0,ready=false;
+try{saved=new Set(JSON.parse(get(key,'[]')))}catch{}
+const cache=new Map();
+const sections={fabula:['Приповедна проза','Narrative prose','Романи, новеле и приповетке из Стилуса и прилози из књижевне периодике.','Novels, novellas and stories in Stilus and contributions to literary periodicals.'],vita:['Мемоарска и путописна проза','Life writing and travel','Аутобиографије, дневници, путописи и записи о градском животу.','Autobiographies, diaries, travel writing and urban chronicles.'],drama:['Драмска књижевност','Serbian drama','Драмски текстови, пописи лица, реплике и позоришна критика.','Plays, characters, dialogue and theatre criticism.']}[sec];
+const genreEN={'Роман':'Novel','Приповетка':'Short story','Новела':'Novella','Мемоари':'Memoirs','Аутобиографска проза':'Autobiographical prose','Дневник':'Diary','Ратна проза':'War prose','Аутобиографија':'Autobiography','Хумористичка аутобиографија':'Humorous autobiography','Градска хроника':'Urban chronicle','Путопис':'Travel writing','Комедија':'Comedy','Једночинка':'One-act play','Драмолет':'Dramatic sketch','Збирка приповедака':'Story collection','Роман за децу':'Children’s novel','Историјски роман':'Historical novel','Историјска приповетка':'Historical story','Криминална приповетка':'Crime story','Роман у облику дневника':'Diary novel','Роман (сатирични, недовршен)':'Unfinished satirical novel','Ратни роман (недовршен)':'Unfinished war novel'};
+const genre=g=>t(g,genreEN[g]||lat(g));
+const available=w=>!!(w.parts||w.text||w.tei),uniq=a=>[...new Set(a.filter(Boolean))].sort((a,b)=>lat(a).localeCompare(lat(b),'sr-Latn'));
+const external=(url,label,cls='')=>/^https?:\/\/|^\//.test(url)?'<a target="_blank" rel="noopener noreferrer" class="'+cls+'" href="'+e(url)+'">'+label+' ↗︎</a>':'';
+const local=(url,label,cls='')=>external('/'+sec+'/?lang='+lang+'#'+url,label,cls);
+const wiki=rev=>'https://sr.wikisource.org/w/index.php?oldid='+rev;
+function menus(){return {dela:t('Дела','Works'),pisci:t('Писци','Authors'),...(vita?{hronologija:t('Хронологија','Chronology'),mesta:t('Места','Places')}:{...(drama?{lica:t('Лица','Characters')}:{}),acta:drama?t('Критика','Reviews'):t('Периодика','Periodicals')}),sacuvano:t('Сачувано','Saved'),pretraga:t('Претрага','Search'),o:t('О пројекту','About')}}
+function header(r){
+ document.documentElement.lang=lang;document.title=name+' · '+(menus()[r]||t(...sections));
+ $('#bar').innerHTML='<a class="back" href="/?lang='+lang+'">← '+t('Српска књижевност','Serbian Literature')+'</a><div class="bar"><a class="brand" href="#dela"><img src="/sl-'+sec+'.svg" alt="">'+name+'</a><nav>'+Object.entries(menus()).map(([k,v])=>'<a href="#'+k+'" '+(k===r?'aria-current="page"':'')+'>'+v+'</a>').join('')+'</nav><div class="lang">'+['sr-Cyrl','sr-Latn','en'].map((l,i)=>'<button data-lang="'+l+'" aria-pressed="'+(l===lang)+'">'+['Ћир','Lat','En'][i]+'</button>').join('')+'</div></div>';
+ $('footer').innerHTML='<span>'+name+' · '+t('Развојна верзија','Development version')+'</span><a href="/?lang='+lang+'#o-prevodjenju">'+t('О превођењу','About translation')+' →</a>';
+}
+const title=s=>'<div class="tag">'+name+'</div><h1>'+s+'</h1>';
+const status=w=>w.tei?'ELTeC · XML':available(w)?t('Текст','Text'):t('Спољни извор','External source');
+function row(w){return '<div class="row"><div><h3>'+local('delo/'+code(w.id),d(w.title))+'</h3>'+local('pisac/'+code(w.author),d(w.author))+'<small>'+[genre(w.genre),e(w.year),status(w)].filter(Boolean).join(' · ')+'</small></div>'+local('delo/'+code(w.id),available(w)?t('Читај','Read'):t('Издање','Edition'),'button')+'</div>'}
+const options=(a,f=d)=>a.map(x=>'<option value="'+e(x)+'">'+f(x)+'</option>').join('');
+const art={fabula:['devojka-plavo','Ђура Јакшић · Девојка у плавом, 1856.','Đura Jakšić · Girl in Blue, 1856','%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom%2C_1856%2C_Narodni_muzej_u_Beogradu%2C_Zbirka_Joce_Vuji%C4%87a.jpg'],drama:['guslar','Урош Предић · Деца око гуслара, 1882.','Uroš Predić · Children around the Guslar, 1882','Uro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg'],vita:['zetva','Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg']}[sec];
+function catalog(list,heading=''){
+ const stat=(n,a,b)=>'<span><strong>'+n+'</strong> '+t(a,b)+'</span>';
+ main.innerHTML=(heading?title(heading):'<section class="intro"><div><div class="tag">'+t('Развојна верзија','Development version')+'</div><h1>'+t(...sections)+'</h1><p>'+t(...sections.slice(2))+'</p><div class="stats">'+stat(list.length,'записа','records')+stat(uniq(list.map(w=>w.author)).length,'аутора','authors')+stat(list.filter(w=>w.parts||w.text).length,'локалних текстова','local texts')+'</div></div><figure><img src="/gens/art/'+art[0]+'.jpg" alt=""><figcaption>'+external('https://commons.wikimedia.org/wiki/File%3A'+art[3],t(art[1],art[2]))+'</figcaption></figure></section>')+
+ '<form class="tools"><input type="search" id="q" aria-label="'+t('Претрага','Search')+'" placeholder="'+t('Наслов или писац','Title or author')+'"><select id="author" aria-label="'+t('Писац','Author')+'"><option value="">'+t('Сви писци','All authors')+'</option>'+options(uniq(list.map(x=>x.author)))+'</select><select id="genre" aria-label="'+t('Жанр','Genre')+'"><option value="">'+t('Сви жанрови','All genres')+'</option>'+options(uniq(list.map(x=>x.genre)),genre)+'</select><select id="order" aria-label="'+t('Редослед','Order')+'"><option>'+t('По наслову','Title')+'</option><option>'+t('По писцу','Author')+'</option><option>'+t('По дужини','Length')+'</option><option>'+t('По години','Year')+'</option></select>'+(fab?'<select id="scope" aria-label="'+t('Доступност','Availability')+'"><option>'+t('Сви извори','All sources')+'</option><option>'+t('На сајту','On site')+'</option><option>ELTeC · XML</option><option>'+t('Спољни извор','External source')+'</option></select>':'')+'<button type="reset">'+t('Поништи','Reset')+'</button></form><div id="rows"></div>';
+ let limit=25;
+ function apply(){
+ const q=norm($('#q').value),a=$('#author').value,g=$('#genre').value,o=$('#order').selectedIndex,s=$('#scope')?.selectedIndex||0;
+ const found=list.filter(w=>(!a||a===w.author)&&(!g||g===w.genre)&&norm(w.title+' '+w.author).includes(q)&&(!s||[true,w.text,w.tei,!available(w)][s])).sort((a,b)=>o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
+ $('#rows').innerHTML='<small>'+t('Број записа','Records')+' · '+found.length+'</small>'+found.slice(0,limit).map(row).join('')+(found.length>limit?'<div class="actions"><button id="more">'+t('Прикажи још','Show more')+'</button></div>':'');
+ if($('#more'))$('#more').onclick=()=>{limit+=25;apply()}
+ }
+ $('form').oninput=()=>{limit=25;apply()};$('form').onreset=()=>setTimeout(apply);$('form').onsubmit=ev=>ev.preventDefault();apply()
+}
+async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.text()}
+async function lines(w){
+ if(cache.has(w.id))return cache.get(w.id);
+ const raw=await read(w.tei?w.source_url:w.text||w.id+'.txt');
+ let a;
+ if(w.tei){
+ const xml=new DOMParser().parseFromString(raw,'application/xml'),body=xml.getElementsByTagNameNS('*','body')[0];
+ if(!body)throw Error('TEI');
+ a=Array.from(body.querySelectorAll('head,p,l,stage,speaker,ab')).filter(x=>!x.parentElement.closest('p,l,head,ab')).map(x=>x.textContent.replace(/\s+/g,' ').trim()).filter(Boolean);
+ }else a=raw.trimEnd().split(/\r?\n/);
+ if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');cache.set(w.id,a);return a
+}
+function pressRow(w){return '<div class="row"><div><h3>'+d(w.title)+'</h3>'+d(w.author||w.printed_attribution)+'<small>'+d('Српски књижевни гласник')+' · 1901 · '+e(w.volume)+' / '+e(w.fascicle)+' · '+e(w.printed_pages)+'</small></div>'+external('/acta/?lang='+lang+'#prilog/'+w.id,'Acta','button')+'</div>'}
+function speaker(p){const m=p.match(/^([А-ЯЉЊЂЋЏЈШЧЖ][А-ЯЉЊЂЋЏЈШЧЖ -]{1,34}?)\s*(?:\([^)]*\)\s*)?:/u);return m&&!/^(ЛИЦА|Л И Ц А|НАПОМЕНА)$/.test(m[1])?m[1].trim():''}
+function people(a){const result=new Map();a.forEach((p,i)=>{let who=speaker(p);if(who){if(!result.has(who))result.set(who,[]);result.get(who).push(i)}});return result}
+const buttons=(w)=>'<div class="actions"><button id="save">'+(saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save'))+'</button><button id="cite">'+t('Преузми навод','Download citation')+'</button></div>';
+function dates(w){return [[t('Догађаји','Events'),w.events],[t('Писање','Writing'),w.writing],[t('Објављивање','Publication'),w.year]].map(([k,v])=>'<span>'+k+' · '+(v?d(v):t('неутврђено','unverified'))+'</span>').join('<br>')}
+function source(w){
+ const ref=w.parts?'<p>'+t('Препис сарадника Викизворника. Пренети су текстови и наслови целина. Уклоњена је мрежна навигација, а преломи и ознаке говора су прилагођени.','Transcribed by Wikisource contributors. Navigation removed, spacing and dialogue display adapted.')+' '+external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+'</p><ol>'+w.parts.map(p=>'<li>'+external(wiki(p[1]),d(p[0]))+'</li>').join('')+'</ol>':'<p>'+d(w.edition)+'</p><p>'+external(w.source_url,e(w.source))+' · '+e(w.license)+'</p>'+(w.text?external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0'):w.tei?external('https://creativecommons.org/licenses/by/4.0/','ELTeC · CC BY 4.0'):'');
+ return '<details><summary>'+t('Издање и извори','Edition and sources')+'</summary><p>'+e(w.id)+' · '+d(w.author)+' · '+d(w.title)+'</p>'+ref+'<small>'+t('Приказ прати дигитални извор. Текст није у целини сравњен са штампаним издањем.','The digital source has not been fully collated with the printed edition.')+'</small></details>'
+}
+async function work(w,anchor,token){
+ let a,failed=false;
+ if(available(w))try{a=await lines(w)}catch{failed=true}
+ if(token!==rev)return;
+ const series=press.filter(x=>fab&&norm(x.author)===norm(w.author)&&norm(x.title).split('.')[0]===norm(w.title));
+ document.title=script(w.title)+' · '+name;
+ main.innerHTML='<a class="back" href="#dela">← '+menus().dela+'</a><h1>'+d(w.title)+'</h1>'+local('pisac/'+code(w.author),d(w.author))+' · '+genre(w.genre)+(w.collection?' · '+d(w.collection):'')+(fab?' · '+e(w.year)+' · '+external('/stilus/#delo/'+code(w.id),'Stilus'):'')+
+ (vita?'<div class="notice">'+dates(w)+(w.place?'<br>'+local('mesto/'+code(w.place),d(w.place)):'')+'</div>':'')+
+ buttons(w)+source(w)+(series.length?'<details><summary>'+t('У периодици','In periodicals')+' · '+series.length+'</summary>'+series.map(pressRow).join('')+'</details>':'')+
+ (a?'<div id="reader"></div>':'<div class="notice">'+(failed?t('Текст није учитан. Проверите извор или покушајте поново.','Text unavailable. Check the source or try again.'):w.analysis_only?t('Извор је у Стилусу означен само за анализу.','Stilus marks this source for analysis only.'):t('Ово је запис о издању. Текст је доступан преко извора када га установа нуди.','Edition record. Consult the source for text availability.'))+' '+external(w.parts?wiki(w.parts[0][1]):w.source_url,t('Извор','Source'))+(failed?' <button id="retry">'+t('Понови','Retry')+'</button>':'')+'</div>');
+ if($('#retry'))$('#retry').onclick=render;
+ $('#save').onclick=()=>{if(saved.has(w.id))saved.delete(w.id);else saved.add(w.id);put(key,JSON.stringify([...saved]));$('#save').textContent=saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save')};
+ $('#cite').onclick=()=>{const text=[w.author,w.title,w.year,w.edition,w.source,w.license,name+' · Serbian Literature',location.href,...(w.parts?w.parts.map(p=>wiki(p[1])):[w.source_url])].filter(Boolean).join('\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=w.id+'-citation.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+ if(!a)return;
+ let parts=w.parts||[];
+ if(!parts.length){
+  parts=a.flatMap((s,i)=>/^(?:[IVXLCDM]{1,7}\.?|\d{1,3}\.?|(?:ГЛАВА|ДЕО|Глава|Део) .{1,55})$/.test(s.trim())?[[s,'',i]]:[]);
+  if(!parts.length||parts[0][2]!==0)parts.unshift([t('Почетак','Opening'),'',0])
+ }
+ const groups=drama?people(a):new Map();
+ const pos=/^p\d+$/.test(anchor||'')?Math.min(+anchor.slice(1),a.length-1):0;
+ const sel=parts.reduce((v,p,i)=>p[2]<=pos?i:v,0);
+ $('#reader').innerHTML='<div class="tools"><select id="part" aria-label="'+t('Целина','Section')+'">'+parts.map((p,i)=>'<option value="'+p[2]+'" '+(i===sel?'selected':'')+'>'+(i+1)+' · '+d(p[0].slice(0,76))+'</option>').join('')+'</select>'+(drama?'<select id="speaker" aria-label="'+menus().lica+'"><option value="">'+t('Сва лица','All characters')+'</option>'+options([...groups.keys()])+'</select>':'')+'<input type="search" id="inside" placeholder="'+t('У тексту','Within text')+'"><button id="find">'+t('Нађи','Find')+'</button></div><div id="hits"></div><div class="actions">'+(w.tei?external(w.source_url,'TEI XML'):'<a download href="'+e(w.text||w.id+'.txt')+'">TXT ↓</a>')+'<button id="alphabet">'+(lang==='sr-Cyrl'?'Lat':'Ћир')+'</button></div><article></article><div class="actions" id="paging"></div>';
+ let alphabetMode=lang!=='sr-Cyrl';
+ const go=i=>{const hash='#delo/'+code(w.id)+'/p'+i;if(location.hash===hash)jump(i);else location.hash=hash};
+ function jump(i){const x=document.getElementById('p'+i);if(x){x.classList.add('found');x.scrollIntoView({block:'center'})}}
+ function draw(){
+ const start=parts[sel][2],stop=parts[sel+1]?.[2]??a.length;
+ const view=s=>e(alphabetMode?lat(s):s);
+ let h='<h2>'+view(parts[sel][0])+'</h2>';
+ for(let i=start;i<stop;i++){
+  const p=a[i].trim();if(!p)continue;
+  const who=drama?speaker(p):'';
+  let text=(who?'<b>'+view(who)+'</b>':'')+view(p.slice(who.length));
+  if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
+  h+='<p id="p'+i+'"><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p>';
+ }
+ $('article').innerHTML=h;
+ $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
+ if($('#before'))$('#before').onclick=()=>go(parts[sel-1][2]);if($('#after'))$('#after').onclick=()=>go(parts[sel+1][2]);
+ }
+ draw();if(anchor)requestAnimationFrame(()=>jump(pos));
+ $('#alphabet').onclick=()=>{alphabetMode=!alphabetMode;$('#alphabet').textContent=alphabetMode?'Ћир':'Lat';draw()};
+ $('#part').onchange=ev=>go(+ev.target.value);
+ function find(){
+ const q=norm($('#inside').value),who=$('#speaker')?.value;
+ if(!q&&!who){$('#hits').innerHTML='';return}
+ const hits=(who?groups.get(who):a.map((_,i)=>i)).filter(i=>norm(a[i]).includes(q));
+ $('#hits').innerHTML='<small>'+t('Погодака','Matches')+' · '+hits.length+'</small>'+hits.slice(0,100).map(i=>'<p>'+local('delo/'+code(w.id)+'/p'+i,(i+1)+' · '+d(a[i].slice(0,140)))+'</p>').join('')+(hits.length>100?'<small>'+t('Приказано првих 100','First 100 shown')+'</small>':'');
+ }
+ $('#find').onclick=find;$('#inside').onkeydown=ev=>{if(ev.key==='Enter')find()};if($('#speaker'))$('#speaker').onchange=find
+}
+function tiles(values,route,field){return '<div class="grid">'+values.map(a=>local(route+'/'+code(a),d(a)+'<small>'+t('Записи','Records')+' · '+works.filter(w=>w[field]===a).length+'</small>','tile')).join('')+'</div>'}
+async function characters(token){
+ const result=await Promise.all(works.map(async w=>[w,people(await lines(w))]));
+ if(rev!==token)return;
+ main.innerHTML=title(menus().lica)+'<p>'+t('Имена су издвојена из ознака говорника. Број означава аутоматски препознате реплике. Различити облици имена могу бити раздвојени.','Speaker labels are extracted automatically. Counts refer to detected speeches. Name variants may appear separately.')+'</p>'+result.map(([w,m])=>'<h2>'+d(w.title)+'</h2><div class="grid">'+[...m].sort((a,b)=>b[1].length-a[1].length).map(([a,hits])=>'<details><summary>'+d(a)+' · '+hits.length+'</summary>'+hits.map(i=>local('delo/'+code(w.id)+'/p'+i,i+1)).join(' · ')+'</details>').join('')+'</div>').join('')
+}
+function search(){
+ main.innerHTML=title(menus().pretraga)+'<p>'+t('Претрага наслова, аутора и локалних текстова. Спољни извори се претражују само по метаподацима.','Search titles, authors and locally hosted texts. External sources are searched by metadata only.')+'</p><form class="tools"><input id="query" type="search" required minlength="2" aria-label="'+menus().pretraga+'"><button class="solid">'+t('Тражи','Search')+'</button></form><div id="matches" aria-live="polite"></div>';
+ const node=$('#matches');let run=0;
+ $('form').onsubmit=async ev=>{
+  ev.preventDefault();const mine=++run,q=norm($('#query').value);if(q.length<2)return;
+  let count=0,fail=0;
+  node.innerHTML='';
+  const progress=document.createElement('small');node.append(progress);
+  for(let j=0;j<works.length;j+=5){
+   if(!node.isConnected||mine!==run)return;
+   progress.textContent=Math.min(j+5,works.length)+' / '+works.length;
+   const rows=await Promise.all(works.slice(j,j+5).map(async w=>{
+    let hits=[];
+    if(w.parts||w.text)try{const a=await lines(w);a.forEach((x,i)=>{if(norm(x).includes(q))hits.push(i)})}catch{fail++}
+    if(!hits.length&&!norm(w.title+' '+w.author).includes(q))return '';
+    count++;return row(w)+(hits.length?'<div class="meta">'+t('Пасуси','Paragraphs')+' ('+hits.length+') · '+hits.slice(0,8).map(i=>local('delo/'+code(w.id)+'/p'+i,i+1)).join(' · ')+'</div>':'')
+   }));
+   if(!node.isConnected||mine!==run)return;node.insertAdjacentHTML('beforeend',rows.join(''))
+  }
+  progress.textContent=t('Број записа','Records')+' · '+count+(fail?' · '+t('Неучитано','Load failures')+' '+fail:'')
+ }
+}
+function about(){
+ const topic=fab?t('Фабула окупља прозна издања обрађена у Стилусу. Сваки запис води ка анализи и извору. Текстови са ознаком ELTeC учитавају се из означене верзије TEI издања. Читалачки приказ издваја пасусе и наслове из тела документа. Издања ограничена на анализу остају библиографски записи. Прилози из Акте воде се посебно, по наставцима.','Fabula indexes prose editions analysed by Stilus. Each record links to the analysis and its source. ELTeC texts are loaded from the cited TEI version, using body paragraphs and headings. Analysis-only sources are bibliographic records. Acta contributions are listed separately by instalment.'):vita?t('Вита обухвата аутобиографску прозу, путописе и градске хронике. Појединачни записи из Нушићеве збирке „Из полупрошлости” рачунају се као засебни текстови. Датум догађаја, писања и објављивања бележимо одвојено. Место означава тему записа или место писања, а не реконструисану путању.','Vita covers autobiographical writing, travel and urban chronicles. Separate sketches from Nušić’s Iz poluprošlosti are counted as individual texts. Events, writing and publication are dated separately. Places indicate subject or composition, not a reconstructed itinerary.'):t('Драма обједињује драмске текстове и засебан преглед позоришне критике из Акте. Подела на целине прати извор. Регистар бележи аутоматски препознате ознаке говорника. Присуство у истом призору само по себи не доказује разговор.','Drama presents plays alongside a separate index of theatre criticism from Acta. Sections follow the source. Speaker labels are identified automatically. Sharing a scene does not prove direct dialogue.');
+ main.innerHTML=title(menus().o)+'<p>'+topic+'</p><p>'+t('Ово је развојна верзија. Изворници се читају на српском. Избор енглеског мења интерфејс. Преписи могу садржати грешке. Користите податке о издању и везе ка изворима за проверу.','This development version presents texts in Serbian. The English setting changes the interface. Transcriptions may contain errors. Check the edition and linked sources.')+'</p><p>'+external('https://sr.wikisource.org/',t('Викизворник','Wikisource'))+' · '+external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+'</p><a href="/?lang='+lang+'#o-prevodjenju">'+t('О превођењу','About translation')+' →</a>'
+}
+function busy(){main.innerHTML='<p role="status">'+t('Учитавање…','Loading…')+'</p>'}
+function error(){main.innerHTML='<p role="alert">'+t('Учитавање није успело.','Unable to load this page.')+'</p><button id="reload">'+t('Покушај поново','Retry')+'</button>';$('#reload').onclick=()=>location.reload()}
+async function render(){
+ if(!ready)return;
+ const token=++rev;
+ try{
+ const [r,id,anchor]=(location.hash.slice(1)||'dela').split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});
+ header(r);window.scrollTo(0,0);
+ if(r==='delo'){
+  const w=works.find(w=>w.id===id);if(!w)throw Error('id');busy();await work(w,anchor,token)
+ }else if(r==='pisci')main.innerHTML=title(menus().pisci)+tiles(uniq(works.map(w=>w.author)),'pisac','author');
+ else if(r==='pisac')catalog(works.filter(w=>w.author===id),d(id));
+ else if(r==='sacuvano')catalog(works.filter(w=>saved.has(w.id)),menus().sacuvano);
+ else if(r==='mesta'&&vita)main.innerHTML=title(menus().mesta)+'<p>'+t('Изабрана места писања и места којима су текстови посвећени.','Selected places of composition and places described in the texts.')+'</p>'+tiles(uniq(works.map(w=>w.place)),'mesto','place');
+ else if(r==='mesto'&&vita)catalog(works.filter(w=>w.place===id),d(id));
+ else if(r==='hronologija'&&vita)main.innerHTML=title(menus().hronologija)+'<p>'+t('Записи са бар једним податком о времену, према најранијој наведеној години.','Records with at least one date, ordered by earliest recorded year.')+'</p>'+works.filter(w=>w.events||w.year||w.writing).sort((a,b)=>parseInt(a.events||a.year||a.writing)-parseInt(b.events||b.year||b.writing)).map(w=>row(w)+'<div class="notice">'+dates(w)+'</div>').join('');
+ else if(r==='lica'&&drama){busy();await characters(token)}
+ else if(r==='acta'&&!vita)main.innerHTML=title(menus().acta)+'<p>'+t('Прилози и наставци у Српском књижевном гласнику. Сваки запис води у Акту.','Contributions and instalments in Srpski književni glasnik. Each record opens in Acta.')+'</p>'+(press.length?press.map(pressRow).join(''):external('/acta/','Acta'));
+ else if(r==='pretraga')search();
+ else if(r==='o')about();
+ else catalog(works)
+ }catch(err){console.error(err);if(rev===token)error()}
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button[data-lang]');if(!b)return;
+ lang=b.dataset.lang;put('serbian-literature-lang',lang);
+ const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u);render()
+});
+window.addEventListener('hashchange',render);
+header('dela');
+const picture=new Image();
+const artReady=new Promise(resolve=>{
+ picture.onload=picture.onerror=resolve;
+ picture.src='/gens/art/'+art[0]+'.jpg';
+});
+Promise.all([read('catalog.json').then(JSON.parse),vita?[]:read('/acta/data/contributions.json').then(JSON.parse).catch(()=>[]),(!location.hash||location.hash==='#dela')?artReady:null]).then(([a,b])=>{
+ works=a;press=b.filter(w=>w.type===(drama?'theatre':'prose'));ready=true;render()
+}).catch(error);
+})();
