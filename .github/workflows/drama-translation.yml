@@ -1,0 +1,42 @@
+name: Drama — prepare complete line-aligned drafts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/drama-translation.yml'
+      - 'scripts/drama-translate.py'
+permissions:
+  contents: read
+concurrency:
+  group: drama-translation
+  cancel-in-progress: false
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install ctranslate2==4.9.5 sentencepiece==0.2.3
+      - name: Download pinned open-source translation model
+        run: |
+          mkdir -p model8
+          base=https://huggingface.co/KIWARO/opus-mt-tc-big-zls-en-ct2/resolve/ca714c12042a61d5c42d307b1a921f428c2dbb48
+          for f in model.bin config.json source.spm target.spm shared_vocabulary.json; do
+            curl -fL --retry 4 "$base/$f" -o "model8/$f"
+          done
+      - name: Translate and validate entire texts
+        run: python scripts/drama-translate.py --root drama --model model8 --threads 4 --shard ${{ matrix.shard }} --shards 32 --output results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drama-translation-${{ matrix.shard }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 7

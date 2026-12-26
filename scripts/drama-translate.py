@@ -2,7 +2,7 @@
 """Produce complete, line-aligned, explicitly unreviewed machine translations."""
 import argparse, hashlib, json, os, re, time, pathlib, unicodedata
 import ctranslate2, sentencepiece
-p=argparse.ArgumentParser();p.add_argument('--root',default='drama');p.add_argument('--model',default='model8');p.add_argument('--shard',type=int,default=0);p.add_argument('--shards',type=int,default=1);p.add_argument('--limit',type=int,default=0);p.add_argument('--threads',type=int,default=4);p.add_argument('--output',default=None)
+p=argparse.ArgumentParser();p.add_argument('--root',default='drama');p.add_argument('--model',default='model8');p.add_argument('--shard',type=int,default=0);p.add_argument('--shards',type=int,default=1);p.add_argument('--limit',type=int,default=0);p.add_argument('--threads',type=int,default=4);p.add_argument('--output',default=None);p.add_argument('--model-label',default='Helsinki-NLP OPUS-MT tc-big-zls-en (INT8 CTranslate2)')
 a=p.parse_args();root=pathlib.Path(a.root);out=pathlib.Path(a.output or root/'translations');out.mkdir(parents=True,exist_ok=True)
 sp=sentencepiece.SentencePieceProcessor(model_file=str(pathlib.Path(a.model)/'source.spm'));tp=sentencepiece.SentencePieceProcessor(model_file=str(pathlib.Path(a.model)/'target.spm'))
 tr=ctranslate2.Translator(a.model,device='cpu',compute_type='int8',inter_threads=1,intra_threads=a.threads)
@@ -52,18 +52,18 @@ for w in jobs:
     failed=[]
     for k in range(0,len(todo),192):
         b=todo[k:k+192]
-        rr=tr.translate_batch([v[3] for v in b],beam_size=2,max_batch_size=1024,batch_type='tokens',max_decoding_length=175)
+        rr=tr.translate_batch([v[3] for v in b],beam_size=3,no_repeat_ngram_size=3,max_batch_size=1024,batch_type='tokens',max_decoding_length=175)
         for (i,j,raw,tok),r in zip(b,rr):
-            v=tp.decode(r.hypotheses[0]).strip()
+            v=re.sub(r'^>>[^<>]+<<\s*','',tp.decode(r.hypotheses[0])).strip()
             if not v or (len(raw)>12 and len(v)<len(raw)*0.13):
-                retry=tr.translate_batch([tok],beam_size=4,max_decoding_length=230)[0]
-                v=tp.decode(retry.hypotheses[0]).strip()
+                retry=tr.translate_batch([tok],beam_size=4,no_repeat_ngram_size=3,max_decoding_length=230)[0]
+                v=re.sub(r'^>>[^<>]+<<\s*','',tp.decode(retry.hypotheses[0])).strip()
             if not v:failed.append((i,j))
             results[i][j]=v
     eng=[prefixes[i]+' '.join(v) for i,v in enumerate(results)]
     if failed or len(eng)!=len(lines) or any(bool(l.strip())!=bool(r.strip()) for l,r in zip(lines,eng)):
         print('FAILED',w['id'],failed[:10],flush=True);continue
     target.with_suffix('.tmp').write_text('\n'.join(eng),encoding='utf-8');target.with_suffix('.tmp').replace(target)
-    rec={'path':'translations/'+target.name,'source_sha256':sha,'lines':len(lines),'words':len(' '.join(eng).split()),'source_words':w.get('words',0),'status':'complete','method':'Helsinki-NLP OPUS-MT sla-en (INT8 CTranslate2)','review_status':'unreviewed','segments':len(todo),'translation_sha256':digest(target)}
+    rec={'path':'translations/'+target.name,'source_sha256':sha,'lines':len(lines),'words':len(' '.join(eng).split()),'source_words':w.get('words',0),'status':'complete','method':a.model_label,'review_status':'unreviewed','segments':len(todo),'translation_sha256':digest(target)}
     meta.with_suffix('.tmp').write_text(json.dumps(rec,ensure_ascii=False),encoding='utf-8');meta.with_suffix('.tmp').replace(meta)
     print('DONE',w['id'],w['title'],rec['source_words'],rec['words'],round(time.time()-started,1),flush=True)
