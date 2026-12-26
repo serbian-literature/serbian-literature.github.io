@@ -22,5 +22,17 @@
     "review_status": "AI revised; no human review; metre not replicated",
     "segments": 88,
     "translation_sha256": "00c06b6fb3987b034c9f901807bdfc4c87986413e2c9b518f9fb72afde3445db"
+  },
+  "exp-6cd32af39d7c": {
+    "path": "translations/exp-6cd32af39d7c.en.txt",
+    "source_sha256": "36bdf10a7065d5ff18977e4ebe9cb6947ab2034a11914df4039bc4fab7c31555",
+    "lines": 36,
+    "words": 1599,
+    "source_words": 1461,
+    "status": "complete",
+    "method": "AI literary translation, line-aligned",
+    "review_status": "AI revised against source; no human review",
+    "segments": 90,
+    "translation_sha256": "2d540647314f07bf7602403593bb71c42c1ee30db83e57862ad2bc0da8672b86"
   }
 }
