@@ -50,8 +50,8 @@ html{scroll-behavior:smooth}
 .skip{position:absolute;left:-200vw;z-index:20;background:white;padding:14px}.skip:focus{left:10px}
 header{position:absolute;z-index:4;width:100%;color:var(--light)}
 .reading header{position:relative;background:var(--night)}
-.topbar,.brand,.tools,nav,.langs,.folio,.controls,.foot,.cardhead,.begin,.cardfoot{display:flex;align-items:center}
-.topbar,.foot,.folio,.cardhead,.cardfoot{justify-content:space-between}
+.topbar,.brand,.tools,nav,.langs,.folio,.controls,.foot,.begin,.cardfoot{display:flex;align-items:center}
+.topbar,.foot,.folio,.cardfoot{justify-content:space-between}
 .topbar{height:96px;border-bottom:1px solid #ead6a84d}
 .brand{gap:15px;font:600 14px Lora,serif;letter-spacing:.15em}
 .brand img{width:42px;border:1px solid #ddc190}
@@ -77,7 +77,7 @@ button{background:transparent;border:0}
 .motes i{position:absolute;width:3px;height:3px;border-radius:100%;background:#ffe1a0;box-shadow:0 0 6px #ffd16c;animation:float 11s infinite linear}
 @keyframes float{0%,100%{opacity:0}50%{opacity:.84}100%{transform:translate(38px,-135px)}}
 .cover{margin-left:8%;width:85%}
-.rubric,.begin strong,.number,.status{font:500 11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.21em}
+.rubric,.begin strong{font:500 11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.21em}
 .cover .rubric{color:var(--gold);display:flex;align-items:center;gap:16px}
 .rubric b{font:24px Georgia}.rubric b:after{content:'';display:inline-block;width:54px;height:1px;vertical-align:middle;margin-left:12px;background:currentColor}
 h1,h2,p{margin:0}
@@ -115,22 +115,19 @@ figcaption{font-size:12px;color:#695640;margin-top:12px}
 .chapter{padding:50px 6% 40px;border-top:1px solid var(--line)}
 .chapter .rubric{font-size:23px}.chapter p{color:#6b594b}
 .projects{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding-bottom:90px}
-.card{--shade:#38543c;flex:0 0 calc((100% - 40px)/3);aspect-ratio:1;position:relative;background:#fffcf3;border:1px solid #cebc9c;isolation:isolate;overflow:hidden;container-type:inline-size}
+.card{--shade:#38543c;flex:0 0 calc((100% - 40px)/3);aspect-ratio:1;position:relative;isolation:isolate;overflow:hidden;container-type:inline-size}
 .gens{--shade:#823830}.stilus{--shade:#74521a}.letters{--shade:#653f58}.poesia{--shade:#30496a}.acta{--shade:#353432}.metrum{--shade:#873f16}
-.card:before,.card:after{content:'';position:absolute;pointer-events:none}
-.card:before{inset:3%;border:1px solid #b298693f;z-index:1}
-.card:after{inset:17% 15%;background:var(--initial) center/contain no-repeat;transition:.6s}
-.cardhead{position:absolute;top:6%;left:7%;right:7%;z-index:2;color:var(--shade);transition:.45s}
-.card.live .status{font-size:0}.card.live .status:after{content:'→';display:inline-block;transform:rotate(-45deg);font-size:19px}
+.card:after{content:'';position:absolute;pointer-events:none}
+/* Original SVG viewBox 310 × 362, fitted to a square on the portal only. */
+.card:after{inset:0;transform:scaleX(1.16775);background:var(--initial) center/contain no-repeat;transition:opacity .45s,transform .6s}
 .reveal{background:var(--shade);color:white;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:9%;clip-path:circle(0% at 50% 50%);transition:clip-path .55s cubic-bezier(.4,0,.15,1)}
 .reveal h2{font-size:14cqw;margin-bottom:4cqw}
 .kind{display:none}.desc{font-size:4.2cqw;line-height:1.55;text-wrap:balance}
 .cardfoot{position:absolute;bottom:8%;width:86%;gap:6px;font-size:3.25cqw}
 .visit{margin-left:auto;white-space:nowrap}
 .live{cursor:pointer}
-.card:is(:hover,:focus-visible):after{opacity:0;transform:scale(1.4) rotate(-6deg)}
+.card:is(:hover,:focus-visible):after{opacity:0;transform:scale(1.55,1.33) rotate(-6deg)}
 .card:is(:hover,:focus-visible) .reveal{clip-path:circle(76%)}
-.card:is(:hover,:focus-visible) .cardhead{color:var(--light)}
 .translation-invite,.about{padding:48px 0;border-top:1px solid var(--line)}
 .translation-invite{background:none;border-radius:0;border-inline:0}
 .about{width:min(88%,1280px);margin:auto;display:grid;grid-template-columns:1.6fr 1fr;gap:6%;align-items:center}
@@ -164,13 +161,16 @@ nav{position:absolute;bottom:10px;left:0;right:0;justify-content:space-between;g
 .controls{font-size:0;gap:0}.controls button{margin-right:9px}
 }
 @media(hover:none){
-.card:after{inset:13% 25% 54%}
-.card .reveal{clip-path:none;inset:48% 0 0;padding:3% 7% 10%;background:none;color:var(--shade)}
-.card .reveal h2{font-size:9cqw;margin-bottom:2cqw}
-.card .desc{font-size:3.85cqw;line-height:1.35}
-.card:is(:hover,:focus-visible):after{opacity:1;transform:none}
-.card:is(:hover,:focus-visible) .cardhead{color:var(--shade)}
-.cardfoot{bottom:11%}
+.projects{align-items:flex-start;row-gap:38px}
+.card{aspect-ratio:auto;overflow:hidden}
+.card:after{top:0;bottom:auto;width:100%;aspect-ratio:1}
+.card:before{content:'';display:block;aspect-ratio:1}
+.card .reveal{position:static;clip-path:none!important;padding:16px 0 0;background:none;color:var(--shade)}
+.card .reveal h2{font-size:clamp(30px,10cqw,46px);margin-bottom:8px}
+.card .desc{font-size:15px;line-height:1.45}
+.card:is(:hover,:focus-visible):after{opacity:1;transform:scaleX(1.16775)}
+.card .cardfoot{position:static;width:100%;margin-top:12px;font-size:13px}
+.soon .cardfoot{justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:none!important}.motes{display:none}
@@ -228,13 +228,13 @@ html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:n
 </section>
 <section class="chapter" id="collections"><div class="rubric">✦</div><h2 data-i="collections">Збирке</h2><p data-i="hint"></p></section>
 <section class="projects wrap" aria-label="Projects">
-<a target="_blank" rel="noopener" class="card live theoria" href="/theoria/"><div class="cardhead"><span class="number">01</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Theoria</span></h2><p class="kind" data-i="theoriakind">Теоријска, критичка и научна проза</p><p class="desc" data-i="theoriadesc">Расправе, критике и студије српских аутора. Укључује најзначајније концепте и полемике.</p><div class="cardfoot"><span id="theoria-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
-<a target="_blank" rel="noopener" class="card live gens" href="/gens/"><div class="cardhead"><span class="number">02</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">GENS</span></h2><p class="kind" data-i="genskind">Народна књижевност</p><p class="desc" data-i="gensdesc">Епске и лирске песме, народне приповетке, ликови, места и носиоци предања.</p><div class="cardfoot"><span id="gens-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
-<a target="_blank" rel="noopener" class="card live stilus" href="/stilus/"><div class="cardhead"><span class="number">03</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span id="stilus-count">200 обрађених дела</span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
-<a target="_blank" rel="noopener" class="card live letters" href="/epistulae/"><div class="cardhead"><span class="number">04</span><span class="status"><span class="dot"></span><span data-i="available">Доступно</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Epistulae</span></h2><p class="kind" data-i="lettersKind">Преписка</p><p class="desc" data-i="lettersDesc">Преписка српских писаца и интелектуалаца.</p><div class="cardfoot"><span id="epistulae-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
-<article tabindex="0" class="card soon poesia"><div class="cardhead"><span class="number">05</span><span class="status"><span class="dot"></span><span data-i="planned">У изради</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Poesia</span></h2><p class="kind" data-i="poesiaKind">Ауторска поезија</p><p class="desc" data-i="poesiaDesc">Српска ауторска поезија од средњег века до данас.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></div></article>
-<article tabindex="0" class="card soon acta"><div class="cardhead"><span class="number">06</span><span class="status"><span class="dot"></span><span data-i="planned">У изради</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Acta</span></h2><p class="kind" data-i="actaKind">Периодика</p><p class="desc" data-i="actaDesc">Периодичне публикације, часописи, новине и друга периодична грађа.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></div></article>
-<article tabindex="0" class="card soon metrum"><div class="cardhead"><span class="number">07</span><span class="status"><span class="dot"></span><span data-i="planned">У изради</span></span></div><div class="reveal"><h2 class="section-logo"><span class="logo-title">Metrum</span></h2><p class="kind" data-i="metrumKind">Версификација</p><p class="desc" data-i="metrumDesc">Проучавање стихова и метрике српске поезије помоћу података из збирки Poesia и Gens.</p><div class="cardfoot"><span data-i="coming">Ускоро</span></div></div></article>
+<article tabindex="0" class="card soon acta"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Acta</span></h2><p class="kind" data-i="actaKind">Периодика</p><p class="desc" data-i="actaDesc">Периодичне публикације, часописи, новине и друга периодична грађа.</p><div class="cardfoot"><span data-i="planned">У изради</span></div></div></article>
+<a target="_blank" rel="noopener" class="card live letters" href="/epistulae/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Epistulae</span></h2><p class="kind" data-i="lettersKind">Преписка</p><p class="desc" data-i="lettersDesc">Преписка српских писаца и интелектуалаца.</p><div class="cardfoot"><span id="epistulae-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
+<a target="_blank" rel="noopener" class="card live gens" href="/gens/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">GENS</span></h2><p class="kind" data-i="genskind">Народна књижевност</p><p class="desc" data-i="gensdesc">Епске и лирске песме, народне приповетке, ликови, места и носиоци предања.</p><div class="cardfoot"><span id="gens-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
+<article tabindex="0" class="card soon metrum"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Metrum</span></h2><p class="kind" data-i="metrumKind">Версификација</p><p class="desc" data-i="metrumDesc">Проучавање стихова и метрике српске поезије помоћу података из збирки Poesia и Gens.</p><div class="cardfoot"><span data-i="planned">У изради</span></div></div></article>
+<article tabindex="0" class="card soon poesia"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Poesia</span></h2><p class="kind" data-i="poesiaKind">Ауторска поезија</p><p class="desc" data-i="poesiaDesc">Српска ауторска поезија од средњег века до данас.</p><div class="cardfoot"><span data-i="planned">У изради</span></div></div></article>
+<a target="_blank" rel="noopener" class="card live stilus" href="/stilus/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span id="stilus-count">200 обрађених дела</span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
+<a target="_blank" rel="noopener" class="card live theoria" href="/theoria/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Theoria</span></h2><p class="kind" data-i="theoriakind">Теоријска, критичка и научна проза</p><p class="desc" data-i="theoriadesc">Расправе, критике и студије српских аутора. Укључује најзначајније концепте и полемике.</p><div class="cardfoot"><span id="theoria-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
 </section><section class="translation-invite" id="translation-invite"><div><h2 id="translation-intro-title">О превођењу</h2><p id="translation-intro-text">Шта се изгуби када „стари сват” на енглеском постане само старији гост? Како сачувати Његошеву иронију? На примерима из збирки показујемо како настају преводи, чему служе фусноте и шта можете открити читајући два текста упоредо.</p></div><a class="translation-button" id="translation-intro-button" href="#o-prevodjenju">О превођењу <span aria-hidden="true">→</span></a></section><section class="about" id="about"><div><h2 data-i="about">О пројекту</h2><div class="project-intro"><p data-i="abouttext">Пројекат је покренут ради дигитализације и представљања српске књижевности у свету. Збирке се заснивају на историјским издањима и проверљивим изворима.</p></div></div><figure class="art"><img src="/gens/art/zetva.jpg" alt="" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg" target="_blank" rel="noopener" data-i="art">Надежда Петровић · Жетва у Србији (1904.) →</a></figcaption></figure></section><article class="translation-page" id="o-prevodjenju" hidden aria-labelledby="translation-title"><a href="#main" class="translation-back" id="translation-back">← Почетна страница</a><div id="translation-article"></div></article></main>
 <footer><div class="wrap foot"><span>Serbian Literature ✦</span><a href="https://github.com/serbian-literature" target="_blank" rel="noopener">GitHub →</a></div></footer>
 <script>
