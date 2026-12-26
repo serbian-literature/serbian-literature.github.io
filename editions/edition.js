@@ -48,7 +48,7 @@ function catalog(list,heading=''){
  }
  $('form').oninput=()=>{limit=25;apply()};$('form').onreset=()=>setTimeout(apply);$('form').onsubmit=ev=>ev.preventDefault();apply()
 }
-async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.text()}
+async function read(url){const catalog=url==='catalog.json';const actual=catalog?url+'?v=20261226g':url;const r=await fetch(actual,catalog?{cache:'no-cache'}:undefined);if(!r.ok)throw Error(url);return r.text()}
 async function lines(w){
  if(cache.has(w.id))return cache.get(w.id);
  let raw;
