@@ -145,7 +145,9 @@ def main():
                 atomic(out/(stem+".ocr.txt"),data); dump(out/(stem+".ocr.json"),stats)
                 rows[n]["ocr"]=stats
     dump(out/"review.json",{"config":cfg,"seconds":time.monotonic()-start,
-        "page_count":len(rows),"workers":a.workers,"publication_ready":False,
+        "page_count":len(rows),"newly_recognized_pages":len(tasks),
+        "reused_ocr_pages":0 if a.extract_only else len(rows)-len(tasks),
+        "workers":a.workers,"publication_ready":False,
         "pages":[rows[n] for n in sorted(rows)]})
     print(f"{len(rows)} pages staged in {time.monotonic()-start:.2f}s. Human quality and rights review required.")
 if __name__=="__main__": main()

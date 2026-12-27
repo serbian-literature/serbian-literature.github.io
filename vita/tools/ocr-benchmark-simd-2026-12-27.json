@@ -247,10 +247,26 @@
       24
     ],
     "pages": 16,
-    "seconds_end_to_end": 0.5425061030000506,
-    "pages_per_second": 29.492755770894078,
+    "seconds_end_to_end": 4.111743165999997,
+    "pages_per_second": 3.8912936324194556,
     "publication_ready": false,
     "mean_page_confidence_median": 85.0,
-    "note": "New pages, no prior OCR result reused; confidence is not accuracy."
+    "note": "Cold first-pass timing recorded at initial completion; separate resume time reuses all 16 results. Confidence is not accuracy.",
+    "resume_seconds_separate": 0.5425061030000506
+  },
+  "new_work_full_text_stage": {
+    "source": "Pisma iz Ni\u0161a, 1897, NBS edition",
+    "source_sha256": "59615211b055842317b6a929d65fdcfee99ce5107b9543ee1104077f3efe636a",
+    "pdf_pages": [
+      9,
+      231
+    ],
+    "pages": 223,
+    "seconds_cold_first_pass": 71.10836840799993,
+    "pages_per_second": 3.136058455461787,
+    "min_confidence": 54,
+    "median_confidence": 85,
+    "publication_ready": false,
+    "note": "223 main-text PDF pages staged; front matter and errata need review, complete collation and rights check before public catalog."
   }
 }
