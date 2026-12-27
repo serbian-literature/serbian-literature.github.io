@@ -40,6 +40,19 @@
 html.sl-wait #sl-loader::before,html.sl-wait #sl-loader::after,html.sl-wait #sl-loader>img,html.sl-wait #sl-loader>svg{content:none!important;display:none!important;animation:none!important;transform:none!important;background:none!important;mask:none!important;-webkit-mask:none!important;opacity:0!important}
 html.sl-wait #sl-loader{overflow:hidden}
 html.sl-wait #sl-loader button{position:relative;z-index:3}
+/* Only the small, repeating carpet field moves: a horizontal row reveal. No scale, rotation, or central layer. */
+html.sl-wait #sl-loader .sl-kilim::before{
+ animation:sl-pirot-horizontal-field 2.4s ease-in-out infinite alternate!important;
+ transform:none!important;transform-origin:left center!important;
+}
+@keyframes sl-pirot-horizontal-field{
+ 0%{clip-path:inset(0 48% 0 0);opacity:.42}
+ 100%{clip-path:inset(0 0 0 0);opacity:.68}
+}
+@media(prefers-reduced-motion:reduce){
+ html.sl-wait #sl-loader .sl-kilim::before{animation:none!important;clip-path:none!important;opacity:.58!important;transform:none!important}
+}
+
 
 /* One fixed, color-matched historical crop in each section; no per-card variation. */
 .sl-generated-strip,.sl-native-strip,.sl-pseudo-strip::before{
