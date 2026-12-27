@@ -72,5 +72,18 @@
     "segments": 113,
     "translation_sha256": "526ec8f85baaacccc64bbb8b3c55ca0f4bb0f2141db3f828f69c224794b04ba3",
     "rights_evidence": "Written Mostar 1919, documented play 1921; https://www.ceeol.com/search/article-detail?id=858726"
+  },
+  "d2-224fc2c060471": {
+    "path": "translations/d2-224fc2c060471.en.txt",
+    "source_sha256": "27377ff13e902a4ba82245a9023e1572a70a4337c3019ce1e51d03ef8e683bff",
+    "lines": 189,
+    "words": 1216,
+    "source_words": 991,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned; meaning-oriented",
+    "review_status": "AI revised; no human review; metre and rhyme not fully replicated",
+    "segments": 189,
+    "translation_sha256": "6d9bf72565bc92387c6ffa5a91306f8f79ddc71c251703c80d822e3436a35d7c",
+    "rights_evidence": "Vojislav Ilić (d.1894), historical poem dated 14 January 1887; pinned Wikisource original revision 47794 explicitly marked public domain Serbia and US: https://sr.wikisource.org/w/index.php?oldid=47794 . Vojislav Ilić's complete writings published in 1922 per Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/licnost.php?id=13285 . Existing CC BY-SA transcription attributed; print not independently collated. Narrative verse, not a play; retained in the existing catalogue pending genre/cross-section audit."
   }
 }
