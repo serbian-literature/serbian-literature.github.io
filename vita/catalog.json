@@ -6775,5 +6775,38 @@
     "text_files": [
       "vita-jovan-ducic-drugo-pismo-iz-grcke-01.txt"
     ]
+  },
+  {
+    "id": "vita-acta-godisnjica-1893-13-309-stankovic",
+    "title": "Како се године 1871 у Призрену основао турско-српски лист „Призрен“",
+    "author": "Тодор П. Станковић",
+    "author_role": "attributed source of notes; editor not named",
+    "genre": "Успомене",
+    "year": "1893",
+    "events": "1871",
+    "edition": "Како се године 1871 у Призрену основао турско-српски лист „Призрен“ — из бележака Т. П. Станковића, Годишњица Николе Чупића, књига XIII, Београд 1893, стр. 309–315.",
+    "source": "Internet Archive · University of Toronto / Acta",
+    "source_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/309/mode/1up",
+    "source_urls": [
+      "https://archive.org/details/godisnjicanikola13cupiuoft/page/n4/mode/1up",
+      "https://archive.org/details/godisnjicanikola13cupiuoft/page/n8/mode/1up",
+      "https://archive.org/details/godisnjicanikola13cupiuoft/page/316/mode/1up"
+    ],
+    "license": "Самостални препис изворног издања 1893; Тодор П. Станковић (1852–1925) наведен као аутор бележака, идентификован у штампи и Библиографији Србије НБС. Приређивач није наведен; не преносимо скенове ни касније редакције.",
+    "words": 1904,
+    "pages": "309–315",
+    "source_review": "Целовит засебно насловљен мемоарски прилог у наведеном издању, свих седам страна визуелно проверено; следећи рад на стр. 316 изостављен. Набор на стр. 313 не омета читање садржаја. Историјска реторика аутора сачувана; није савремена демографска тврдња.",
+    "original_language": "sr",
+    "sha256": "89d023b4c314632f091a8fb416f54dd6c866d0b1a73768a131e2fa0c06ce885e",
+    "text": "/acta/texts/godisnjica-1893-13-309-stankovic.sr.txt",
+    "canonical_acta_id": "godisnjica-1893-13-309-stankovic",
+    "canonical_acta_url": "/acta/#prilog/godisnjica-1893-13-309-stankovic",
+    "canonical_source_scope": "same exact periodical witness, not separate canonical work",
+    "context_note_sr": "Мемоарски прилог из 1893. према белешкама Т. П. Станковића (приређивач није именован). Национално-политичке и језичке тврдње припадају историјском сведочењу, не савременој демографској анализи.",
+    "context_note_en": "Memoir published in 1893 from the notes of T. P. Stanković (editor unnamed). National-political and linguistic claims belong to this historical testimony, not modern demographic analysis.",
+    "birth": 1852,
+    "death": 1925,
+    "authority_url": "https://nb.rs/wp-content/uploads/2023/01/Bibliog_mono_2022_sv2.pdf#page=588",
+    "place": "Призрен"
   }
 ]

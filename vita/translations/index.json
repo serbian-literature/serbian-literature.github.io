@@ -520,5 +520,20 @@
     "status": "complete",
     "editor": "Андра Гавриловић",
     "author_attribution": "unsigned individual contribution"
+  },
+  "vita-acta-godisnjica-1893-13-309-stankovic": {
+    "path": "/acta/texts/godisnjica-1893-13-309-stankovic.en.txt",
+    "source_path": "/acta/texts/godisnjica-1893-13-309-stankovic.sr.txt",
+    "source_sha256": "89d023b4c314632f091a8fb416f54dd6c866d0b1a73768a131e2fa0c06ce885e",
+    "translation_sha256": "8823ec08f09b5693323ed9037b5ed57d1353a05556562730bad02a7dd7624be1",
+    "source_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/309/mode/1up",
+    "license": "Самостални препис изворног издања 1893; Тодор П. Станковић (1852–1925) наведен као аутор бележака, идентификован у штампи и Библиографији Србије НБС. Приређивач није наведен; не преносимо скенове ни касније редакције.",
+    "method": "ChatGPT direct English translation (Acta shared witness)",
+    "review_status": "complete source coverage; no independent human review",
+    "source_review": "Целовит засебно насловљен мемоарски прилог у наведеном издању, свих седам страна визуелно проверено; следећи рад на стр. 316 изостављен. Набор на стр. 313 не омета читање садржаја. Историјска реторика аутора сачувана; није савремена демографска тврдња.",
+    "lines": 33,
+    "status": "complete",
+    "shared_section": "acta",
+    "canonical_acta_id": "godisnjica-1893-13-309-stankovic"
   }
 }

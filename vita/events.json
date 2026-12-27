@@ -453,5 +453,19 @@
     "para": 8,
     "label_sr": "Рођење престолонаследника Петра",
     "label_en": "Birth of Crown Prince Peter"
+  },
+  {
+    "year": 1871,
+    "id": "vita-acta-godisnjica-1893-13-309-stankovic",
+    "para": 8,
+    "label_sr": "Према белешкама Т. П. Станковића: долазак у Призрен 5. јуна 1871.",
+    "label_en": "According to T. P. Stanković’s notes: arrival in Prizren on 5 June 1871."
+  },
+  {
+    "year": 1871,
+    "id": "vita-acta-godisnjica-1893-13-309-stankovic",
+    "para": 10,
+    "label_sr": "Према белешкама: двојезични лист „Призрен“ почео да излази почетком августа 1871.",
+    "label_en": "According to the notes: the bilingual newspaper Prizren began appearing early in August 1871."
   }
 ]
