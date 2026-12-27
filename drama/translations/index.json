@@ -152,5 +152,18 @@
     "segments": 91,
     "translation_sha256": "fcd59047bb837d060413ca1e366637dc3325274f9b807cf95756b1ad4aaf2e75",
     "rights_evidence": "Jovan Sterija Popović (d.1856), Wikisource explicit public-domain notice at https://sr.wikisource.org/sr/Превара_за_превару and all exact source revisions 45358–45366. Historical 1841/42 composition and first theater in 1842 confirmed by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=452, early collected volume III documented Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf. Existing CC BY-SA transcription attribution retained."
+  },
+  "d2-9b4544189bce4": {
+    "path": "translations/d2-9b4544189bce4.en.txt",
+    "source_sha256": "99f2507926d58db5e5e8e02f528ebf83acc270eade631db2f7bdbffd74f61721",
+    "translation_sha256": "2192cfbf1b44814bcfe1e9dbbe3032157e4587c723c984ece2d4a132c5075abb",
+    "lines": 189,
+    "words": 2940,
+    "source_words": 2437,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 21 scenes, cast, stage directions and songs retained, through curtain.",
+    "segments": 189,
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1891 Javor first publication confirmed by the Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice on https://sr.wikisource.org/wiki/Љубомора; existing 1967 edition authorial text only, attribution CC BY-SA 4.0; no modern scholarly notes."
   }
 }
