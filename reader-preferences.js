@@ -74,7 +74,7 @@ async function exportsFor(r){
  if(section==='theoria'){
   let w=works.find(x=>x.id===id);if(w&&r.params.get('edition')==='raw'&&hasReadingEdition(w))w=philRawWork(w);if(!w||rightsBlocked(w)||!permitted(w)||isIncomplete(w))return [];
   const ver=w.sr_reading_path?'reading edition':'source transcription',right=w.rights||w.rights_sr,meta={id,title:w.title_sr||w.title_latn,author:w.author_sr||w.author_latn,source:sourceUrl(w),edition:w.edition_reference_sr||w.source_edition,rights:right,url:page};
-  if($('.reading-text[data-pane="sr"]')&&w.sr_path){opts.push(option('SR · '+ver,async()=>descriptor({...meta,language:'sr',version:'sr-'+(w.reading_sha256||w.sha256||ver)},await theoriaText(w,'sr'))))}
+  if($('.reading-text[data-pane="sr"]')&&w.sr_path){opts.push(option((['fr','de','en'].includes(w.original_language)?'SR translation':'SR')+' · '+ver,async()=>descriptor({...meta,language:'sr',version:'sr-'+(w.reading_sha256||w.sha256||ver)},await theoriaText(w,'sr'))))}
   if($('.reading-text[data-pane="en"]')&&w.en_path&&!hasAbridgedEdition(w)&&hasTranslation(w)){opts.push(option('EN',async()=>descriptor({...meta,language:'en',version:'en-'+(w.translation_sha256||w.en_sha256||''),note:w.translation_attribution||w.translation_status},await theoriaText(w,'en'))))}
   for(const l of ['de','fr'])if($('.reading-text[data-pane="'+l+'"]')&&w.original_path)opts.push(option(l.toUpperCase(),async()=>descriptor({...meta,language:l,version:'original'},await exactText(w.original_path,w.original_sha256))));
  }else if(section==='poesia'){
@@ -121,7 +121,7 @@ async function exportsFor(r){
  }
  return opts;
 }
-const textSelectors='[data-line], [id^="p-"], [id^="p"], .verse, .paragraph, .verse-line, p, .line';
+const textSelectors='.passage, .vline, [data-line], .paragraph, .verse-line, p';
 const visible=e=>!!e&&e.getClientRects().length&&!e.closest('[hidden]');
 const rid=()=>{const r=route();return section+':'+r.name+'/'+r.id};
 function routeURL(){return location.pathname+location.search+location.hash}
@@ -129,14 +129,14 @@ function safeRoute(u){try{const v=new URL(u,location.origin);return v.origin===l
 const cap=obj=>Object.fromEntries(Object.entries(obj).sort((a,b)=>(b[1].time||0)-(a[1].time||0)).slice(0,250));
 function activePane(){return ctx?.panes.find(x=>x.contains(document.activeElement))||ctx?.panes[0]}
 function scrollBox(p){for(let n=p;n&&n!==document.body;n=n.parentElement){const o=getComputedStyle(n).overflowY;if(/auto|scroll/.test(o)&&n.scrollHeight>n.clientHeight+15)return n}return window}
-function anchorNodes(p){return Array.from(p.querySelectorAll(textSelectors)).filter(x=>visible(x)&&!x.closest('.sl-reader-tools')&&x.textContent.trim()&&!x.matches('button, a')&&!x.querySelector(textSelectors))}
+function anchorNodes(p){return Array.from(p.querySelectorAll(textSelectors)).filter(x=>visible(x)&&!x.closest('.sl-reader-tools')&&x.textContent.trim()&&!x.matches('button, a')&&!x.parentElement.closest(textSelectors))}
 function capture(){
  if(!ctx||ctx.id!==rid()||!ctx.panes.some(visible))return null;
  const pane=activePane(),box=scrollBox(pane),r=pane.getBoundingClientRect(),top=box===window?Math.max(70,r.top):Math.max(70,box.getBoundingClientRect().top),nodes=anchorNodes(pane);
  const n=nodes.find(el=>el.getBoundingClientRect().bottom>top+3)||nodes.at(-1);
  if(!n)return null;
  const rect=n.getBoundingClientRect(),data=n.dataset;
- const owner=n.closest('[data-line],[id^=p-],[id^=p]')||n;const marker=owner.id?{id:owner.id}:owner.dataset.line?{line:owner.dataset.line}:data.line?{line:data.line}:data.order?{order:data.order}:{index:nodes.indexOf(n)};
+ const owner=n.closest('.passage,.vline,[data-line],[id^=p-],[id^=p]')||n;const marker=owner.id?{id:owner.id}:owner.dataset.line?{line:owner.dataset.line}:data.line?{line:data.line}:data.order?{order:data.order}:{index:nodes.indexOf(n)};
  return {key:ctx.id,url:routeURL(),title:ctx.title,time:Date.now(),pane:ctx.panes.indexOf(pane),witness:pane.dataset.col||pane.dataset.pane||pane.getAttribute('lang')||'',chapter:$('#reader-chapter-select')?.value||$('#part')?.value||'',marker,offset:Math.max(0,top-rect.top),ratio:box===window?window.scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight):box.scrollTop/Math.max(1,box.scrollHeight-box.clientHeight)};
 }
 function save(p=capture()){if(!p||!safeRoute(p.url))return false;const all=readStore(placeKey,{});all[p.key]=p;lastCaptured=p;return putStore(placeKey,cap(all))&&putStore(lastKey,p)}
