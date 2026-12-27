@@ -205,7 +205,13 @@
     "bio_en": "His poems were printed in many periodicals: Danica, LMS, Golub, Preodnica, Stražilovo and Javor.",
     "bio_source_label_sr": "Енциклопедија Српског народног позоришта",
     "bio_source_label_en": "Encyclopedia of the Serbian National Theatre",
-    "bio_kind": "source_excerpt"
+    "bio_kind": "source_excerpt",
+    "portrait": "/drama/portraits/mita-popovic.webp",
+    "portrait_credit": "Непознати аутор, Знаменити Срби XIX века, II (1903); Библиотека града Београда, донација Викимедији Србије. Исечак портрета.",
+    "portrait_credit_en": "Unknown artist, Notable Serbs of the Nineteenth Century, vol. II (1903); Belgrade City Library, donated to Wikimedia Serbia. Portrait crop.",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Mita_Popovi%C4%87.pdf",
+    "portrait_width": 383,
+    "portrait_license": "PD-Serbia; CC BY-SA 4.0 (digitization metadata)"
   },
   {
     "name": "Драгутин Илић",
@@ -230,7 +236,13 @@
     "bio_en": "For several years he was a lawyer’s clerk in Dubrovnik; in 1839 he moved to Constantinople.",
     "bio_source_label_sr": "Енциклопедија Српског народног позоришта",
     "bio_source_label_en": "Encyclopedia of the Serbian National Theatre",
-    "bio_kind": "source_excerpt"
+    "bio_kind": "source_excerpt",
+    "portrait": "/drama/portraits/matija-ban.webp",
+    "portrait_credit": "Полексија Тодоровић, портрет Матије Бана (око 1870–1880), Галерија Матице српске.",
+    "portrait_credit_en": "Poleksija Todorović, portrait of Matija Ban (c. 1870–1880), Gallery of Matica Srpska.",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Srbin_Matija_Ban_(1818-1903)_-_Galerija_Matice_srpske.jpg",
+    "portrait_width": 440,
+    "portrait_license": "PDM / PD-Art"
   },
   {
     "name": "Милутин Илић",
