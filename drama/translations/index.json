@@ -490,5 +490,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The original verse passages are meaning-oriented; the fictional tragedy is translated as the author's literary text, with no added editorial material.",
     "segments": 668,
     "rights_evidence": "Author died 1926; original play printed in Javor in 1889, documented by Project Rastko https://rastko.rs/rastko/delo/12212 and Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted original authorial text translated; no new modern preface, commentary or edition-specific material included."
+  },
+  "d2-924a18e747caa": {
+    "path": "translations/d2-924a18e747caa.en.txt",
+    "source_sha256": "ed40938f0cb5fbca8e9b8ece445f77243c044d3113599cdf0c8bab0844b6b5a4",
+    "translation_sha256": "b49303780b8b8011b352acee348ccd4de8efffaebd38a46111be3acaa3042cc0",
+    "lines": 757,
+    "words": 13977,
+    "source_words": 12135,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dramatic verse and embedded quotations translated for meaning, with inconsistent source speaker labels retained in alignment.",
+    "segments": 757,
+    "rights_evidence": "Author died 1926; three-act comedy printed in Nada, Sarajevo, 1895, distinct from the lost four-act version of 1884, documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted public-domain authorial text, not independently collated to first print."
   }
 }
