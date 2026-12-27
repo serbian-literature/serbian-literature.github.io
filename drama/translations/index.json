@@ -295,5 +295,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves speaker labels embedded in dialogue as in source.",
     "segments": 663,
     "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871 and printed 1875; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource."
+  },
+  "d2-b2cb32a7a34de": {
+    "path": "translations/d2-b2cb32a7a34de.en.txt",
+    "source_sha256": "50607e7d55895330525efa8717edfc9b07ed22b7e5fec02d0d2b31a08fbbcca9",
+    "translation_sha256": "d9c12c3dd3f6b40da26300fb65437dcae1baf5694c0bee9cc3c506c5f4bab780",
+    "lines": 403,
+    "words": 5504,
+    "source_words": 4812,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Source has several typographical errors and differing bacon weights; preserved differing weights.",
+    "segments": 403,
+    "rights_evidence": "Kosta Trifković, Školski nadzornik, first performed 1871 and published by 1872: Pozorište 1 September 1872 p.8 https://pretraziva.rs/show/позориште/1872-09-01/8; source work marked public domain on Serbian Wikisource."
   }
 }
