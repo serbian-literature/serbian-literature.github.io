@@ -451,5 +451,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Multilingual registers and malformed foreign words are partly preserved for the comedy; the exact hosted transcription contains later authorial references after 1830, so the first print is not claimed as the specific source witness.",
     "segments": 821,
     "rights_evidence": "Author died 1856; 1830 first published print documented in Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4625. Hosted public-domain original transcription is source-specific; not claimed to be exact first printing."
+  },
+  "exp-fcc2bc90463a": {
+    "path": "translations/exp-fcc2bc90463a.en.txt",
+    "source_sha256": "1625c48587be2b7e36ce16d335cd9b57ebbaca0906618bf2c1ec33fb35d97462",
+    "translation_sha256": "605390ab4365e0bf0c54dcf5f6e77d7c08a59d60c7f637c67035c4416045639d",
+    "lines": 857,
+    "words": 13233,
+    "source_words": 11689,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Kir Janja and Kir Dima's stylized Serbian-Greek diction is partly retained; original footnote fragments, uncertain foreign expressions, intentional account discrepancies and unusual speaker labels remain aligned with the supplied source.",
+    "segments": 857,
+    "rights_evidence": "Author died 1856; first edition 1837 and enlarged second edition 1838 documented at Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4636 and https://digital.bms.rs/ebiblioteka/publications/view/4585. The ending corresponds to Wikisource Tvrdica scene 27, https://sr.wikisource.org/wiki/Тврдица/27 . Exact hosted public-domain transcription, not a new print collation."
   }
 }
