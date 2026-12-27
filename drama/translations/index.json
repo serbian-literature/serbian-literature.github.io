@@ -386,5 +386,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Songs rendered as meaning-oriented text; no musical reconstruction or rhyme claim; source cast spelling Malić retained, Milić in dialogue.",
     "segments": 663,
     "rights_evidence": "Dragutin Ilić, Otmica, published 1887 Otadžbina volume 16 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=4839; explicit public-domain statement on Serbian Wikisource."
+  },
+  "d2-98dfaf32eb0ba": {
+    "path": "translations/d2-98dfaf32eb0ba.en.txt",
+    "source_sha256": "47d606b1af0d72b3c123b0f67a65f01c86ebd6609ad81745436fc727fa048165",
+    "translation_sha256": "ff7aa1c0dfe36eba8e03c6f7ebc97112ea54e94e4afc7f5882c4dc5f342695c1",
+    "lines": 626,
+    "words": 10185,
+    "source_words": 8530,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves period attitudes, dialogue, songs, preface, and scene labels; ACT III heading absent in source, with scene numbering restarting after second curtain.",
+    "segments": 626,
+    "rights_evidence": "Jovan Sterija Popović, Zla žena, 1838 edition, BMS historical catalogue https://digital.bms.rs/ebiblioteka/publications/view/4540 and NBS historical edition https://digitalna.nb.rs/view/URN:NB:RS:SD_41625DEA63EA7F55572F33918BAC9CB7."
   }
 }
