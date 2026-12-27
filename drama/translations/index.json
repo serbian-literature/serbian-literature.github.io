@@ -269,5 +269,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All ten scenes, cast, stage directions, comic verse and final lines. Meaning-oriented, no claim of rhyme reproduction.",
     "segments": 404,
     "rights_evidence": "Kosta Trifković (d.1875); historic print published by Serbian National Theatre in Zbornik pozorišnih dela, attested https://snp.org.rs/enciklopedija/?p=16664 and item-specific work PD notice https://sr.wikisource.org/wiki/Пола_вина,_пола_воде revision 101246; CC BY-SA transcription attribution retained."
+  },
+  "d2-6cb616062e5c1": {
+    "path": "translations/d2-6cb616062e5c1.en.txt",
+    "source_sha256": "bab6035c5456155a333ad99b7d89a73117ec2c6663f3262b71020f42a06b2ec5",
+    "translation_sha256": "5c39623ff0ff0215a25d246cc2eff006df2e547d37805a19a3ea4e84c307d497",
+    "lines": 205,
+    "words": 4793,
+    "source_words": 3861,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 205 source lines including stage directions and final tableau. Original inconsistent Obrad/Obren speaker names left as transmitted; historical prejudicial expressions translated as dialogue, not endorsement.",
+    "segments": 205,
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1903 in U časovima odmora I documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice https://sr.wikisource.org/wiki/Владика_у_Пољицама; existing CC BY-SA transcription attribution retained."
   }
 }
