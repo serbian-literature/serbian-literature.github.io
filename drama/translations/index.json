@@ -124,5 +124,20 @@
     "segments": 195,
     "translation_sha256": "054bf4bd1e50109a9ede6c2987e2737aea2e2c1e7795edd83bb5d42575d25336",
     "rights_evidence": "Svetozar Ćorović (d.1919), Wikisource explicit public-domain notice Serbia and United States at https://sr.wikisource.org/wiki/Наше_позориште, exact revision 62960 and subpages 62962,62965. Source references Celokupna dela VII Narodna prosveta pp547–557, bibliographic edition cataloged 1930 at https://openlibrary.org/works/OL11995394W/Celokupna_dela. First performed 1914 confirmed by Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/predstave.php?id=460."
+  },
+  "d2-51821751bc00f": {
+    "path": "translations/d2-51821751bc00f.en.txt",
+    "source_sha256": "7c66e3ea34fc4f8ec20af7aeb6cc808ae02450161cc2fad728ab8bd4d00054fe",
+    "lines": 296,
+    "words": 2409,
+    "source_words": 2058,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised; no independent human review. Complete authorial dramatic text including curtain, excluding later scholarly editorial notes, which are linked rather than republished. Digital transcription not independently print-collated.",
+    "segments": 296,
+    "translation_sha256": "2d0d038326c0b4bfe725bcfeb61d9d38fa735f9c1e24b8244b8b9408b539a876",
+    "rights_evidence": "Kosta Trifković (d.1875), author adaptation of Karl August Görner (d.1884); explicit public-domain authorial work notice on exact Wikisource revision 101430. Original 1872 adaptation; printed 1875 in Pozorište, 1884 in Zbornik pozorišnih dela, supported by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693 and https://snp.org.rs/enciklopedija/?p=17752. Modern 1987 scholarly notes from Nolit Posrbe were incorrectly included in earlier import (4 rows, 216 words); removed only those notes from reader, no dramatic text omitted.",
+    "prior_import_sha256": "e9958744539da9dfd793279fa4517408a74dcff04697018ff88bd43889c8e124",
+    "removed_editorial_rows": 4
   }
 }
