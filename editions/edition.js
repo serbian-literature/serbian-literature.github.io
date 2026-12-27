@@ -196,12 +196,13 @@ async function render(){
  closeSide(); const token=++rev;
  try{
  const [r,id,anchor]=(location.hash.slice(1)||'dela').split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});
- header(r);window.scrollTo(0,0);
+ header(drama&&r==='pisac'?'pisci':r);window.scrollTo(0,0);
  if(r==='delo'){
   const w=works.find(w=>w.id===id);if(!w)throw Error('id');busy();await work(w,anchor,token)
  }else if(vita&&r==='pisci')view.authors();
+ else if(drama&&r==='pisci'&&window.DramaAuthors){busy();await window.DramaAuthors.list({main,works,lang,t,d,e,title,valid:()=>rev===token})}
  else if(r==='pisci')main.innerHTML=title(menus().pisci)+tiles(uniq(works.map(w=>w.author)),'pisac','author');
- else if(r==='pisac')catalog(works.filter(w=>w.author===id),d(id));
+ else if(r==='pisac'){const list=works.filter(w=>w.author===id);catalog(list,d(id));if(drama&&window.DramaAuthors)await window.DramaAuthors.profile({main,name:id,works:list,lang,t,d,e,valid:()=>rev===token})}
  else if(r==='sacuvano')catalog(works.filter(w=>saved.has(w.id)),menus().sacuvano);
  else if(r==='mesta'&&vita){busy();await view.map(token)}
  else if(r==='mesto'&&vita)view.place(id);

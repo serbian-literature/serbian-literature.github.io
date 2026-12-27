@@ -1,0 +1,23 @@
+.drama-authors-tools{margin:1.5rem 0 1.25rem}
+.drama-authors-tools input{width:100%;box-sizing:border-box;padding:.8rem 1rem;background:#fffdf9;color:inherit;border:1px solid #ccbdb0;border-radius:5px;font:inherit}
+.drama-authors-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;align-items:stretch;margin-bottom:2.5rem}
+.drama-author-shell{display:flex;flex-direction:column;min-width:0;cursor:pointer;border:1px solid #d6caba;background:#fffdf9;border-radius:6px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.drama-author-shell:hover,.drama-author-shell:focus-within{border-color:var(--accent,#824943);box-shadow:0 5px 16px #0001}
+.drama-author-link.edition-card{display:flex;flex:1;flex-direction:column;min-height:0;padding:0!important;border:0!important;border-radius:0;box-shadow:none!important;text-decoration:none;overflow:hidden}
+.drama-author-portrait{aspect-ratio:4/4.3;display:grid;place-items:center;background:#e9e2d8;padding:12px;overflow:hidden;box-sizing:border-box}
+.drama-author-portrait img{display:block;width:min(100%,var(--drama-native-width,100%));height:100%;max-height:100%;object-fit:contain;min-height:0;min-width:0}
+.drama-author-portrait [hidden],.drama-portrait-credit[hidden]{display:none!important}
+.drama-author-placeholder{font-size:2rem;font-family:Georgia,serif;color:#81766a;letter-spacing:.08em}
+.drama-author-link .edition-card-copy{padding:1.05rem;flex:1}
+.drama-author-link h3{margin:0 0 .4rem;line-height:1.18;font-size:1.2rem;overflow-wrap:anywhere}
+.drama-author-link .drama-author-dates{font-variant-numeric:tabular-nums;margin:.3rem 0}
+.drama-portrait-credit{margin:0!important;padding:.7em 1rem!important;border-top:1px solid #e3dacf;font-size:.74rem;line-height:1.4;color:#69615a;cursor:default;overflow-wrap:anywhere}
+.drama-portrait-credit a,.drama-bio-source a{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.drama-profile{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:2rem;margin:1.5rem 0 2.5rem;padding:1.4rem;background:#fffdf9;border:1px solid #d6caba;border-radius:6px;align-items:start}
+.drama-profile-portrait{min-width:0}.drama-profile-portrait .drama-portrait-credit{padding:.6em 0!important}
+.drama-profile-copy h2{font-size:1.45rem;margin:.5em 0}
+.drama-profile-copy blockquote{margin:1rem 0;line-height:1.8;font-family:inherit;font-size:1.08rem}
+.drama-profile-copy .drama-bio-source{font-size:.86rem;line-height:1.5;color:#69615a}
+.drama-profile-works{margin:2rem 0 1rem}
+@media(max-width:900px){.drama-authors-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.drama-authors-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.drama-author-link .edition-card-copy{padding:.75rem}.drama-author-link h3{font-size:1.05rem}.drama-portrait-credit{padding:.55em .7rem!important;font-size:.68rem}.drama-profile{grid-template-columns:1fr;gap:1.1rem;padding:1rem}.drama-profile-portrait{max-width:220px;margin:auto}.drama-profile-copy blockquote{font-size:1rem}.drama-author-portrait{padding:6px}}
