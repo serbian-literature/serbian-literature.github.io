@@ -425,5 +425,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves embedded speaker-label anomaly in scene seven, three acts, prose and verse; songs rendered as text only.",
     "segments": 868,
     "rights_evidence": "Kosta Trifković, Izbiračica, historical 1873 printed edition per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693."
+  },
+  "d2-860f61d582ef2": {
+    "path": "translations/d2-860f61d582ef2.en.txt",
+    "source_sha256": "c5ccc1f6d494d7a929a5444a8c0f9cd321c093db064662974229fb619dcd6957",
+    "translation_sha256": "0288a212df05e59396893569f768a27280cd9c60a730decb6417c61a8315d84d",
+    "lines": 1052,
+    "words": 12188,
+    "source_words": 10294,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The hosted transcription begins with Act One and resets scene numbers at row 568 without an explicit Act Two heading; original line structure and spelling anomalies are preserved in the alignment.",
+    "segments": 1052,
+    "rights_evidence": "Author died 1856; first edition 1853 documented by Digitalna BMS: https://digital.bms.rs/ebiblioteka/publications/index/collection%3A6/page%3A19/sort%3Acityasc/ ; exact source is hosted Wikisource public-domain transcription, not a collation with the 1853 printing."
   }
 }
