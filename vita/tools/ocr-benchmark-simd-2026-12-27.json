@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-27",
+  "scope": "same 8 original pre-rendered 300dpi grayscale Pisma iz Soluna pages 8\u201315, tessdata_fast srp, PSM 6. Elapsed OCR including process/model startup.",
+  "previous_baseline": {
+    "workers": 1,
+    "threads": 4,
+    "seconds": 80.56118475299999,
+    "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd"
+  },
+  "current_repeated_baseline": {
+    "method": "original sequential CLI with OMP_THREAD_LIMIT=4",
+    "seconds": 49.799992041999985,
+    "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+    "identical": true
+  },
+  "target_previous_baseline_seconds": 4.02805923765,
+  "target_current_baseline_seconds": 2.4899996020999993,
+  "best_identical_seconds": 3.5544846619998225,
+  "best_speedup_previous_baseline": 22.66465955367907,
+  "best_speedup_current_baseline": 14.01046755789953,
+  "avx2_8_worker_median_seconds": 4.490277433499955,
+  "avx2_8_worker_speedup_previous_baseline_median": 17.941248830633263,
+  "avx2_8_worker_speedup_current_baseline_median": 11.090626977848736,
+  "all_trials": [
+    {
+      "dotproduct": "auto",
+      "workers": 4,
+      "seconds": 6.426095840000016,
+      "cpu_seconds": 20.770906135,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 12.536567576776102,
+      "cpu_wall_ratio": 3.2322745648623794
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 4,
+      "seconds": 4.462630873999842,
+      "cpu_seconds": 15.036808416,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 18.052397123491698,
+      "cpu_wall_ratio": 3.369494103491144
+    },
+    {
+      "dotproduct": "avx",
+      "workers": 4,
+      "seconds": 5.557594956000003,
+      "cpu_seconds": 18.443538943,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 14.495692001812007,
+      "cpu_wall_ratio": 3.3186187710725985
+    },
+    {
+      "dotproduct": "sse",
+      "workers": 4,
+      "seconds": 5.419547020000209,
+      "cpu_seconds": 19.261605088,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 14.86492956988809,
+      "cpu_wall_ratio": 3.554098712847639
+    },
+    {
+      "dotproduct": "auto",
+      "workers": 9,
+      "seconds": 5.29619518100003,
+      "cpu_seconds": 30.124226238,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 15.211143471828844,
+      "cpu_wall_ratio": 5.687899559681999
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 5,
+      "seconds": 5.221532089999982,
+      "cpu_seconds": 17.924295226,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 15.42864878821424,
+      "cpu_wall_ratio": 3.4327655019735905
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 6,
+      "seconds": 3.9730944149998777,
+      "cpu_seconds": 14.838887189,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 20.276685207593406,
+      "cpu_wall_ratio": 3.734843836828493
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 7,
+      "seconds": 3.8357556670000577,
+      "cpu_seconds": 20.263321911000002,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 21.00268936472871,
+      "cpu_wall_ratio": 5.282745740384432
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 8,
+      "seconds": 3.5544846619998225,
+      "cpu_seconds": 19.229273356,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 22.66465955367907,
+      "cpu_wall_ratio": 5.409862521443892
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 9,
+      "seconds": 3.5782037559999935,
+      "cpu_seconds": 22.430372254,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 22.51442071120562,
+      "cpu_wall_ratio": 6.2686123495310655
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 3,
+      "seconds": 5.37892590499996,
+      "cpu_seconds": 14.889782709999999,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 14.977188043827606,
+      "cpu_wall_ratio": 2.7681702579615863
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 8,
+      "seconds": 4.212053710999953,
+      "cpu_seconds": 24.155650995,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 19.1263431761592,
+      "cpu_wall_ratio": 5.734886744657722
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 8,
+      "seconds": 6.662362442000131,
+      "cpu_seconds": 39.623157408,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 12.091984705775696,
+      "cpu_wall_ratio": 5.947313397153547
+    },
+    {
+      "dotproduct": "avx2",
+      "workers": 8,
+      "seconds": 4.768501155999957,
+      "cpu_seconds": 29.363911492,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 16.89444588927782,
+      "cpu_wall_ratio": 6.157891239064275
+    }
+  ],
+  "rejected_or_exploratory_tuning": [
+    {
+      "mode": "pin",
+      "workers": 8,
+      "seconds": 5.385360549999859,
+      "cpu_seconds": 32.217201188,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "different_pages": [],
+      "speedup_vs_original": 14.959292698239507
+    },
+    {
+      "mode": "pin-noinvert",
+      "workers": 8,
+      "seconds": 6.184813505999955,
+      "cpu_seconds": 40.723584776,
+      "sha256": "e8d76870961c098a70274c23c1d8b8b1c9ee60735eeafbe135500ac92804e138",
+      "identical": false,
+      "different_pages": [
+        "008.png",
+        "009.png",
+        "010.png",
+        "011.png",
+        "012.png"
+      ],
+      "speedup_vs_original": 13.02564494060277
+    },
+    {
+      "mode": "pin-nomatrix",
+      "workers": 8,
+      "seconds": 4.074685083000077,
+      "cpu_seconds": 24.135694182,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "different_pages": [],
+      "speedup_vs_original": 19.77114380915176
+    },
+    {
+      "mode": "pin",
+      "workers": 8,
+      "seconds": 6.496040593999851,
+      "cpu_seconds": 45.214399312,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "different_pages": [],
+      "speedup_vs_original": 12.401582716002627
+    }
+  ],
+  "indija_holdout": {
+    "mode": "avx2",
+    "pages": 29,
+    "seconds": 22.148292489999903,
+    "identical_pages": 29,
+    "baseline_sha256": "ef0dca05c25e22ef9ec6e6795ed5e6145bc22c7ec096e332d12c9cf978f976ec",
+    "sha256": "ef0dca05c25e22ef9ec6e6795ed5e6145bc22c7ec096e332d12c9cf978f976ec",
+    "identical": true,
+    "different_pages": []
+  },
+  "full_pipeline_in_memory": [
+    {
+      "pages": 8,
+      "seconds": 5.803063072999976,
+      "identical_pages": 8,
+      "differences": [],
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "reference_sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd"
+    },
+    {
+      "pages": 29,
+      "seconds": 20.507071983999822,
+      "identical_pages": 29,
+      "differences": [],
+      "sha256": "ef0dca05c25e22ef9ec6e6795ed5e6145bc22c7ec096e332d12c9cf978f976ec",
+      "reference_sha256": "ef0dca05c25e22ef9ec6e6795ed5e6145bc22c7ec096e332d12c9cf978f976ec"
+    }
+  ],
+  "interpretation": "At least four configurations/runs passed 20x against original 80.56 s baseline, exactly matching raw text. Baseline re-run on changing shared compute took 49.80 s, so 20x is not demonstrated against this new baseline, nor is 20x median or stable. Disabling inverted-line retries altered 5 pages: rejected. No changes to OCR resolution, model, editorial validation or recognition parameters other than arithmetic dispatch and workers deployed. In-memory full-resolution rendering confirmed byte-equivalent on 37 pages. Timing is not total publication time. No proof that faster algorithms or hardware cannot meet target.",
+  "new_work_pilot": {
+    "source": "Pisma iz Ni\u0161a (NBS 1897)",
+    "pdf_page_range": [
+      9,
+      24
+    ],
+    "pages": 16,
+    "seconds_end_to_end": 0.5425061030000506,
+    "pages_per_second": 29.492755770894078,
+    "publication_ready": false,
+    "mean_page_confidence_median": 85.0,
+    "note": "New pages, no prior OCR result reused; confidence is not accuracy."
+  }
+}
