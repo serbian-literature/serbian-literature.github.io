@@ -217,5 +217,31 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 201 source lines, stage directions, dialogue, final textual song.",
     "segments": 201,
     "rights_evidence": "Svetozar Ćorović (d.1919); first printed 1906 Nova iskra documented Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific PD assertion in https://sr.wikisource.org/w/index.php?oldid=128096, source collected edition vol.2 pp433–448; CC BY-SA transcription attribution retained."
+  },
+  "d2-ba71c459a0ce1": {
+    "path": "translations/d2-ba71c459a0ce1.en.txt",
+    "source_sha256": "df3db339dac80742def6e22f3a01170a038c541085a76c9e20fc05b357f77e0f",
+    "translation_sha256": "735c7afb23dd06056886a88bc068e68371da71b328e9c760ea1d85ecd1bc1e5f",
+    "lines": 523,
+    "words": 3837,
+    "source_words": 3058,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Complete cast, 523 lines, dialogue, liturgical text, stage directions and curtain. Meaning-oriented; no claim to reproduce verse forms.",
+    "segments": 523,
+    "rights_evidence": "Aleksa Šantić (d.1924); 1920 drama attested by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=16114; first print in Dečje novine 1920 documented scholarly bibliography https://digitalnabiblioteka.rs/wp-content/uploads/2022/03/ogledi-s.pdf. Explicit PD work notice https://sr.wikisource.org/wiki/Немања_(Алекса_Шантић); source oldid71311; CC BY-SA transcription attribution retained."
+  },
+  "d2-d036841c0c072": {
+    "path": "translations/d2-d036841c0c072.en.txt",
+    "source_sha256": "82c600613f88bb4164f795b76575c369a59a7c9c0395a9413fd505ddad3d74cb",
+    "translation_sha256": "06dbec7405f89329caaff55867ac8a2fd0723ed182d7736b02413b552d6a8bf9",
+    "lines": 613,
+    "words": 4221,
+    "source_words": 3452,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Complete cast, 613 lines, dialogue, stage directions and final date. Meaning-oriented; no claim to reproduce metre or rhyme.",
+    "segments": 613,
+    "rights_evidence": "Aleksa Šantić (d.1924); first edition Belgrade Demokratska štamparija 1907, 30 pp, official bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2018/kij-2018-65-3_4-12.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Под_маглом; exact revision 56632; CC BY-SA source attribution."
   }
 }
