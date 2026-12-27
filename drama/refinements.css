@@ -33,3 +33,5 @@ article .speaker-link{color:var(--tone);font-weight:700;background:transparent;b
 article .speaker-link:hover{background:#f1e4e8;text-decoration:underline}
 @media(max-width:900px){.character-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.character-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.character-filters #character-direction{justify-self:end}}
 @media(max-width:560px){.character-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.role-columns{grid-template-columns:1fr}.character-filters{gap:8px}#edition-side .speech-card{padding:20px 12px 13px}}
+
+.role-example-list{display:grid;gap:12px}.role-example-list .character-card{width:100%;text-align:left;white-space:normal;cursor:pointer}.role-example-list .character-card:hover,.role-example-list .character-card:focus-visible{border-color:var(--tone)}.role-example-list .edition-card-copy h3{color:var(--tone)}.gender-inferred{font-style:italic;color:#6d6166}
