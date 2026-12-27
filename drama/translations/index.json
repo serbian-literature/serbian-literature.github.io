@@ -606,5 +606,77 @@
     "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
     "segments": 634,
     "translation_sha256": "a722e5d9636a2b7c7e973e17bd298add37d7cfead91a5d7cf9a5d70144c890f0"
+  },
+  "exp-81ed34552feb": {
+    "path": "translations/exp-81ed34552feb.en.txt",
+    "source_sha256": "f11d345e63938b40cd185f4b25c12fc8a6826165ad5b779040932f74399a5c97",
+    "lines": 203,
+    "words": 2907,
+    "source_words": 2610,
+    "status": "complete",
+    "method": "Direct ChatGPT literary translation, line-aligned",
+    "review_status": "AI source coverage checked; no human philological review; existing digital transcription not print-collated",
+    "segments": 203,
+    "translation_sha256": "4a9f1b6648352a97346b6ce50cf5f2a99d1c975d50fe772d0aff83d64f615cc5",
+    "source_revision_ids": [
+      "61574",
+      "61586",
+      "61587",
+      "61585",
+      "61580",
+      "61581",
+      "61582"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=61574",
+    "source_license": "Wikisource public-domain author text and CC BY-SA 4.0 transcription; source witness not claimed scan-collated",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "exp-e9fe56c227ac": {
+    "path": "translations/exp-e9fe56c227ac.en.txt",
+    "source_sha256": "c5d86208a4647b96e1d584fe19eabd41082e11d351050e54a022e893d96621c6",
+    "lines": 185,
+    "words": 3784,
+    "source_words": 3283,
+    "status": "complete",
+    "method": "Direct ChatGPT literary translation, line-aligned",
+    "review_status": "AI source coverage checked; no human philological review; existing digital transcription not print-collated",
+    "segments": 185,
+    "translation_sha256": "2949b0ae42b7926fd5979e014eb243ed3a48f9f5c90f2183574aa91705126b84",
+    "source_revision_ids": [
+      "63334",
+      "63332",
+      "63329",
+      "63331"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=63334",
+    "source_license": "Wikisource public-domain author text and CC BY-SA 4.0 transcription; source witness not claimed scan-collated",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tudjince": {
+    "path": "translations/tudjince.en.txt",
+    "source_sha256": "77c509a2fd3904db74c64998bb38edd7628279453f9bee4fc367a0fe7e2132bd",
+    "lines": 300,
+    "words": 4218,
+    "source_words": 3482,
+    "status": "complete",
+    "method": "Direct ChatGPT literary translation, line-aligned",
+    "review_status": "AI source coverage checked; no human philological review; source Mladen/Milun label inconsistencies preserved at lines 289, 291 and 293, existing digital transcription not print-collated",
+    "segments": 300,
+    "translation_sha256": "26c7464e2f4911e5e7dd8a0557b192f5132e32ff2ef4a0d7cecd539da1dc169e",
+    "source_revision_ids": [
+      "61591",
+      "61592",
+      "61593",
+      "61594",
+      "61595",
+      "61596",
+      "61597",
+      "61598",
+      "61599"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=61591",
+    "source_license": "Wikisource public-domain author text; transcription licensed CC BY-SA 4.0",
+    "content_note": "Historical fiction depicts non-graphic sexual assault, domestic threats and wartime trauma; not documentary reporting.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }
