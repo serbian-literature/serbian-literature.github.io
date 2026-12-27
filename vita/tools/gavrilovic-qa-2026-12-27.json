@@ -1,0 +1,2002 @@
+{
+  "date": "2026-12-27",
+  "collection": "Znameniti Srbi XIX veka, issues in volumes I and III of the 1901–1904 serial edition",
+  "source_note": "The original publisher states 72 independently titled biographical sketches per annual volume, 216 in the series. They are separately headed biographies, not artificial sections or pages. The original preface and afterword were inspected. The site publishes 73 selected complete portraits; we do not count the 71 rejected/deferred profiles.",
+  "source_pdfs": {
+    "I": "a54bfa235daef7ae96d9425cd3aa5b3405408bfd14befba14e8c85787a039ee8",
+    "III": "6aa4b6b2cce43a41e214fb86c0314c541d9b46ce4767636e070862e0dd6cfdce"
+  },
+  "source_printed_pages": 212,
+  "regions": 303,
+  "profiles_review_queue": 144,
+  "eligible_by_automatic_quality_gates": 110,
+  "selected_profiles": 73,
+  "word_count": 63253,
+  "whole_page_ocr_seconds": {
+    "volume_I_fast": 103.22,
+    "volume_I_best": 169.81,
+    "volume_III_fast": 87.47,
+    "volume_III_best": 155.81
+  },
+  "region_ocr_seconds": {
+    "fast_four_persistent_workers": 190.0,
+    "best_four_persistent_workers": 291.7
+  },
+  "method": "Identify printed heading coordinates from hidden OCR layer, group same-y fragments, reconcile headings and 72-entry tables of contents. Extract exact body regions. Run fast and best srp Tesseract at 300dpi, four persistent workers each, compare with embedded NBS text. Select 73 with at least .995 normalized model agreement, .99 agreement with one embedded reading, mean confidence threshold 90, plausible length plus manual scan review. This is OCR agreement, NOT independent character accuracy measurement. Manually compare all selected ornate initial letters, 23 lexical disagreements, number differences and two-column layout. Reflow verse across columns; preserve historical spelling. Three-column order issues flagged and corrected in three specific articles. One lost opening line restored from scan. No claim full critical collation or 20x end-to-end improvement.",
+  "min_model_agreement": 0.9952,
+  "min_embedded_agreement": 0.99038,
+  "lexical_disagreements_before_manual_review": 23,
+  "profiles": [
+    {
+      "id": "vita-gavrilovic-znameniti-iii-29",
+      "profile": "III-29",
+      "title": "Ђорђе Рајковић",
+      "source_pdf_page_range": [
+        56,
+        57
+      ],
+      "printed_page_range": [
+        40,
+        41
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 29,
+      "final_text_sha256": "c37034ae1a5ea0a7e3e2e90425496a936e09d7eab303c7f39d5a90f23a3371c8",
+      "words": 824,
+      "model_agreement": 1.0,
+      "embedded_agreement": 0.99897,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-60",
+      "profile": "III-60",
+      "title": "Димитрије Голубовић",
+      "source_pdf_page_range": [
+        96,
+        96
+      ],
+      "printed_page_range": [
+        80,
+        80
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 60,
+      "final_text_sha256": "26720c4095aaf252af6dec7e5814453c764c446634be81c85fa00db0f5697e74",
+      "words": 461,
+      "model_agreement": 1.0,
+      "embedded_agreement": 0.99825,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-08",
+      "profile": "III-08",
+      "title": "Аврам Максимовић",
+      "source_pdf_page_range": [
+        25,
+        25
+      ],
+      "printed_page_range": [
+        9,
+        9
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 8,
+      "final_text_sha256": "620a97f9e6316ae7bffd21b6660025a16c7842e6f256028c14fc87ef39a1b8ff",
+      "words": 693,
+      "model_agreement": 0.99985,
+      "embedded_agreement": 0.99823,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-55",
+      "profile": "III-55",
+      "title": "Адам Драгосављевић",
+      "source_pdf_page_range": [
+        89,
+        90
+      ],
+      "printed_page_range": [
+        73,
+        74
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 55,
+      "final_text_sha256": "3fc83a28075c84cc3ed042f4cd745fbedfc8d5f63146516d1822a1e6345fbbfe",
+      "words": 981,
+      "model_agreement": 0.99979,
+      "embedded_agreement": 0.99771,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 4,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-32",
+      "profile": "III-32",
+      "title": "Барон Јован Живковић",
+      "source_pdf_page_range": [
+        59,
+        61
+      ],
+      "printed_page_range": [
+        43,
+        45
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 32,
+      "final_text_sha256": "f10a19ef03fb1d3de4027015037f0e9f796156e576ee497b86faa4706f1a48c5",
+      "words": 1050,
+      "model_agreement": 0.99962,
+      "embedded_agreement": 0.99926,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-53",
+      "profile": "III-53",
+      "title": "Војислав Ј. Илић",
+      "source_pdf_page_range": [
+        86,
+        87
+      ],
+      "printed_page_range": [
+        70,
+        71
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 53,
+      "final_text_sha256": "e8ba232d2830168786d5a163f36b93a1297c48e623cb8d5b929520fcb19edd48",
+      "words": 1242,
+      "model_agreement": 0.99954,
+      "embedded_agreement": 0.99733,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-05",
+      "profile": "III-05",
+      "title": "Јевта М. Павловић",
+      "source_pdf_page_range": [
+        21,
+        22
+      ],
+      "printed_page_range": [
+        5,
+        6
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 5,
+      "final_text_sha256": "37ac223c80ae268f820ec1470f1b94ac8436f0aa3d70b50bf30b6d78fe6403e1",
+      "words": 824,
+      "model_agreement": 0.99952,
+      "embedded_agreement": 0.99951,
+      "minimum_primary_mean_tesseract_confidence": 95,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-50",
+      "profile": "III-50",
+      "title": "Димитрије Исаиловић",
+      "source_pdf_page_range": [
+        82,
+        83
+      ],
+      "printed_page_range": [
+        66,
+        67
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 50,
+      "final_text_sha256": "2b4802d4fd176d2f8ee27d6a156ad9fc7f2616f0de0bbd850ed6500dfcb7bf47",
+      "words": 858,
+      "model_agreement": 0.99952,
+      "embedded_agreement": 0.99878,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-02",
+      "profile": "III-02",
+      "title": "Др. Милан М. Радовановић",
+      "source_pdf_page_range": [
+        18,
+        19
+      ],
+      "printed_page_range": [
+        2,
+        3
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 2,
+      "final_text_sha256": "0b4d9aa3d167b68c5bb77d882e347f0deb2ce74580c13e1a1fbe32b55ab34a6d",
+      "words": 454,
+      "model_agreement": 0.99951,
+      "embedded_agreement": 0.99862,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-12",
+      "profile": "I-12",
+      "title": "Сима Игуманов",
+      "source_pdf_page_range": [
+        41,
+        41
+      ],
+      "printed_page_range": [
+        23,
+        23
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 12,
+      "final_text_sha256": "1137668f1a50d34b093e7691bf1e05c35835e10a4e95128be98d10a583513f5b",
+      "words": 436,
+      "model_agreement": 0.9995,
+      "embedded_agreement": 0.999,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-44",
+      "profile": "III-44",
+      "title": "Коста С. Таушановић",
+      "source_pdf_page_range": [
+        75,
+        76
+      ],
+      "printed_page_range": [
+        59,
+        60
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 44,
+      "final_text_sha256": "773899cc33cff4e8282d7a06f91abdae3acfc454b857433339a260dd0e8b13c5",
+      "words": 1034,
+      "model_agreement": 0.99941,
+      "embedded_agreement": 0.99882,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-36",
+      "profile": "III-36",
+      "title": "Јован Грчић — Миленко",
+      "source_pdf_page_range": [
+        64,
+        66
+      ],
+      "printed_page_range": [
+        48,
+        50
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 36,
+      "final_text_sha256": "58ffe42d04baa0af94b27eb3e3243edbaac2dc1b428607aa0ea2a6a9da7e10e3",
+      "words": 1060,
+      "model_agreement": 0.9994,
+      "embedded_agreement": 0.99945,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": true,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-01",
+      "profile": "III-01",
+      "title": "Кнез Александар Карађорђевић",
+      "source_pdf_page_range": [
+        17,
+        18
+      ],
+      "printed_page_range": [
+        1,
+        2
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 1,
+      "final_text_sha256": "31c53a6087a1540a8515cff136d36d61ea848a8d4fbda937ccda1bc753a7564d",
+      "words": 1111,
+      "model_agreement": 0.99934,
+      "embedded_agreement": 0.99945,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-56",
+      "profile": "III-56",
+      "title": "Христифор Шифман",
+      "source_pdf_page_range": [
+        90,
+        91
+      ],
+      "printed_page_range": [
+        74,
+        75
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 56,
+      "final_text_sha256": "a0d309ba420efd7d9a2aeea7c0c8d0d9826946387c1ae0df649530110b2b1729",
+      "words": 588,
+      "model_agreement": 0.99933,
+      "embedded_agreement": 0.99968,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-05",
+      "profile": "I-05",
+      "title": "Сава Текелија",
+      "source_pdf_page_range": [
+        30,
+        31
+      ],
+      "printed_page_range": [
+        12,
+        13
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 5,
+      "final_text_sha256": "7fdcb2a5cda5e977786c362d04211178bdba6ba6d0bbd812e6a5d100b2ec0754",
+      "words": 777,
+      "model_agreement": 0.9993,
+      "embedded_agreement": 0.99868,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-22",
+      "profile": "I-22",
+      "title": "Хајдук-Вељко Петровић",
+      "source_pdf_page_range": [
+        55,
+        56
+      ],
+      "printed_page_range": [
+        37,
+        38
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 22,
+      "final_text_sha256": "96d94ab3c47744e68f534277e158a0fabcd01d1eb51c5b9ba2ce163ac1ba008d",
+      "words": 1143,
+      "model_agreement": 0.99922,
+      "embedded_agreement": 0.9981,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-48",
+      "profile": "III-48",
+      "title": "Др. Јован Пачу",
+      "source_pdf_page_range": [
+        80,
+        81
+      ],
+      "printed_page_range": [
+        64,
+        65
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 48,
+      "final_text_sha256": "38ac7710a10fb8c245ce4d3bf12a48df27133fc8f2bec45fcde7bf60fd4a9b0e",
+      "words": 772,
+      "model_agreement": 0.99921,
+      "embedded_agreement": 0.9986,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-44",
+      "profile": "I-44",
+      "title": "Јован Ковач",
+      "source_pdf_page_range": [
+        90,
+        90
+      ],
+      "printed_page_range": [
+        72,
+        72
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 44,
+      "final_text_sha256": "9f75092f85e5e53cd98a1b7d2ef71931f30f0637e2d8bf48cd09270e2a02738d",
+      "words": 662,
+      "model_agreement": 0.99911,
+      "embedded_agreement": 0.99933,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-37",
+      "profile": "I-37",
+      "title": "Прота Матија Ненадовић",
+      "source_pdf_page_range": [
+        79,
+        80
+      ],
+      "printed_page_range": [
+        61,
+        62
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 37,
+      "final_text_sha256": "6dee3b531ae5cf51cd1e836b3dc30bc42986cbcb4e6b1bf88dbd7d0dad638ff2",
+      "words": 1496,
+      "model_agreement": 0.99906,
+      "embedded_agreement": 0.99942,
+      "minimum_primary_mean_tesseract_confidence": 95,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-70",
+      "profile": "I-70",
+      "title": "Јован Суботић",
+      "source_pdf_page_range": [
+        131,
+        132
+      ],
+      "printed_page_range": [
+        113,
+        114
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 70,
+      "final_text_sha256": "c3b7ce7f0f6273b41c3734dbb037e72eff04e8a31134dae1b49820e3c78c9b44",
+      "words": 1114,
+      "model_agreement": 0.99906,
+      "embedded_agreement": 0.99837,
+      "minimum_primary_mean_tesseract_confidence": 95,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-39",
+      "profile": "I-39",
+      "title": "Васа Чарапић",
+      "source_pdf_page_range": [
+        82,
+        83
+      ],
+      "printed_page_range": [
+        64,
+        65
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 39,
+      "final_text_sha256": "d4a33bb72a69d1d853870e18e08fd487884708124004af3d977d6f361a05f5f7",
+      "words": 607,
+      "model_agreement": 0.99905,
+      "embedded_agreement": 0.9991,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-59",
+      "profile": "III-59",
+      "title": "Илија И. Вукићевић",
+      "source_pdf_page_range": [
+        94,
+        96
+      ],
+      "printed_page_range": [
+        78,
+        80
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 59,
+      "final_text_sha256": "7b42e3c12252dbbfbb3c30984f7d7a3a92f583df06470c28b45eeaaff1296eb7",
+      "words": 1073,
+      "model_agreement": 0.99902,
+      "embedded_agreement": 0.99878,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-68",
+      "profile": "III-68",
+      "title": "Митрополит Теодосије",
+      "source_pdf_page_range": [
+        106,
+        107
+      ],
+      "printed_page_range": [
+        90,
+        91
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 68,
+      "final_text_sha256": "22ad7ab5a0c3fbadb65a639678a5a5298df08537e5b2991e0dbfe21c33ff1c13",
+      "words": 847,
+      "model_agreement": 0.99897,
+      "embedded_agreement": 0.99897,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-64",
+      "profile": "III-64",
+      "title": "Сердар Блажо Радовић",
+      "source_pdf_page_range": [
+        100,
+        102
+      ],
+      "printed_page_range": [
+        84,
+        86
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 64,
+      "final_text_sha256": "116f17619caa606e01251e76c022939270ae9dfa93f78e008204cb88e17a72c9",
+      "words": 1482,
+      "model_agreement": 0.99891,
+      "embedded_agreement": 0.99807,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-70",
+      "profile": "III-70",
+      "title": "Др. Никола Крстић",
+      "source_pdf_page_range": [
+        108,
+        108
+      ],
+      "printed_page_range": [
+        92,
+        92
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 70,
+      "final_text_sha256": "878997897064062bba2c468194672f7e070f2985e7dabe8351963411432f9c88",
+      "words": 337,
+      "model_agreement": 0.99888,
+      "embedded_agreement": 0.99944,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-53",
+      "profile": "I-53",
+      "title": "Владика Платон Атанацковић",
+      "source_pdf_page_range": [
+        101,
+        102
+      ],
+      "printed_page_range": [
+        83,
+        84
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 53,
+      "final_text_sha256": "f0cfa72bd6026b8a2326e2dde28aebae6e851d3d7df9558da8fe826ffaa97e2e",
+      "words": 1085,
+      "model_agreement": 0.99885,
+      "embedded_agreement": 0.9981,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-64",
+      "profile": "I-64",
+      "title": "Вук Врчевић",
+      "source_pdf_page_range": [
+        123,
+        124
+      ],
+      "printed_page_range": [
+        105,
+        106
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 64,
+      "final_text_sha256": "45304b651b563a1ebfa49b172f6405620b889ba606bab4019551fff29cf0bf1a",
+      "words": 684,
+      "model_agreement": 0.99879,
+      "embedded_agreement": 0.99815,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-47",
+      "profile": "III-47",
+      "title": "Новак Радоњић",
+      "source_pdf_page_range": [
+        79,
+        79
+      ],
+      "printed_page_range": [
+        63,
+        63
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 47,
+      "final_text_sha256": "2f197cc9433a40dac3a03fa6ebd662123745b31143aff0e85c23c0a10071a8b9",
+      "words": 582,
+      "model_agreement": 0.99877,
+      "embedded_agreement": 0.99911,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-15",
+      "profile": "III-15",
+      "title": "Митрополит Михаило",
+      "source_pdf_page_range": [
+        35,
+        37
+      ],
+      "printed_page_range": [
+        19,
+        21
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 15,
+      "final_text_sha256": "20ed90328625822acaea2064aefc3909ad77d849d42a7c348dc9320a786ded80",
+      "words": 1568,
+      "model_agreement": 0.99876,
+      "embedded_agreement": 0.99754,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-20",
+      "profile": "I-20",
+      "title": "Владика Лукијан Мушицки",
+      "source_pdf_page_range": [
+        52,
+        53
+      ],
+      "printed_page_range": [
+        34,
+        35
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 20,
+      "final_text_sha256": "38c507ab3661902bef5d9f213e54ac8e943131877a4ada097857c3bdd009e180",
+      "words": 1238,
+      "model_agreement": 0.99875,
+      "embedded_agreement": 0.99852,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-38",
+      "profile": "III-38",
+      "title": "Павао Симић",
+      "source_pdf_page_range": [
+        67,
+        68
+      ],
+      "printed_page_range": [
+        51,
+        52
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 38,
+      "final_text_sha256": "7406dccd1c82a310a1777dbfdeb2da1196f4c3b23a22711f852438a82b96d298",
+      "words": 468,
+      "model_agreement": 0.9987,
+      "embedded_agreement": 0.99932,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-19",
+      "profile": "I-19",
+      "title": "Кнегиња Љубица Обреновићка",
+      "source_pdf_page_range": [
+        51,
+        51
+      ],
+      "printed_page_range": [
+        33,
+        33
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 19,
+      "final_text_sha256": "a8a2b309f531249acd5a4d84ca209998433a459c0fb0d13f174ba0c822a0e66f",
+      "words": 576,
+      "model_agreement": 0.99868,
+      "embedded_agreement": 0.99924,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-31",
+      "profile": "III-31",
+      "title": "Митрополит Иларион",
+      "source_pdf_page_range": [
+        59,
+        59
+      ],
+      "printed_page_range": [
+        43,
+        43
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 31,
+      "final_text_sha256": "5cc622e44c37c9eef1efa0926df2e2a1b4f56a153b062dfcbaf72ed7c143c5db",
+      "words": 434,
+      "model_agreement": 0.99866,
+      "embedded_agreement": 0.99687,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-37",
+      "profile": "III-37",
+      "title": "Милица Стојадиновићева Српкиња",
+      "source_pdf_page_range": [
+        66,
+        67
+      ],
+      "printed_page_range": [
+        50,
+        51
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 37,
+      "final_text_sha256": "e73b49159f7745be3e0a48782d220c56bc36723f77242ae1c522d14b1a89421a",
+      "words": 796,
+      "model_agreement": 0.99862,
+      "embedded_agreement": 0.99501,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-21",
+      "profile": "I-21",
+      "title": "Лука Лазаревић",
+      "source_pdf_page_range": [
+        54,
+        54
+      ],
+      "printed_page_range": [
+        36,
+        36
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 21,
+      "final_text_sha256": "cb8e00f725424273cc7d683f2ff31b0fbd3ef8a038c6e1fe0d33870d42ebb456",
+      "words": 598,
+      "model_agreement": 0.9986,
+      "embedded_agreement": 0.99965,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-46",
+      "profile": "III-46",
+      "title": "Др. Илија Огњановић",
+      "source_pdf_page_range": [
+        77,
+        78
+      ],
+      "printed_page_range": [
+        61,
+        62
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 46,
+      "final_text_sha256": "72fad1e54fe67c993d6505dee4fd6f97857f2b508f876a08f5f1212bb01b3ac3",
+      "words": 967,
+      "model_agreement": 0.99854,
+      "embedded_agreement": 0.99828,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-20",
+      "profile": "III-20",
+      "title": "Војвода Петар Вукотић",
+      "source_pdf_page_range": [
+        42,
+        42
+      ],
+      "printed_page_range": [
+        26,
+        26
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 20,
+      "final_text_sha256": "7b6947e1ead228ea6ebd0d72dcf2d50cd9b71cc39b1b3154074b6b7331a720c2",
+      "words": 652,
+      "model_agreement": 0.99847,
+      "embedded_agreement": 0.99847,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-66",
+      "profile": "I-66",
+      "title": "Никола Чупић",
+      "source_pdf_page_range": [
+        126,
+        127
+      ],
+      "printed_page_range": [
+        108,
+        109
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 66,
+      "final_text_sha256": "0baf351b0eb5809aab63202b89bf9bd48c8130fc80480eb78e7667501f3d05f5",
+      "words": 731,
+      "model_agreement": 0.99841,
+      "embedded_agreement": 0.99927,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-56",
+      "profile": "I-56",
+      "title": "Сима Марковић",
+      "source_pdf_page_range": [
+        106,
+        107
+      ],
+      "printed_page_range": [
+        88,
+        89
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 56,
+      "final_text_sha256": "a4dd7ff1988e39b364994a208774db5ee50573cd15b17d793e5b25e596c036be",
+      "words": 698,
+      "model_agreement": 0.99838,
+      "embedded_agreement": 0.9987,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-43",
+      "profile": "I-43",
+      "title": "Јаков Ненадовић",
+      "source_pdf_page_range": [
+        89,
+        89
+      ],
+      "printed_page_range": [
+        71,
+        71
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 43,
+      "final_text_sha256": "a0ab60e628a353b9dea9772a61d4b5666a8ad42c337da8c5ef2b4d239a8a126f",
+      "words": 692,
+      "model_agreement": 0.99837,
+      "embedded_agreement": 0.99967,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-34",
+      "profile": "III-34",
+      "title": "Пуковник Груја Мишковић",
+      "source_pdf_page_range": [
+        62,
+        63
+      ],
+      "printed_page_range": [
+        46,
+        47
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 34,
+      "final_text_sha256": "bfdc968bf38a706bbc51e05ff069f50a6312df8951da9a323cd8a4807a21daa4",
+      "words": 518,
+      "model_agreement": 0.99821,
+      "embedded_agreement": 0.99871,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-48",
+      "profile": "I-48",
+      "title": "Иван Југовић",
+      "source_pdf_page_range": [
+        94,
+        96
+      ],
+      "printed_page_range": [
+        76,
+        78
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 48,
+      "final_text_sha256": "27b238b4716407fa067fb5be2d7592216d799967a438258c0f9f79a715cc9855",
+      "words": 1577,
+      "model_agreement": 0.99819,
+      "embedded_agreement": 0.99038,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-25",
+      "profile": "I-25",
+      "title": "Патријарх Јосиф Рајачић",
+      "source_pdf_page_range": [
+        59,
+        61
+      ],
+      "printed_page_range": [
+        41,
+        43
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 25,
+      "final_text_sha256": "454e24a178bc9d431f593bc2500b29933f0eeb351e346f7fb85a5f5ca4813206",
+      "words": 1607,
+      "model_agreement": 0.99815,
+      "embedded_agreement": 0.99802,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-72",
+      "profile": "I-72",
+      "title": "Прота Васа Живковић",
+      "source_pdf_page_range": [
+        134,
+        134
+      ],
+      "printed_page_range": [
+        116,
+        116
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 72,
+      "final_text_sha256": "855b788268cdd8ccc9287fcb67bc6178eb7c05164cb539913782f6dc00620aa4",
+      "words": 675,
+      "model_agreement": 0.99812,
+      "embedded_agreement": 0.99838,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-13",
+      "profile": "III-13",
+      "title": "Митрополит Петар Јовановић",
+      "source_pdf_page_range": [
+        32,
+        33
+      ],
+      "printed_page_range": [
+        16,
+        17
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 13,
+      "final_text_sha256": "e4cebdff408d04c4b573646cc35d725ada8163d1bae6a991f557a432057820c0",
+      "words": 587,
+      "model_agreement": 0.99774,
+      "embedded_agreement": 0.99828,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-18",
+      "profile": "III-18",
+      "title": "Милорад П. Шапчанин",
+      "source_pdf_page_range": [
+        39,
+        41
+      ],
+      "printed_page_range": [
+        23,
+        25
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 18,
+      "final_text_sha256": "725495c08f7e96b1cf8c23b5f0cf65dc562d83bc6edc841b4f67101703efcb51",
+      "words": 1115,
+      "model_agreement": 0.99762,
+      "embedded_agreement": 0.99765,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-50",
+      "profile": "I-50",
+      "title": "Арсеније Лома",
+      "source_pdf_page_range": [
+        98,
+        99
+      ],
+      "printed_page_range": [
+        80,
+        81
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 50,
+      "final_text_sha256": "16b3b28402babff3f1aad75a74979df0c78a88fb3d7ad64f4a81d71690d9d1db",
+      "words": 842,
+      "model_agreement": 0.99758,
+      "embedded_agreement": 0.99722,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-16",
+      "profile": "I-16",
+      "title": "Сима Ненадовић",
+      "source_pdf_page_range": [
+        47,
+        47
+      ],
+      "printed_page_range": [
+        29,
+        29
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 16,
+      "final_text_sha256": "7dac0afcf0aabc03e209bd08ada5eb0c015b9f9a23aef40c4de55e4bd9223fcc",
+      "words": 459,
+      "model_agreement": 0.99673,
+      "embedded_agreement": 0.99626,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": true,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-41",
+      "profile": "III-41",
+      "title": "Константин Вучковић",
+      "source_pdf_page_range": [
+        72,
+        72
+      ],
+      "printed_page_range": [
+        56,
+        56
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 41,
+      "final_text_sha256": "caaf02ca590b7d5bc50788f9846795edf93cc480d65468d20d29f87b9899cda3",
+      "words": 646,
+      "model_agreement": 0.99622,
+      "embedded_agreement": 0.99716,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-13",
+      "profile": "I-13",
+      "title": "Јеврем Обреновић",
+      "source_pdf_page_range": [
+        41,
+        42
+      ],
+      "printed_page_range": [
+        23,
+        24
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 13,
+      "final_text_sha256": "64be2a8aac65d1db1dda629777e37db03b57af3e816f19287b265af7808e930c",
+      "words": 558,
+      "model_agreement": 0.9952,
+      "embedded_agreement": 0.99522,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 0,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-31",
+      "profile": "I-31",
+      "title": "Јован Обреновић",
+      "source_pdf_page_range": [
+        71,
+        71
+      ],
+      "printed_page_range": [
+        53,
+        53
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 31,
+      "final_text_sha256": "7e003ee75e8d9de31f8b1feeef5485be3864d1c31f1b5d805508815e1de7508e",
+      "words": 663,
+      "model_agreement": 0.99951,
+      "embedded_agreement": 0.99936,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-07",
+      "profile": "III-07",
+      "title": "Дум Иван Стојановић",
+      "source_pdf_page_range": [
+        23,
+        24
+      ],
+      "printed_page_range": [
+        7,
+        8
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 7,
+      "final_text_sha256": "0b736af4c1492100371e378e578645c02375cfb861c654aff319ce9769bd1832",
+      "words": 962,
+      "model_agreement": 0.99937,
+      "embedded_agreement": 0.99937,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-27",
+      "profile": "III-27",
+      "title": "Војвода Петар Вујовић",
+      "source_pdf_page_range": [
+        54,
+        54
+      ],
+      "printed_page_range": [
+        38,
+        38
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 27,
+      "final_text_sha256": "a61022c13ad4e8200437170b4660b096211e46ec125829fc07cf60f83a47fc92",
+      "words": 450,
+      "model_agreement": 0.99928,
+      "embedded_agreement": 0.99881,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-47",
+      "profile": "I-47",
+      "title": "Илија Коларац",
+      "source_pdf_page_range": [
+        93,
+        93
+      ],
+      "printed_page_range": [
+        75,
+        75
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 47,
+      "final_text_sha256": "b3b4e94748944400f6fbe0ae6baab4d47c20b5b71aa68fa5f80101c07c9b2b79",
+      "words": 484,
+      "model_agreement": 0.99917,
+      "embedded_agreement": 0.99793,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-35",
+      "profile": "III-35",
+      "title": "Милош Зечевић",
+      "source_pdf_page_range": [
+        63,
+        64
+      ],
+      "printed_page_range": [
+        47,
+        48
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 35,
+      "final_text_sha256": "f39da35ecabb2d641162a353fed025b574eee7a4dae2806299d07d850c5444c6",
+      "words": 712,
+      "model_agreement": 0.99914,
+      "embedded_agreement": 0.99899,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-58",
+      "profile": "III-58",
+      "title": "Владимир Карић",
+      "source_pdf_page_range": [
+        93,
+        94
+      ],
+      "printed_page_range": [
+        77,
+        78
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 58,
+      "final_text_sha256": "6bc7a13bf6964b2249f0a41f41b0f943d003a6b610f2929bed8177dc188d65d9",
+      "words": 826,
+      "model_agreement": 0.99914,
+      "embedded_agreement": 0.99815,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-71",
+      "profile": "III-71",
+      "title": "Змај Јован Јовановић",
+      "source_pdf_page_range": [
+        108,
+        110
+      ],
+      "printed_page_range": [
+        92,
+        94
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 71,
+      "final_text_sha256": "ad90d853ce29814296331a41a82b212d174a65ed072bf05ba96c68959a5b8d44",
+      "words": 1307,
+      "model_agreement": 0.99896,
+      "embedded_agreement": 0.99815,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-03",
+      "profile": "III-03",
+      "title": "Владика Јован Јовановић",
+      "source_pdf_page_range": [
+        19,
+        20
+      ],
+      "printed_page_range": [
+        3,
+        4
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 3,
+      "final_text_sha256": "165e4af16caf8857987e56fa81d25385a7ac62db5f18f6e365ee904b95668795",
+      "words": 761,
+      "model_agreement": 0.99892,
+      "embedded_agreement": 0.99885,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-23",
+      "profile": "III-23",
+      "title": "Лаза К. Лазаревић",
+      "source_pdf_page_range": [
+        45,
+        48
+      ],
+      "printed_page_range": [
+        29,
+        32
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 23,
+      "final_text_sha256": "d6835fab3d308b58301e66a36e925fb92d44e0304e5f2987bbbffde55aec616a",
+      "words": 2026,
+      "model_agreement": 0.99878,
+      "embedded_agreement": 0.99827,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-41",
+      "profile": "I-41",
+      "title": "Јован Ст. Поповић",
+      "source_pdf_page_range": [
+        85,
+        86
+      ],
+      "printed_page_range": [
+        67,
+        68
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 41,
+      "final_text_sha256": "d83f54fdf94b65eafd9d87e1f7548094eb4ea51916ced40c1544f9c508748998",
+      "words": 1081,
+      "model_agreement": 0.99877,
+      "embedded_agreement": 0.99806,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-17",
+      "profile": "III-17",
+      "title": "Др. Лазар Докић",
+      "source_pdf_page_range": [
+        38,
+        39
+      ],
+      "printed_page_range": [
+        22,
+        23
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 17,
+      "final_text_sha256": "ea0a7726ac9991141b2fdfbdb7d62a55ec25c8a7e73a6fe32ff7a5f07ed5cb0c",
+      "words": 803,
+      "model_agreement": 0.99874,
+      "embedded_agreement": 0.99757,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-21",
+      "profile": "III-21",
+      "title": "Владика Стефан Кнежевић",
+      "source_pdf_page_range": [
+        43,
+        44
+      ],
+      "printed_page_range": [
+        27,
+        28
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 21,
+      "final_text_sha256": "956c53b20bcb77840538979e831e6654e078f30b0b63e00d3eef5522a0283f32",
+      "words": 877,
+      "model_agreement": 0.99846,
+      "embedded_agreement": 0.99876,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-65",
+      "profile": "I-65",
+      "title": "Корнелије Станковић",
+      "source_pdf_page_range": [
+        124,
+        126
+      ],
+      "printed_page_range": [
+        106,
+        108
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 65,
+      "final_text_sha256": "ed25eb95468b56bddbc3ec7bda8100f7e73d2d0097884903a44605aadd4d17cc",
+      "words": 987,
+      "model_agreement": 0.99836,
+      "embedded_agreement": 0.99775,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-67",
+      "profile": "III-67",
+      "title": "Краљ Милан Први",
+      "source_pdf_page_range": [
+        105,
+        105
+      ],
+      "printed_page_range": [
+        89,
+        89
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 67,
+      "final_text_sha256": "7a83bf521231caf58fd08369e5fb8d6ed793552766541ef49a6b8b8698c1e8a9",
+      "words": 461,
+      "model_agreement": 0.99832,
+      "embedded_agreement": 0.99958,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-46",
+      "profile": "I-46",
+      "title": "Данило Медаковић",
+      "source_pdf_page_range": [
+        92,
+        93
+      ],
+      "printed_page_range": [
+        74,
+        75
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 46,
+      "final_text_sha256": "1a850c953cb3344f88df22f170f39abe03e9de8abac7de1da828575dbed6197f",
+      "words": 765,
+      "model_agreement": 0.99826,
+      "embedded_agreement": 0.99881,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-27",
+      "profile": "I-27",
+      "title": "Војвода Милан Обреновић",
+      "source_pdf_page_range": [
+        63,
+        63
+      ],
+      "printed_page_range": [
+        45,
+        45
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 27,
+      "final_text_sha256": "5ac79b01503133188768f2a49cdaaf0307077f4264a5317a25b8a32fd4c75617",
+      "words": 418,
+      "model_agreement": 0.99799,
+      "embedded_agreement": 0.99749,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-38",
+      "profile": "I-38",
+      "title": "Станоје Главаш",
+      "source_pdf_page_range": [
+        81,
+        82
+      ],
+      "printed_page_range": [
+        63,
+        64
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 38,
+      "final_text_sha256": "0009a8b4f701b9b471755790e747b050af82886892b03ee9a8a0200227853185",
+      "words": 829,
+      "model_agreement": 0.99769,
+      "embedded_agreement": 0.99864,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-14",
+      "profile": "I-14",
+      "title": "Алекса Ненадовић",
+      "source_pdf_page_range": [
+        42,
+        44
+      ],
+      "printed_page_range": [
+        24,
+        26
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 14,
+      "final_text_sha256": "d17ee3bd5bc5122816fb4b4fd5dedee482d1199abab5c83f9ca2f17bcda5daf8",
+      "words": 1124,
+      "model_agreement": 0.99769,
+      "embedded_agreement": 0.99729,
+      "minimum_primary_mean_tesseract_confidence": 92,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": true,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-04",
+      "profile": "III-04",
+      "title": "Ђуро Матановић",
+      "source_pdf_page_range": [
+        20,
+        21
+      ],
+      "printed_page_range": [
+        4,
+        5
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 4,
+      "final_text_sha256": "ec002778d8b4a9165e2f3d419b1d2a8c6d3170dc47b50ee4abd30e210f968edc",
+      "words": 672,
+      "model_agreement": 0.99737,
+      "embedded_agreement": 0.99907,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-23",
+      "profile": "I-23",
+      "title": "Архимандрит Герасим Зелић",
+      "source_pdf_page_range": [
+        56,
+        57
+      ],
+      "printed_page_range": [
+        38,
+        39
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 23,
+      "final_text_sha256": "ea4c31809265304fc8372215dfd77e15817962762a8dfb88f77dee8be007cb25",
+      "words": 689,
+      "model_agreement": 0.99734,
+      "embedded_agreement": 0.99755,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-i-01",
+      "profile": "I-01",
+      "title": "Доситије Обрадовић",
+      "source_pdf_page_range": [
+        19,
+        22
+      ],
+      "printed_page_range": [
+        1,
+        4
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_3070260641B89C33CB7359B127F417F6",
+      "historical_profile_index": 1,
+      "final_text_sha256": "8fbda9833794bf0c4bb0c519616f8539db83e96ec9a1516dd5195f2c36a05bf7",
+      "words": 2878,
+      "model_agreement": 0.99732,
+      "embedded_agreement": 0.99657,
+      "minimum_primary_mean_tesseract_confidence": 93,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 1,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-33",
+      "profile": "III-33",
+      "title": "Јован Ристић",
+      "source_pdf_page_range": [
+        61,
+        62
+      ],
+      "printed_page_range": [
+        45,
+        46
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 33,
+      "final_text_sha256": "e6cb3e43dc485d4418dd0075092d6add58db066173e3cdfa6370b4519b1c3331",
+      "words": 666,
+      "model_agreement": 0.99717,
+      "embedded_agreement": 0.99698,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    },
+    {
+      "id": "vita-gavrilovic-znameniti-iii-62",
+      "profile": "III-62",
+      "title": "Илија Деде гроф Јанковић",
+      "source_pdf_page_range": [
+        98,
+        98
+      ],
+      "printed_page_range": [
+        82,
+        82
+      ],
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_1CBE31688033ED8C8E89DDE81AF7EA5C",
+      "historical_profile_index": 62,
+      "final_text_sha256": "72709114582dde2ab1a1d4b40594050e3a94245325064cf0539cfba8f742c6de",
+      "words": 533,
+      "model_agreement": 0.99626,
+      "embedded_agreement": 0.99364,
+      "minimum_primary_mean_tesseract_confidence": 94,
+      "three_way_unresolved_before_manual_review": 1,
+      "reviewed_initial": true,
+      "reviewed_remaining_disagreements": true,
+      "manual_interventions": 2,
+      "verse_layout_reviewed": false,
+      "source_complete": true,
+      "fully_collated": false
+    }
+  ]
+}
