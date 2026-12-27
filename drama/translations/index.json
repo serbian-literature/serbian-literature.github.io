@@ -98,5 +98,18 @@
     "segments": 316,
     "translation_sha256": "0904c2e33a8bbc20411e306153a150a9870cec68ed11235521ff5e305f9ac5ef",
     "rights_evidence": "Jovan Subotić (d.1886), performed/published 1865, exact source title page in oldid70509 and explicit public-domain original Serbia/US in pinned Wikisource revision https://sr.wikisource.org/w/index.php?oldid=70469; CC BY-SA transcription attribution retained. No protected modern translation used."
+  },
+  "d2-3ee4b5e5d2271": {
+    "path": "translations/d2-3ee4b5e5d2271.en.txt",
+    "source_sha256": "30d58689badca91acaac8ab158875b98d34428bdf4034ad17ae91c5f9ba2d5c9",
+    "lines": 308,
+    "words": 2165,
+    "source_words": 1700,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised; no independent human review. Exact hosted digital transcription; apparent source typos interpreted in context, not silently altered. Printed edition not independently collated.",
+    "segments": 308,
+    "translation_sha256": "ba332f1b1758e1d77bec63928dde82037991beb4bf0bf169a62f1e0413f7589d",
+    "rights_evidence": "Jovan Subotić (d.1886); performed July 19, 1866, published 1866 Narodne novine as Prolog u živih slikah, and 1871 Djela Jovana Subbotića VII Pjesne dramske, Novi Sad, verified by historical bibliography https://hrcak.srce.hr/file/151981 p.14 note4. Exact Wikisource revision https://sr.wikisource.org/w/index.php?oldid=101370 credited, CC BY-SA transcription. Authorial text public domain."
   }
 }
