@@ -555,5 +555,20 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves stage directions, cultural vocabulary, verse in the historic printed play and final date.",
     "segments": 171,
     "rights_evidence": "Svetozar Ćorović died 1919; published in Dubrovnik in 1907 as documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689 ; authorial date 1906, no modern adaptations."
+  },
+  "d2-f1f24b6ddcc88": {
+    "path": "translations/d2-f1f24b6ddcc88.en.txt",
+    "source_sha256": "0f07e0a5c47ee043d4765cebaa23b874ba2a8328b3330933d24b769bdbb1fbbf",
+    "translation_sha256": "3f70e0da5bc9dd0574e3c2b2fc80bf148a8dc5a8f8579c8269840da5c1ff7d8d",
+    "lines": 581,
+    "words": 4399,
+    "source_words": 3475,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "Direct ChatGPT translation against the exact hosted transcription, no independent human review or original-print collation. Retains historical religious-national language as character speech, not editorial endorsement. English verse here is meaning-focused rather than metrically or rhymically replicated.",
+    "segments": 581,
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=101367",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "Jovan Subotić's historical drama San na javi (1869), Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=15984 ; source transcription is exact Wikisource revision 101367, CC BY-SA 4.0; attribution and equivalent licence maintained."
   }
 }
