@@ -412,5 +412,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Empty speaker cue in source retained, three parts retained, ending independently verified against source's final scene 23.",
     "segments": 839,
     "rights_evidence": "Jovan Sterija Popović, Ženidba i udadba, 1853 printed Pozorištna dela vol.3 (historical BMS catalogue), https://gorasavina.com/jovan-sterija-popovic-pozoristna-dela-sv-3-ajduci-zenidba-i-udadba/; explicit public-domain statement on Serbian Wikisource."
+  },
+  "d2-7ed3ffe55f009": {
+    "path": "translations/d2-7ed3ffe55f009.en.txt",
+    "source_sha256": "493be70cbff5802a88e9da9cf15ea939904ccf21691ba514e0ef5df3b1968b4a",
+    "translation_sha256": "76069c3f8d7ab72cf2379c10073e38e2b0091d76efa8cf63db36564280e34c56",
+    "lines": 868,
+    "words": 10913,
+    "source_words": 9581,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves embedded speaker-label anomaly in scene seven, three acts, prose and verse; songs rendered as text only.",
+    "segments": 868,
+    "rights_evidence": "Kosta Trifković, Izbiračica, historical 1873 printed edition per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693."
   }
 }
