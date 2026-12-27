@@ -516,5 +516,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Ottoman-era regional vocabulary and titles are retained when purposeful (aga, beg, sevdah, aman), and original source speaker label anomalies are reflected in alignment.",
     "segments": 826,
     "rights_evidence": "Author died 1919; Zulumćar first printed 1915 Matica srpska, Dubrovnik, as documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=1689. Exact hosted public-domain authorial transcription, not independently collated to first printing."
+  },
+  "exp-f1ddc997364c": {
+    "path": "translations/exp-f1ddc997364c.en.txt",
+    "source_sha256": "0538413bca9330461307d6143c69b0b61e6d2213c21118d4ce4b7801d294b561",
+    "translation_sha256": "15c273645fc43f99fb1a0c5f0bbe3c632e6e476574f489a8a2f4eea4bcf4c33a",
+    "lines": 995,
+    "words": 14593,
+    "source_words": 12192,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Period phrasing and character voices retained, including derogatory historical language; OCR ambiguities interpreted conservatively.",
+    "segments": 995,
+    "rights_evidence": "Author died 1856; historical publication Drama writings III, Belgrade 1909, SKZ no. 122 documented by SNP https://snp.org.rs/enciklopedija/?p=17800 ; exact hosted authorial text, no modern adaptation."
   }
 }
