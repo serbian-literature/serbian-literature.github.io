@@ -165,5 +165,31 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 21 scenes, cast, stage directions and songs retained, through curtain.",
     "segments": 189,
     "rights_evidence": "Svetozar Ćorović (d.1919); 1891 Javor first publication confirmed by the Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice on https://sr.wikisource.org/wiki/Љубомора; existing 1967 edition authorial text only, attribution CC BY-SA 4.0; no modern scholarly notes."
+  },
+  "exp-05fd01ce5e60": {
+    "path": "translations/exp-05fd01ce5e60.en.txt",
+    "source_sha256": "4bdd8db0508b62dbfd6a397868a4932768df4bbd16be829e7fc56b3131e5d5b4",
+    "translation_sha256": "00bf07184f21b4d40971910638388f849600b84101070d7f5141747d85a4b935",
+    "lines": 162,
+    "words": 3172,
+    "source_words": 2563,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Seven scenes, entire dramatic text through final speech.",
+    "segments": 162,
+    "rights_evidence": "Jovan Sterija Popović (d.1856); 1909 Dramatski spisi III (SKZ) publication explicitly documented by Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Волшебни_магарац. Existing CC BY-SA transcription attribution retained."
+  },
+  "d2-d2c1d15eaa372": {
+    "path": "translations/d2-d2c1d15eaa372.en.txt",
+    "source_sha256": "550e9ba1984ed97f2b24ce903454960ee9f6cdfe523737519f462bfaca524ee9",
+    "translation_sha256": "9383975d5b9eb1912216b938339523f0a30869baa7cc00161d279c57509d8658",
+    "lines": 291,
+    "words": 3686,
+    "source_words": 3044,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Eight scenes, cast, original authorial note and curtain.",
+    "segments": 291,
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1899 first print documented in Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Original authorial note and work-specific PD assertion at https://sr.wikisource.org/wiki/Поремећен_план; source collected edition vol.7 pp413–428, CC BY-SA transcription."
   }
 }
