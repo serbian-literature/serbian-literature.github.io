@@ -85,5 +85,18 @@
     "segments": 189,
     "translation_sha256": "6d9bf72565bc92387c6ffa5a91306f8f79ddc71c251703c80d822e3436a35d7c",
     "rights_evidence": "Vojislav Ilić (d.1894), historical poem dated 14 January 1887; pinned Wikisource original revision 47794 explicitly marked public domain Serbia and US: https://sr.wikisource.org/w/index.php?oldid=47794 . Vojislav Ilić's complete writings published in 1922 per Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/licnost.php?id=13285 . Existing CC BY-SA transcription attributed; print not independently collated. Narrative verse, not a play; retained in the existing catalogue pending genre/cross-section audit."
+  },
+  "d2-cf06393a56f52": {
+    "path": "translations/d2-cf06393a56f52.en.txt",
+    "source_sha256": "402ed69b83650e5bf126911920f0777b60a371674aa2eca9e963780e31b16a2b",
+    "lines": 316,
+    "words": 1981,
+    "source_words": 1606,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised; no human review; obvious digital transcription errors interpreted contextually (not silently corrected in source), original print not independently collated",
+    "segments": 316,
+    "translation_sha256": "0904c2e33a8bbc20411e306153a150a9870cec68ed11235521ff5e305f9ac5ef",
+    "rights_evidence": "Jovan Subotić (d.1886), performed/published 1865, exact source title page in oldid70509 and explicit public-domain original Serbia/US in pinned Wikisource revision https://sr.wikisource.org/w/index.php?oldid=70469; CC BY-SA transcription attribution retained. No protected modern translation used."
   }
 }
