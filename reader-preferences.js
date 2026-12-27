@@ -105,9 +105,10 @@ async function exportsFor(r){
   for(const l of ['sr','en'])if(w[l+'_path']&&$('.reading[lang^="'+l+'"]'))opts.push(option(l.toUpperCase(),async()=>descriptor({...meta,language:l,version:l,note:l==='en'?'ChatGPT translation; as published in Acta':''},await exactText(w[l+'_path'],w[l+'_sha256']||w[l==='sr'?'source_sha256':'translation_sha256']))));
  }else{
   const all=JSON.parse(await exactText('catalog.json')),w=all.find(x=>x.id===id);if(!w||rightsBlocked(w))return [];
-  const rights=w.license||w.rights||(w.parts?.length?wikiRights:''),source=w.source_url||(w.parts?.length?'https://sr.wikisource.org/wiki/'+encodeURIComponent(w.parts[0][1]):'');
+  const revisionURL=v=>/^\d+$/.test(String(v))?'https://sr.wikisource.org/w/index.php?oldid='+encodeURIComponent(v):/^https?:\/\//.test(String(v))?String(v):'';
+  const revisions=(w.parts||[]).map(p=>revisionURL(p[1])).filter(Boolean),rights=w.license||w.rights||(revisions.length?wikiRights:''),source=w.source_url||revisions[0]||'';
   if(!permitted({rights})||!source)return [];
-  const meta={id,title:w.title,author:w.author,source,edition:w.edition||w.year,rights,url:page,revision:w.sha256||w.source_sha256||'',note:w.parts?.map(p=>p[1]).filter(Boolean).join(' · ')};
+  const meta={id,title:w.title,author:w.author,source,edition:w.edition||w.year,rights,url:page,revision:w.sha256||w.source_sha256||'',note:revisions.join(' · ')};
   const mode=$('.drama-translation [data-mode][aria-pressed="true"]')?.dataset.mode||'sr';
   if(mode!=='en'&&(w.text||w.parts||w.text_files?.length||w.local_tei)){
    opts.push(option('SR / original',async()=>{let raw;
