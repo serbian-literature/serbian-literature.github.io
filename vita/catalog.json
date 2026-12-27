@@ -6712,5 +6712,26 @@
       "vita-mihailo-petrovic-po-zabacenim-ostrvima-04.txt",
       "vita-mihailo-petrovic-po-zabacenim-ostrvima-05.txt"
     ]
+  },
+  {
+    "id": "vita-jovan-ducic-drugo-pismo-iz-svajcarske",
+    "title": "Друго писмо из Швајцарске",
+    "author": "Јован Дучић",
+    "genre": "Путопис",
+    "year": "19**",
+    "edition": "Градови и химере, Сабрана дела, књ. 5, Народна просвета, Београд, [19??], стр. 29–59.",
+    "source": "Дигитална Народна библиотека Србије",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E6B0BF56E4D6F3ECC4BDC9BAEFED7DC0",
+    "license": "Јавни домен (PDM, НБС; аутор преминуо 1943).",
+    "pages": "29–59",
+    "source_review": "Целовит текст писма, према дигитализованом издању НБС, 31 страница. Година писма у изворнику: 19**; издање без поуздано означене године. Упоређена два српска OCR излаза, исправљени спорни облици, бројеви и заглавља према факсимилу. Радни кориговани препис; није свака реч ручно сравњена, могуће преостале словне и интерпункцијске грешке.",
+    "ocr_status": "OCR · читљив коригован радни препис; делимично сравњен са штампом",
+    "words": 9788,
+    "chapters": [],
+    "original_language": "sr",
+    "sha256": "67251beace71b2430edd354bbbf54e2ba4edfdd47ef0e462ea6eae10c5093135",
+    "text_files": [
+      "vita-jovan-ducic-drugo-pismo-iz-svajcarske-01.txt"
+    ]
   }
 ]
