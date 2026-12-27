@@ -282,5 +282,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 205 source lines including stage directions and final tableau. Original inconsistent Obrad/Obren speaker names left as transmitted; historical prejudicial expressions translated as dialogue, not endorsement.",
     "segments": 205,
     "rights_evidence": "Svetozar Ćorović (d.1919); 1903 in U časovima odmora I documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice https://sr.wikisource.org/wiki/Владика_у_Пољицама; existing CC BY-SA transcription attribution retained."
+  },
+  "d2-deb65523766bd": {
+    "path": "translations/d2-deb65523766bd.en.txt",
+    "source_sha256": "8e7716508b221106213994c9af856c8564be188a34392c8dcc144e108ae40811",
+    "translation_sha256": "f67a76e209caec0418ca5322ff00560244b59a845e80845d33ccc63ef8104e78",
+    "lines": 663,
+    "words": 4837,
+    "source_words": 4388,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves speaker labels embedded in dialogue as in source.",
+    "segments": 663,
+    "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871 and printed 1875; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource."
   }
 }
