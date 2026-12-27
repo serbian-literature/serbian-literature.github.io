@@ -2,7 +2,7 @@
  * The ledger contains only metadata, no duplicated source texts. */
 (function(g){'use strict';
 const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),enc=new TextEncoder();
-const json=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url);if(url.endsWith('.gz')){const bytes=new Uint8Array(await r.arrayBuffer());return JSON.parse(bytes[0]===31&&bytes[1]===139?await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(bytes))}return r.json()};
+const json=async url=>{const revisioned=url==='/drama/characters.json'||url==='/drama/speech-manifest.json';const r=await fetch(revisioned?url+'?v=20261227-drama2':url,revisioned?{cache:'no-cache'}:undefined);if(!r.ok)throw Error(url);if(url.endsWith('.gz')){const bytes=new Uint8Array(await r.arrayBuffer());return JSON.parse(bytes[0]===31&&bytes[1]===139?await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(bytes))}return r.json()};
 let manifestPromise;const getManifest=()=>manifestPromise??=json('/drama/speech-manifest.json');
 const shardCache=new Map(),loaded=new Map();
 const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(s)))].map(n=>n.toString(16).padStart(2,'0')).join('');
