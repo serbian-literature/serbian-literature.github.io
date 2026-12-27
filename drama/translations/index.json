@@ -464,5 +464,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Kir Janja and Kir Dima's stylized Serbian-Greek diction is partly retained; original footnote fragments, uncertain foreign expressions, intentional account discrepancies and unusual speaker labels remain aligned with the supplied source.",
     "segments": 857,
     "rights_evidence": "Author died 1856; first edition 1837 and enlarged second edition 1838 documented at Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4636 and https://digital.bms.rs/ebiblioteka/publications/view/4585. The ending corresponds to Wikisource Tvrdica scene 27, https://sr.wikisource.org/wiki/Тврдица/27 . Exact hosted public-domain transcription, not a new print collation."
+  },
+  "exp-c2ddadd8e893": {
+    "path": "translations/exp-c2ddadd8e893.en.txt",
+    "source_sha256": "ea1e1fdca497abd88ca30a73f86ae13b93548b3143b9bf63dfe6722af5882d52",
+    "translation_sha256": "d8a87100fc538e5050b1892740c9b6ba8d6e04046db2309ea2849a37e0350dd3",
+    "lines": 844,
+    "words": 13385,
+    "source_words": 11339,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Deliberately erroneous grammatical forms, source line fragmentation and satirical place-name errors are retained or briefly glossed to preserve the linguistic satire; no claim of perfect equivalent for every Serbian wordplay.",
+    "segments": 844,
+    "rights_evidence": "Author died 1856; first published 1909 based on the Matica Srpska manuscript, documented by Historical Institute Belgrade, Miscellanea 39 (2018), https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=106. Exact hosted public-domain transcription; not independently collated to print."
   }
 }
