@@ -111,5 +111,18 @@
     "segments": 308,
     "translation_sha256": "ba332f1b1758e1d77bec63928dde82037991beb4bf0bf169a62f1e0413f7589d",
     "rights_evidence": "Jovan Subotić (d.1886); performed July 19, 1866, published 1866 Narodne novine as Prolog u živih slikah, and 1871 Djela Jovana Subbotića VII Pjesne dramske, Novi Sad, verified by historical bibliography https://hrcak.srce.hr/file/151981 p.14 note4. Exact Wikisource revision https://sr.wikisource.org/w/index.php?oldid=101370 credited, CC BY-SA transcription. Authorial text public domain."
+  },
+  "d2-d9684a5702bce": {
+    "path": "translations/d2-d9684a5702bce.en.txt",
+    "source_sha256": "b776b7c79d3848127ce9669936683fa65946773665917f337ac5ca6cfa245244",
+    "lines": 195,
+    "words": 2383,
+    "source_words": 1970,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised; no independent human review. Exact hosted digital transcription; not independently print-collated.",
+    "segments": 195,
+    "translation_sha256": "054bf4bd1e50109a9ede6c2987e2737aea2e2c1e7795edd83bb5d42575d25336",
+    "rights_evidence": "Svetozar Ćorović (d.1919), Wikisource explicit public-domain notice Serbia and United States at https://sr.wikisource.org/wiki/Наше_позориште, exact revision 62960 and subpages 62962,62965. Source references Celokupna dela VII Narodna prosveta pp547–557, bibliographic edition cataloged 1930 at https://openlibrary.org/works/OL11995394W/Celokupna_dela. First performed 1914 confirmed by Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/predstave.php?id=460."
   }
 }
