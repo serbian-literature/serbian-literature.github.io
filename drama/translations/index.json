@@ -694,5 +694,24 @@
     "source_witness_id": "stankovic-kostana-1924",
     "source_license": "Public-domain 1924 authorial text; NBS PDM 1.0",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "d2-6ffabe1558248": {
+    "path": "translations/d2-6ffabe1558248.en.txt",
+    "source_sha256": "24ea61b5ad816ba0d0039300c36dbc00b439045e073df2ed4db7c2e26fdebeee",
+    "lines": 610,
+    "segments": 610,
+    "words": 4288,
+    "source_words": 3448,
+    "status": "complete",
+    "method": "Direct ChatGPT meaning-oriented literary translation, line-aligned, including all dramatic and verse lines and author note. No external translation service.",
+    "review_status": "AI full coverage verified; all 3446 Cyrillic source tokens exactly match pinned Wikisource revision 101365. No human philological or independent print-edition collation; no claim of preserved rhyme or music.",
+    "translation_sha256": "9326a8e6199bb8c0ecfd738db6ac6df1626f516deb4ce471e89308df50ce0248",
+    "source_revision_ids": [
+      101365
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=101365",
+    "source_edition_evidence": "First performance 1866; printed 1871 in Djela Jovana Subbotića VII Pjesne dramske, Novi Sad (bibliographical evidence https://hrcak.srce.hr/file/151981#page=14); exact print edition behind digital transcription not independently collated.",
+    "source_license": "Authorial public-domain text; source transcription attribution and CC BY-SA 4.0",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }
