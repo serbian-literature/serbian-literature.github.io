@@ -438,5 +438,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The hosted transcription begins with Act One and resets scene numbers at row 568 without an explicit Act Two heading; original line structure and spelling anomalies are preserved in the alignment.",
     "segments": 1052,
     "rights_evidence": "Author died 1856; first edition 1853 documented by Digitalna BMS: https://digital.bms.rs/ebiblioteka/publications/index/collection%3A6/page%3A19/sort%3Acityasc/ ; exact source is hosted Wikisource public-domain transcription, not a collation with the 1853 printing."
+  },
+  "exp-3e26c5c207df": {
+    "path": "translations/exp-3e26c5c207df.en.txt",
+    "source_sha256": "d6ec54be8a9efe71f9a33ce7c95c417e01ca7a2162d59fae162a4a0e1858b5db",
+    "translation_sha256": "d7d5974d92de639525c8fd1084bed352655d58a024accd2be951e2a428797054",
+    "lines": 821,
+    "words": 13155,
+    "source_words": 11494,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Multilingual registers and malformed foreign words are partly preserved for the comedy; the exact hosted transcription contains later authorial references after 1830, so the first print is not claimed as the specific source witness.",
+    "segments": 821,
+    "rights_evidence": "Author died 1856; 1830 first published print documented in Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4625. Hosted public-domain original transcription is source-specific; not claimed to be exact first printing."
   }
 }
