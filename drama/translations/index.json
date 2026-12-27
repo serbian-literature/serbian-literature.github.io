@@ -308,5 +308,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Source has several typographical errors and differing bacon weights; preserved differing weights.",
     "segments": 403,
     "rights_evidence": "Kosta Trifković, Školski nadzornik, first performed 1871 and published by 1872: Pozorište 1 September 1872 p.8 https://pretraziva.rs/show/позориште/1872-09-01/8; source work marked public domain on Serbian Wikisource."
+  },
+  "d2-0a28d9b837503": {
+    "path": "translations/d2-0a28d9b837503.en.txt",
+    "source_sha256": "6cadeb78f6df2ec2a1d48e0cbfe270f26242d2b9815ecb6a28e61c22220b380e",
+    "translation_sha256": "8ae0cde883dbddb9786e124d750d30a5a4bf53c3e8bef2e0f2abe67c3a1614b7",
+    "lines": 202,
+    "words": 5776,
+    "source_words": 4925,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dialect rendered idiomatically with reconstructed puns where possible.",
+    "segments": 202,
+    "rights_evidence": "Jovan Jovanović Zmaj, Šaran, written and printed 1864; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=5234 and historical 1872 reprint advertisement https://pretraziva.rs/show/позориште/1872-09-01/8."
   }
 }
