@@ -503,5 +503,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dramatic verse and embedded quotations translated for meaning, with inconsistent source speaker labels retained in alignment.",
     "segments": 757,
     "rights_evidence": "Author died 1926; three-act comedy printed in Nada, Sarajevo, 1895, distinct from the lost four-act version of 1884, documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted public-domain authorial text, not independently collated to first print."
+  },
+  "d2-31b72a0ca0aa8": {
+    "path": "translations/d2-31b72a0ca0aa8.en.txt",
+    "source_sha256": "bb8f86959fa30cf5369d104c988356df287cab5143a6cec34c09d89f47667b05",
+    "translation_sha256": "376ab6a3fa1d621dd580f839535343ddefae16ed34307cd9fba2bc87d773b1ae",
+    "lines": 826,
+    "words": 13079,
+    "source_words": 11212,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Ottoman-era regional vocabulary and titles are retained when purposeful (aga, beg, sevdah, aman), and original source speaker label anomalies are reflected in alignment.",
+    "segments": 826,
+    "rights_evidence": "Author died 1919; Zulumćar first printed 1915 Matica srpska, Dubrovnik, as documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=1689. Exact hosted public-domain authorial transcription, not independently collated to first printing."
   }
 }
