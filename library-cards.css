@@ -66,3 +66,26 @@ html.sl-wait #sl-loader button{position:relative; z-index:3}
 @media(prefers-reduced-motion:reduce){
   html.sl-wait #sl-loader::before{animation:none;transform:translate(-50%,-50%) scale(.25);opacity:.18;}
 }
+
+/* One fixed, color-matched historical crop in each section; no per-card variation. */
+.sl-generated-strip,.sl-native-strip,.sl-pseudo-strip::before{
+ background-image:var(--sl-uniform-art)!important;
+ background-position:center 50%!important;background-size:cover!important;
+ background-repeat:no-repeat!important;background-blend-mode:normal!important;
+ height:14px!important;min-height:14px!important;max-height:14px!important
+}
+.sl-native-strip img{display:none!important}
+.sl-generated-strip::after{content:none!important}
+.sl-availability-note{
+ display:block!important;color:#922f35!important;background:#fff1ec!important;
+ border:1px solid #d5a29c;border-radius:5px;padding:5px 8px;margin:8px 0;
+ line-height:1.4;font-size:.78rem;font-weight:600;white-space:normal
+}
+.sl-card-frame.sl-bibliographic-record,.sl-card-frame.sl-lost-record{
+ border-color:#ad5759!important;background-color:#fff6f2!important
+}
+.sl-card-frame.sl-external-record{border-color:#c39a78!important;background-color:#fff9f2!important}
+.sl-card-frame.sl-partial-record{border-color:#c39a78!important}
+.sl-card-frame.sl-external-record .sl-availability-note,.sl-card-frame.sl-partial-record .sl-availability-note{
+ color:#76451c!important;background:#fff1db!important;border-color:#dbb889
+}
