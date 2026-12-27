@@ -360,5 +360,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retaining character and stage-direction structure; not presented as metrical or rhymed adaptation.",
     "segments": 1109,
     "rights_evidence": "Aleksa Šantić, Hasanaginica, first performed 1910 and published Novi Sad 1911, documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=275; Wikisource source explicitly public domain. Author died 1924."
+  },
+  "d2-d96cfa82de8fd": {
+    "path": "translations/d2-d96cfa82de8fd.en.txt",
+    "source_sha256": "5e00cc8eeb813cc50b594b3a234e887e58015f97ffcd8388d23b1107767a9115",
+    "translation_sha256": "b7c4ecd92f62f571714cd0a9a71e21e27fc09926a31fd3299b0667633f235c2a",
+    "lines": 1327,
+    "words": 6404,
+    "source_words": 5154,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retains the corresponding theatrical and character structure, not a rhymed adaptation.",
+    "segments": 1327,
+    "rights_evidence": "Aleksa Šantić, Anđelija, historical 1912 publication, documented at https://srpskaenciklopedija.org/doku.php?id=алекса_шантић; 1927 collected dramas edition also predates 1931; Serbian Wikisource explicit public-domain statement, author died 1924."
   }
 }
