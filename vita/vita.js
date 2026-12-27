@@ -49,6 +49,10 @@ function cover(list,h){
 function card(w,note='',para){
  return '<div class="vcard"><div class="vbody"><small>'+genre(w.genre)+(w.year?' · '+d(w.year):'')+'</small><h3>'+local('delo/'+code(w.id)+(para==null?'':'/p'+para),d(w.title),'openwork')+'</h3>'+local('pisac/'+code(w.author),d(w.author),'va')+(w.collection?'<small>'+d(w.collection)+'</small>':'')+(note?'<div class="context">'+note+'</div>':'')+'</div><div class="vbase">'+(linked(w).map(placeLink).join(' · ')||'')+'<small>'+w.words.toLocaleString('sr-Latn')+' '+t('речи','words')+'</small></div></div>'
 }
+function eventCard(w,note,para){
+ const href='delo/'+code(w.id)+(para==null?'':'/p'+para);
+ return '<div class="vcard event-card"><div class="vbody"><h3 class="event-title">'+note+'</h3></div><div class="vbase event-source"><small>'+local(href,d(w.title),'openwork')+'<span class="event-author"> · '+d(w.author)+'</span></small></div></div>'
+}
 function cards(ws){return '<div class="vcards">'+ws.map(w=>card(w)).join('')+'</div>'}
 function authors(){
  main.innerHTML=title(menus().pisci)+'<div class="vcards">'+names.map(a=>local('pisac/'+code(a),pic(a)+'<div class="vbody"><small>'+menus().dela+' · '+by(a).length+'</small><h3>'+d(a)+'</h3>'+uniq(by(a).map(w=>w.genre)).map(genre).join(' · ')+'</div>','vcard author')).join('')+'</div>'
@@ -126,7 +130,7 @@ async function timeline(token){
  for(const x of documented.filter(x=>x.id===w.id))push(x.year,w,d(t(x.label_sr,x.label_en)),x.para);}
  if($('#history').checked)for(const ev of events)if(!groups.has(ev.year)&&events.some(x=>x.year===ev.year&&x.scope==='sr')&&events.some(x=>x.year===ev.year&&x.scope==='world'))groups.set(ev.year,[]);
  $('#years').innerHTML=[...groups].sort(([a],[b])=>(a||9999)-(b||9999)).map(([y,rs])=>{const known=events.filter(x=>x.year===y),context=y?['sr','world'].map(scope=>{const facts=known.filter(x=>x.scope===scope);return facts.length?facts.map(x=>'<p class="history">'+(scope==='sr'?'<img src="/theoria/art/icons/serbia.svg" alt="Serbia">':'🌍')+' '+external(x.source_url,historyLabel(x))+'</p>').join(''):'<p class="history context-gap">'+(scope==='sr'?t('Српски контекст','Serbian context'):t('Светски контекст','World context'))+' · '+t('извор још није проверен','source pending verification')+'</p>'}).join(''):'';
- return '<section class="ty"><div><h3>'+(y?y+'.':kind('unknown'))+'</h3>'+context+'</div><div class="vcards">'+rs.map(({w,note,para})=>'<div class="timeline-card">'+card(w,note,para)+(y?letterButton(w,y):'')+'</div>').join('')+'</div></section>'}).join('')||'<p>'+t('Нема документованих догађаја.','No documented events.')+'</p>'}
+ return '<section class="ty"><div><h3>'+(y?y+'.':kind('unknown'))+'</h3>'+context+'</div><div class="vcards">'+rs.map(({w,note,para})=>'<div class="timeline-card">'+(mode==='events'?eventCard(w,note,para):card(w,note,para))+(y?letterButton(w,y):'')+'</div>').join('')+'</div></section>'}).join('')||'<p>'+t('Нема документованих догађаја.','No documented events.')+'</p>'}
  main.querySelectorAll('[data-axis]').forEach(b=>b.onclick=()=>{mode=b.dataset.axis;main.querySelectorAll('[data-axis]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});$('#history').onchange=draw;draw()
 }
 
