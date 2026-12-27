@@ -529,5 +529,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Period phrasing and character voices retained, including derogatory historical language; OCR ambiguities interpreted conservatively.",
     "segments": 995,
     "rights_evidence": "Author died 1856; historical publication Drama writings III, Belgrade 1909, SKZ no. 122 documented by SNP https://snp.org.rs/enciklopedija/?p=17800 ; exact hosted authorial text, no modern adaptation."
+  },
+  "tikva": {
+    "path": "translations/tikva.en.txt",
+    "source_sha256": "4444a737beac45c787f13bc56cd635717d6961d59875b557567fc834e5515a5c",
+    "translation_sha256": "16cfb03ceb3220213565fa65651284ae9f2b7128754a47a339bc2aed6aa864a5",
+    "lines": 1096,
+    "words": 16711,
+    "source_words": 14258,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves paratext, verse, character-specific pseudo-French/German, mock-Slavonic and Slovak dialogue; some multilingual puns necessarily approximate.",
+    "segments": 1096,
+    "rights_evidence": "Jovan Sterija Popović died 1856; historical 1838 printed work catalogued by National Library of Serbia https://digitalna.nb.rs/sf/NBS/RukopisiIKnjige/stara_stampana?author=&year=1838 ; source authorial preface (1830), addendum (1837), and three acts."
   }
 }
