@@ -191,5 +191,31 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Eight scenes, cast, original authorial note and curtain.",
     "segments": 291,
     "rights_evidence": "Svetozar Ćorović (d.1919); 1899 first print documented in Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Original authorial note and work-specific PD assertion at https://sr.wikisource.org/wiki/Поремећен_план; source collected edition vol.7 pp413–428, CC BY-SA transcription."
+  },
+  "d2-00294c3529a39": {
+    "path": "translations/d2-00294c3529a39.en.txt",
+    "source_sha256": "83af27ce2b275a9fc4397075579032b0a2b4a4252a4af78ef53c39d1263b881d",
+    "translation_sha256": "222ca68d3b344e1832b372b69d881858cf65a2a8a4ba34d9c03111ddcbe68efd",
+    "lines": 219,
+    "words": 4127,
+    "source_words": 3482,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All stage directions, dialogue and traditional textual song passages, through Dudiya's final sob; line parity retained and original source speaker-label inconsistency not silently changed.",
+    "segments": 219,
+    "rights_evidence": "Svetozar Ćorović (d.1919), first printed in Srđ (1904), confirmed Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689; exact cited Wikisource revision 128074, original authorial text and CC BY-SA transcription attribution."
+  },
+  "d2-b136831f12ae1": {
+    "path": "translations/d2-b136831f12ae1.en.txt",
+    "source_sha256": "c619378e6c05b941e5db7784da9b67936ed0f66c8ce9ab5ba968a40a591cfe57",
+    "translation_sha256": "eb2abcc8015c16c1a0968f92d1a434ff9d49b4aac542bde7116ad861e35d5734",
+    "lines": 201,
+    "words": 4283,
+    "source_words": 3540,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 201 source lines, stage directions, dialogue, final textual song.",
+    "segments": 201,
+    "rights_evidence": "Svetozar Ćorović (d.1919); first printed 1906 Nova iskra documented Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific PD assertion in https://sr.wikisource.org/w/index.php?oldid=128096, source collected edition vol.2 pp433–448; CC BY-SA transcription attribution retained."
   }
 }
