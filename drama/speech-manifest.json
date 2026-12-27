@@ -1,6 +1,6 @@
 {
-  "scanned": 143,
-  "indexed_plays": 140,
+  "scanned": 144,
+  "indexed_plays": 141,
   "ledger_files": {
     "sumnjivo-lice": "speech-ledger-00.json.gz",
     "tudjince": "speech-ledger-00.json.gz",
@@ -141,6 +141,7 @@
     "bib-7f89a9c340a45": "speech-ledger-17.json.gz",
     "bib-fdc897557916f": "speech-ledger-17.json.gz",
     "kostic-maksim-crnojevic-1872": "speech-ledger-new-20261227.json",
-    "kocic-jazavac-pred-sudom": "speech-ledger-new-20261227.json"
+    "kocic-jazavac-pred-sudom": "speech-ledger-new-20261227.json",
+    "kostic-pera-segedinac-1922": "speech-ledger-pera-1922.json"
   }
 }

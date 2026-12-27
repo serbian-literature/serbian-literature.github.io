@@ -594,5 +594,17 @@
     "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
     "segments": 262,
     "translation_sha256": "03edf11f5e9534b59c0984f5a8d906f0652dcb2d7030bfff747c0fea64478ffa"
+  },
+  "kostic-pera-segedinac-1922": {
+    "path": "translations/kostic-pera-segedinac-1922.en.txt",
+    "source_sha256": "43d30262d97e3d3e09d4a002626838dcb41afffb9b713b7fc87e74cf1ffe682b",
+    "lines": 3210,
+    "words": 18379,
+    "source_words": 14361,
+    "status": "complete",
+    "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
+    "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
+    "segments": 634,
+    "translation_sha256": "a722e5d9636a2b7c7e973e17bd298add37d7cfead91a5d7cf9a5d70144c890f0"
   }
 }

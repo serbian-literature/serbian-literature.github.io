@@ -22102,5 +22102,21 @@
     "rights_evidence": "kocic-jazavac-pred-sudom.rights.json",
     "source_text_sha256": "0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add",
     "source_revision": 143265
+  },
+  {
+    "id": "kostic-pera-segedinac-1922",
+    "title": "Пера Сегединац",
+    "author": "Лаза Костић",
+    "year": 1882,
+    "genre": "Трагедија",
+    "words": 14361,
+    "text": "kostic-pera-segedinac-1922.txt",
+    "source_url": "https://archive.org/details/laza-kostic-drame",
+    "source": "Српска књижевна задруга / Internet Archive",
+    "edition": "Драме Лазе Костића, Српска књижевна задруга, коло XXVI, бр. 159, Београд 1922; ур. Јеремија Живановић. Уреднички предговор наводи да је 'Пера Сегединац' пренет према издању из 1887. Дело: стр. 107–187, са насловном страницом и пописом лица.",
+    "license": "Public Domain Mark 1.0 (1922 historical edition; author died 1910)",
+    "source_review": "Свих 83 PDF страница колационирано према факсимилу. Потпун енглески превод ChatGPT-а, везан за исти извор. Видети текстолошки картон. Историјска трагедија, не документарни приказ; садржи приказе насиља, предрасуда и самоповређивања.",
+    "rights_evidence": "kostic-pera-segedinac-1922.rights.json",
+    "source_text_sha256": "43d30262d97e3d3e09d4a002626838dcb41afffb9b713b7fc87e74cf1ffe682b"
   }
 ]

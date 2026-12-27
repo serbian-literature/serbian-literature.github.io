@@ -1,7 +1,7 @@
 {
-  "scanned": 143,
-  "indexed_plays": 140,
-  "method": "Exact speaker labels; cast descriptions linked to source line where recognized; uncertain roles unassigned. Two added works use audited source paragraph-start speaker labels with explicit aliases and original cast anchors where present.",
+  "scanned": 144,
+  "indexed_plays": 141,
+  "method": "Exact speaker labels; cast descriptions linked to source line where recognized; uncertain roles unassigned. Two added works use audited source paragraph-start speaker labels with explicit aliases and original cast anchors where present. Pera Segedinac uses manually collated historical text, explicit speech labels and cast anchors; variant labels resolved to one speaker. Collective or uncertain identities are not guessed.",
   "ledger_files": {
     "sumnjivo-lice": "speech-ledger-00.json.gz",
     "tudjince": "speech-ledger-00.json.gz",
@@ -142,7 +142,8 @@
     "bib-7f89a9c340a45": "speech-ledger-17.json.gz",
     "bib-fdc897557916f": "speech-ledger-17.json.gz",
     "kostic-maksim-crnojevic-1872": "speech-ledger-new-20261227.json",
-    "kocic-jazavac-pred-sudom": "speech-ledger-new-20261227.json"
+    "kocic-jazavac-pred-sudom": "speech-ledger-new-20261227.json",
+    "kostic-pera-segedinac-1922": "speech-ledger-pera-1922.json"
   },
   "rows": [
     [
@@ -32430,11 +32431,554 @@
       ],
       [],
       null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "БАЋАЊИЈА",
+      20,
+      45,
+      "Гроф Баћањија, дворски канцелар угарски.",
+      "male",
+      [
+        "гроф",
+        "канцелар"
+      ],
+      [],
+      10
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЦИНЦЕНДОРФ",
+      17,
+      49,
+      "Гроф Цинцендорф, први министар.",
+      "male",
+      [
+        "гроф",
+        "министар"
+      ],
+      [],
+      9
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ВИЋЕНТИЈЕ",
+      56,
+      92,
+      "Вићентије Јовановић, митрополит српски.",
+      "male",
+      [
+        "митрополит"
+      ],
+      [],
+      11
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МОСКО",
+      1,
+      99,
+      "Јанаћ Моско. мајор митрополитове коњице.",
+      "male",
+      [
+        "мајор"
+      ],
+      [],
+      14
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "КАРЛО",
+      9,
+      193,
+      "Карло IV, римско-немачки ћесар.",
+      "male",
+      [
+        "ћесар"
+      ],
+      [],
+      8
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МАТУЛА",
+      38,
+      295,
+      "Матула, повереник будимске општине.",
+      "male",
+      [
+        "повереник"
+      ],
+      [],
+      13
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЈАМБРЕКОВИЋ",
+      12,
+      309,
+      "Јаков Јамбрековић, секретар му.",
+      "male",
+      [
+        "секретар"
+      ],
+      [],
+      12
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЉУБИЦА",
+      14,
+      477,
+      "Љубица, „рођака“ митрополитова.",
+      "female",
+      [
+        "игуманија"
+      ],
+      [
+        "рођака"
+      ],
+      33
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ВУКИЋ",
+      24,
+      521,
+      "Ранко Тукелија, Милан Тукелија, Вукић — заступници.",
+      "male",
+      [
+        "заступник",
+        "заставник"
+      ],
+      [],
+      17
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ИЗАСЛАНИК",
+      5,
+      526,
+      "Изасланик Баћањијев.",
+      "male",
+      [
+        "изасланик"
+      ],
+      [],
+      18
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МАРА",
+      24,
+      558,
+      "Мара, Перина жена.",
+      "female",
+      [],
+      [
+        "жена"
+      ],
+      31
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЈУЛА",
+      32,
+      560,
+      "Јула, Перина кћи.",
+      "female",
+      [],
+      [
+        "кћи"
+      ],
+      32
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МИЛАН",
+      17,
+      692,
+      "Ранко Тукелија, Милан Тукелија, Вукић — заступници.",
+      "male",
+      [
+        "заступник",
+        "заставник"
+      ],
+      [],
+      17
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "I ЗАСТАВНИК",
+      3,
+      725,
+      "",
+      "male",
+      [
+        "заставник"
+      ],
+      [],
+      null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ПЕРА",
+      114,
+      771,
+      "Пера Јовановић Сегединац, пуковник поморишке крајине",
+      "male",
+      [
+        "пуковник",
+        "капетан"
+      ],
+      [],
+      15
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ШЕВИЋ",
+      34,
+      799,
+      "Чорба, Зака, Шевић — капетани рацке милиције.",
+      "male",
+      [
+        "капетан"
+      ],
+      [],
+      16
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "РАНКО",
+      12,
+      861,
+      "Ранко Тукелија, Милан Тукелија, Вукић — заступници.",
+      "male",
+      [
+        "заступник"
+      ],
+      [],
+      17
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЗАКА",
+      10,
+      881,
+      "Чорба, Зака, Шевић — капетани рацке милиције.",
+      "male",
+      [
+        "капетан"
+      ],
+      [],
+      16
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "I ЧАСНИК",
+      6,
+      929,
+      "Први, Други — часник.",
+      "male",
+      [
+        "часник"
+      ],
+      [],
+      19
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЧАСНИК",
+      1,
+      995,
+      "Први, Други — часник.",
+      "male",
+      [
+        "часник"
+      ],
+      [],
+      19
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЧОРБА",
+      24,
+      1102,
+      "Чорба, Зака, Шевић — капетани рацке милиције.",
+      "male",
+      [
+        "капетан"
+      ],
+      [],
+      16
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "КАЛУЂЕР",
+      6,
+      1124,
+      "Калуђер.",
+      "male",
+      [
+        "калуђер"
+      ],
+      [],
+      23
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "I ВОЈНИК",
+      2,
+      1216,
+      "Војник.",
+      "male",
+      [
+        "војник"
+      ],
+      [],
+      21
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МОНАСТИРЛИЈА",
+      10,
+      1253,
+      "Темишварија, Монастерлија — посланици будимски.",
+      "male",
+      [
+        "посланик"
+      ],
+      [],
+      24
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ТЕМИШВАРИЈА",
+      3,
+      1284,
+      "Темишварија, Монастерлија — посланици будимски.",
+      "male",
+      [
+        "посланик"
+      ],
+      [],
+      24
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ВИТКОВИЋ",
+      8,
+      1291,
+      "Секула Витковић, оборкапетан варадински.",
+      "male",
+      [
+        "оборкапетан"
+      ],
+      [],
+      25
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "СВИ",
+      3,
+      1351,
+      "",
+      "unknown",
+      [],
+      [],
+      null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "СЛУГА",
+      2,
+      1600,
+      "",
+      "unknown",
+      [
+        "слуга"
+      ],
+      [],
+      null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ХРИСТИЈАН",
+      7,
+      1809,
+      "Христијан, архимандрит.",
+      "male",
+      [
+        "архимандрит"
+      ],
+      [],
+      22
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "КАНТОР",
+      8,
+      2349,
+      "Мођароши, кантор; Пастор, Шебешћен, Силашија — мађарски завереници.",
+      "male",
+      [
+        "кантор"
+      ],
+      [],
+      26
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ШЕБЕШЋЕН",
+      8,
+      2376,
+      "Мођароши, кантор; Пастор, Шебешћен, Силашија — мађарски завереници.",
+      "male",
+      [],
+      [
+        "завереник"
+      ],
+      26
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ПАСТОР",
+      6,
+      2388,
+      "Мођароши, кантор; Пастор, Шебешћен, Силашија — мађарски завереници.",
+      "male",
+      [],
+      [
+        "завереник"
+      ],
+      26
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "СРБИ",
+      1,
+      2449,
+      "",
+      "unknown",
+      [],
+      [],
+      null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "I МАЂАР",
+      5,
+      2550,
+      "Први, Други — Мађар.",
+      "male",
+      [],
+      [],
+      28
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ЂЕНЕРАЛ",
+      15,
+      2575,
+      "Ђенерал, заповедник Арада.",
+      "male",
+      [
+        "ђенерал",
+        "заповедник"
+      ],
+      [],
+      29
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "II МАЂАР",
+      3,
+      2586,
+      "Први, Други — Мађар.",
+      "male",
+      [],
+      [],
+      28
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "МАЂАР",
+      1,
+      2609,
+      "Први, Други — Мађар.",
+      "unknown",
+      [],
+      [],
+      28
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ОБОЈИЦА",
+      1,
+      2767,
+      "",
+      "male",
+      [],
+      [],
+      null
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ПРВИ СУДИЈА",
+      15,
+      2824,
+      "Први Судија.",
+      "male",
+      [
+        "судија"
+      ],
+      [],
+      27
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "РОБОВИ",
+      2,
+      2828,
+      "Стражари, војници, момци, судије, осуђеници.",
+      "unknown",
+      [],
+      [
+        "осуђеници"
+      ],
+      35
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "СИЛАШИЈА",
+      3,
+      2858,
+      "Мођароши, кантор; Пастор, Шебешћен, Силашија — мађарски завереници.",
+      "male",
+      [],
+      [
+        "завереник"
+      ],
+      26
+    ],
+    [
+      "kostic-pera-segedinac-1922",
+      "ИСУСОВАЦ",
+      16,
+      2874,
+      "Исусовац.",
+      "male",
+      [
+        "исусовац"
+      ],
+      [],
+      30
     ]
   ],
   "source_revision": "f3f86aa58393d5bafb8dfab1f52debaabb33a821",
   "added_source_witnesses": {
     "kostic-maksim-crnojevic-1872": "1fcbf2d19086910c5c427b1a96cfbc8fc39a555ccfe95cbcf266d5319c866ae8",
-    "kocic-jazavac-pred-sudom": "0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add"
+    "kocic-jazavac-pred-sudom": "0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add",
+    "kostic-pera-segedinac-1922": "43d30262d97e3d3e09d4a002626838dcb41afffb9b713b7fc87e74cf1ffe682b"
   }
 }
