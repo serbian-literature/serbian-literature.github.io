@@ -243,5 +243,31 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Complete cast, 613 lines, dialogue, stage directions and final date. Meaning-oriented; no claim to reproduce metre or rhyme.",
     "segments": 613,
     "rights_evidence": "Aleksa Šantić (d.1924); first edition Belgrade Demokratska štamparija 1907, 30 pp, official bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2018/kij-2018-65-3_4-12.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Под_маглом; exact revision 56632; CC BY-SA source attribution."
+  },
+  "d2-2a27997063daa": {
+    "path": "translations/d2-2a27997063daa.en.txt",
+    "source_sha256": "f12952e67f98e82ec5dc6935e409460c2a0ef0e911513b056a18d8e212017ba5",
+    "translation_sha256": "e366611e8ec0d9e4c0a3119d5dd15a72604a6729f2a269bf1a9664402904ca68",
+    "lines": 425,
+    "words": 4162,
+    "source_words": 3618,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All ten scenes, dialogue, lyrics and curtain. Spira Grabić is present throughout the play but omitted from the original printed cast list (see theatre cast and https://corpusdramaticum.com/dela/cestitam.html); the source cast has not been silently altered.",
+    "segments": 425,
+    "rights_evidence": "Kosta Trifković (d.1875); first publication 1872, reprint 1884, Serbian National Theatre publications https://snp.org.rs/enciklopedija/?p=17752 and theatre encyclopedia https://snp.org.rs/enciklopedija/?p=813. Original authorial text in Wikisource revision 101323 and scene subpages; CC BY-SA transcription attribution retained."
+  },
+  "d2-658a0b9aa6c46": {
+    "path": "translations/d2-658a0b9aa6c46.en.txt",
+    "source_sha256": "b6ab78645d5746a192ab96944237e666d1d67c2f7bc617359aeec7ac9b5a6ad5",
+    "translation_sha256": "9dfbdb49e3f08a0d94162f63731e349f738687978e97029ec1d721a0b84fba74",
+    "lines": 404,
+    "words": 4296,
+    "source_words": 3793,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All ten scenes, cast, stage directions, comic verse and final lines. Meaning-oriented, no claim of rhyme reproduction.",
+    "segments": 404,
+    "rights_evidence": "Kosta Trifković (d.1875); historic print published by Serbian National Theatre in Zbornik pozorišnih dela, attested https://snp.org.rs/enciklopedija/?p=16664 and item-specific work PD notice https://sr.wikisource.org/wiki/Пола_вина,_пола_воде revision 101246; CC BY-SA transcription attribution retained."
   }
 }
