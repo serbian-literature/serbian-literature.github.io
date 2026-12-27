@@ -1,0 +1,20 @@
+{
+  "title": "Јазавац пред судом",
+  "author": "Петар Кочић",
+  "author_death": 1916,
+  "first_publication_year": 1904,
+  "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B0%D0%B7%D0%B0%D0%B2%D0%B0%D1%86_%D0%BF%D1%80%D0%B5%D0%B4_%D1%81%D1%83%D0%B4%D0%BE%D0%BC&oldid=143265",
+  "source_revision": 143265,
+  "source_cited_by_wikisource": "https://www.rastko.rs/rastko-bl/kocic/pkocic-jazavac.html",
+  "bibliographic_evidence": "https://snp.org.rs/enciklopedija/?p=6157",
+  "rights": "Authorial text public domain (author died 1916, first published 1904); Wikisource explicitly marks public domain in Serbia and USA. CC BY-SA 4.0 for Wikisource contributor markup/transcription where applicable. Pinned revision attribution and licence below. Printed edition behind this transcription not established.",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "extraction": "260 literary paragraph blocks from parsed pinned revision; preserve embedded linebreak in block 31; original Note heading and note paragraph restored, using text of pinned revision; only References and PD boilerplate omitted.",
+  "source_text_sha256": "0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add",
+  "translation_sha256": "03edf11f5e9534b59c0984f5a8d906f0652dcb2d7030bfff747c0fea64478ffa",
+  "source_words": 7739,
+  "translation_words": 9746,
+  "source_lines": 525,
+  "source_blocks": 262,
+  "translation_status": "complete direct ChatGPT meaning-oriented literary translation; line-aligned, no external translator, not independently human reviewed; metre and rhyme not claimed preserved"
+}

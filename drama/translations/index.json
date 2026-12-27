@@ -570,5 +570,29 @@
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=101367",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "Jovan Subotić's historical drama San na javi (1869), Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=15984 ; source transcription is exact Wikisource revision 101367, CC BY-SA 4.0; attribution and equivalent licence maintained."
+  },
+  "kostic-maksim-crnojevic-1872": {
+    "path": "translations/kostic-maksim-crnojevic-1872.en.txt",
+    "source_sha256": "1fcbf2d19086910c5c427b1a96cfbc8fc39a555ccfe95cbcf266d5319c866ae8",
+    "lines": 3062,
+    "words": 17509,
+    "source_words": 13713,
+    "status": "complete",
+    "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
+    "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
+    "segments": 560,
+    "translation_sha256": "9b65510f9e97c2ce9524b9d2755a8db20c41f4123af0e2135bafc466699d2659"
+  },
+  "kocic-jazavac-pred-sudom": {
+    "path": "translations/kocic-jazavac-pred-sudom.en.txt",
+    "source_sha256": "0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add",
+    "lines": 525,
+    "words": 9746,
+    "source_words": 7739,
+    "status": "complete",
+    "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
+    "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
+    "segments": 262,
+    "translation_sha256": "03edf11f5e9534b59c0984f5a8d906f0652dcb2d7030bfff747c0fea64478ffa"
   }
 }

@@ -254,5 +254,39 @@
     "bio_source_label_sr": "Пред рукописом комедије Два весеља Милутина Илића",
     "bio_source_label_en": "On the manuscript of Milutin Ilić’s comedy Two Celebrations",
     "bio_kind": "source_excerpt"
+  },
+  {
+    "name": "Лаза Костић",
+    "birth": 1841,
+    "death": 1910,
+    "bio_source": "https://snp.org.rs/enciklopedija/?p=6315",
+    "bio_source_label_sr": "Енциклопедија СНП",
+    "bio_source_label_en": "Encyclopaedia of the Serbian National Theatre",
+    "bio_kind": "source_summary",
+    "bio_sr": "Песник, драмски писац, преводилац и позоришни критичар, доктор права. У трагедији Максим Црнојевић остварио је запажену примену јампског стиха у српском језику; писао је и Перу Сегединца и Гордану и преводио за Српско народно позориште. Члан Српског ученог друштва и Српске краљевске академије.",
+    "bio_en": "Poet, dramatist, translator, theatre critic and doctor of law. His tragedy Maksim Crnojević was notable for its use of iambic verse in Serbian. His other plays include Pera Segedinac and Gordana, and he translated for the Serbian National Theatre. He was a member of the Serbian Learned Society and the Serbian Royal Academy.",
+    "portrait": "/theoria/art/authors/laza-kostic.jpg",
+    "portrait_credit": "Урош Предић, портрет Лазе Костића, Галерија Матице српске.",
+    "portrait_credit_en": "Uroš Predić, portrait of Laza Kostić, Gallery of Matica Srpska.",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Uro%C5%A1_Predi%C4%87_-_Pesnik_Laza_Kosti%C4%87%2C_GMS.png",
+    "portrait_license": "Public Domain Mark 1.0; Commons marks published before 1931; artist died 1953.",
+    "portrait_width": 429,
+    "secondary_bio_source": "https://www.sanu.ac.rs/clan/kostic-laza/"
+  },
+  {
+    "name": "Петар Кочић",
+    "birth": 1877,
+    "death": 1916,
+    "bio_source": "https://snp.org.rs/enciklopedija/?p=6157",
+    "bio_source_label_sr": "Енциклопедија СНП",
+    "bio_source_label_en": "Encyclopaedia of the Serbian National Theatre",
+    "bio_kind": "source_summary",
+    "bio_sr": "Приповедач и драмски писац из Стричића код Бање Луке. Студирао је у Бечу, а 1904. објавио је Јазавца пред судом у другој збирци С планине и испод планине. Писао је и Јауке са Змијања и Суданију.",
+    "bio_en": "Short-story writer and dramatist from Stričići near Banja Luka. He studied in Vienna and in 1904 published The Badger Before the Court in the second collection From the Mountain and Beneath the Mountain. His other works include Laments from Zmijanje and Sudaniya (The Trial).",
+    "portrait": "/theoria/art/authors/petar-kocic.jpg",
+    "portrait_credit": "Непознати фотограф, календар Вардар (1911), Завичајно одељење Библиотеке града Београда.",
+    "portrait_credit_en": "Unknown photographer, Vardar calendar (1911), Local History Department, Belgrade City Library.",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Petar_Ko%C4%8Di%C4%87.jpg",
+    "portrait_license": "Public domain; anonymous photograph published in 1911, donated by Belgrade City Library."
   }
 ]

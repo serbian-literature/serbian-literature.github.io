@@ -1,0 +1,22 @@
+{
+  "title": "Максим Црнојевић",
+  "author": "Лаза Костић",
+  "author_death": 1910,
+  "first_publication_year": 1866,
+  "edition_year": 1872,
+  "edition": "Максим Црнојевић : трагедија у 5 чинова с певањем / Лаза Костић ; за позорницу удесио Антоније Хаџић (1833–1917) ; Нови Сад : Српска народна задружна штампарија, 1872. Зборник позоришних дела, св. 5.",
+  "source_url": "https://archive.org/details/maksimcrnojevict00kost",
+  "source_library": "Library of Congress, LCCN 80516172, digitized 2013, Archive.org item 126 pages",
+  "transcription_source": "https://www.erostrate.org/en/lire/serbie-4/index.html",
+  "epub_url": "https://www.erostrate.org/lire/serbie-4/serbie-4.epub",
+  "epub_sha256": "7b0f6a90a4056b92f7ad33669c1f46e57a8bca91c7edc79a3419993f2ed87268",
+  "source_text_sha256": "1fcbf2d19086910c5c427b1a96cfbc8fc39a555ccfe95cbcf266d5319c866ae8",
+  "source_words": 13713,
+  "source_blocks": 560,
+  "source_lines": 3062,
+  "rights": "Public-domain historical text and 1872 stage version; EPUB explicitly declares Public domain. Erostrate states transcription collated to facsimile, no words changed; layout changed only. Editorial source spelling and section-label irregularities retained. No musical score included.",
+  "extraction": "All 17 EPUB source sections in spine order, section headings and paragraph text preserved, br preserved as newlines; title wrapper and modern French colophon omitted. No textual modernization or correction.",
+  "translation_status": "complete direct ChatGPT meaning-oriented literary translation; line-aligned, no external translator, not independently human reviewed; metre and rhyme not claimed preserved",
+  "translation_sha256": "9b65510f9e97c2ce9524b9d2755a8db20c41f4123af0e2135bafc466699d2659",
+  "translation_words": 17509
+}
