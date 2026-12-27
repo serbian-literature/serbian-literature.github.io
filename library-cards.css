@@ -40,19 +40,38 @@
 html.sl-wait #sl-loader::before,html.sl-wait #sl-loader::after,html.sl-wait #sl-loader>img,html.sl-wait #sl-loader>svg{content:none!important;display:none!important;animation:none!important;transform:none!important;background:none!important;mask:none!important;-webkit-mask:none!important;opacity:0!important}
 html.sl-wait #sl-loader{overflow:hidden}
 html.sl-wait #sl-loader button{position:relative;z-index:3}
-/* Only the small, repeating carpet field moves: a horizontal row reveal. No scale, rotation, or central layer. */
-html.sl-wait #sl-loader .sl-kilim::before{
- animation:sl-pirot-horizontal-field 2.4s ease-in-out infinite alternate!important;
- transform:none!important;transform-origin:left center!important;
+/* Pirot loader: five independent small woven lozenges in a quiet horizontal band.
+   Source geometry: Pirot sofre kilim, 1792, Ethnographic Museum Belgrade inv. 18311.
+   No central artwork, no field sweep, no scale, no rotation. Only staggered opacity. */
+html.sl-wait #sl-loader .sl-kilim{
+ --sl-stitch-size:clamp(30px,5.5vw,46px);position:absolute!important;inset:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;gap:clamp(7px,1.5vw,14px)!important;
+ overflow:hidden!important;pointer-events:none!important;
 }
-@keyframes sl-pirot-horizontal-field{
- 0%{clip-path:inset(0 48% 0 0);opacity:.42}
- 100%{clip-path:inset(0 0 0 0);opacity:.68}
+html.sl-wait #sl-loader .sl-kilim::before,
+html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim{
+ position:static!important;inset:auto!important;display:block!important;flex:0 0 var(--sl-stitch-size)!important;
+ width:var(--sl-stitch-size)!important;height:calc(var(--sl-stitch-size)*.75)!important;margin:0!important;padding:0!important;
+ background:var(--sl-thread,#e3c888)!important;
+ mask-image:var(--sl-pirot-mask)!important;-webkit-mask-image:var(--sl-pirot-mask)!important;
+ mask-size:100% 100%!important;-webkit-mask-size:100% 100%!important;
+ mask-position:center!important;-webkit-mask-position:center!important;mask-repeat:no-repeat!important;-webkit-mask-repeat:no-repeat!important;
+ opacity:1!important;clip-path:none!important;transform:none!important;
+ animation:sl-pirot-quiet-stitch 1.85s ease-in-out infinite!important;
+}
+html.sl-wait #sl-loader .sl-kilim::before{animation-delay:0s!important}
+html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim:nth-child(1){animation-delay:.13s!important}
+html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim:nth-child(2){animation-delay:.26s!important}
+html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim:nth-child(3){animation-delay:.39s!important}
+html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim:nth-child(4){animation-delay:.52s!important}
+@keyframes sl-pirot-quiet-stitch{
+  0%,100%{filter:opacity(.18)} 35%,55%{filter:opacity(.88)} 78%{filter:opacity(.44)}
 }
 @media(prefers-reduced-motion:reduce){
- html.sl-wait #sl-loader .sl-kilim::before{animation:none!important;clip-path:none!important;opacity:.58!important;transform:none!important}
+ html.sl-wait #sl-loader .sl-kilim::before,html.sl-wait #sl-loader .sl-kilim .sl-kilim-rim{
+  animation:none!important;filter:opacity(.65)!important;clip-path:none!important;transform:none!important
+ }
 }
-
 
 /* One fixed, color-matched historical crop in each section; no per-card variation. */
 .sl-generated-strip,.sl-native-strip,.sl-pseudo-strip::before{
