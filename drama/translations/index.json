@@ -373,5 +373,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retains the corresponding theatrical and character structure, not a rhymed adaptation.",
     "segments": 1327,
     "rights_evidence": "Aleksa Šantić, Anđelija, historical 1912 publication, documented at https://srpskaenciklopedija.org/doku.php?id=алекса_шантић; 1927 collected dramas edition also predates 1931; Serbian Wikisource explicit public-domain statement, author died 1924."
+  },
+  "d2-23890b6a77e7a": {
+    "path": "translations/d2-23890b6a77e7a.en.txt",
+    "source_sha256": "041ce06a1d439ec6e10bc394c405f9562ff1317e1c6f856bc59b9b2b05c09aa1",
+    "translation_sha256": "8a7edce937a3eaf86d26bf5c19a1c8ba98051ce339c6eeae56a23b5f74777cab",
+    "lines": 663,
+    "words": 7411,
+    "source_words": 5958,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Songs rendered as meaning-oriented text; no musical reconstruction or rhyme claim; source cast spelling Malić retained, Milić in dialogue.",
+    "segments": 663,
+    "rights_evidence": "Dragutin Ilić, Otmica, published 1887 Otadžbina volume 16 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=4839; explicit public-domain statement on Serbian Wikisource."
   }
 }
