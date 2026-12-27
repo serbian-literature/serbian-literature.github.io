@@ -1,0 +1,2194 @@
+{
+  "date": "2026-12-27",
+  "internet_archive_queries": 43,
+  "wikisource_sr_hr_queries": 86,
+  "archive_queries_with_hits": 2,
+  "archive_queries": [
+    {
+      "n": 3,
+      "author": "Ljubomir P. Nenadović",
+      "title": "Pisma iz Švajcarske",
+      "query": "mediatype:texts AND ((title:\"pisma iz švajcarske\" OR title:\"писма из швајцарске\" OR title:\"pisma iz svajcarske\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.7
+    },
+    {
+      "n": 4,
+      "author": "Ljubomir P. Nenadović",
+      "title": "O Crnogorcima",
+      "query": "mediatype:texts AND ((title:\"o crnogorcima\" OR title:\"о црногорцима\") AND (creator:nenadović* OR creator:ненадовић* OR creator:nenadovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.95
+    },
+    {
+      "n": 8,
+      "author": "Sreten L. Popović",
+      "title": "Putovanje po novoj Srbiji",
+      "query": "mediatype:texts AND ((title:\"putovanje po novoj srbiji\" OR title:\"путовање по новој србији\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.52
+    },
+    {
+      "n": 9,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Pisma iz Niša o haremima",
+      "query": "mediatype:texts AND ((title:\"pisma iz niša o\" OR title:\"писма из ниша о\" OR title:\"pisma iz nisa o\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 8.44
+    },
+    {
+      "n": 10,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Pisma iz Soluna",
+      "query": "mediatype:texts AND ((title:\"pisma iz soluna\" OR title:\"писма из солуна\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.59
+    },
+    {
+      "n": 11,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Pisma iz Indije",
+      "query": "mediatype:texts AND ((title:\"pisma iz indije\" OR title:\"писма из индије\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.34
+    },
+    {
+      "n": 12,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Pisma iz Misira",
+      "query": "mediatype:texts AND ((title:\"pisma iz misira\" OR title:\"писма из мисира\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.92
+    },
+    {
+      "n": 13,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Novi svet",
+      "query": "mediatype:texts AND ((title:\"novi svet\" OR title:\"нови свет\") AND (creator:dimitrijević* OR creator:димитријевић* OR creator:dimitrijevic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 8.26
+    },
+    {
+      "n": 14,
+      "author": "Jelena J. Dimitrijević",
+      "title": "Sedam mora i tri okeana",
+      "query": "mediatype:texts AND ((title:\"sedam mora i tri\" OR title:\"седам мора и три\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 6.82
+    },
+    {
+      "n": 15,
+      "author": "Mihailo Petrović Alas",
+      "title": "Kroz polarnu oblast",
+      "query": "mediatype:texts AND ((title:\"kroz polarnu oblast\" OR title:\"кроз поларну област\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 8.23
+    },
+    {
+      "n": 16,
+      "author": "Mihailo Petrović Alas",
+      "title": "U carstvu gusara",
+      "query": "mediatype:texts AND ((title:\"u carstvu gusara\" OR title:\"у царству гусара\"))",
+      "found": 1,
+      "results": [
+        {
+          "creator": "PETROVIĆ, Mihailo Alas",
+          "date": "1933-01-01T00:00:00Z",
+          "identifier": "petrovic1933ucarstvugusara",
+          "title": "U carstvu gusara"
+        }
+      ],
+      "seconds": 8.09
+    },
+    {
+      "n": 17,
+      "author": "Mihailo Petrović Alas",
+      "title": "Sa okeanskim ribarima",
+      "query": "mediatype:texts AND ((title:\"sa okeanskim ribarima\" OR title:\"са океанским рибарима\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 6.94
+    },
+    {
+      "n": 18,
+      "author": "Mihailo Petrović Alas",
+      "title": "Po zabačenim ostrvima",
+      "query": "mediatype:texts AND ((title:\"po zabačenim ostrvima\" OR title:\"по забаченим острвима\" OR title:\"po zabacenim ostrvima\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.22
+    },
+    {
+      "n": 19,
+      "author": "Jovan Dučić",
+      "title": "Pismo iz Španije",
+      "query": "mediatype:texts AND ((title:\"pismo iz španije\" OR title:\"писмо из шпаније\" OR title:\"pismo iz spanije\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.48
+    },
+    {
+      "n": 20,
+      "author": "Jovan Dučić",
+      "title": "Drugo pismo iz Švajcarske",
+      "query": "mediatype:texts AND ((title:\"drugo pismo iz švajcarske\" OR title:\"друго писмо из швајцарске\" OR title:\"drugo pismo iz svajcarske\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.66
+    },
+    {
+      "n": 21,
+      "author": "Jovan Dučić",
+      "title": "Drugo pismo iz Grčke",
+      "query": "mediatype:texts AND ((title:\"drugo pismo iz grčke\" OR title:\"друго писмо из грчке\" OR title:\"drugo pismo iz grcke\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.79
+    },
+    {
+      "n": 22,
+      "author": "Branislav Nušić",
+      "title": "Kosovo",
+      "query": "mediatype:texts AND ((title:\"kosovo\" OR title:\"косово\") AND (creator:nušić* OR creator:нушић* OR creator:nusic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 5.47
+    },
+    {
+      "n": 23,
+      "author": "Branislav Nušić",
+      "title": "Kraj obala Ohridskog jezera",
+      "query": "mediatype:texts AND ((title:\"kraj obala ohridskog jezera\" OR title:\"крај обала охридског језера\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.17
+    },
+    {
+      "n": 24,
+      "author": "Rastko Petrović",
+      "title": "Afrika",
+      "query": "mediatype:texts AND ((title:\"afrika\" OR title:\"африка\") AND (creator:petrović* OR creator:петровић* OR creator:petrovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.51
+    },
+    {
+      "n": 25,
+      "author": "Stanislav Vinaver",
+      "title": "Ruske povorke",
+      "query": "mediatype:texts AND ((title:\"ruske povorke\" OR title:\"руске поворке\") AND (creator:vinaver* OR creator:винавер*))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.22
+    },
+    {
+      "n": 26,
+      "author": "Simeon Piščević",
+      "title": "Memoari",
+      "query": "mediatype:texts AND ((title:\"memoari\" OR title:\"мемоари\") AND (creator:piščević* OR creator:пишчевић* OR creator:piscevic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 2.38
+    },
+    {
+      "n": 27,
+      "author": "Nićifor Ninković",
+      "title": "Žizniopisanije",
+      "query": "mediatype:texts AND ((title:\"žizniopisanije\" OR title:\"жизниописаније\" OR title:\"zizniopisanije\") AND (creator:ninković* OR creator:нинковић* OR creator:ninkovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 2.92
+    },
+    {
+      "n": 28,
+      "author": "Stevča Mihailović",
+      "title": "Memoari",
+      "query": "mediatype:texts AND ((title:\"memoari\" OR title:\"мемоари\") AND (creator:mihailović* OR creator:михаиловић* OR creator:mihailovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 2.22
+    },
+    {
+      "n": 29,
+      "author": "Jevrem Grujić",
+      "title": "Zapisi",
+      "query": "mediatype:texts AND ((title:\"zapisi\" OR title:\"записи\") AND (creator:grujić* OR creator:грујић* OR creator:grujic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 2.24
+    },
+    {
+      "n": 30,
+      "author": "Jakov Ignjatović",
+      "title": "Memoari",
+      "query": "mediatype:texts AND ((title:\"memoari\" OR title:\"мемоари\") AND (creator:ignjatović* OR creator:игњатовић* OR creator:ignjatovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 8.42
+    },
+    {
+      "n": 31,
+      "author": "Vladimir Jovanović",
+      "title": "Uspomene",
+      "query": "mediatype:texts AND ((title:\"uspomene\" OR title:\"успомене\") AND (creator:jovanović* OR creator:јовановић* OR creator:jovanovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 6.4
+    },
+    {
+      "n": 32,
+      "author": "Đorđe Stratimirović",
+      "title": "Uspomene",
+      "query": "mediatype:texts AND ((title:\"uspomene\" OR title:\"успомене\") AND (creator:stratimirović* OR creator:стратимировић* OR creator:stratimirovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.31
+    },
+    {
+      "n": 33,
+      "author": "Kosta N. Hristić",
+      "title": "Zapisi starog Beograđanina",
+      "query": "mediatype:texts AND ((title:\"zapisi starog beograđanina\" OR title:\"записи старог београђанина\" OR title:\"zapisi starog beogradjanina\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 10.41
+    },
+    {
+      "n": 34,
+      "author": "Dimitrije Marinković",
+      "title": "Uspomene i doživljaji",
+      "query": "mediatype:texts AND ((title:\"uspomene i doživljaji\" OR title:\"успомене и доживљаји\" OR title:\"uspomene i dozivljaji\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.24
+    },
+    {
+      "n": 35,
+      "author": "Jovan Avakumović",
+      "title": "Memoari",
+      "query": "mediatype:texts AND ((title:\"memoari\" OR title:\"мемоари\") AND (creator:avakumović* OR creator:авакумовић* OR creator:avakumovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.94
+    },
+    {
+      "n": 36,
+      "author": "Vladan Đorđević",
+      "title": "Kraj jedne dinastije",
+      "query": "mediatype:texts AND ((title:\"kraj jedne dinastije\" OR title:\"крај једне династије\"))",
+      "found": 3,
+      "results": [
+        {
+          "creator": "Đorđević, Vladan, 1844-1930",
+          "date": "1905-01-01T00:00:00Z",
+          "identifier": "krajjednedinast00orgoog",
+          "title": "Kraj jedne dinastije; prilozi za istoriju Srbije od 11 oktobra 1897 do 8 jula 1900"
+        },
+        {
+          "creator": "Đorđević, Vladan, 1844-1930",
+          "date": "1905-01-01T00:00:00Z",
+          "identifier": "krajjednedinast02orgoog",
+          "title": "Kraj jedne dinastije; prilozi za istoriju Srbije od 11 oktobra 1897 do 8 jula 1900"
+        },
+        {
+          "creator": "Đorđević, Vladan, 1844-1930",
+          "date": "1905-01-01T00:00:00Z",
+          "identifier": "krajjednedinast01orgoog",
+          "title": "Kraj jedne dinastije; prilozi za istoriju Srbije od 11 oktobra 1897 do 8 jula 1900"
+        }
+      ],
+      "seconds": 4.89
+    },
+    {
+      "n": 39,
+      "author": "Anka Obrenović",
+      "title": "Dnevnik",
+      "query": "mediatype:texts AND ((title:\"dnevnik\" OR title:\"дневник\") AND (creator:obrenović* OR creator:обреновић* OR creator:obrenovic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.25
+    },
+    {
+      "n": 40,
+      "author": "Milica Stojadinović Srpkinja",
+      "title": "U Fruškoj gori",
+      "query": "mediatype:texts AND ((title:\"u fruškoj gori\" OR title:\"у фрушкој гори\" OR title:\"u fruskoj gori\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 3.54
+    },
+    {
+      "n": 41,
+      "author": "Nikola Krstić",
+      "title": "Dnevnik",
+      "query": "mediatype:texts AND ((title:\"dnevnik\" OR title:\"дневник\") AND (creator:krstić* OR creator:крстић* OR creator:krstic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.21
+    },
+    {
+      "n": 42,
+      "author": "Milan Piroćanac",
+      "title": "Beleške",
+      "query": "mediatype:texts AND ((title:\"beleške\" OR title:\"белешке\" OR title:\"beleske\") AND (creator:piroćanac* OR creator:пироћанац* OR creator:pirocanac*))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.85
+    },
+    {
+      "n": 43,
+      "author": "Milan Đ. Milićević",
+      "title": "Dnevnik",
+      "query": "mediatype:texts AND ((title:\"dnevnik\" OR title:\"дневник\") AND (creator:milićević* OR creator:милићевић* OR creator:milicevic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 2.09
+    },
+    {
+      "n": 44,
+      "author": "Pera Todorović",
+      "title": "Dnevnik jednog dobrovoljca",
+      "query": "mediatype:texts AND ((title:\"dnevnik jednog dobrovoljca\" OR title:\"дневник једног добровољца\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.13
+    },
+    {
+      "n": 46,
+      "author": "Živojin Mišić",
+      "title": "Moje uspomene",
+      "query": "mediatype:texts AND ((title:\"moje uspomene\" OR title:\"моје успомене\") AND (creator:mišić* OR creator:мишић* OR creator:misic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 9.06
+    },
+    {
+      "n": 47,
+      "author": "Gerasim Zelić",
+      "title": "Žitije",
+      "query": "mediatype:texts AND ((title:\"žitije\" OR title:\"житије\" OR title:\"zitije\") AND (creator:zelić* OR creator:зелић* OR creator:zelic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 5.24
+    },
+    {
+      "n": 48,
+      "author": "Joakim Vujić",
+      "title": "Životoopisanije",
+      "query": "mediatype:texts AND ((title:\"životoopisanije\" OR title:\"животоописаније\" OR title:\"zivotoopisanije\") AND (creator:vujić* OR creator:вујић* OR creator:vujic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 9.87
+    },
+    {
+      "n": 49,
+      "author": "Jovan Subotić",
+      "title": "Život Dra Jovana Subotića",
+      "query": "mediatype:texts AND ((title:\"život dra jovana subotića\" OR title:\"живот дра јована суботића\" OR title:\"zivot dra jovana subotica\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.72
+    },
+    {
+      "n": 50,
+      "author": "Simo Matavulj",
+      "title": "Bilješke jednoga pisca",
+      "query": "mediatype:texts AND ((title:\"bilješke jednoga pisca\" OR title:\"биљешке једнога писца\" OR title:\"biljeske jednoga pisca\"))",
+      "found": 0,
+      "results": [],
+      "seconds": 7.52
+    },
+    {
+      "n": 56,
+      "author": "Milan Đ. Milićević",
+      "title": "Dodatak Pomeniku",
+      "query": "mediatype:texts AND ((title:\"dodatak pomeniku\" OR title:\"додатак поменику\") AND (creator:milićević* OR creator:милићевић* OR creator:milicevic*))",
+      "found": 0,
+      "results": [],
+      "seconds": 4.23
+    }
+  ],
+  "wikisource_searches": [
+    {
+      "n": 3,
+      "lang": "sr",
+      "query": "писма из швајцарске",
+      "hits": [
+        {
+          "title": "Градови и химере (1930)",
+          "pageid": 61501,
+          "size": 1923,
+          "wordcount": 68
+        },
+        {
+          "title": "Градови и химере (1930)/Прво писмо из Швајцарске",
+          "pageid": 61506,
+          "size": 67331,
+          "wordcount": 6369
+        },
+        {
+          "title": "Дражино писмо",
+          "pageid": 2227,
+          "size": 3869,
+          "wordcount": 325
+        },
+        {
+          "title": "Писмо из Египта",
+          "pageid": 61434,
+          "size": 64399,
+          "wordcount": 5929
+        },
+        {
+          "title": "Историја хришћанске цркве за средње школе по Смирнову, Победоносцеву и другим писцима 5",
+          "pageid": 12441,
+          "size": 41576,
+          "wordcount": 3472
+        },
+        {
+          "title": "Писмо из Рима",
+          "pageid": 61433,
+          "size": 54452,
+          "wordcount": 5151
+        },
+        {
+          "title": "Историја савремене цивилизације 6",
+          "pageid": 12597,
+          "size": 44346,
+          "wordcount": 3837
+        },
+        {
+          "title": "Закон о дијаспори и Србима у региону",
+          "pageid": 13059,
+          "size": 47780,
+          "wordcount": 3600
+        },
+        {
+          "title": "Градови и химере (1930)/Писмо из Италије",
+          "pageid": 61502,
+          "size": 54991,
+          "wordcount": 5112
+        },
+        {
+          "title": "Др (комедија у четири чина)/18",
+          "pageid": 26238,
+          "size": 14113,
+          "wordcount": 1366
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "lang": "hr",
+      "query": "Pisma iz Švajcarske",
+      "hits": [
+        {
+          "title": "On",
+          "pageid": 15735,
+          "size": 20450,
+          "wordcount": 3126
+        },
+        {
+          "title": "Za novim bogom",
+          "pageid": 15751,
+          "size": 67236,
+          "wordcount": 10592
+        },
+        {
+          "title": "Camao",
+          "pageid": 11816,
+          "size": 43873,
+          "wordcount": 6917
+        },
+        {
+          "title": "Minerva A1",
+          "pageid": 11032,
+          "size": 45566,
+          "wordcount": 6001
+        },
+        {
+          "title": "Pod starim krovovima/Mlin kod ceste",
+          "pageid": 10559,
+          "size": 51441,
+          "wordcount": 8303
+        },
+        {
+          "title": "Vuci/2",
+          "pageid": 18457,
+          "size": 256457,
+          "wordcount": 41262
+        },
+        {
+          "title": "Minerva B1",
+          "pageid": 19000,
+          "size": 215468,
+          "wordcount": 31893
+        },
+        {
+          "title": "Minerva A3",
+          "pageid": 11900,
+          "size": 187593,
+          "wordcount": 25588
+        },
+        {
+          "title": "Nekad bilo — sad se spominjalo",
+          "pageid": 11834,
+          "size": 82857,
+          "wordcount": 12776
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "lang": "sr",
+      "query": "о црногорцима ненадовић",
+      "hits": [
+        {
+          "title": "Историја Југославије (В. Ћоровић) 4.23",
+          "pageid": 10548,
+          "size": 42350,
+          "wordcount": 3875
+        },
+        {
+          "title": "Његошева капела на Ловћену српска светиња",
+          "pageid": 29958,
+          "size": 11233,
+          "wordcount": 930
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 5.1",
+          "pageid": 10550,
+          "size": 34109,
+          "wordcount": 3092
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 5.2",
+          "pageid": 10551,
+          "size": 93051,
+          "wordcount": 8655
+        },
+        {
+          "title": "Русија и Балкан (А. Јелачић) 5",
+          "pageid": 10331,
+          "size": 49640,
+          "wordcount": 4335
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 5.20",
+          "pageid": 10569,
+          "size": 53837,
+          "wordcount": 4736
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 5.4",
+          "pageid": 10553,
+          "size": 36772,
+          "wordcount": 3296
+        },
+        {
+          "title": "Историја српскога народа (С. Станојевић) 10",
+          "pageid": 13256,
+          "size": 143626,
+          "wordcount": 13306
+        },
+        {
+          "title": "Велика Србија (В. Ћоровић) 1",
+          "pageid": 11787,
+          "size": 92614,
+          "wordcount": 8401
+        },
+        {
+          "title": "Свезнање С5",
+          "pageid": 12314,
+          "size": 86108,
+          "wordcount": 7739
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "lang": "hr",
+      "query": "O Crnogorcima Nenadović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "lang": "sr",
+      "query": "путовање по новој србији",
+      "hits": [
+        {
+          "title": "Вук Ст. Караџић (Јован Скерлић)/I",
+          "pageid": 60854,
+          "size": 16803,
+          "wordcount": 1599
+        },
+        {
+          "title": "Србија у миру",
+          "pageid": 20654,
+          "size": 52497,
+          "wordcount": 4975
+        },
+        {
+          "title": "Наши нови градови на југу",
+          "pageid": 15136,
+          "size": 427669,
+          "wordcount": 39603
+        },
+        {
+          "title": "Србија и Арбанија 5",
+          "pageid": 13320,
+          "size": 127664,
+          "wordcount": 10855
+        },
+        {
+          "title": "Меморандум Владе Републике Србије у вези са подношењем захтева Републике Србије за пријем у чланство Европске уније",
+          "pageid": 16502,
+          "size": 30467,
+          "wordcount": 2384
+        },
+        {
+          "title": "Историја новога века (Л. Зрнић) Г",
+          "pageid": 11699,
+          "size": 460528,
+          "wordcount": 39149
+        },
+        {
+          "title": "Тартарен Тарасконац/1/IX",
+          "pageid": 61267,
+          "size": 8107,
+          "wordcount": 697
+        },
+        {
+          "title": "Историја српскога народа (С. Станојевић) 13",
+          "pageid": 12537,
+          "size": 33918,
+          "wordcount": 3561
+        },
+        {
+          "title": "Спомен путовања",
+          "pageid": 52792,
+          "size": 7735,
+          "wordcount": 682
+        },
+        {
+          "title": "Алексиначко поморавље",
+          "pageid": 51694,
+          "size": 43120,
+          "wordcount": 3511
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "lang": "hr",
+      "query": "Putovanje po novoj Srbiji",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "lang": "sr",
+      "query": "писма из ниша о харемима",
+      "hits": [
+        {
+          "title": "Мемоари (Матија Ненадовић)/IV",
+          "pageid": 20477,
+          "size": 68495,
+          "wordcount": 7075
+        },
+        {
+          "title": "Известие о стању народа у европској Турској",
+          "pageid": 11769,
+          "size": 153568,
+          "wordcount": 14045
+        },
+        {
+          "title": "Хасан-ага",
+          "pageid": 29868,
+          "size": 551469,
+          "wordcount": 55556
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 3.6",
+          "pageid": 10516,
+          "size": 40871,
+          "wordcount": 3690
+        },
+        {
+          "title": "Света лоза Бранковића",
+          "pageid": 48985,
+          "size": 839313,
+          "wordcount": 80811
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "lang": "hr",
+      "query": "Pisma iz Niša o haremima",
+      "hits": [
+        {
+          "title": "Minerva A3",
+          "pageid": 11900,
+          "size": 187593,
+          "wordcount": 25588
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "lang": "sr",
+      "query": "писма из солуна",
+      "hits": [
+        {
+          "title": "Деветсто петнаеста/''Vives les Al...!''",
+          "pageid": 61653,
+          "size": 53663,
+          "wordcount": 4948
+        },
+        {
+          "title": "Нови завјет (Караџић) / 2. Тимотеју",
+          "pageid": 10704,
+          "size": 14219,
+          "wordcount": 1386
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 2.3",
+          "pageid": 10476,
+          "size": 35167,
+          "wordcount": 3170
+        },
+        {
+          "title": "Sirmium данашња Сремска Митровица",
+          "pageid": 25333,
+          "size": 54090,
+          "wordcount": 5236
+        },
+        {
+          "title": "Руска штампа о Другом српско-турском рату (1877-78)",
+          "pageid": 61974,
+          "size": 16041,
+          "wordcount": 1326
+        },
+        {
+          "title": "Библија (Бакотић) : Друга Павлова посланица Тимотеју",
+          "pageid": 31365,
+          "size": 14292,
+          "wordcount": 1469
+        },
+        {
+          "title": "О Македонији и Македонцима/II. Бугарски препорађај: литература, егзархат.",
+          "pageid": 46962,
+          "size": 692,
+          "wordcount": 1931
+        },
+        {
+          "title": "Наши нови градови на југу",
+          "pageid": 15136,
+          "size": 427669,
+          "wordcount": 39603
+        },
+        {
+          "title": "Српска црква 1",
+          "pageid": 10916,
+          "size": 64462,
+          "wordcount": 5953
+        },
+        {
+          "title": "Историја Југославије (В. Ћоровић) 4.1",
+          "pageid": 10526,
+          "size": 78250,
+          "wordcount": 7005
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "lang": "hr",
+      "query": "Pisma iz Soluna",
+      "hits": [
+        {
+          "title": "Druga Pavlova poslanica Timoteju",
+          "pageid": 1558,
+          "size": 11622,
+          "wordcount": 1747
+        },
+        {
+          "title": "Druga Pavlova poslanica Korinćanima",
+          "pageid": 150,
+          "size": 44644,
+          "wordcount": 6141
+        },
+        {
+          "title": "Apostolska djela",
+          "pageid": 147,
+          "size": 155349,
+          "wordcount": 24121
+        },
+        {
+          "title": "Pavlova poslanica Filipljanima",
+          "pageid": 5740,
+          "size": 15548,
+          "wordcount": 2478
+        },
+        {
+          "title": "Urota zrinsko-frankopanska/XXII.",
+          "pageid": 10479,
+          "size": 29945,
+          "wordcount": 4795
+        },
+        {
+          "title": "Prva Pavlova poslanica Solunjanima",
+          "pageid": 155,
+          "size": 12042,
+          "wordcount": 1938
+        },
+        {
+          "title": "Grande munus",
+          "pageid": 19774,
+          "size": 17983,
+          "wordcount": 2754
+        },
+        {
+          "title": "Slaveni u davnini/Poglavlje 2",
+          "pageid": 13610,
+          "size": 1845,
+          "wordcount": 9578
+        },
+        {
+          "title": "Slaveni u davnini/Poglavlje 3",
+          "pageid": 13973,
+          "size": 1556,
+          "wordcount": 7771
+        },
+        {
+          "title": "Bilješke uz Novi Zavjet",
+          "pageid": 3226,
+          "size": 119212,
+          "wordcount": 17497
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "lang": "sr",
+      "query": "писма из индије",
+      "hits": [
+        {
+          "title": "Кобна тајна/22",
+          "pageid": 34413,
+          "size": 5231,
+          "wordcount": 519
+        },
+        {
+          "title": "За Србију",
+          "pageid": 60133,
+          "size": 8382,
+          "wordcount": 692
+        },
+        {
+          "title": "Кобна тајна/21",
+          "pageid": 34412,
+          "size": 9653,
+          "wordcount": 941
+        },
+        {
+          "title": "Dundo Maroje/Prolog Dugog Nosa, negromanta",
+          "pageid": 21459,
+          "size": 8839,
+          "wordcount": 1442
+        },
+        {
+          "title": "Писмо из Палестине",
+          "pageid": 61650,
+          "size": 98941,
+          "wordcount": 9275
+        },
+        {
+          "title": "Библија (Бакотић) : Јестира",
+          "pageid": 31328,
+          "size": 44390,
+          "wordcount": 4440
+        },
+        {
+          "title": "О српском језику/7",
+          "pageid": 14981,
+          "size": 147234,
+          "wordcount": 13268
+        },
+        {
+          "title": "ХI Љубими предраги друже!",
+          "pageid": 20469,
+          "size": 55489,
+          "wordcount": 5500
+        },
+        {
+          "title": "Свезнање А2",
+          "pageid": 12335,
+          "size": 163129,
+          "wordcount": 14133
+        },
+        {
+          "title": "Приповијетке из Старога и Новог завјета",
+          "pageid": 27821,
+          "size": 441308,
+          "wordcount": 44535
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "lang": "hr",
+      "query": "Pisma iz Indije",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "lang": "sr",
+      "query": "писма из мисира",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "lang": "hr",
+      "query": "Pisma iz Misira",
+      "hits": [
+        {
+          "title": "Razgovor ugodni/Pisma od strašnoga boja",
+          "pageid": 6062,
+          "size": 9788,
+          "wordcount": 1215
+        },
+        {
+          "title": "Razgovor ugodni/Pisma od Beča",
+          "pageid": 6072,
+          "size": 19614,
+          "wordcount": 2548
+        },
+        {
+          "title": "Zmaj od Bosne/XIV",
+          "pageid": 9656,
+          "size": 26962,
+          "wordcount": 4350
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "lang": "sr",
+      "query": "нови свет димитријевић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "lang": "hr",
+      "query": "Novi svet Dimitrijević",
+      "hits": [
+        {
+          "title": "Proleter/Prosinac 1932. - br. 28",
+          "pageid": 18191,
+          "size": 121239,
+          "wordcount": 17739
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "lang": "sr",
+      "query": "седам мора и три океана",
+      "hits": [
+        {
+          "title": "Вечити младожења/V",
+          "pageid": 16054,
+          "size": 10535,
+          "wordcount": 1041
+        },
+        {
+          "title": "Хелиотерапија",
+          "pageid": 15906,
+          "size": 91088,
+          "wordcount": 8612
+        },
+        {
+          "title": "Историја савремене цивилизације 17",
+          "pageid": 12608,
+          "size": 23043,
+          "wordcount": 2027
+        },
+        {
+          "title": "Писмо из Египта",
+          "pageid": 61434,
+          "size": 64399,
+          "wordcount": 5929
+        },
+        {
+          "title": "Србија и Арбанија 2",
+          "pageid": 13317,
+          "size": 84745,
+          "wordcount": 7372
+        },
+        {
+          "title": "Огледи",
+          "pageid": 2013,
+          "size": 28816,
+          "wordcount": 2599
+        },
+        {
+          "title": "Историја Русије (П. Миљуков) 20",
+          "pageid": 11660,
+          "size": 169226,
+          "wordcount": 14479
+        },
+        {
+          "title": "Сумњиво лице/Чин други",
+          "pageid": 14931,
+          "size": 83400,
+          "wordcount": 8394
+        },
+        {
+          "title": "Историја савремене цивилизације 2",
+          "pageid": 11846,
+          "size": 76113,
+          "wordcount": 6514
+        },
+        {
+          "title": "Дечија сфера и дванаест заповести",
+          "pageid": 15890,
+          "size": 461995,
+          "wordcount": 44216
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "lang": "hr",
+      "query": "Sedam mora i tri okeana",
+      "hits": [
+        {
+          "title": "Stvarnost Najvažnijeg Kontrakta za Govedinu",
+          "pageid": 2262,
+          "size": 13363,
+          "wordcount": 2037
+        },
+        {
+          "title": "Put u ništa",
+          "pageid": 11838,
+          "size": 31312,
+          "wordcount": 4839
+        },
+        {
+          "title": "Šarko/XVII.",
+          "pageid": 18945,
+          "size": 26646,
+          "wordcount": 4566
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "lang": "sr",
+      "query": "кроз поларну област",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "lang": "hr",
+      "query": "Kroz polarnu oblast",
+      "hits": [
+        {
+          "title": "Minerva A3",
+          "pageid": 11900,
+          "size": 187593,
+          "wordcount": 25588
+        },
+        {
+          "title": "Branka/2",
+          "pageid": 18422,
+          "size": 74414,
+          "wordcount": 12308
+        },
+        {
+          "title": "Minerva B1",
+          "pageid": 19000,
+          "size": 215468,
+          "wordcount": 31893
+        },
+        {
+          "title": "Ruski pripovjedači/Poglavlje 3",
+          "pageid": 13996,
+          "size": 68768,
+          "wordcount": 9988
+        },
+        {
+          "title": "Minerva B2",
+          "pageid": 19251,
+          "size": 187350,
+          "wordcount": 28098
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "lang": "sr",
+      "query": "у царству гусара",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "lang": "hr",
+      "query": "U carstvu gusara",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "lang": "sr",
+      "query": "са океанским рибарима",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "lang": "hr",
+      "query": "Sa okeanskim ribarima",
+      "hits": [
+        {
+          "title": "Jesenska idila",
+          "pageid": 15736,
+          "size": 52680,
+          "wordcount": 8211
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "lang": "sr",
+      "query": "по забаченим острвима",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "lang": "hr",
+      "query": "Po zabačenim ostrvima",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "lang": "sr",
+      "query": "писмо из шпаније",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "lang": "hr",
+      "query": "Pismo iz Španije",
+      "hits": [
+        {
+          "title": "Minerva A1",
+          "pageid": 11032,
+          "size": 45566,
+          "wordcount": 6001
+        },
+        {
+          "title": "Pečalba (Matoš)",
+          "pageid": 18587,
+          "size": 13261,
+          "wordcount": 1971
+        },
+        {
+          "title": "Giga Barićeva/1.3",
+          "pageid": 11205,
+          "size": 32451,
+          "wordcount": 5471
+        },
+        {
+          "title": "Minerva A2",
+          "pageid": 11033,
+          "size": 85901,
+          "wordcount": 11778
+        },
+        {
+          "title": "Urota zrinsko-frankopanska/IV.",
+          "pageid": 10411,
+          "size": 51715,
+          "wordcount": 8211
+        },
+        {
+          "title": "Vuci/2",
+          "pageid": 18457,
+          "size": 256457,
+          "wordcount": 41262
+        },
+        {
+          "title": "Camao",
+          "pageid": 11816,
+          "size": 43873,
+          "wordcount": 6917
+        },
+        {
+          "title": "Pod starim krovovima/Mlin kod ceste",
+          "pageid": 10559,
+          "size": 51441,
+          "wordcount": 8303
+        },
+        {
+          "title": "Minerva A3",
+          "pageid": 11900,
+          "size": 187593,
+          "wordcount": 25588
+        },
+        {
+          "title": "Proleter/Prosinac 1932. - br. 28",
+          "pageid": 18191,
+          "size": 121239,
+          "wordcount": 17739
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "lang": "sr",
+      "query": "друго писмо из швајцарске",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "lang": "hr",
+      "query": "Drugo pismo iz Švajcarske",
+      "hits": [
+        {
+          "title": "On",
+          "pageid": 15735,
+          "size": 20450,
+          "wordcount": 3126
+        },
+        {
+          "title": "Camao",
+          "pageid": 11816,
+          "size": 43873,
+          "wordcount": 6917
+        },
+        {
+          "title": "Za novim bogom",
+          "pageid": 15751,
+          "size": 67236,
+          "wordcount": 10592
+        },
+        {
+          "title": "Pod starim krovovima/Mlin kod ceste",
+          "pageid": 10559,
+          "size": 51441,
+          "wordcount": 8303
+        },
+        {
+          "title": "Minerva A1",
+          "pageid": 11032,
+          "size": 45566,
+          "wordcount": 6001
+        },
+        {
+          "title": "Vuci/2",
+          "pageid": 18457,
+          "size": 256457,
+          "wordcount": 41262
+        },
+        {
+          "title": "Minerva A3",
+          "pageid": 11900,
+          "size": 187593,
+          "wordcount": 25588
+        },
+        {
+          "title": "Minerva B1",
+          "pageid": 19000,
+          "size": 215468,
+          "wordcount": 31893
+        },
+        {
+          "title": "Nekad bilo — sad se spominjalo",
+          "pageid": 11834,
+          "size": 82857,
+          "wordcount": 12776
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "lang": "sr",
+      "query": "друго писмо из грчке",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "lang": "hr",
+      "query": "Drugo pismo iz Grčke",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "lang": "sr",
+      "query": "косово нушић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "lang": "hr",
+      "query": "Kosovo Nušić",
+      "hits": []
+    },
+    {
+      "n": 23,
+      "lang": "sr",
+      "query": "крај обала охридског језера",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "lang": "hr",
+      "query": "Kraj obala Ohridskog jezera",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "lang": "sr",
+      "query": "африка петровић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "lang": "hr",
+      "query": "Afrika Petrović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "lang": "sr",
+      "query": "руске поворке винавер",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "lang": "hr",
+      "query": "Ruske povorke Vinaver",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "lang": "sr",
+      "query": "мемоари пишчевић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "lang": "hr",
+      "query": "Memoari Piščević",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "lang": "sr",
+      "query": "жизниописаније нинковић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "lang": "hr",
+      "query": "Žizniopisanije Ninković",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "lang": "sr",
+      "query": "мемоари михаиловић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "lang": "hr",
+      "query": "Memoari Mihailović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "lang": "sr",
+      "query": "записи грујић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "lang": "hr",
+      "query": "Zapisi Grujić",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "lang": "sr",
+      "query": "мемоари игњатовић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "lang": "hr",
+      "query": "Memoari Ignjatović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "lang": "sr",
+      "query": "успомене јовановић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "lang": "hr",
+      "query": "Uspomene Jovanović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "lang": "sr",
+      "query": "успомене стратимировић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "lang": "hr",
+      "query": "Uspomene Stratimirović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "lang": "sr",
+      "query": "записи старог београђанина",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "lang": "hr",
+      "query": "Zapisi starog Beograđanina",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "lang": "sr",
+      "query": "успомене и доживљаји",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "lang": "hr",
+      "query": "Uspomene i doživljaji",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "lang": "sr",
+      "query": "мемоари авакумовић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "lang": "hr",
+      "query": "Memoari Avakumović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "lang": "sr",
+      "query": "крај једне династије",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "lang": "hr",
+      "query": "Kraj jedne dinastije",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "lang": "sr",
+      "query": "дневник обреновић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "lang": "hr",
+      "query": "Dnevnik Obrenović",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "lang": "sr",
+      "query": "у фрушкој гори",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "lang": "hr",
+      "query": "U Fruškoj gori",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "lang": "sr",
+      "query": "дневник крстић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "lang": "hr",
+      "query": "Dnevnik Krstić",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "lang": "sr",
+      "query": "белешке пироћанац",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "lang": "hr",
+      "query": "Beleške Piroćanac",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "lang": "sr",
+      "query": "дневник милићевић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "lang": "hr",
+      "query": "Dnevnik Milićević",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "lang": "sr",
+      "query": "дневник једног добровољца",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "lang": "hr",
+      "query": "Dnevnik jednog dobrovoljca",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "lang": "sr",
+      "query": "моје успомене мишић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "lang": "hr",
+      "query": "Moje uspomene Mišić",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "lang": "sr",
+      "query": "житије зелић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "lang": "hr",
+      "query": "Žitije Zelić",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "lang": "sr",
+      "query": "животоописаније вујић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "lang": "hr",
+      "query": "Životoopisanije Vujić",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "lang": "sr",
+      "query": "живот јована суботића",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "lang": "hr",
+      "query": "Život Jovana Subotića",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "lang": "sr",
+      "query": "биљешке једнога писца",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "lang": "hr",
+      "query": "Bilješke jednoga pisca",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "lang": "sr",
+      "query": "додатак поменику милићевић",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "lang": "hr",
+      "query": "Dodatak Pomeniku Milićević",
+      "hits": [
+        {
+          "title": null,
+          "pageid": null,
+          "size": null,
+          "wordcount": null
+        }
+      ]
+    }
+  ],
+  "nbs_sources": [
+    {
+      "key": "nis",
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_829D52AE1686719B8EA1758ED458D386",
+      "pdf_pages": 238,
+      "bytes": 4680360,
+      "sha256": "59615211b055842317b6a929d65fdcfee99ce5107b9543ee1104077f3efe636a",
+      "embedded_text_characters": 280888,
+      "status": "embedded text acquired; completeness, rights and accuracy need review"
+    },
+    {
+      "key": "sedam-mora",
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_C29C437A1DC24AB3050BCBD330D798BC",
+      "pdf_pages": 456,
+      "bytes": 15855890,
+      "sha256": "4ad85c55e49a441fd92535ec310e5e701ed179ef4de1fb6807ae2bd304be06f4",
+      "embedded_text_characters": 639893,
+      "status": "embedded text acquired; completeness, rights and accuracy need review"
+    },
+    {
+      "key": "novi-svet",
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_6AE4BBAAE6DEED8F096ECBCD8F88830E",
+      "pdf_pages": 452,
+      "bytes": 16468326,
+      "sha256": "bf0ff6aeaa59399eb05141c1120be7127c8daa3ddfb7fe680ad5e76bba7dde14",
+      "embedded_text_characters": 652481,
+      "status": "embedded text acquired; completeness, rights and accuracy need review"
+    },
+    {
+      "key": "indija",
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_E46EAB95DD8FBCBE70CAAF4FF6D1BBDE",
+      "pdf_pages": 42,
+      "bytes": 1712451,
+      "sha256": "29d35787623457ff56177329d12e7a59c4c2e30148259cb7d9a0276fd47e298b",
+      "embedded_text_characters": 46196,
+      "status": "reviewed working OCR"
+    },
+    {
+      "key": "nusic-putopisi",
+      "source_url": "https://digitalna.nb.rs/view/URN%3ANB%3ARS%3ASD_F55B35C2C11AA824EB2651F79B9BD721",
+      "pdf_pages": 397,
+      "bytes": 27327743,
+      "sha256": "4f1d8847290ccd170c504c1bd687af3027d0a1ed884961a3ad143807d9d8ab9e",
+      "embedded_text_characters": 476138,
+      "status": "embedded text acquired; completeness, rights and accuracy need review"
+    }
+  ],
+  "other_sources": [
+    {
+      "title": "Žitije Gerasima Zelića",
+      "url": "https://digital.bms.rs/ebiblioteka/publications/view/2149",
+      "status": "candidate"
+    },
+    {
+      "title": "Životoopisanije, Joakim Vujić",
+      "url": "https://digital.bms.rs/ebiblioteka/publications/view/3189",
+      "status": "candidate"
+    }
+  ],
+  "limits": "Search misses do not prove no digital text exists. BMS multiword endpoints returned errors; title/author variants and manual catalog lookup are still necessary. Sedam mora volume I does not constitute both volumes. Nušić edition contains selections; not necessarily whole standalone works."
+}

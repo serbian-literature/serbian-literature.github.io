@@ -1,0 +1,555 @@
+{
+  "pages": [
+    9,
+    37
+  ],
+  "printed_pages": [
+    3,
+    31
+  ],
+  "source_page_count": 29,
+  "corrections": [
+    {
+      "pdf_page": 10,
+      "before": "сену њеном",
+      "after": "сину њеном"
+    },
+    {
+      "pdf_page": 10,
+      "before": "0бо-",
+      "after": "обо-"
+    },
+    {
+      "pdf_page": 10,
+      "before": "„ГПогта“",
+      "after": "„Поета“"
+    },
+    {
+      "pdf_page": 13,
+      "before": "окрећу. ја сам",
+      "after": "окрећу. Ја сам"
+    },
+    {
+      "pdf_page": 14,
+      "before": "—-",
+      "after": "—"
+    },
+    {
+      "pdf_page": 14,
+      "before": "да би: ослепела",
+      "after": "да бих ослепела"
+    },
+    {
+      "pdf_page": 14,
+      "before": "= И пођосмо",
+      "after": "И пођосмо"
+    },
+    {
+      "pdf_page": 15,
+      "before": "дола.",
+      "after": "дошла."
+    },
+    {
+      "pdf_page": 15,
+      "before": "мгездесет",
+      "after": "шездесет"
+    },
+    {
+      "pdf_page": 15,
+      "before": "Кад ућох",
+      "after": "Кад уђох"
+    },
+    {
+      "pdf_page": 15,
+      "before": "навикла. ја",
+      "after": "навикла. Ја"
+    },
+    {
+      "pdf_page": 16,
+      "before": "Мндус",
+      "after": "Индус"
+    },
+    {
+      "pdf_page": 16,
+      "before": "сликар ако доктор",
+      "after": "сликар а ко доктор"
+    },
+    {
+      "pdf_page": 17,
+      "before": "Презори",
+      "after": "Прозори"
+    },
+    {
+      "pdf_page": 17,
+      "before": "од паљ\nмова",
+      "after": "од пал-\nмова"
+    },
+    {
+      "pdf_page": 17,
+      "before": "порећане",
+      "after": "поређане"
+    },
+    {
+      "pdf_page": 17,
+      "before": "своје. ;",
+      "after": "своје."
+    },
+    {
+      "pdf_page": 18,
+      "before": "Србије. јер",
+      "after": "Србије. Јер"
+    },
+    {
+      "pdf_page": 19,
+      "before": "Мабрас",
+      "after": "Мадрас"
+    },
+    {
+      "pdf_page": 19,
+      "before": "Рабиндра-ту",
+      "after": "Рабиндранту"
+    },
+    {
+      "pdf_page": 20,
+      "before": "младићу 2!",
+      "after": "младићу?!"
+    },
+    {
+      "pdf_page": 20,
+      "before": "мишљ ња",
+      "after": "мишљења"
+    },
+    {
+      "pdf_page": 21,
+      "before": "земљиг",
+      "after": "земљи?"
+    },
+    {
+      "pdf_page": 21,
+      "before": "богд-",
+      "after": "бого-"
+    },
+    {
+      "pdf_page": 21,
+      "before": "вели; „ја",
+      "after": "вели: „Ја"
+    },
+    {
+      "pdf_page": 22,
+      "before": "потку 2 Ко“",
+      "after": "потку? Ко?“"
+    },
+    {
+      "pdf_page": 22,
+      "before": "дуси2",
+      "after": "дуси?"
+    },
+    {
+      "pdf_page": 22,
+      "before": "сувише, ја",
+      "after": "сувише. Ја"
+    },
+    {
+      "pdf_page": 22,
+      "before": "ч0-",
+      "after": "чо-"
+    },
+    {
+      "pdf_page": 22,
+      "before": "нарушен, Могло",
+      "after": "нарушен. Могло"
+    },
+    {
+      "pdf_page": 22,
+      "before": "—-",
+      "after": "—"
+    },
+    {
+      "pdf_page": 24,
+      "before": "људи2",
+      "after": "људи?"
+    },
+    {
+      "pdf_page": 24,
+      "before": "разоч. рана",
+      "after": "разочарана"
+    },
+    {
+      "pdf_page": 24,
+      "before": "очајна. јер",
+      "after": "очајна. Јер"
+    },
+    {
+      "pdf_page": 24,
+      "before": "О, | ат мегу зоггу!",
+      "after": "О, I am very sorry!"
+    },
+    {
+      "pdf_page": 24,
+      "before": "„О, Саду! доп' #е11 Рог по ћ! па",
+      "after": "„О, Lady! don’t tell for nothing"
+    },
+    {
+      "pdf_page": 24,
+      "before": "„Уош аге поће. Уоџ аге прћ!!",
+      "after": "„You are right. You are right!"
+    },
+    {
+      "pdf_page": 25,
+      "before": "Кез-Ношзе",
+      "after": "Rest-House"
+    },
+    {
+      "pdf_page": 25,
+      "before": "обав.јено",
+      "after": "обавијено"
+    },
+    {
+      "pdf_page": 25,
+      "before": "женско По",
+      "after": "женско? По"
+    },
+    {
+      "pdf_page": 25,
+      "before": "1е5 сатсоппез",
+      "after": "les garçonnes"
+    },
+    {
+      "pdf_page": 25,
+      "before": "дедара",
+      "after": "бедара"
+    },
+    {
+      "pdf_page": 26,
+      "before": "„О, же11 соте! Нож аге уоп>“ (0,",
+      "after": "„О, well come! How are you?“ (О,"
+    },
+    {
+      "pdf_page": 26,
+      "before": "добро дошли» Како сте),",
+      "after": "добро дошли? Како сте?),"
+    },
+    {
+      "pdf_page": 26,
+      "before": "Пост болестан",
+      "after": "Поет болестан"
+    },
+    {
+      "pdf_page": 26,
+      "before": "0, Пеаг! (0, Боже мој). М",
+      "after": "O, Dear! (О, Боже мој). И"
+    },
+    {
+      "pdf_page": 26,
+      "before": "Т. Д.",
+      "after": "т. д."
+    },
+    {
+      "pdf_page": 26,
+      "before": "младић-девојка 2",
+      "after": "младић-девојка?"
+    },
+    {
+      "pdf_page": 26,
+      "before": "та о црвен",
+      "after": "тако црвен"
+    },
+    {
+      "pdf_page": 26,
+      "before": "Кали, Зачудо",
+      "after": "Кали. Зачудо"
+    },
+    {
+      "pdf_page": 27,
+      "before": "раке бели",
+      "after": "раме бели"
+    },
+    {
+      "pdf_page": 27,
+      "before": "људи 2",
+      "after": "људи?"
+    },
+    {
+      "pdf_page": 27,
+      "before": "професори“, У",
+      "after": "професори“. У"
+    },
+    {
+      "pdf_page": 27,
+      "before": "Криш ине",
+      "after": "Кришнине"
+    },
+    {
+      "pdf_page": 27,
+      "before": "покаменом",
+      "after": "по каменом"
+    },
+    {
+      "pdf_page": 27,
+      "before": "књиге 2",
+      "after": "књиге?"
+    },
+    {
+      "pdf_page": 27,
+      "before": "лешше",
+      "after": "лепше"
+    },
+    {
+      "pdf_page": 27,
+      "before": "лепоте“ И",
+      "after": "лепоте“. И"
+    },
+    {
+      "pdf_page": 28,
+      "before": "вима2",
+      "after": "вима?"
+    },
+    {
+      "pdf_page": 28,
+      "before": "змија 2",
+      "after": "змија?"
+    },
+    {
+      "pdf_page": 28,
+      "before": "озрвета",
+      "after": "дрвета"
+    },
+    {
+      "pdf_page": 28,
+      "before": "„је ли ово Поетова кућа“",
+      "after": "„Је ли ово Поетова кућа?“"
+    },
+    {
+      "pdf_page": 28,
+      "before": "Оибсћ",
+      "after": "Dutch"
+    },
+    {
+      "pdf_page": 28,
+      "before": "Па м онамо",
+      "after": "Па и онамо"
+    },
+    {
+      "pdf_page": 29,
+      "before": "ја2 Куда сам забасала2",
+      "after": "ја? Куда сам забасала?"
+    },
+    {
+      "pdf_page": 29,
+      "before": "0! Не",
+      "after": "О! Не"
+    },
+    {
+      "pdf_page": 29,
+      "before": "М пошто",
+      "after": "И пошто"
+    },
+    {
+      "pdf_page": 29,
+      "before": "он 03-",
+      "after": "он оз-"
+    },
+    {
+      "pdf_page": 30,
+      "before": "смо се,.. Шта ја",
+      "after": "смо се... Шта? Ја"
+    },
+    {
+      "pdf_page": 30,
+      "before": "„ја не живим",
+      "after": "„Ја не живим"
+    },
+    {
+      "pdf_page": 30,
+      "before": "човек. ја",
+      "after": "човек. Ја"
+    },
+    {
+      "pdf_page": 30,
+      "before": "рици2",
+      "after": "рици?"
+    },
+    {
+      "pdf_page": 30,
+      "before": "камен. јер",
+      "after": "камен. Јер"
+    },
+    {
+      "pdf_page": 31,
+      "before": "МИ најпосле",
+      "after": "И најпосле"
+    },
+    {
+      "pdf_page": 31,
+      "before": "примио И како",
+      "after": "примио? И како"
+    },
+    {
+      "pdf_page": 31,
+      "before": "„Зашто“",
+      "after": "„Зашто?“"
+    },
+    {
+      "pdf_page": 32,
+      "before": "постеље 2",
+      "after": "постеље?"
+    },
+    {
+      "pdf_page": 32,
+      "before": "Кез-Нош5-у",
+      "after": "Rest-Hous-у"
+    },
+    {
+      "pdf_page": 32,
+      "before": "Зашто 2",
+      "after": "Зашто?"
+    },
+    {
+      "pdf_page": 32,
+      "before": "„ја од",
+      "after": "„Ја од"
+    },
+    {
+      "pdf_page": 32,
+      "before": "убећује",
+      "after": "убеђује"
+    },
+    {
+      "pdf_page": 32,
+      "before": "Ђђу ноћђити",
+      "after": "ћу ноћити"
+    },
+    {
+      "pdf_page": 32,
+      "before": "постеља 2",
+      "after": "постеља?"
+    },
+    {
+      "pdf_page": 32,
+      "before": "Постеља 2! ја",
+      "after": "Постеља?! Ја"
+    },
+    {
+      "pdf_page": 32,
+      "before": "зашто г А зашто 2",
+      "after": "зашто? А зашто?"
+    },
+    {
+      "pdf_page": 32,
+      "before": "одговорим>",
+      "after": "одговорим?"
+    },
+    {
+      "pdf_page": 33,
+      "before": "«ве три",
+      "after": "све три"
+    },
+    {
+      "pdf_page": 33,
+      "before": "разочаран, ресе",
+      "after": "разочаран, рече"
+    },
+    {
+      "pdf_page": 33,
+      "before": "„Аз уоцш Пке“",
+      "after": "„As you like“"
+    },
+    {
+      "pdf_page": 33,
+      "before": "Што се тече",
+      "after": "Што се тиче"
+    },
+    {
+      "pdf_page": 33,
+      "before": "уображење“, У",
+      "after": "уображење“. У"
+    },
+    {
+      "pdf_page": 33,
+      "before": "Индијанка 2",
+      "after": "Индијанка?"
+    },
+    {
+      "pdf_page": 34,
+      "before": "пут. јер",
+      "after": "пут. Јер"
+    },
+    {
+      "pdf_page": 34,
+      "before": "Мндуси",
+      "after": "Индуси"
+    },
+    {
+      "pdf_page": 35,
+      "before": "крава>",
+      "after": "крава?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "„А слон“ „ИМ слон“",
+      "after": "„А слон?“ „И слон“"
+    },
+    {
+      "pdf_page": 35,
+      "before": "крокодил2",
+      "after": "крокодил?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "мајмун2",
+      "after": "мајмун?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "мајмуна>",
+      "after": "мајмуна?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "змијом2",
+      "after": "змијом?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "Кобра 2",
+      "after": "Кобра?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "сунцег",
+      "after": "сунца?"
+    },
+    {
+      "pdf_page": 35,
+      "before": "М ми видимо",
+      "after": "И ми видимо"
+    },
+    {
+      "pdf_page": 36,
+      "before": "киша 2",
+      "after": "киша?"
+    },
+    {
+      "pdf_page": 36,
+      "before": "Тагора. ја",
+      "after": "Тагора. Ја"
+    },
+    {
+      "pdf_page": 37,
+      "before": "Жртела",
+      "after": "Хотела"
+    }
+  ],
+  "sample_manual_pages": [
+    9,
+    23
+  ],
+  "other_scan_pages_checked": [
+    19,
+    24,
+    26,
+    28,
+    37
+  ],
+  "remaining_review": "Full character-by-character collation and typography review not completed. Readable corrected working OCR."
+}

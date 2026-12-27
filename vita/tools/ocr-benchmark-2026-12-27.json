@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-27",
+  "benchmark_scope": "8 identical pre-rendered 300 dpi grayscale scan pages of Pisma iz Soluna, Tesseract srp fast, PSM 6. Not end-to-end publication time.",
+  "baseline_cli": {
+    "baseline": {
+      "workers": 1,
+      "threads": 4,
+      "seconds": 80.56118475299999,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd"
+    },
+    "single": {
+      "workers": 1,
+      "threads": 1,
+      "seconds": 16.959788929000013,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd"
+    },
+    "parallel": {
+      "workers": 8,
+      "threads": 1,
+      "seconds": 9.065503191000005,
+      "sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd"
+    },
+    "speedup_vs_baseline": 8.886565153159841,
+    "speedup_vs_single": 1.8708050255651831
+  },
+  "persistent_native_api": [
+    {
+      "workers": 2,
+      "seconds": 9.195618901999978,
+      "hash": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 8.76082247519833
+    },
+    {
+      "workers": 4,
+      "seconds": 8.19838508500004,
+      "hash": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 9.826469958991881
+    },
+    {
+      "workers": 8,
+      "seconds": 8.454892248000021,
+      "hash": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+      "identical": true,
+      "speedup": 9.528351442805967
+    }
+  ],
+  "target_20x_seconds": 4.02805923765,
+  "output_identical_sha256": "8be83104fd19361f11d344f273078028e6a4077e3bb069ac558dcc0cbcc0e3fd",
+  "indija": {
+    "all_printed_text_pages": 29,
+    "first_ocr_including_render_seconds": 25.928225080000004,
+    "ocr_seconds": 15.89076910099999,
+    "second_model_seconds": 61.27945982899996,
+    "mean_page_confidence_min": 91,
+    "mean_page_confidence_median": 93,
+    "sample_pages_pdf": [
+      9,
+      23
+    ],
+    "sample_metric": "CER after casefold and normalized line wrapping and whitespace; not whole-book accuracy",
+    "sample_error": {
+      "pdf": {
+        "edits": 58,
+        "chars": 2601,
+        "cer": 0.02229911572472126
+      },
+      "fast.3": {
+        "edits": 6,
+        "chars": 2601,
+        "cer": 0.002306805074971165
+      },
+      "fast.6": {
+        "edits": 6,
+        "chars": 2601,
+        "cer": 0.002306805074971165
+      },
+      "best.3": {
+        "edits": 6,
+        "chars": 2601,
+        "cer": 0.002306805074971165
+      },
+      "best.6": {
+        "edits": 6,
+        "chars": 2601,
+        "cer": 0.002306805074971165
+      }
+    },
+    "source_sha256": "29d35787623457ff56177329d12e7a59c4c2e30148259cb7d9a0276fd47e298b",
+    "page_results": [
+      {
+        "page": 9,
+        "confidence": 93,
+        "characters": 1004,
+        "words": 192,
+        "sha256": "f94c68b032915013008d6ff6c3be356c603c005fd5f0b0af598dc6b852aa28bd"
+      },
+      {
+        "page": 10,
+        "confidence": 94,
+        "characters": 1492,
+        "words": 261,
+        "sha256": "08addcf2382cca29aac8a2cc614a9d7816f611b148b833e6584e9f82d981d3f2"
+      },
+      {
+        "page": 11,
+        "confidence": 94,
+        "characters": 1635,
+        "words": 296,
+        "sha256": "4d7d5887fccdee660dcd4f3509179f83c66a21ab9c247f6fb56085cff924fd33"
+      },
+      {
+        "page": 12,
+        "confidence": 93,
+        "characters": 1619,
+        "words": 275,
+        "sha256": "aa30140f1c821b732fad5f42f55f1de584786c76fcbc1169473cadf005b9d7f5"
+      },
+      {
+        "page": 13,
+        "confidence": 94,
+        "characters": 1613,
+        "words": 286,
+        "sha256": "05f91c461ff51428704956ed1ed53ad4b600a04da194ac593d4355636f4c0193"
+      },
+      {
+        "page": 14,
+        "confidence": 94,
+        "characters": 1562,
+        "words": 290,
+        "sha256": "3d720f4e60abed37bc945aaad2d1d9a3f52bc866984aafba5038e3877a5e1fd7"
+      },
+      {
+        "page": 15,
+        "confidence": 93,
+        "characters": 1643,
+        "words": 304,
+        "sha256": "e7a68c99f231febecea0b94be42669580476801df4645112681036c32f452ed6"
+      },
+      {
+        "page": 16,
+        "confidence": 94,
+        "characters": 1597,
+        "words": 295,
+        "sha256": "dbc39c0c5b5ca17bafbce906ebc381a1db5cd89a81d4dd3adb56d94ca97e76cd"
+      },
+      {
+        "page": 17,
+        "confidence": 93,
+        "characters": 1534,
+        "words": 272,
+        "sha256": "763b56ed3abc57dac090f97621250da172c399ed790837ca199732aa1ace3e34"
+      },
+      {
+        "page": 18,
+        "confidence": 95,
+        "characters": 394,
+        "words": 76,
+        "sha256": "48c3af071a7c05d3e31663c17dfa196497f9c099d317a81164d09f6773617c15"
+      },
+      {
+        "page": 19,
+        "confidence": 93,
+        "characters": 1047,
+        "words": 186,
+        "sha256": "b6437be91f200a82468d95819ca967027e782ada6770216edd7a58cb76bd597c"
+      },
+      {
+        "page": 20,
+        "confidence": 94,
+        "characters": 1481,
+        "words": 266,
+        "sha256": "00e9bfe0b88c693827759fac4cc067088fecb9848df8fcca7946f20f93b16ac0"
+      },
+      {
+        "page": 21,
+        "confidence": 94,
+        "characters": 1607,
+        "words": 287,
+        "sha256": "7c8ffe975424f278ece34252f450e28051010291dd78bfe0a4145e72cbe6ec91"
+      },
+      {
+        "page": 22,
+        "confidence": 94,
+        "characters": 1521,
+        "words": 279,
+        "sha256": "f1a8ce01a9935b676b9357c492714958c939cd490adb8fa6a560e3a8112a7f7a"
+      },
+      {
+        "page": 23,
+        "confidence": 93,
+        "characters": 1624,
+        "words": 289,
+        "sha256": "f2bd67d1587b7190772db5e3e16352d9fd490a4c1479683f17c9c1b6e9afb7f5"
+      },
+      {
+        "page": 24,
+        "confidence": 91,
+        "characters": 1474,
+        "words": 255,
+        "sha256": "d45d8b48a9f8b5b7e0c34b58aa36a78780ec9f3928a6534b7b452d257f6c2c3a"
+      },
+      {
+        "page": 25,
+        "confidence": 93,
+        "characters": 1593,
+        "words": 291,
+        "sha256": "2f59b89e09c45a5a917a95d2ee0f64fbd863f163e77baf71b4b6d85e5cd72baf"
+      },
+      {
+        "page": 26,
+        "confidence": 92,
+        "characters": 1482,
+        "words": 290,
+        "sha256": "474953b694063f8051149fe763942a52044a6f69e0cb0b04bdbba4c1077328de"
+      },
+      {
+        "page": 27,
+        "confidence": 93,
+        "characters": 1620,
+        "words": 288,
+        "sha256": "e6609bd496e048e400a7335b38f86961daec5b11fce3663bd26efbf35094eeab"
+      },
+      {
+        "page": 28,
+        "confidence": 93,
+        "characters": 1611,
+        "words": 293,
+        "sha256": "eb6bf0a367769c61d4ce18ec7559edb78840313a7ee4d43b0b26f70ed36a0325"
+      },
+      {
+        "page": 29,
+        "confidence": 94,
+        "characters": 1480,
+        "words": 278,
+        "sha256": "9939a731fc43064e7089462eee40b179e74c8126f50028c09773c18b49168d00"
+      },
+      {
+        "page": 30,
+        "confidence": 93,
+        "characters": 1600,
+        "words": 310,
+        "sha256": "c5ce07217c2bed5d4967d54189a90c5a3bca560a02d1eebb79f498e4c26ec98f"
+      },
+      {
+        "page": 31,
+        "confidence": 93,
+        "characters": 1497,
+        "words": 275,
+        "sha256": "0d828edb52e9d932809f7780d2b2f7f61fe0140c0b77bd8f830341203043d57e"
+      },
+      {
+        "page": 32,
+        "confidence": 91,
+        "characters": 1307,
+        "words": 248,
+        "sha256": "35844ba3da20b005a163f79d9af4c3d7ce8594546b580908000f102f49a94946"
+      },
+      {
+        "page": 33,
+        "confidence": 93,
+        "characters": 1534,
+        "words": 266,
+        "sha256": "7e4f6f47ccad5681a0b9c9d3b9114d83ba256e07b6cba2450c2c412c0e9f0057"
+      },
+      {
+        "page": 34,
+        "confidence": 94,
+        "characters": 1436,
+        "words": 242,
+        "sha256": "4075a67b43a7f025ae3be648680bc410ad30dde0289ed8c80eb9eeff20132229"
+      },
+      {
+        "page": 35,
+        "confidence": 92,
+        "characters": 1567,
+        "words": 284,
+        "sha256": "8fcd51b685504787b144aaf7798a900df7b68455bd4b7343278345ff447e60b3"
+      },
+      {
+        "page": 36,
+        "confidence": 94,
+        "characters": 1505,
+        "words": 267,
+        "sha256": "ba79145c2d690c078cb6c3d3d56cf49a6d02e2c8c4df2500b96cfe88968d0f3f"
+      },
+      {
+        "page": 37,
+        "confidence": 94,
+        "characters": 956,
+        "words": 175,
+        "sha256": "0ad2960c37ad8c567e0cb8d636c74013bd0d096cbb9f3404aeec0535d7a80e55"
+      }
+    ]
+  },
+  "limitations": "Single local timing per configuration. Faster vs sequential OMP=4 baseline, 2.07x vs sequential optimized OMP=1. No proof that 20x cannot be achieved; publication checks remain required. Native OCR confidence is not observed accuracy."
+}
