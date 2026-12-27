@@ -347,5 +347,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Historical satirical medical terminology belongs to fictional dialogue, not medical advice. Source pseudo-Latin kept in Latin.",
     "segments": 458,
     "rights_evidence": "Jovan Sterija Popović, Simpatija i antipatija ili Čudnovata bolest, first printed 1909 in Dramatski spisi III, confirmed by contemporary SKZ notice 1910 p.106 https://pretraziva.rs/show/sluzbeni-list-srpske-knjizevne-zadruge--1910-01-01.pdf#page=114 and Wikisource public-domain statement."
+  },
+  "d2-800f5577cd729": {
+    "path": "translations/d2-800f5577cd729.en.txt",
+    "source_sha256": "4df70eb1cfcc45d338e4688c4568e90dd21c8337cdb43c5cfbe19fbf6893bd93",
+    "translation_sha256": "1a47bbd24a877018269dc640c5c398593db9a79b78518498f9202f76976dbc31",
+    "lines": 1109,
+    "words": 5988,
+    "source_words": 4834,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retaining character and stage-direction structure; not presented as metrical or rhymed adaptation.",
+    "segments": 1109,
+    "rights_evidence": "Aleksa Šantić, Hasanaginica, first performed 1910 and published Novi Sad 1911, documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=275; Wikisource source explicitly public domain. Author died 1924."
   }
 }
