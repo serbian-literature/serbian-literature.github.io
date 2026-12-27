@@ -35,3 +35,34 @@
 .sl-card-frame .sl-primary{position:relative}
 .sl-card-frame .sl-primary:focus-visible{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.sl-card-frame{transition:none!important}.sl-card-frame:hover{transform:none!important}}
+
+/* Loading: historical illumination ornament opens outward along stationary rays,
+   then returns to the centre. No rotation or forced delay. The source of the leaf
+   crop is credited in loader-rays.svg; all sections retain their own page colour. */
+html.sl-wait #sl-loader { overflow:hidden; }
+html.sl-wait #sl-loader > img {
+  animation:none!important; transform:none!important; scale:1!important;
+  aspect-ratio:auto!important; height:auto!important; object-fit:contain!important;
+  position:relative; z-index:2; box-shadow:0 6px 28px #0003!important;
+}
+html.sl-wait #sl-loader::before{
+  content:""; position:absolute; pointer-events:none; left:50%; top:50%;
+  width:max(135vw,135vh); height:max(135vw,135vh); z-index:1;
+  background:linear-gradient(135deg,#fff0ce,#ebd6a6);
+  -webkit-mask:url('/loader-rays.svg?v=1') center/contain no-repeat;
+  mask:url('/loader-rays.svg?v=1') center/contain no-repeat;
+  will-change:transform,opacity;
+  animation:sl-illumination-rays 3.65s cubic-bezier(.42,0,.26,1) infinite;
+}
+html.sl-wait #sl-loader button{position:relative; z-index:3}
+@keyframes sl-illumination-rays {
+  0% { transform:translate(-50%,-50%) scale(.095); opacity:0; }
+  12% { opacity:.14; }
+  47% { transform:translate(-50%,-50%) scale(1); opacity:.52; }
+  55% { transform:translate(-50%,-50%) scale(1); opacity:.46; }
+  90% { opacity:.13; }
+  100% { transform:translate(-50%,-50%) scale(.095); opacity:0; }
+}
+@media(prefers-reduced-motion:reduce){
+  html.sl-wait #sl-loader::before{animation:none;transform:translate(-50%,-50%) scale(.25);opacity:.18;}
+}
