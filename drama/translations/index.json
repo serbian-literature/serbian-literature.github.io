@@ -294,7 +294,7 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves speaker labels embedded in dialogue as in source.",
     "segments": 663,
-    "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871 and printed 1875; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource."
+    "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871; separate printed edition 1876 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource."
   },
   "d2-b2cb32a7a34de": {
     "path": "translations/d2-b2cb32a7a34de.en.txt",
@@ -321,5 +321,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dialect rendered idiomatically with reconstructed puns where possible.",
     "segments": 202,
     "rights_evidence": "Jovan Jovanović Zmaj, Šaran, written and printed 1864; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=5234 and historical 1872 reprint advertisement https://pretraziva.rs/show/позориште/1872-09-01/8."
+  },
+  "d2-a5ce34f699875": {
+    "path": "translations/d2-a5ce34f699875.en.txt",
+    "source_sha256": "1cd2d50ea0ed60edb7bd663b2e3f63af37b1606f63671423a0741d37eca6ea73",
+    "translation_sha256": "9cc912af9c54dbf6f3303afd854d476e3e95e80f6f04cb814f337a1259383f7e",
+    "lines": 479,
+    "words": 7326,
+    "source_words": 6468,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves the hosted cast's Milav spelling (Milan in dialogue), and occasional corrupt source phrasing is rendered according to context.",
+    "segments": 479,
+    "rights_evidence": "Kosta Trifković, Ljubavno pismo, historical 1874 and 1884 printed editions per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; NBS historical edition record https://digitalna.nb.rs/view/URN:NB:RS:ND_343D77D6143D568D7F5823918FAC8452."
   }
 }
