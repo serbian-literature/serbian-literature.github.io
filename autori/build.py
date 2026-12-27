@@ -85,7 +85,7 @@ for x in src('serbian-literature.github.io','drama/catalog.json'):
 for s in ['vita','fabula']:
  for x in src('serbian-literature.github.io',s+'/catalog.json'):
   a=x.get('author');i=person(s,a,a,'pisac')
-  record(i,s,x['id'],x['title'],'delo','hosted' if not x.get('analysis_only') and (x.get('parts') or x.get('text') or x.get('text_files') or x.get('local_tei') or x.get('text_path')) else 'external' if x.get('source_url') or x.get('url') else 'bibliographic',x.get('source_url') or x.get('url'),x.get('year'))
+  record(i,s,x['id'],x['title'],'delo','bibliographic' if x.get('bibliography_only') else 'hosted' if not x.get('analysis_only') and (x.get('parts') or x.get('text') or x.get('text_files') or x.get('local_tei') or x.get('text_path')) else 'external' if x.get('source_url') or x.get('url') else 'bibliographic',x.get('source_url') or x.get('url'),x.get('year'))
 # Acta editorial role remains separate if explicitly marked; printed attribution evidence and authority.
 people={x['id']:x for x in src('acta','data/people.json')}
 for k,x in people.items():person('acta',k,x['name'],'saradnik',x.get('birth'),x.get('death'),authority=x.get('authority_url'),pic=x.get('portrait_url'),picsrc=x.get('portrait_source'),credit=x.get('portrait_credit'))
