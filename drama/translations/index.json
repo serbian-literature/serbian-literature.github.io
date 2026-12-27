@@ -139,5 +139,18 @@
     "rights_evidence": "Kosta Trifković (d.1875), author adaptation of Karl August Görner (d.1884); explicit public-domain authorial work notice on exact Wikisource revision 101430. Original 1872 adaptation; printed 1875 in Pozorište, 1884 in Zbornik pozorišnih dela, supported by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693 and https://snp.org.rs/enciklopedija/?p=17752. Modern 1987 scholarly notes from Nolit Posrbe were incorrectly included in earlier import (4 rows, 216 words); removed only those notes from reader, no dramatic text omitted.",
     "prior_import_sha256": "e9958744539da9dfd793279fa4517408a74dcff04697018ff88bd43889c8e124",
     "removed_editorial_rows": 4
+  },
+  "exp-10d29f437d21": {
+    "path": "translations/exp-10d29f437d21.en.txt",
+    "source_sha256": "ba7955356a41c5581f2f30cb78c5e339984e934dc134854557130ca7b4c48a0b",
+    "lines": 91,
+    "words": 2766,
+    "source_words": 2325,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised; no independent human review. Exact hosted digital transcription; seven scenes and terminal text confirmed against original Wikisource revision 45366. No independent print collation.",
+    "segments": 91,
+    "translation_sha256": "fcd59047bb837d060413ca1e366637dc3325274f9b807cf95756b1ad4aaf2e75",
+    "rights_evidence": "Jovan Sterija Popović (d.1856), Wikisource explicit public-domain notice at https://sr.wikisource.org/sr/Превара_за_превару and all exact source revisions 45358–45366. Historical 1841/42 composition and first theater in 1842 confirmed by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=452, early collected volume III documented Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf. Existing CC BY-SA transcription attribution retained."
   }
 }
