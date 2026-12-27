@@ -477,5 +477,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Deliberately erroneous grammatical forms, source line fragmentation and satirical place-name errors are retained or briefly glossed to preserve the linguistic satire; no claim of perfect equivalent for every Serbian wordplay.",
     "segments": 844,
     "rights_evidence": "Author died 1856; first published 1909 based on the Matica Srpska manuscript, documented by Historical Institute Belgrade, Miscellanea 39 (2018), https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=106. Exact hosted public-domain transcription; not independently collated to print."
+  },
+  "d2-44528214bdd3a": {
+    "path": "translations/d2-44528214bdd3a.en.txt",
+    "source_sha256": "3fd3bdabc439b765c7389c2e248f5248de16162e836d6253fb8b40850e755e36",
+    "translation_sha256": "59a82113784c2a6e0afa0e9c3c8b181d1738af62b815316f335c1b287a74e31b",
+    "lines": 668,
+    "words": 13028,
+    "source_words": 11257,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The original verse passages are meaning-oriented; the fictional tragedy is translated as the author's literary text, with no added editorial material.",
+    "segments": 668,
+    "rights_evidence": "Author died 1926; original play printed in Javor in 1889, documented by Project Rastko https://rastko.rs/rastko/delo/12212 and Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted original authorial text translated; no new modern preface, commentary or edition-specific material included."
   }
 }
