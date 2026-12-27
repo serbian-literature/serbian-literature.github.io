@@ -77,7 +77,10 @@ for f in src('poesia','data/poems.json')['parts']:
   record(aliases.get(('poesia',str(x.get('author_id')))),'poesia',x['id'],x['title'],'pesma','hosted' if v.get('text_path') or v.get('stanzas') else 'external' if v.get('source_url') else 'bibliographic',v.get('source_url'),v.get('year'))
 # Drama
 for x in src('serbian-literature.github.io','drama/authors.json'):
- n=x['name'];person('drama',n,n,'pisac',x.get('birth'),x.get('death'),x.get('bio_sr'),x.get('bio_en'),x.get('bio_source'),x.get('portrait'),x.get('portrait_source'),x.get('portrait_credit'))
+ n=x['name'];i=person('drama',n,n,'pisac',x.get('birth'),x.get('death'),x.get('bio_sr'),x.get('bio_en'),x.get('bio_source'),x.get('portrait'),x.get('portrait_source'),x.get('portrait_credit'))
+ # Prefer the two newly collated institutional theatre biographies to the earlier general wiki narrative.
+ if i and n in ('Лаза Костић','Петар Кочић') and x.get('bio_sr') and str(x.get('bio_source','')).startswith('https://snp.org.rs/enciklopedija/'):
+  profiles[i].update(bio=x['bio_sr'],bio_en=x.get('bio_en') or '',bio_source=x['bio_source'])
 for x in src('serbian-literature.github.io','drama/catalog.json'):
  a=x.get('author');i=person('drama',a,a,'pisac')
  record(i,'drama',x['id'],x['title'],'delo','hosted' if x.get('parts') or x.get('text') or x.get('text_files') or x.get('tei') else 'external' if x.get('source_url') or x.get('url') else 'bibliographic',x.get('source_url') or x.get('url'),x.get('year'))
