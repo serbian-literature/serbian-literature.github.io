@@ -678,5 +678,21 @@
     "source_license": "Wikisource public-domain author text; transcription licensed CC BY-SA 4.0",
     "content_note": "Historical fiction depicts non-graphic sexual assault, domestic threats and wartime trauma; not documentary reporting.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "d2-470d5f0a653eb": {
+    "path": "translations/stankovic-kostana-1924.en.txt",
+    "source_sha256": "6d9bd46cd7959705cb659baeab10fd0872e9d7f1f0713844b4ba4d74743f1f08",
+    "lines": 626,
+    "segments": 626,
+    "words": 13050,
+    "source_words": 10708,
+    "status": "complete",
+    "method": "Direct ChatGPT literary translation; aligned paragraphs, dialogue and individual song verses; no external translation service",
+    "review_status": "Entire 1924 witness translated from visually checked source; no independent human philological review. Meaning-oriented translation of songs, not a musical or rhyme-preserving recreation.",
+    "translation_sha256": "ec6a17898fe4611312a173ee95d07c2c55dc3da414e88acab30eb33d79cba6a2",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_245B01B04AADEAD457CFAD7E3008DAF8",
+    "source_witness_id": "stankovic-kostana-1924",
+    "source_license": "Public-domain 1924 authorial text; NBS PDM 1.0",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

@@ -2480,39 +2480,52 @@
     "title": "Коштана",
     "author": "Борисав Станковић",
     "genre": "Драма",
-    "parts": [
-      [
-        "Лица",
-        "51323",
-        0
-      ],
-      [
-        "Први чин",
-        "51334",
-        17
-      ],
-      [
-        "Други чин",
-        "51335",
-        213
-      ],
-      [
-        "Трећи чин",
-        "51333",
-        598
-      ],
-      [
-        "Четврти чин",
-        "51332",
-        599
+    "words": 10708,
+    "text": "stankovic-kostana-1924.txt",
+    "source": "Народна библиотека Србије · Дигитална НБС",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_245B01B04AADEAD457CFAD7E3008DAF8",
+    "edition": "Борисав Станковић, Коштана: комад из врањског живота с песмама, Београд, „Просвета“ А. Д. – Хоровиц и Димић, 1924, стр. 5–59 (и наслов / посвета).",
+    "license": "Public domain (1924 edition; NBS Public Domain Mark 1.0, text-only transcription).",
+    "source_review": "Целовит текст сва четири чина према издању из 1924. (стр. 5–59), визуелно сравњен са факсимилом, са посветом; нема независне људске филолошке ревизије. Ранији непотпуни Викизворников препис (текст I и II чина, за III и IV само наслови) остаје сачуван као посебан сведок, али се не рачуна као целовито дело.",
+    "rights_evidence": "stankovic-kostana-1924.rights.json",
+    "source_text_sha256": "6d9bd46cd7959705cb659baeab10fd0872e9d7f1f0713844b4ba4d74743f1f08",
+    "witness_id": "stankovic-kostana-1924",
+    "edition_year": 1924,
+    "archived_witness": {
+      "id": "kostana-wikisource-51321-incomplete",
+      "text": "d2-470d5f0a653eb.txt",
+      "source_url": "https://sr.wikisource.org/w/index.php?oldid=51321",
+      "source_revision": 51321,
+      "sha256": "5e7e0b4f5de100f3ef75391d1247bb3b3ba1788aee08c76c066666257b6caf27",
+      "status": "incomplete",
+      "parts": [
+        [
+          "Лица",
+          "51323",
+          0
+        ],
+        [
+          "Први чин",
+          "51334",
+          17
+        ],
+        [
+          "Други чин",
+          "51335",
+          213
+        ],
+        [
+          "Трећи чин",
+          "51333",
+          598
+        ],
+        [
+          "Четврти чин",
+          "51332",
+          599
+        ]
       ]
-    ],
-    "words": 6191,
-    "source": "Викизворник · дигитални извоз",
-    "source_url": "https://sr.wikisource.org/w/index.php?oldid=51321",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source_review": "Дигитални препис; није сравњено са штампаним издањем.",
-    "source_quality_min": 100
+    }
   },
   {
     "id": "d2-aaed87e61267f",
