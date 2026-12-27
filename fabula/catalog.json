@@ -5521,14 +5521,15 @@
     "author": "Стеван Сремац",
     "genre": "Приповетка",
     "year": 1903,
-    "source_url": "https://openlibrary.org/books/OL4655748M/Vukadin_i_druge_pripovetke",
-    "edition": "Прво засебно издање, 1903. Каталошки запис каснијег издања из 1977; само библиографија, не текст.",
-    "license": "Ауторски текст у јавном власништву; каснија дигитализована издања нису одобрена за поновно објављивање.",
-    "source": "Library catalogue",
-    "bibliography_only": true,
+    "source_url": "/fabula/vukadin-serial.html",
+    "edition": "Прво засебно издање: Загреб, 1903 (није дигитализовано на сајту). Доступни су линкови до сва 24 наставка часописног издања Каријера практиканта Вукадина, Бранково коло, 1896–1897. Препис није сравњен и није објављен.",
+    "license": "Ауторски текст у јавном власништву. Изворни скенови под условима НБС; само везе, без републикације скенова.",
+    "source": "Дигитална НБС + САНУ библиографија",
+    "bibliography_only": false,
     "analysis_only": true,
     "words": 0,
-    "rights_evidence": "rights-requested-works-2026-12-27.json"
+    "rights_evidence": "vukadin-serial-sources.json",
+    "external_source": true
   },
   {
     "id": "bib-cosic-pokoseno-polje-1934",
