@@ -46,5 +46,31 @@
     "review_status": "AI revised against source; no human review",
     "segments": 90,
     "translation_sha256": "2d540647314f07bf7602403593bb71c42c1ee30db83e57862ad2bc0da8672b86"
+  },
+  "d2-49c7376d5d973": {
+    "path": "translations/d2-49c7376d5d973.en.txt",
+    "source_sha256": "d68f0765e580edf36a509829c95f268ed434c72f7363434a597d9749abd24856",
+    "lines": 30,
+    "words": 1137,
+    "source_words": 909,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against the exact hosted transcription; no human review; verse rhyme and metre not fully replicated when applicable",
+    "segments": 30,
+    "translation_sha256": "6780c71f191f9641f52ebad59e41d3ca473d871ff0cc35b7ed3bb875b266852b",
+    "rights_evidence": "First publication 1901 in Dubrovnik; 1902 collection U časovima odmora. https://snp.org.rs/enciklopedija/?p=1689"
+  },
+  "d2-121de91dc805b": {
+    "path": "translations/d2-121de91dc805b.en.txt",
+    "source_sha256": "1149d9d0f0c62d352cd414adb497d20ad9a9dd07a628583806a4bedb21d78a27",
+    "lines": 113,
+    "words": 1013,
+    "source_words": 770,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against the exact hosted transcription; no human review; verse rhyme and metre not fully replicated when applicable",
+    "segments": 113,
+    "translation_sha256": "526ec8f85baaacccc64bbb8b3c55ca0f4bb0f2141db3f828f69c224794b04ba3",
+    "rights_evidence": "Written Mostar 1919, documented play 1921; https://www.ceeol.com/search/article-detail?id=858726"
   }
 }
