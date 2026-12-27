@@ -29,7 +29,7 @@ function header(r){
 }
 const title=s=>'<div class="tag">'+name+'</div><h1>'+s+'</h1>';
 const status=w=>w.bibliography_only?t('Библиографски запис · без целог текста','Bibliographic record · no complete text'):w.genre==='Драмски фрагменат'?t('Фрагменат','Fragment'):w.tei?'ELTeC · XML':available(w)?t('Текст','Text'):t('Спољни извор','External source');
-function row(w){return '<a class="edition-card" href="#delo/'+code(w.id)+'"><div class="edition-card-art" aria-hidden="true"></div><div class="edition-card-copy"><small>'+genre(w.genre)+(w.year?' · '+e(w.year):'')+'</small><h3>'+d(w.title)+'</h3><p>'+d(w.author)+'</p><small>'+status(w)+(drama&&translations[w.id]?' · '+t('Машински превод · EN','Machine translation · EN'):'')+'</small></div></a>'}
+function row(w){return '<a class="edition-card" href="#delo/'+code(w.id)+'"><div class="edition-card-art" aria-hidden="true"></div><div class="edition-card-copy"><small>'+genre(w.genre)+(w.year?' · '+e(w.year):'')+'</small><h3>'+d(w.title)+'</h3><p>'+d(w.author)+'</p><small>'+status(w)+((drama||vita)&&translations[w.id]?' · '+t('Машински превод · EN','Machine translation · EN'):'')+'</small></div></a>'}
 
 const options=(a,f=d)=>a.map(x=>'<option value="'+e(x)+'">'+f(x)+'</option>').join('');
 const art={fabula:['devojka-plavo','Ђура Јакшић · Девојка у плавом, 1856.','Đura Jakšić · Girl in Blue, 1856','%C4%90ura_Jak%C5%A1i%C4%87_-_Devojka_u_plavom%2C_1856%2C_Narodni_muzej_u_Beogradu%2C_Zbirka_Joce_Vuji%C4%87a.jpg'],drama:['guslar','Урош Предић · Деца око гуслара, 1882.','Uroš Predić · Children around the Guslar, 1882','Uro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg'],vita:['zetva','Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg']}[sec];
@@ -49,6 +49,7 @@ function catalog(list,heading=''){
  $('form').oninput=()=>{limit=25;apply()};$('form').onreset=()=>setTimeout(apply);$('form').onsubmit=ev=>ev.preventDefault();apply()
 }
 async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.text()}
+async function sha256(text){return [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text)))].map(n=>n.toString(16).padStart(2,"0")).join("")}
 async function lines(w){
  if(cache.has(w.id))return cache.get(w.id);
  const raw=w.text_files?.length?(await Promise.all(w.text_files.map(read))).join(''):await read(w.tei?w.source_url:w.text||w.id+'.txt');
@@ -65,7 +66,7 @@ async function lines(w){
   else a.chapters.push([a[i],'',i]);
  }
  }else a=raw.trimEnd().split(/\r?\n/);
- if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');cache.set(w.id,a);return a
+ if(!a.length||/^<!doctype html/i.test(a[0]))throw Error('empty');if(vita&&translations[w.id])try{a.sourceSha256=await sha256(raw)}catch{};cache.set(w.id,a);return a
 }
 function pressRow(w){return '<div class="row"><div><h3>'+d(w.title)+'</h3>'+d(w.author||w.printed_attribution)+'<small>'+d('Српски књижевни гласник')+' · 1901 · '+e(w.volume)+' / '+e(w.fascicle)+' · '+e(w.printed_pages)+'</small></div>'+external(fab?'/fabula/periodika.html?lang='+lang+'&id='+code(w.id):'/acta/?lang='+lang+'#prilog/'+w.id,fab?t('Читај','Read'):'Acta','button')+'</div>'}
 function speaker(p){const m=p.trim().match(/^([A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ][A-ZČĆŽŠĐА-ЯЉЊЂЋЏЈШЧЖ .’'-]{0,34}?)\s*(?:\([^)]*\)\s*)?:/u);return m&&!/^(ЛИЦА|Л И Ц А|НАПОМЕНА|НАПОМЕНЕ|ЧИН|СЦЕНА|ПРИЗОР|ОСОБЕ|LICA|NAPOMENA)$/.test(m[1].trim())?m[1].trim().replace(/\.$/,''):''}
@@ -80,16 +81,16 @@ function source(w){
 async function work(w,anchor,token){
  let a,failed=false,en=null;
  if(available(w))try{a=await lines(w)}catch{failed=true}
- if(drama&&a&&translations[w.id]){
-   try{const tr=translations[w.id],raw=await read(tr.path);const b=raw.trimEnd().split(/\r?\n/);if(b.length===a.length&&b.every((x,i)=>!!x.trim()===!!a[i].trim()))en=b;}catch{}
+ if((drama||vita)&&a&&translations[w.id]&&w.original_language!=='en'){
+   try{const tr=translations[w.id],raw=await read(tr.path);if(vita&&(tr.status!=='complete'||a.sourceSha256!==tr.source_sha256||await sha256(raw)!==tr.translation_sha256))throw Error('translation hash mismatch');const b=raw.trimEnd().split(/\r?\n/);if(b.length===a.length&&b.every((x,i)=>!!x.trim()===!!a[i].trim()))en=b;}catch{}
  }
  if(token!==rev)return;
  const series=press.filter(x=>fab&&norm(x.author)===norm(w.author)&&norm(x.title).split('.')[0]===norm(w.title));
  document.title=script(w.title)+' · '+name;
  main.innerHTML='<a class="back" href="#dela">← '+menus().dela+'</a><h1>'+d(w.title)+'</h1>'+local('pisac/'+code(w.author),d(w.author))+' · '+genre(w.genre)+(w.collection?' · '+d(w.collection):'')+(fab?' · '+e(w.year)+' · '+external('/stilus/#delo/'+code(w.id),'Stilus'):'')+
- (vita&&w.original_language==='en'?'<p class="notice">'+t('Изворник на енглеском: ','English original: ')+e(w.original_title||w.title)+'. '+t('Српски превод није објављен; права на постојећи превод нису утврђена.','No Serbian translation included; rights in existing translations are not established.')+'</p>':'')+
+ (vita&&w.original_language==='en'?'<p class="notice">'+t('Изворник на енглеском: ','English original: ')+e(w.original_title||w.title)+'. '+(w.related_translation?t('Српски превод је доступан преко Теорије.','The Serbian translation is available through Theoria.'):t('Српски превод није објављен; права на постојећи превод нису утврђена.','No Serbian translation included; rights in existing translations are not established.'))+'</p>':'')+
  (vita&&w.ocr_status?'<p class="notice">'+t('Радни OCR препис; није сравњен са скеном.','Working OCR transcription; not collated with the scan.')+' '+d(w.ocr_status)+'</p>':'')+
- (vita?'<div class="notice">'+dates(w)+view.links(w)+(w.unit_type?'<br>'+t('Појединачни портрет из збирке; није засебна књига.','Individual portrait within a collection, not a separate book.'):'')+'</div>':'')+(w.related_translation?'<div class="actions">'+external(w.related_translation,t('Упоредно читање превода у Theoria','Compare translation in Theoria'),'button')+'</div>':'')+
+ (vita?'<div class="notice">'+dates(w)+view.links(w)+(w.unit_type?'<br>'+t('Појединачни портрет из збирке; није засебна књига.','Individual portrait within a collection, not a separate book.'):'')+'</div>':'')+(w.related_translation?'<div class="actions">'+external(w.related_translation,w.original_language==='en'?t('Упоредно читање у Theoria','Compare in Theoria'):t('Упоредно читање превода у Theoria','Compare translation in Theoria'),'button')+'</div>':'')+
  (w.bibliography_only?'<p class="notice">'+t('Није пронађен проверен целокупан текст; запис није урачунат у текстуални корпус.','No verified complete text located; excluded from the textual corpus.')+'</p>':'')+buttons(w)+source(w)+(series.length?'<details><summary>'+t('У периодици','In periodicals')+' · '+series.length+'</summary>'+series.map(pressRow).join('')+'</details>':'')+
  (a?'<div id="reader"></div>':'<div class="notice">'+(failed?t('Текст није учитан. Проверите извор или покушајте поново.','Text unavailable. Check the source or try again.'):w.analysis_only?t('Извор је у Стилусу означен само за анализу.','Stilus marks this source for analysis only.'):t('Ово је запис о издању. Текст је доступан преко извора када га установа нуди.','Edition record. Consult the source for text availability.'))+' '+external(w.parts?wiki(w.parts[0][1]):w.source_url,t('Извор','Source'))+(failed?' <button id="retry">'+t('Понови','Retry')+'</button>':'')+'</div>');
  if($('#retry'))$('#retry').onclick=render;
@@ -106,9 +107,9 @@ async function work(w,anchor,token){
  const groups=drama?people(a):new Map();
  const pos=/^p\d+$/.test(anchor||'')?Math.min(+anchor.slice(1),a.length-1):0;
  const sel=parts.reduce((v,p,i)=>p[2]<=pos?i:v,0);
- $('#reader').innerHTML='<div class="tools"><select id="part" aria-label="'+t('Целина','Section')+'">'+parts.map((p,i)=>'<option value="'+p[2]+'" '+(i===sel?'selected':'')+'>'+(i+1)+' · '+d(p[0].slice(0,76))+'</option>').join('')+'</select>'+(drama?'<select id="speaker" aria-label="'+menus().lica+'"><option value="">'+t('Сва лица','All characters')+'</option>'+options([...groups.keys()])+'</select>':'')+'<input type="search" id="inside" placeholder="'+t('У тексту','Within text')+'"><button id="find">'+t('Нађи','Find')+'</button></div><div id="hits"></div><div class="actions">'+(w.tei?external(w.source_url,'TEI XML'):w.text_files?.length?'<button id="full-txt" type="button">TXT ↓</button>':'<a download href="'+e(w.text||w.id+'.txt')+'">TXT ↓</a>')+'<button id="alphabet">'+(lang==='sr-Cyrl'?'Lat':'Ћир')+'</button></div>'+(drama&&en?'<div class="drama-translation"><div class="actions" role="group" aria-label="'+t('Начин читања','Reading mode')+'"><button type="button" data-mode="sr" aria-pressed="true">'+t('Изворник','Original')+'</button><button type="button" data-mode="en" aria-pressed="false">'+t('Енглески превод','English translation')+'</button><button type="button" data-mode="both" aria-pressed="false">'+t('Упоредно читање','Compare')+'</button><a download href="'+e(translations[w.id].path)+'">EN TXT ↓</a></div><p class="notice">'+t('Целовит машински превод; проверена покривеност изворника, без људске филолошке ревизије. Превод може садржати грешке.','Complete machine translation; source coverage checked, no human philological review. Translation may contain errors.')+' '+e(translations[w.id].method)+' · '+e(translations[w.id].review_status)+' '+external('/?lang='+lang+'#o-prevodjenju',t('О превођењу','About translation'))+'</p></div>':drama&&translations[w.id]?'<p class="notice">'+t('Превод није учитан или није усклађен са овом верзијом извора.','Translation is unavailable or not aligned to this source revision.')+'</p>':'')+'<article></article><div class="actions" id="paging"></div>';
+ $('#reader').innerHTML='<div class="tools"><select id="part" aria-label="'+t('Целина','Section')+'">'+parts.map((p,i)=>'<option value="'+p[2]+'" '+(i===sel?'selected':'')+'>'+(i+1)+' · '+d(p[0].slice(0,76))+'</option>').join('')+'</select>'+(drama?'<select id="speaker" aria-label="'+menus().lica+'"><option value="">'+t('Сва лица','All characters')+'</option>'+options([...groups.keys()])+'</select>':'')+'<input type="search" id="inside" placeholder="'+t('У тексту','Within text')+'"><button id="find">'+t('Нађи','Find')+'</button></div><div id="hits"></div><div class="actions">'+(w.tei?external(w.source_url,'TEI XML'):w.text_files?.length?'<button id="full-txt" type="button">TXT ↓</button>':'<a download href="'+e(w.text||w.id+'.txt')+'">TXT ↓</a>')+'<button id="alphabet">'+(lang==='sr-Cyrl'?'Lat':'Ћир')+'</button></div>'+((drama||vita)&&en?'<div class="drama-translation"><div class="actions" role="group" aria-label="'+t('Начин читања','Reading mode')+'"><button type="button" data-mode="sr" aria-pressed="true">'+t('Изворник','Original')+'</button><button type="button" data-mode="en" aria-pressed="false">'+t('Енглески превод','English translation')+'</button><button type="button" data-mode="both" aria-pressed="false">'+t('Упоредно читање','Compare')+'</button><a download href="'+e(translations[w.id].path)+'">EN TXT ↓</a></div><p class="notice">'+t('Целовит машински превод; проверена покривеност изворника, без људске филолошке ревизије. Превод може садржати грешке.','Complete machine translation; source coverage checked, no human philological review. Translation may contain errors.')+' '+e(translations[w.id].method)+' · '+e(translations[w.id].review_status)+(vita?' · '+external('/vita/translations/index.json?v=20261227-vita-translation1',t('Картон превода','Translation provenance')):'')+' '+external('/?lang='+lang+'#o-prevodjenju',t('О превођењу','About translation'))+'</p></div>':(drama||vita)&&translations[w.id]?'<p class="notice">'+t('Превод није учитан или није усклађен са овом верзијом извора.','Translation is unavailable or not aligned to this source revision.')+'</p>':'')+'<article></article><div class="actions" id="paging"></div>';
  if(w.text_files?.length)$('#full-txt').onclick=()=>{const url=URL.createObjectURL(new Blob([a.join('\n')+'\n'],{type:'text/plain;charset=utf-8'}));const aLink=document.createElement('a');aLink.href=url;aLink.download=w.id+'.txt';aLink.click();setTimeout(()=>URL.revokeObjectURL(url),30000)};
- let alphabetMode=lang!=='sr-Cyrl',readingMode=drama&&en&&lang==='en'?'en':'sr';
+ let alphabetMode=lang!=='sr-Cyrl',readingMode=(drama||vita)&&en&&lang==='en'?'en':'sr';
  const go=i=>{const hash='#delo/'+code(w.id)+'/p'+i;if(location.hash===hash)jump(i);else location.hash=hash};
  function jump(i){const x=document.getElementById('p'+i);if(x){x.classList.add('found');x.scrollIntoView({block:'center'})}}
  function draw(){
@@ -119,19 +120,19 @@ async function work(w,anchor,token){
   const p=a[i].trim();if(!p)continue;
   const who=drama?speaker(p):'';
   let text=(who?'<button class="speaker-link" data-speaker="'+e(who)+'">'+renderText(who)+'</button>':'')+renderText(p.slice(who.length));
-  if(vita)text=view.annotateCorrespondence(w,p,renderText);if(vita&&w.related_translation&&i===start)text+=' <a class="epistle-marker translation-margin" href="'+e(w.related_translation)+'" target="_blank" rel="noopener" title="'+t('Превод у Theoria','Translation in Theoria')+'">EN ↗</a>';
+  if(vita)text=view.annotateCorrespondence(w,p,renderText);if(vita&&w.related_translation&&i===start)text+=' <a class="epistle-marker translation-margin" href="'+e(w.related_translation)+'" target="_blank" rel="noopener" title="'+(w.original_language==='en'?t('Упоредно читање у Theoria','Compare in Theoria'):t('Превод у Theoria','Translation in Theoria'))+'">'+(w.original_language==='en'?'SR':'EN')+' ↗</a>';
   if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
-  if(drama&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+e(en[i])+'</p></div></div>';
-  else h+='<p id="p'+i+'"'+(drama&&en&&readingMode==='en'?' lang="en"':'')+'><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+(drama&&en&&readingMode==='en'?e(en[i]):text)+'</p>';
+  if((drama||vita)&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+e(en[i])+'</p></div></div>';
+  else h+='<p id="p'+i+'"'+((drama||vita)&&en&&readingMode==='en'?' lang="en"':'')+'><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+((drama||vita)&&en&&readingMode==='en'?e(en[i]):text)+'</p>';
  }
- $('article').innerHTML=(drama&&en&&readingMode==='both'?'<div class="drama-pair drama-pair-head"><div>'+t('Српски изворник','Serbian original')+'</div><div>'+t('Енглески · машински превод','English · machine translation')+'</div></div>':'')+h;
- $('article').classList.toggle('drama-parallel',!!(drama&&en&&readingMode==='both'));
+ $('article').innerHTML=((drama||vita)&&en&&readingMode==='both'?'<div class="drama-pair drama-pair-head"><div>'+t('Српски изворник','Serbian original')+'</div><div>'+t('Енглески · машински превод','English · machine translation')+'</div></div>':'')+h;
+ $('article').classList.toggle('drama-parallel',!!((drama||vita)&&en&&readingMode==='both'));
  document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===readingMode)));
  $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
  if($('#before'))$('#before').onclick=()=>go(parts[sel-1][2]);if($('#after'))$('#after').onclick=()=>go(parts[sel+1][2]);
  }
  draw();if(drama){$('article').addEventListener('click',ev=>{const b=ev.target.closest('[data-speaker]');if(b)showSpeeches(w,a,b.dataset.speaker)});if($('#speaker'))$('#speaker').addEventListener('change',ev=>{if(ev.target.value)showSpeeches(w,a,ev.target.value)})}if(drama&&en){const margin=document.createElement('div');margin.className='reading-margin';margin.innerHTML='<button data-read="sr" title="'+t('Изворник','Original')+'">SR</button><button data-read="en" title="'+t('Енглески превод','English translation')+'">EN</button><button data-read="both" title="'+t('Упоредно читање','Parallel reading')+'">▥</button>';main.append(margin);margin.onclick=ev=>{const mode=ev.target.closest('[data-read]')?.dataset.read;if(mode){let p=[...$('article').querySelectorAll('[id^=p]')].find(el=>el.getBoundingClientRect().bottom>70)?.id;readingMode=mode;draw();if(p)document.getElementById(p)?.scrollIntoView({block:'center'})}}}if(anchor)requestAnimationFrame(()=>jump(pos));
- if(drama&&en)document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.onclick=()=>{readingMode=b.dataset.mode;draw()});
+ if((drama||vita)&&en)document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.onclick=()=>{const p=[...$('article').querySelectorAll('[id^=p]')].find(el=>el.getBoundingClientRect().bottom>70)?.id;readingMode=b.dataset.mode;draw();if(p)document.getElementById(p)?.scrollIntoView({block:'nearest'})});
  $('#alphabet').onclick=()=>{alphabetMode=!alphabetMode;$('#alphabet').textContent=alphabetMode?'Ћир':'Lat';draw()};
  $('#part').onchange=ev=>go(+ev.target.value);
  function find(){
@@ -226,7 +227,7 @@ const artReady=new Promise(resolve=>{
  if(vita){resolve();return}
  picture.src='/gens/art/'+art[0]+'.jpg';
 });
-Promise.all([read('catalog.json?v=20261227-vita9').then(JSON.parse),vita?[]:read('/acta/data/contributions.json').then(JSON.parse).catch(()=>[]),(!location.hash||location.hash==='#dela')?artReady:null,drama?read('translations/index.json').then(JSON.parse).catch(()=>({})):{}]).then(async ([a,b,_art,tr])=>{
+Promise.all([read('catalog.json?v=20261227-vita9').then(JSON.parse),vita?[]:read('/acta/data/contributions.json').then(JSON.parse).catch(()=>[]),(!location.hash||location.hash==='#dela')?artReady:null,(drama||vita)?read('translations/index.json?v=20261227-vita-translation1').then(JSON.parse).catch(()=>({})):{}]).then(async ([a,b,_art,tr])=>{
  translations=tr;
  works=a;
  if(vita&&!window.vitaViews){
@@ -234,7 +235,7 @@ Promise.all([read('catalog.json?v=20261227-vita9').then(JSON.parse),vita?[]:read
   style.rel='stylesheet';style.href='/vita/vita.css?v=26a';document.head.append(style);
   await import('/vita/vita.js?v=26c');
  }
- if(vita)view=window.vitaViews({$,main,works,e,code,d,t,local,external,menus,genre,title,catalog,uniq,script,active:n=>rev===n,cy:()=>lang==='sr-Cyrl'});
+ if(vita)view=window.vitaViews({$,main,works,translations,e,code,d,t,local,external,menus,genre,title,catalog,uniq,script,active:n=>rev===n,cy:()=>lang==='sr-Cyrl'});
  press=b.filter(w=>w.type===(drama?'theatre':'prose'));ready=true;render()
 }).catch(error);
 })();
