@@ -399,5 +399,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves period attitudes, dialogue, songs, preface, and scene labels; ACT III heading absent in source, with scene numbering restarting after second curtain.",
     "segments": 626,
     "rights_evidence": "Jovan Sterija Popović, Zla žena, 1838 edition, BMS historical catalogue https://digital.bms.rs/ebiblioteka/publications/view/4540 and NBS historical edition https://digitalna.nb.rs/view/URN:NB:RS:SD_41625DEA63EA7F55572F33918BAC9CB7."
+  },
+  "d2-37446e4bb1cac": {
+    "path": "translations/d2-37446e4bb1cac.en.txt",
+    "source_sha256": "9452159b04b61d90bbe98b8c870df303171a2687e59a64f8c5c3232e98bc33c5",
+    "translation_sha256": "6a8f33edc7c5e642adf7686ccc885a57adaf32065600ef92094e8e6a5557bfa9",
+    "lines": 839,
+    "words": 11268,
+    "source_words": 9186,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Empty speaker cue in source retained, three parts retained, ending independently verified against source's final scene 23.",
+    "segments": 839,
+    "rights_evidence": "Jovan Sterija Popović, Ženidba i udadba, 1853 printed Pozorištna dela vol.3 (historical BMS catalogue), https://gorasavina.com/jovan-sterija-popovic-pozoristna-dela-sv-3-ajduci-zenidba-i-udadba/; explicit public-domain statement on Serbian Wikisource."
   }
 }
