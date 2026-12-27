@@ -542,5 +542,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves paratext, verse, character-specific pseudo-French/German, mock-Slavonic and Slovak dialogue; some multilingual puns necessarily approximate.",
     "segments": 1096,
     "rights_evidence": "Jovan Sterija Popović died 1856; historical 1838 printed work catalogued by National Library of Serbia https://digitalna.nb.rs/sf/NBS/RukopisiIKnjige/stara_stampana?author=&year=1838 ; source authorial preface (1830), addendum (1837), and three acts."
+  },
+  "d2-a6ad75af78293": {
+    "path": "translations/d2-a6ad75af78293.en.txt",
+    "source_sha256": "f8f18cd130fef7e6a9c33c6dd48a181f86edb5a741f63a4b1af897fb05e544ed",
+    "translation_sha256": "3f6d626d83be2c1ed51855847d08ad406a44f71be4687a34d76a5fa20cc42d57",
+    "lines": 171,
+    "words": 4054,
+    "source_words": 3607,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves stage directions, cultural vocabulary, verse in the historic printed play and final date.",
+    "segments": 171,
+    "rights_evidence": "Svetozar Ćorović died 1919; published in Dubrovnik in 1907 as documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689 ; authorial date 1906, no modern adaptations."
   }
 }
