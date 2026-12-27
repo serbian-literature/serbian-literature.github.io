@@ -11,7 +11,7 @@
 .sl-reader-status:empty{display:none}.sl-reader-status{margin-top:.45rem}.sl-epub-choices:not([hidden]){margin-top:.55rem}.sl-epub-choices[hidden]{display:none!important}
 .sl-reader-continue{margin:.6rem auto;padding:.45rem;max-width:75rem;text-align:center}.sl-reader-continue a{color:inherit;text-decoration:underline}
 .sl-reader-content{font-size:calc(var(--sl-reader-base,1rem) * var(--sl-reader-scale))!important;overflow-wrap:anywhere}
-.sl-reader-content :is(p,.paragraph,.verse-text,.verse-line,.tale-prose,.speech-text){font-size:1em!important}
+.sl-reader-content :is(p,.passage,.vline,.paragraph,.verse-text,.verse-line,.tale-prose,.speech-text){font-size:1em!important}
 .sl-reader-dark .sl-reader-content,.sl-reader-dark .sl-reader-tools{background:var(--sl-reader-night)!important;color:var(--sl-reader-night-text)!important;border-color:#5b626c!important}
 .sl-reader-dark .sl-reader-content :is(p,div,section,article,.verse-text,.paragraph,.line,.verse,.tale-prose){color:inherit!important;background-color:transparent!important}
 .sl-reader-dark .sl-reader-content a,.sl-reader-dark .sl-reader-content button{color:var(--sl-reader-night-link)!important}
