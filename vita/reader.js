@@ -119,7 +119,7 @@ async function work(w,anchor,token){
   const p=a[i].trim();if(!p)continue;
   const who=drama?speaker(p):'';
   let text=(who?'<button class="speaker-link" data-speaker="'+e(who)+'">'+renderText(who)+'</button>':'')+renderText(p.slice(who.length));
-  if(vita)text+=view.passageLetter(w,p,i);if(vita&&w.related_translation&&i===start)text+=' <a class="epistle-marker translation-margin" href="'+e(w.related_translation)+'" target="_blank" rel="noopener" title="'+t('Превод у Theoria','Translation in Theoria')+'">EN ↗</a>';
+  if(vita)text=view.annotateCorrespondence(w,p,renderText);if(vita&&w.related_translation&&i===start)text+=' <a class="epistle-marker translation-margin" href="'+e(w.related_translation)+'" target="_blank" rel="noopener" title="'+t('Превод у Theoria','Translation in Theoria')+'">EN ↗</a>';
   if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
   if(drama&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+e(en[i])+'</p></div></div>';
   else h+='<p id="p'+i+'"'+(drama&&en&&readingMode==='en'?' lang="en"':'')+'><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+(drama&&en&&readingMode==='en'?e(en[i]):text)+'</p>';

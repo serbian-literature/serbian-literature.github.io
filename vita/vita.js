@@ -47,7 +47,7 @@ function cover(list,h){
  return '<section class="vcover '+(a?'single':'')+'"><div><div class="tag">'+(a?menus().pisci:t('Дигитална читаоница','Digital reading room'))+'</div><h1>'+(h||t('Мемоарска, биографска и путописна проза','Life writing, biography and travel'))+'</h1><p>'+(a?uniq(list.map(w=>w.genre)).map(genre).join(' · '):t('Аутобиографије, мемоари, дневници, путописи, градске хронике и биографски портрети.','Autobiographies, memoirs, diaries, travel writing, urban chronicles and biographical portraits.'))+'</p>'+(!a?'<p class="context">'+t('Појединачни насловљени биографски портрети из збирки рачунају се као текстови, не као засебне књиге.','Individually titled biographical portraits from collections count as texts, not separate books.')+'</p>':'')+'<div class="stats">'+[['dela',list.length],...a?[]:[['pisci',names.length]],['mesta',uniq(list.flatMap(linked)).length]].map(([r,n])=>'<a href="#'+r+'">'+menus()[r]+' <strong>'+n+'</strong></a>').join('')+'</div></div><div class="strip">'+people.map(n=>'<a href="#'+(a?'o':'pisac/'+code(n))+'" aria-label="'+d(n)+'">'+pic(n)+'</a>').join('')+'</div></section>'
 }
 function card(w,note='',para){
- return '<div class="vcard"><div class="vbody"><small>'+genre(w.genre)+(w.year?' · '+d(w.year):'')+(w.original_language==='en'?' · EN':'')+(w.ocr_status?' · OCR':'')+'</small><h3>'+local('delo/'+code(w.id)+(para==null?'':'/p'+para),d(w.title),'openwork')+'</h3>'+local('pisac/'+code(w.author),d(w.author),'va')+(w.collection?'<small>'+d(w.collection)+'</small>':'')+(note?'<div class="context">'+note+'</div>':'')+'</div><div class="vbase">'+(linked(w).map(placeLink).join(' · ')||'')+'<small>'+w.words.toLocaleString('sr-Latn')+' '+t('речи','words')+'</small></div></div>'
+ return '<div class="vcard" data-sl-availability="'+(w.bibliography_only?'bibliographic':(w.parts||w.text||w.local_tei)?'local':w.source_url?'external':'bibliographic')+'"><div class="vbody"><small>'+genre(w.genre)+(w.year?' · '+d(w.year):'')+(w.original_language==='en'?' · EN':'')+(w.ocr_status?' · OCR':'')+'</small><h3>'+local('delo/'+code(w.id)+(para==null?'':'/p'+para),d(w.title),'openwork')+'</h3>'+local('pisac/'+code(w.author),d(w.author),'va')+(w.collection?'<small>'+d(w.collection)+'</small>':'')+(note?'<div class="context">'+note+'</div>':'')+'</div><div class="vbase">'+(linked(w).map(placeLink).join(' · ')||'')+'<small>'+w.words.toLocaleString('sr-Latn')+' '+t('речи','words')+'</small></div></div>'
 }
 function eventCard(w,note,para){
  const href='delo/'+code(w.id)+(para==null?'':'/p'+para);
@@ -111,16 +111,42 @@ function historyLabel(ev){
   return x[0]===x[0].toUpperCase()?v.toUpperCase():v
  }))
 }
-let letters=[],documented=[];
+let letters=[],documented=[],correspondence={authors:{},persons:{},relations:{}};
 let fetching=null;
-const ready=async()=>{if(fetching)return fetching;fetching=Promise.all([data('letters-index.json?v=1'),data('events.json?v=3')]).then(([l,r])=>{letters=l;documented=r;return letters}).catch(err=>{fetching=null;console.error('Vita indexes unavailable',err);return []});return fetching};
+const ready=async()=>{if(fetching)return fetching;fetching=Promise.all([data('letters-index.json?v=1'),data('events.json?v=3'),data('correspondence-index.json?v=1').catch(()=>null)]).then(([l,r,c])=>{letters=l;documented=r;if(c)correspondence=c;return letters}).catch(err=>{fetching=null;console.error('Vita indexes unavailable',err);return []});return fetching};
 const letterFind=(author,y)=>letters.filter(r=>r[1]===author&&String(r[3]||'').startsWith(String(y)));
 const letterButton=(w,y)=>letterFind(w.author,y).length?'<button class="epistle-marker" data-letter-author="'+e(w.author)+'" data-letter-year="'+y+'" title="'+t('Писма аутора из исте године','Letters sent by the author in the same year')+'" aria-label="'+t('Писма аутора из исте године','Letters sent by the author in the same year')+'">✎ <span>'+letterFind(w.author,y).length+'</span></button>':'';
 function lettersPanel(author,y){let panel=document.querySelector('#vita-letter-panel');if(!panel){panel=document.createElement('aside');panel.id='vita-letter-panel';document.body.append(panel)}panel.hidden=false;document.body.classList.add('vita-letter-open');const list=letterFind(author,y);panel.innerHTML='<div class="side-head"><div><small>Epistulae</small><h2>'+d(author)+' · '+y+'</h2></div><button id="letter-close" aria-label="'+t('Затвори писма','Close letters')+'">×</button></div><p>'+t('Писма послата исте године. Ово је временска веза, не доказ да се писмо односи на описани догађај.','Letters sent in the same year. This is a temporal connection, not proof that the letter relates to the described event.')+'</p>'+list.map(r=>'<a class="vita-letter-card" href="/epistulae/?lang='+document.documentElement.lang+'#letter/'+code(r[0])+'" target="_blank" rel="noopener"><strong>'+d(t(r[2]||'Прималац неутврђен',r[6]||r[2]||'Recipient unknown'))+'</strong><small>'+d(r[3]||'')+(r[4]?' · '+d(t(r[4],r[7]||r[4])):'')+'</small><p>'+d(t(r[5]||'Почетак писма није доступан.',r[8]||r[5]||'Letter incipit not available.'))+'</p></a>').join('');$('#letter-close').onclick=()=>{panel.hidden=true;document.body.classList.remove('vita-letter-open')};panel.scrollTop=0;$('#letter-close').focus({preventScroll:true})}
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!$('#vita-letter-panel')?.hidden)$('#letter-close')?.click()});
 main.addEventListener('click',ev=>{const b=ev.target.closest('[data-letter-author]');if(b){ev.preventDefault();lettersPanel(b.dataset.letterAuthor,+b.dataset.letterYear)}});
 window.addEventListener('hashchange',()=>{const p=$('#vita-letter-panel');if(p)p.hidden=true;document.body.classList.remove('vita-letter-open')});
-function passageLetter(w,text,i){const ys=[...new Set([...(String(text).match(/\b(?:17|18|19|20)\d{2}\b/g)||[]),...documented.filter(x=>x.id===w.id&&x.para===i).map(x=>String(x.year))])];return ys.map(y=>letterButton(w,+y)).join('')}
+function correspondenceLink(params){return '/epistulae/?lang='+encodeURIComponent(document.documentElement.lang)+'#letters?'+new URLSearchParams(params)}
+function purpleNote(label,body,params,renderText){
+ return '<span class="cross-correspondence-note"><button type="button" class="cross-correspondence-trigger" aria-expanded="false">'+renderText(label)+'</button><span class="cross-correspondence-popup"><span>'+body+'</span> <a href="'+e(correspondenceLink(params))+'" target="_blank" rel="noopener">Epistulae ↗</a></span></span>'
+}
+function annotateCorrespondence(w,text,renderText){
+ const a=correspondence.authors[w.author],rel=correspondence.relations[a];if(!rel)return renderText(text);
+ const hits=[],add=(start,end,body,params)=>hits.push({start,end,body,params});
+ const escapeRx=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ for(const [person,pair] of Object.entries(rel.partners||{})){
+  if(!pair.sent)continue; const profile=correspondence.persons[person];if(!profile)continue;
+  for(const alias of profile.aliases||[]){
+   const rx=new RegExp('(?<![\\p{L}])'+escapeRx(alias)+'(?![\\p{L}])','giu');
+   for(const m of text.matchAll(rx))add(m.index,m.index+m[0].length,t('Аутор дела је овој личности слао писма. У Epistulae су доступна писма тог смера.','The author sent letters to this person. Epistulae lists letters in that direction.'),{sender:a,recipient:person});
+  }
+ }
+ const yr=/(?<![\p{L}\d])((?:1[5-9]|20)\d{2})(?:\s*\.?\s*(?:[-–—]|до|to)\s*((?:1[5-9]|20)\d{2}))?(?![\p{L}\d])/giu;
+ for(const m of text.matchAll(yr)){
+  const first=+m[1],last=m[2]?+m[2]:first;if(last<first)continue;
+  if(!Object.entries(rel.years||{}).some(([y,n])=>+y>=first&&+y<=last&&n>0))continue;
+  add(m.index,m.index+m[0].length,t('Аутор је у овом временском распону слао писма. Временска веза не доказује да писма описују исти догађај.','The author sent letters during this period. A temporal connection does not imply the letters describe the same event.'),{sender:a,from:first,to:last});
+ }
+ hits.sort((a,b)=>a.start-b.start||b.end-a.end);let out='',at=0;
+ for(const h of hits){if(h.start<at)continue;out+=renderText(text.slice(at,h.start))+purpleNote(text.slice(h.start,h.end),h.body,h.params,renderText);at=h.end}return out+renderText(text.slice(at))
+}
+main.addEventListener('click',ev=>{const button=ev.target.closest('.cross-correspondence-trigger');if(!button)return;const isOpen=button.getAttribute('aria-expanded')==='true';main.querySelectorAll('.cross-correspondence-trigger[aria-expanded="true"]').forEach(x=>x.setAttribute('aria-expanded','false'));button.setAttribute('aria-expanded',String(!isOpen))});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')main.querySelectorAll('.cross-correspondence-trigger[aria-expanded="true"]').forEach(x=>x.setAttribute('aria-expanded','false'))});
+
 async function timeline(token){
  const [base,newHistory]=await Promise.all([data('/theoria/corpus/historical-events.json').catch(()=>[]),data('history.json?v=3'),ready()]);if(!active(token))return;const events=[...base,...newHistory.filter(x=>!base.some(y=>x.year===y.year&&x.scope===y.scope))];
  main.innerHTML=title(menus().hronologija)+'<p>'+t('Два засебна приказа: године објављивања и издвојени датовани догађаји у биографској, мемоарској и путописној грађи. Године писања се не мешају са објављивањем.','Two distinct views: publication years and selected dated events documented in biographical, memoir and travel texts. Composition dates are not treated as publication dates.')+'</p><div class="tools"><button data-axis="publication" aria-pressed="true">'+t('Објављивање дела','Publication')+'</button><button data-axis="events" aria-pressed="false">'+t('Догађаји у текстовима','Events in texts')+'</button><label><input type="checkbox" id="history"> '+t('И године без дела','Include years without works')+'</label></div><div id="years"></div>';let mode='publication';
@@ -134,5 +160,5 @@ async function timeline(token){
  main.querySelectorAll('[data-axis]').forEach(b=>b.onclick=()=>{mode=b.dataset.axis;main.querySelectorAll('[data-axis]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});$('#history').onchange=draw;draw()
 }
 
-return {authors,cover,art,place,links,cards,map,timeline,ready,passageLetter}
+return {authors,cover,art,place,links,cards,map,timeline,ready,annotateCorrespondence}
 };

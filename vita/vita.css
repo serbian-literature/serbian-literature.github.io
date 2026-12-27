@@ -62,3 +62,12 @@ output{font-weight:bold;color:var(--tone)}
 .ty .event-source a.openwork{padding-right:0;color:var(--tone);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .ty .timeline-card:has(>.epistle-marker) .event-title{padding-right:36px}
 @media(max-width:730px){.ty .event-card .vbody{padding:28px 16px 12px}.ty .event-card .event-title{font-size:21px}.ty .event-card .event-source{margin:0 16px;font-size:12px}}
+
+/* Cross-corpus notes are separate from editorial/source notes. */
+.cross-correspondence-note{position:relative;display:inline}
+.cross-correspondence-trigger{display:inline;background:none;border:0;border-bottom:1px dotted #8b48a5;padding:0;color:#8b48a5;font:inherit;cursor:pointer}
+.cross-correspondence-trigger:focus-visible{outline:2px solid #8b48a5;outline-offset:2px}
+.cross-correspondence-popup{display:none;position:absolute;left:0;bottom:100%;z-index:20;box-sizing:border-box;width:min(20rem,78vw);max-width:78vw;padding:.8rem 1rem;border:1px solid #8b48a5;background:var(--paper,#fff);color:var(--ink,#29232c);font-size:.85rem;line-height:1.4;box-shadow:0 3px 16px #0003;white-space:normal}
+.cross-correspondence-popup a{color:#8b48a5;text-decoration:underline}
+.cross-correspondence-note:hover .cross-correspondence-popup,.cross-correspondence-note:focus-within .cross-correspondence-popup,.cross-correspondence-trigger[aria-expanded=true]+.cross-correspondence-popup{display:block}
+@media(max-width:650px){.cross-correspondence-popup{position:fixed;left:5vw;bottom:1rem;width:90vw;max-width:90vw}}
