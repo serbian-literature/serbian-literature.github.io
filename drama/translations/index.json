@@ -334,5 +334,18 @@
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves the hosted cast's Milav spelling (Milan in dialogue), and occasional corrupt source phrasing is rendered according to context.",
     "segments": 479,
     "rights_evidence": "Kosta Trifković, Ljubavno pismo, historical 1874 and 1884 printed editions per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; NBS historical edition record https://digitalna.nb.rs/view/URN:NB:RS:ND_343D77D6143D568D7F5823918FAC8452."
+  },
+  "exp-4f51265e93d1": {
+    "path": "translations/exp-4f51265e93d1.en.txt",
+    "source_sha256": "6f0c3ac9b4ac52773d40f1ee8c39c9ee59f8535d868216bc2d8bfed1d18b8982",
+    "translation_sha256": "a52b3319685d745698b6fe0eb44cb681dad2b233a7070b0d90374c0fbdd720f9",
+    "lines": 458,
+    "words": 7306,
+    "source_words": 6249,
+    "status": "complete",
+    "method": "AI literary translation by ChatGPT, line-aligned",
+    "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Historical satirical medical terminology belongs to fictional dialogue, not medical advice. Source pseudo-Latin kept in Latin.",
+    "segments": 458,
+    "rights_evidence": "Jovan Sterija Popović, Simpatija i antipatija ili Čudnovata bolest, first printed 1909 in Dramatski spisi III, confirmed by contemporary SKZ notice 1910 p.106 https://pretraziva.rs/show/sluzbeni-list-srpske-knjizevne-zadruge--1910-01-01.pdf#page=114 and Wikisource public-domain statement."
   }
 }
