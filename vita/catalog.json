@@ -7855,5 +7855,69 @@
       "vita-kosta-hristic-zapisi-starog-beogradjanina-11.txt",
       "vita-kosta-hristic-zapisi-starog-beogradjanina-12.txt"
     ]
+  },
+  {
+    "id": "vita-simo-matavulj-biljeske-jednoga-pisca",
+    "title": "Биљешке једнога писца",
+    "author": "Симо Матавуљ",
+    "genre": "Мемоари",
+    "year": "1923",
+    "edition": "Београд, 1923, према дигиталном снимку издања; стр. 17–269.",
+    "source": "Дигитална библиотека Управе за заједничке послове републичких органа",
+    "source_url": "https://www.uzzpro.gov.rs/doc/biblioteka/digitalna-biblioteka/16.04.2025/Biljeske%20jednog%20pisca%201923.pdf",
+    "license": "Јавни домен — Симо Матавуљ (1852–1908), издање из 1923.",
+    "pages": "17–269",
+    "source_review": "Целовит ауторски текст (253 стране, ауторски увод и седам поглавља), без уводног издавачког текста. Три упоредна OCR преписа, медијана слагања изворних преписа 97,94% (није мера тачности); 141 одобрена упоредна корекција, ручно преписане најслабије стране, исправке штампарских ознака, прелома речи и наслова. Није потпуно сравњено слово по слово; заостале OCR грешке, нарочито код страних речи, су могуће. Снимак издања је доступан на извору за проверу.",
+    "ocr_status": "Троструки OCR · коригован радни препис; потребна даља коректура",
+    "original_language": "sr",
+    "chapter_count": 7,
+    "chapters": [
+      [
+        "17",
+        "I",
+        4
+      ],
+      [
+        "48",
+        "II",
+        272
+      ],
+      [
+        "56",
+        "III",
+        318
+      ],
+      [
+        "86",
+        "IV",
+        494
+      ],
+      [
+        "128",
+        "V",
+        744
+      ],
+      [
+        "168",
+        "VI",
+        1054
+      ],
+      [
+        "181",
+        "VII",
+        1160
+      ]
+    ],
+    "words": 74003,
+    "sha256": "919ac6fa77623868ee6909ef816bf1eb38bd5d071fcf02a2d00d4ef47d30b236",
+    "text_files": [
+      "vita-simo-matavulj-biljeske-jednoga-pisca-01.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-02.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-03.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-04.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-05.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-06.txt",
+      "vita-simo-matavulj-biljeske-jednoga-pisca-07.txt"
+    ]
   }
 ]
