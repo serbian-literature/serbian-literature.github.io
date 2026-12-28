@@ -1,0 +1,321 @@
+{
+  "schema": "drama-criticism-v1",
+  "theoria": [
+    {
+      "id": "T255",
+      "section": "theoria",
+      "title": "О комедији",
+      "title_en": "On Comedy",
+      "author": "Доситеј Обрадовић",
+      "year": "1793",
+      "source": "Dositej Endowment / University Library digital TEI of Sabranа dela (2007); complete authored work or separately titled essay, digital pages 124–124; modern editorial notes removed",
+      "complete": true,
+      "href": "/theoria/#delo/T255/sr"
+    },
+    {
+      "id": "T063",
+      "section": "theoria",
+      "title": "Г. др. Светислав Стефановић као драматичар",
+      "title_en": "Dr Svetislav Stefanović as a Playwright",
+      "author": "Јован Скерлић",
+      "year": "1911",
+      "source": "Pisci i knjige V (1911), printed pp. 123–133; aggregate Pretraživa scan physical pp. 295–305. Volume title page verified.",
+      "complete": true,
+      "href": "/theoria/#delo/T063/sr"
+    },
+    {
+      "id": "T111",
+      "section": "theoria",
+      "title": "О Коштани",
+      "title_en": "On Koštana",
+      "author": "Јован Скерлић",
+      "year": "1901",
+      "source": "Нова искра, 1. новембар 1901. Година трећа. Број 11. Стр. 347–348.",
+      "complete": true,
+      "href": "/theoria/#delo/T111/sr"
+    },
+    {
+      "id": "T062",
+      "section": "theoria",
+      "title": "Прве српске позоришне представе",
+      "title_en": "The First Serbian Theatrical Performances",
+      "author": "Јован Скерлић",
+      "year": "1911",
+      "source": "Pisci i knjige V (1911), printed pp. 19–34; aggregate Pretraživa scan physical pp. 191–206. Volume title page verified.",
+      "complete": true,
+      "href": "/theoria/#delo/T062/sr"
+    },
+    {
+      "id": "T276",
+      "section": "theoria",
+      "title": "Две комедије Марина Држића",
+      "author": "Павле Поповић",
+      "year": "1938",
+      "source": "Из књижевности, 1938; PDF pages 31–64",
+      "complete": true,
+      "href": "/theoria/#delo/T276/sr"
+    },
+    {
+      "id": "T271",
+      "section": "theoria",
+      "title": "Три комедије Ј. С. Поповића",
+      "title_en": "Three Comedies by J. S. Popović",
+      "author": "Павле Поповић",
+      "year": "1921–1928",
+      "source": "Из књижевности, collected independently published studies, 1938; PDF pages 83–108",
+      "complete": true,
+      "href": "/theoria/#delo/T271/sr"
+    },
+    {
+      "id": "T482",
+      "section": "theoria",
+      "title": "А. И. С. Јужин. — Словенски гости",
+      "title_en": "A. I. S. Yuzhin. Slavic Guests",
+      "author": "Драгомир М. Јанковић",
+      "year": "1901",
+      "source": "Српски књижевни гласник, књ. I, св. 4 (1901-03-16), стр. 303–307.",
+      "complete": true,
+      "href": "/theoria/#delo/T482/sr"
+    },
+    {
+      "id": "T508",
+      "section": "theoria",
+      "title": "Војислављево вече",
+      "title_en": "Vojislav’s Evening",
+      "author": "Драгомир М. Јанковић",
+      "year": "1901",
+      "source": "Српски књижевни гласник, књ. II, св. 5 (1901-06-01), стр. 379–384.",
+      "complete": true,
+      "href": "/theoria/#delo/T508/sr"
+    },
+    {
+      "id": "T529",
+      "section": "theoria",
+      "title": "Позоришни преглед: репертоар, приход, „Позоришни лист“",
+      "title_en": "Theatre review: repertoire, revenue, the Theatre Gazette",
+      "author": "Драгомир М. Јанковић",
+      "year": "1901",
+      "source": "Српски књижевни гласник, књ. I, св. 3 (1901), стр. 222–226.",
+      "complete": true,
+      "href": "/theoria/#delo/T529/sr"
+    },
+    {
+      "id": "T540",
+      "section": "theoria",
+      "title": "Аделаида Ристори",
+      "title_en": "Adelaide Ristori",
+      "author": "Драгомир М. Јанковић",
+      "year": "1902",
+      "source": "Драгомир М. Јанковић, Аделаида Ристори, Српски књижевни гласник, књ. V, св. 3 (1902), стр. 218–221.",
+      "complete": true,
+      "href": "/theoria/#delo/T540/sr"
+    },
+    {
+      "id": "T566",
+      "section": "theoria",
+      "title": "Гаврани Ханри Бека (позоришни приказ)",
+      "title_en": "The Crows by Henry Becque (Theatre Review)",
+      "author": "Милан Грол",
+      "year": "1902",
+      "source": "Српски књижевни гласник, књ. VII, св. VII (1902), стр. 546–550, Позоришни преглед; потпис Милан Грол.",
+      "complete": true,
+      "href": "/theoria/#delo/T566/sr"
+    },
+    {
+      "id": "T569",
+      "section": "theoria",
+      "title": "Платонски брак, драма од Жила Леметра",
+      "title_en": "A Platonic Marriage, a drama by Jules Lemaître (Theatre Review)",
+      "author": "Урош Петровић",
+      "year": "1902",
+      "source": "Урош Петровић, Платонски брак, драма од Жила Леметра, Српски књижевни гласник, књ. VII, св. 1 (1902), стр. 67–73.",
+      "complete": true,
+      "href": "/theoria/#delo/T569/sr"
+    },
+    {
+      "id": "T572",
+      "section": "theoria",
+      "title": "Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша",
+      "title_en": "Theatre Review: Performances for Schoolchildren. — Repertoire and Guest Artists. — The Geisha.",
+      "author": "Драгомир М. Јанковић",
+      "year": "1901",
+      "source": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
+      "complete": true,
+      "href": "/theoria/#delo/T572/sr"
+    },
+    {
+      "id": "T571",
+      "section": "theoria",
+      "title": "Под старост Бранислава Нушића (позоришни приказ)",
+      "title_en": "In Old Age by Branislav Nušić (Theatre Review)",
+      "author": "Милан Грол",
+      "year": "1903",
+      "source": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
+      "complete": true,
+      "href": "/theoria/#delo/T571/sr"
+    }
+  ],
+  "actaDuplicates": {
+    "skg-1901-01-03-029": "T529",
+    "skg-1901-01-04-043": "T482",
+    "skg-1901-02-05-102": "T508",
+    "skg-1901-02-06-116": "T572"
+  },
+  "links": {
+    "d2-470d5f0a653eb": [
+      {
+        "id": "T111",
+        "section": "theoria",
+        "title": "О Коштани",
+        "author": "Јован Скерлић",
+        "kind": "criticism",
+        "excerpt": "Цела је прича проста. Коштана је Циганка, певачица и играчица, она оличује буран, весео живот, плаху раздраганост младости. Она је једна од оних лепота од чијега",
+        "paragraph": "p-23f2a5a54b080fae-1",
+        "sha256": "1ce98b52675e871a31ba1b728f6d293e51efbc361c3c57c9724de7e0d1c07dc1",
+        "href": "/theoria/#delo/T111/sr/p-23f2a5a54b080fae-1/q-bda202facc77eedd/%D0%A6%D0%B5%D0%BB%D0%B0%20%D1%98%D0%B5%20%D0%BF%D1%80%D0%B8%D1%87%D0%B0%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B0.%20%D0%9A%D0%BE%D1%88%D1%82%D0%B0%D0%BD%D0%B0%20%D1%98%D0%B5%20%D0%A6%D0%B8%D0%B3%D0%B0%D0%BD%D0%BA%D0%B0%2C%20%D0%BF%D0%B5%D0%B2%D0%B0%D1%87%D0%B8%D1%86%D0%B0%20%D0%B8%20%D0%B8%D0%B3%D1%80%D0%B0%D1%87%D0%B8%D1%86%D0%B0%2C%20%D0%BE%D0%BD%D0%B0%20%D0%BE%D0%BB%D0%B8%D1%87%D1%83%D1%98%D0%B5%20%D0%B1%D1%83%D1%80%D0%B0%D0%BD%2C%20%D0%B2%D0%B5%D1%81%D0%B5%D0%BE%20%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%2C%20%D0%BF%D0%BB%D0%B0%D1%85%D1%83%20%D1%80%D0%B0%D0%B7%D0%B4%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%BE%D1%81%D1%82%20%D0%BC%D0%BB%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B8.%20%D0%9E%D0%BD%D0%B0%20%D1%98%D0%B5%20%D1%98%D0%B5%D0%B4%D0%BD%D0%B0%20%D0%BE%D0%B4%20%D0%BE%D0%BD%D0%B8%D1%85%20%D0%BB%D0%B5%D0%BF%D0%BE%D1%82%D0%B0%20%D0%BE%D0%B4%20%D1%87%D0%B8%D1%98%D0%B5%D0%B3%D0%B0"
+      },
+      {
+        "id": "skg-1901-04-04-222",
+        "section": "acta",
+        "title": "Чергашки живот. — Коштана. — Јуришић. — Милан Стојићевић",
+        "author": "Драгомир М. Јанковић",
+        "kind": "bibliographic",
+        "href": "/acta/#prilog/skg-1901-04-04-222",
+        "source": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n321/mode/1up"
+      }
+    ],
+    "d2-98dfaf32eb0ba": [
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "criticism",
+        "excerpt": ", као и другг по-\nтребне напомене.\n1. — Зла жена\nУ предговору Зле жене Стерија каже да је\nидеја ове комедије иста која се налази „у књигама\nславног Вајсе”. Ту он мисли на Христиа",
+        "paragraph": "p-d2f5bf9fa53d10a5-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-d2f5bf9fa53d10a5-1/q-f9697ab7e85a4685/%2C%20%D0%BA%D0%B0%D0%BE%20%D0%B8%20%D0%B4%D1%80%D1%83%D0%B3%D0%B3%20%D0%BF%D0%BE-%0A%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%B5%20%D0%BD%D0%B0%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B5.%0A1.%20%E2%80%94%20%D0%97%D0%BB%D0%B0%20%D0%B6%D0%B5%D0%BD%D0%B0%0A%D0%A3%20%D0%BF%D1%80%D0%B5%D0%B4%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%83%20%D0%97%D0%BB%D0%B5%20%D0%B6%D0%B5%D0%BD%D0%B5%20%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D1%98%D0%B0%20%D0%BA%D0%B0%D0%B6%D0%B5%20%D0%B4%D0%B0%20%D1%98%D0%B5%0A%D0%B8%D0%B4%D0%B5%D1%98%D0%B0%20%D0%BE%D0%B2%D0%B5%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%98%D0%B5%20%D0%B8%D1%81%D1%82%D0%B0%20%D0%BA%D0%BE%D1%98%D0%B0%20%D1%81%D0%B5%20%D0%BD%D0%B0%D0%BB%D0%B0%D0%B7%D0%B8%20%E2%80%9E%D1%83%20%D0%BA%D1%9A%D0%B8%D0%B3%D0%B0%D0%BC%D0%B0%0A%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%20%D0%92%D0%B0%D1%98%D1%81%D0%B5%E2%80%9D.%20%D0%A2%D1%83%20%D0%BE%D0%BD%20%D0%BC%D0%B8%D1%81%D0%BB%D0%B8%20%D0%BD%D0%B0%20%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0"
+      }
+    ],
+    "exp-10d29f437d21": [
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "criticism",
+        "excerpt": "II. — Превара за превару\nПревара за превард могла би такође водити\nпорекло из немачке књижевности. Има четири не-\nмачке комедије с краја XVIII и почетка X",
+        "paragraph": "p-078513027c1e921e-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-078513027c1e921e-1/q-2c1cab230cc0946f/II.%20%E2%80%94%20%D0%9F%D1%80%D0%B5%D0%B2%D0%B0%D1%80%D0%B0%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B5%D0%B2%D0%B0%D1%80%D1%83%0A%D0%9F%D1%80%D0%B5%D0%B2%D0%B0%D1%80%D0%B0%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B5%D0%B2%D0%B0%D1%80%D0%B4%20%D0%BC%D0%BE%D0%B3%D0%BB%D0%B0%20%D0%B1%D0%B8%20%D1%82%D0%B0%D0%BA%D0%BE%D1%92%D0%B5%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B8%0A%D0%BF%D0%BE%D1%80%D0%B5%D0%BA%D0%BB%D0%BE%20%D0%B8%D0%B7%20%D0%BD%D0%B5%D0%BC%D0%B0%D1%87%D0%BA%D0%B5%20%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8.%20%D0%98%D0%BC%D0%B0%20%D1%87%D0%B5%D1%82%D0%B8%D1%80%D0%B8%20%D0%BD%D0%B5-%0A%D0%BC%D0%B0%D1%87%D0%BA%D0%B5%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%98%D0%B5%20%D1%81%20%D0%BA%D1%80%D0%B0%D1%98%D0%B0%20XVIII%20%D0%B8%20%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%BA%D0%B0%20X"
+      }
+    ],
+    "exp-05fd01ce5e60": [
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "criticism",
+        "excerpt": "1 јануар).\nšii. — Волшебни магарац\nУ Волшебном магарцу шала је ђачка, младић-\nска; то је модерна Новеља од Станца. Сељак веже\nсвог магарца и заспи. Ђаци се привуку и укр,аду\nга; један од њих Јаков,",
+        "paragraph": "p-cce9c2f8904c67d0-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-cce9c2f8904c67d0-1/q-298b43b1488f74aa/1%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80).%0A%C5%A1ii.%20%E2%80%94%20%D0%92%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D0%B8%20%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D0%B0%D1%86%0A%D0%A3%20%D0%92%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D1%86%D1%83%20%D1%88%D0%B0%D0%BB%D0%B0%20%D1%98%D0%B5%20%D1%92%D0%B0%D1%87%D0%BA%D0%B0%2C%20%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D1%9B-%0A%D1%81%D0%BA%D0%B0%3B%20%D1%82%D0%BE%20%D1%98%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B0%20%D0%9D%D0%BE%D0%B2%D0%B5%D1%99%D0%B0%20%D0%BE%D0%B4%20%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B0.%20%D0%A1%D0%B5%D1%99%D0%B0%D0%BA%20%D0%B2%D0%B5%D0%B6%D0%B5%0A%D1%81%D0%B2%D0%BE%D0%B3%20%D0%BC%D0%B0%D0%B3%D0%B0%D1%80%D1%86%D0%B0%20%D0%B8%20%D0%B7%D0%B0%D1%81%D0%BF%D0%B8.%20%D0%82%D0%B0%D1%86%D0%B8%20%D1%81%D0%B5%20%D0%BF%D1%80%D0%B8%D0%B2%D1%83%D0%BA%D1%83%20%D0%B8%20%D1%83%D0%BA%D1%80%2C%D0%B0%D0%B4%D1%83%0A%D0%B3%D0%B0%3B%20%D1%98%D0%B5%D0%B4%D0%B0%D0%BD%20%D0%BE%D0%B4%20%D1%9A%D0%B8%D1%85%20%D0%88%D0%B0%D0%BA%D0%BE%D0%B2%2C"
+      }
+    ],
+    "bib-8490ce98d0fa0": [
+      {
+        "id": "T571",
+        "section": "theoria",
+        "title": "Под старост Бранислава Нушића (позоришни приказ)",
+        "author": "Милан Грол",
+        "kind": "criticism",
+        "excerpt": "Под старост, цртица у једном чину, од Бранислава Нушића.",
+        "paragraph": "p-221dae2f6b976dd9-1",
+        "sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+        "href": "/theoria/#delo/T571/sr/p-221dae2f6b976dd9-1/q-221dae2f6b976dd9/%D0%9F%D0%BE%D0%B4%20%D1%81%D1%82%D0%B0%D1%80%D0%BE%D1%81%D1%82%2C%20%D1%86%D1%80%D1%82%D0%B8%D1%86%D0%B0%20%D1%83%20%D1%98%D0%B5%D0%B4%D0%BD%D0%BE%D0%BC%20%D1%87%D0%B8%D0%BD%D1%83%2C%20%D0%BE%D0%B4%20%D0%91%D1%80%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D0%B0%20%D0%9D%D1%83%D1%88%D0%B8%D1%9B%D0%B0."
+      }
+    ],
+    "tikva": [
+      {
+        "id": "T062",
+        "section": "theoria",
+        "title": "Прве српске позоришне представе",
+        "author": "Јован Скерлић",
+        "kind": "performance",
+        "excerpt": "атр србски отворио“.\n1 Тога вечера представљала се Покондирена Тиква\nЈована Ст. Поповића.",
+        "paragraph": "p-fed04373fac7352a-1",
+        "sha256": "69d84f415a2ee00ba679be0464f39178a3ac1789c5467f22f2bb7760ff8f80db",
+        "href": "/theoria/#delo/T062/sr/p-fed04373fac7352a-1/q-8d42c3038c8cbbf1/%D0%B0%D1%82%D1%80%20%D1%81%D1%80%D0%B1%D1%81%D0%BA%D0%B8%20%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D0%BE%E2%80%9C.%0A1%20%D0%A2%D0%BE%D0%B3%D0%B0%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D1%99%D0%B0%D0%BB%D0%B0%20%D1%81%D0%B5%20%D0%9F%D0%BE%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%80%D0%B5%D0%BD%D0%B0%20%D0%A2%D0%B8%D0%BA%D0%B2%D0%B0%0A%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0%20%D0%A1%D1%82.%20%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0."
+      },
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "mention",
+        "excerpt": "ажа и паралажа, Тврдица, Зла жена, Покон-\nдирена тиква, Женидба и удадба. Ја сам о њима\nписао само књижевну оцену, естетичку критику. Ако\nсам се том приликом обазирао и на оне Молиеров",
+        "paragraph": "p-0a6bdd518764b743-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-0a6bdd518764b743-1/q-3bf03cf5cc5170be/%D0%B0%D0%B6%D0%B0%20%D0%B8%20%D0%BF%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%B6%D0%B0%2C%20%D0%A2%D0%B2%D1%80%D0%B4%D0%B8%D1%86%D0%B0%2C%20%D0%97%D0%BB%D0%B0%20%D0%B6%D0%B5%D0%BD%D0%B0%2C%20%D0%9F%D0%BE%D0%BA%D0%BE%D0%BD-%0A%D0%B4%D0%B8%D1%80%D0%B5%D0%BD%D0%B0%20%D1%82%D0%B8%D0%BA%D0%B2%D0%B0%2C%20%D0%96%D0%B5%D0%BD%D0%B8%D0%B4%D0%B1%D0%B0%20%D0%B8%20%D1%83%D0%B4%D0%B0%D0%B4%D0%B1%D0%B0.%20%D0%88%D0%B0%20%D1%81%D0%B0%D0%BC%20%D0%BE%20%D1%9A%D0%B8%D0%BC%D0%B0%0A%D0%BF%D0%B8%D1%81%D0%B0%D0%BE%20%D1%81%D0%B0%D0%BC%D0%BE%20%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D1%83%2C%20%D0%B5%D1%81%D1%82%D0%B5%D1%82%D0%B8%D1%87%D0%BA%D1%83%20%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D1%83.%20%D0%90%D0%BA%D0%BE%0A%D1%81%D0%B0%D0%BC%20%D1%81%D0%B5%20%D1%82%D0%BE%D0%BC%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B8%D0%BA%D0%BE%D0%BC%20%D0%BE%D0%B1%D0%B0%D0%B7%D0%B8%D1%80%D0%B0%D0%BE%20%D0%B8%20%D0%BD%D0%B0%20%D0%BE%D0%BD%D0%B5%20%D0%9C%D0%BE%D0%BB%D0%B8%D0%B5%D1%80%D0%BE%D0%B2"
+      }
+    ],
+    "exp-fcc2bc90463a": [
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "mention",
+        "excerpt": "лоритом, онако као што је Кир Ј.ања. српски тврдица. Још кад сам 1902 године писао о Злој же-\nни*) ја сам рекао да је н>ен први чин, тј. онај у\nкојем се нарочито даје карактеристика",
+        "paragraph": "p-c1e12c6dba09c1e3-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-c1e12c6dba09c1e3-1/q-09395554098101bf/%D0%BB%D0%BE%D1%80%D0%B8%D1%82%D0%BE%D0%BC%2C%20%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE%20%D0%BA%D0%B0%D0%BE%20%D1%88%D1%82%D0%BE%20%D1%98%D0%B5%20%D0%9A%D0%B8%D1%80%20%D0%88.%D0%B0%D1%9A%D0%B0.%20%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8%20%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D1%86%D0%B0.%20%D0%88%D0%BE%D1%88%20%D0%BA%D0%B0%D0%B4%20%D1%81%D0%B0%D0%BC%201902%20%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B5%20%D0%BF%D0%B8%D1%81%D0%B0%D0%BE%20%D0%BE%20%D0%97%D0%BB%D0%BE%D1%98%20%D0%B6%D0%B5-%0A%D0%BD%D0%B8*)%20%D1%98%D0%B0%20%D1%81%D0%B0%D0%BC%20%D1%80%D0%B5%D0%BA%D0%B0%D0%BE%20%D0%B4%D0%B0%20%D1%98%D0%B5%20%D0%BD%3E%D0%B5%D0%BD%20%D0%BF%D1%80%D0%B2%D0%B8%20%D1%87%D0%B8%D0%BD%2C%20%D1%82%D1%98.%20%D0%BE%D0%BD%D0%B0%D1%98%20%D1%83%0A%D0%BA%D0%BE%D1%98%D0%B5%D0%BC%20%D1%81%D0%B5%20%D0%BD%D0%B0%D1%80%D0%BE%D1%87%D0%B8%D1%82%D0%BE%20%D0%B4%D0%B0%D1%98%D0%B5%20%D0%BA%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0"
+      },
+      {
+        "id": "skg-1901-02-01-055",
+        "section": "acta",
+        "title": "Кир Јања. — Љерка пл. Шрам. — Српско Народно Позориште са Ечегарајем и Скрибом",
+        "author": "Драгомир М. Јанковић",
+        "kind": "bibliographic",
+        "href": "/acta/#prilog/skg-1901-02-01-055",
+        "source": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n74/mode/1up"
+      },
+      {
+        "id": "skg-1901-02-02-068",
+        "section": "acta",
+        "title": "Репертоар. — Добриновић као Кир Јања",
+        "author": "Драгомир М. Јанковић",
+        "kind": "bibliographic",
+        "href": "/acta/#prilog/skg-1901-02-02-068",
+        "source": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n160/mode/1up"
+      }
+    ],
+    "exp-3e26c5c207df": [
+      {
+        "id": "T271",
+        "section": "theoria",
+        "title": "Три комедије Ј. С. Поповића",
+        "author": "Павле Поповић",
+        "kind": "mention",
+        "excerpt": "ним комедијама његовим; као што\nсу Лажа и паралажа, Тврдица, Зла жена, Покон-\nдирена тиква, Женидба и удадба. Ја сам о њима\nписао само књижевну оцену, естетичку критику. Ако\nсам се",
+        "paragraph": "p-0a6bdd518764b743-1",
+        "sha256": "370805a1b512ac9806233eb8785a2a7a6cf2fed7475136f6b6d67a453b3b87cf",
+        "href": "/theoria/#delo/T271/sr/p-0a6bdd518764b743-1/q-9185b794384bc30c/%D0%BD%D0%B8%D0%BC%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D1%9A%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BC%3B%20%D0%BA%D0%B0%D0%BE%20%D1%88%D1%82%D0%BE%0A%D1%81%D1%83%20%D0%9B%D0%B0%D0%B6%D0%B0%20%D0%B8%20%D0%BF%D0%B0%D1%80%D0%B0%D0%BB%D0%B0%D0%B6%D0%B0%2C%20%D0%A2%D0%B2%D1%80%D0%B4%D0%B8%D1%86%D0%B0%2C%20%D0%97%D0%BB%D0%B0%20%D0%B6%D0%B5%D0%BD%D0%B0%2C%20%D0%9F%D0%BE%D0%BA%D0%BE%D0%BD-%0A%D0%B4%D0%B8%D1%80%D0%B5%D0%BD%D0%B0%20%D1%82%D0%B8%D0%BA%D0%B2%D0%B0%2C%20%D0%96%D0%B5%D0%BD%D0%B8%D0%B4%D0%B1%D0%B0%20%D0%B8%20%D1%83%D0%B4%D0%B0%D0%B4%D0%B1%D0%B0.%20%D0%88%D0%B0%20%D1%81%D0%B0%D0%BC%20%D0%BE%20%D1%9A%D0%B8%D0%BC%D0%B0%0A%D0%BF%D0%B8%D1%81%D0%B0%D0%BE%20%D1%81%D0%B0%D0%BC%D0%BE%20%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D1%83%2C%20%D0%B5%D1%81%D1%82%D0%B5%D1%82%D0%B8%D1%87%D0%BA%D1%83%20%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D1%83.%20%D0%90%D0%BA%D0%BE%0A%D1%81%D0%B0%D0%BC%20%D1%81%D0%B5"
+      }
+    ],
+    "exp-70a596bb7694": [
+      {
+        "id": "T040",
+        "section": "theoria",
+        "title": "Родољупци — предговор",
+        "author": "Јован Стерија Поповић",
+        "kind": "preface",
+        "excerpt": "Настојеће позорје нисам измислио, него све што се у њему находи, пак и саме изразе и речи, покупио сам које из живота, које из новина: и читатељи ће се из гдекојих",
+        "paragraph": "p-efcec8a986681bf4-1",
+        "sha256": "86dbf2bd38e67ac3d656afd00ce6d560287c06319025add6d2f832be3e1fba5a",
+        "href": "/theoria/#delo/T040/sr/p-efcec8a986681bf4-1/q-efcec8a986681bf4/%D0%9D%D0%B0%D1%81%D1%82%D0%BE%D1%98%D0%B5%D1%9B%D0%B5%20%D0%BF%D0%BE%D0%B7%D0%BE%D1%80%D1%98%D0%B5%20%D0%BD%D0%B8%D1%81%D0%B0%D0%BC%20%D0%B8%D0%B7%D0%BC%D0%B8%D1%81%D0%BB%D0%B8%D0%BE%2C%20%D0%BD%D0%B5%D0%B3%D0%BE%20%D1%81%D0%B2%D0%B5%20%D1%88%D1%82%D0%BE%20%D1%81%D0%B5%20%D1%83%20%D1%9A%D0%B5%D0%BC%D1%83%20%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%B8%2C%20%D0%BF%D0%B0%D0%BA%20%D0%B8%20%D1%81%D0%B0%D0%BC%D0%B5%20%D0%B8%D0%B7%D1%80%D0%B0%D0%B7%D0%B5%20%D0%B8%20%D1%80%D0%B5%D1%87%D0%B8%2C%20%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%B8%D0%BE%20%D1%81%D0%B0%D0%BC%20%D0%BA%D0%BE%D1%98%D0%B5%20%D0%B8%D0%B7%20%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%B0%2C%20%D0%BA%D0%BE%D1%98%D0%B5%20%D0%B8%D0%B7%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%3A%20%D0%B8%20%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D1%99%D0%B8%20%D1%9B%D0%B5%20%D1%81%D0%B5%20%D0%B8%D0%B7%20%D0%B3%D0%B4%D0%B5%D0%BA%D0%BE%D1%98%D0%B8%D1%85"
+      }
+    ]
+  }
+}
