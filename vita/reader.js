@@ -52,7 +52,7 @@ async function read(url,options){const r=await fetch(url,options);if(!r.ok)throw
 async function sha256(text){return [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text)))].map(n=>n.toString(16).padStart(2,"0")).join("")}
 async function lines(w){
  if(cache.has(w.id))return cache.get(w.id);
- const raw=w.text_files?.length?(await Promise.all(w.text_files.map(read))).join(''):await read(w.tei?w.source_url:w.text||w.id+'.txt');
+ const raw=w.text_files?.length?(await Promise.all(w.text_files.map(url=>read(url)))).join(''):await read(w.tei?w.source_url:w.text||w.id+'.txt');
  let a;
  if(w.tei){
  const xml=new DOMParser().parseFromString(raw,'application/xml'),body=xml.getElementsByTagNameNS('*','body')[0];
