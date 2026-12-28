@@ -18,7 +18,7 @@ function destination(a){
  // Leave application's same-page hash/router contracts untouched.
  if(u.pathname===location.pathname&&u.search===location.search)return;
  if(u.searchParams.get('lang')===current)return;
- u.searchParams.set('lang',current);a.setAttribute('href',u.pathname+u.search+u.hash);
+ u.searchParams.set('lang',current);a.setAttribute('href',/^https?:\/\//i.test(raw)?u.href:u.pathname+u.search+u.hash);
 }
 let frame=0;function scan(){frame=0;for(const a of document.querySelectorAll('a[href]'))destination(a)}
 function schedule(){if(!frame)frame=requestAnimationFrame(scan)}

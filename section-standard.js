@@ -27,7 +27,7 @@ function standardStats(main){
  for(const g of $$('.stats,.corpus-stat-grid,.stats-grid,.statistics-grid',main)){
   const cards=[...g.children].filter(e=>e.matches('.stat,.corpus-stat-card,.stat-card,.statistics-card,.poesia-stat-card')||e.querySelector(':scope > strong,:scope > .stat-content > strong'));
   if(!cards.length||cards.length<2||cards.length!==g.children.length)continue;
-  g.classList.add('sl-standard-stats');g.style.setProperty('--sl-stat-count',String(cards.length));for(const c of cards){c.classList.add('sl-standard-stat');for(const n of $('span,small',c)){const v=text(n),next=v.replace(/^(?:Локални|локални) текстови$/,'Текстови на сајту').replace(/^Lokalni tekstovi$/i,'Tekstovi na sajtu').replace(/^Local texts$/i,'Texts on the site').replace(/^Локални енглески преводи$/i,'Енглески преводи на сајту').replace(/^Lokalni engleski prevodi$/i,'Engleski prevodi na sajtu').replace(/^Local English translations$/i,'English translations on the site');if(next!==v&&n.childElementCount===0)n.textContent=next}}
+  g.classList.add('sl-standard-stats');g.style.setProperty('--sl-stat-count',String(cards.length));for(const c of cards){c.classList.add('sl-standard-stat');for(const n of $$('span,small',c)){const v=text(n),next=v.replace(/^(?:Локални|локални) текстови$/,'Текстови на сајту').replace(/^Lokalni tekstovi$/i,'Tekstovi na sajtu').replace(/^Local texts$/i,'Texts on the site').replace(/^Локални енглески преводи$/i,'Енглески преводи на сајту').replace(/^Lokalni engleski prevodi$/i,'Engleski prevodi na sajtu').replace(/^Local English translations$/i,'English translations on the site');if(next!==v&&n.childElementCount===0)n.textContent=next}}
   if(about()){g.classList.add('sl-about-stats-hidden');g.hidden=true}else if(g.classList.contains('sl-about-stats-hidden')){g.classList.remove('sl-about-stats-hidden');g.hidden=false}
  }
 }
@@ -74,8 +74,11 @@ function saveControls(main){
  for(const b of $$('button.bookmark,button.bookmark-button,button.card-bookmark,button.reader-bookmark,button[data-bookmark],button[data-save],button[id*="bookmark"]',main)){b.classList.add('sl-save-control');if(!b.getAttribute('aria-label')&&b.title)b.setAttribute('aria-label',b.title)}
 }
 function removeDev(main){
+ for(const e of $$('footer span,footer .version,footer .development-label')){
+  const v=text(e);if(dev.test(v))e.classList.add('sl-hide-dev');else if(/\s*[·—–]\s*(?:Развојна верзија|Razvojna verzija|Development version)$/i.test(v))e.textContent=v.replace(/\s*[·—–]\s*(?:Развојна верзија|Razvojna verzija|Development version)$/i,'')
+ }
  if(!home())return;
- for(const e of $('.notify,.notice,.badge,.development-label,.version-label,.status,.eyebrow,.overline',main))if(dev.test(text(e)))e.classList.add('sl-hide-dev');for(const e of $('footer span,footer .version,footer .development-label')){const v=text(e);if(dev.test(v))e.classList.add('sl-hide-dev');else if(/\s*[·—–]\s*(?:Развојна верзија|Razvojna verzija|Development version)$/i.test(v))e.textContent=v.replace(/\s*[·—–]\s*(?:Развојна верзија|Razvojna verzija|Development version)$/i,'')}
+ for(const e of $$('.notify,.notice,.badge,.development-label,.version-label,.status,.eyebrow,.overline',main))if(dev.test(text(e)))e.classList.add('sl-hide-dev');
 }
 function resetSearch(main){
  if(!listRoutes.has(route())||section==='stilus'&&route()==='statistics')return;
