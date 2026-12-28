@@ -45,7 +45,7 @@ const readStore=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{
  putStore=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
 let cfg={size:100,dark:false,...readStore(settingsKey,{})},ctx=null, timer=0, observing=0, pendingRestore=null, scrollTimer=0,lastCaptured=null;
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
-const config={
+const periodicalPage=/\/periodika\.html$/.test(location.pathname),config=periodicalPage?{routes:['periodical'],host:'#reader',panes:'#reader article',toolbar:'#reader'}:{
  theoria:{routes:['delo'],host:'.reader',panes:'.reading-text',toolbar:'.reader .spread'},
  gens:{routes:['delo','pripovetka'],host:'.reader,.tale-reader',panes:'.reader .pane,.tale-reader .tale-prose',toolbar:'.reader,.tale-reader'},
  epistulae:{routes:['letter'],host:'.reader',panes:'.letter-body',toolbar:'.letter-body'},
@@ -58,7 +58,7 @@ const config={
 if(!config)return;
 const uiLang=()=>document.documentElement.lang||'sr-Latn';
 const tx=(lat,en,cy)=>uiLang().startsWith('en')?en:uiLang().includes('Cyrl')||/[Ћћ]/.test(document.querySelector('h1')?.textContent||'')?(cy||lat):lat;
-const route=()=>{let [p,q='']=location.hash.slice(1).split('?');const a=p.split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});return {name:a[0],id:a[1],parts:a,params:new URLSearchParams(q)}};
+const route=()=>{if(periodicalPage){const p=new URLSearchParams(location.search);return {name:'periodical',id:p.get('id'),parts:['periodical',p.get('id')],params:p}}let [p,q='']=location.hash.slice(1).split('?');const a=p.split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});return {name:a[0],id:a[1],parts:a,params:new URLSearchParams(q)}};
 const sameOrigin=(p)=>{let u=new URL(p,location.href);if(u.origin!==location.origin||!/^https?:$/.test(u.protocol))throw Error('Not a hosted source');return u};
 async function exactText(path,sha){const r=await fetch(sameOrigin(path),{cache:'no-cache'});if(!r.ok||/text\/html/i.test(r.headers.get('content-type')||''))throw Error('Text unavailable');let a=await r.arrayBuffer();if(sha&&/^[a-f0-9]{64}$/i.test(sha)){const got=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',a)),x=>x.toString(16).padStart(2,'0')).join('');if(got.toLowerCase()!==sha.toLowerCase())throw Error('Source revision changed')}const out=new TextDecoder('utf-8',{fatal:true}).decode(a);if(!out.trim()||/^\s*<!doctype html/i.test(out))throw Error('Text unavailable');return out}
 const rightsBlocked=w=>/republication.not.cleared|copyright(?:ed| protected)|all rights reserved|permission (?:required|not confirmed|pending)|not (?:licensed|cleared)|rights uncertain|analysis.only|bibliograph|excerpt|abridged|incomplete|partial|linked.only/i.test([w?.rights_status,w?.rights,w?.license,w?.availability,w?.status,w?.completeness,w?.editorial_status,w?.acquisition_status].filter(Boolean).join(' '))||w?.analysis_only||w?.bibliography_only;
@@ -71,7 +71,18 @@ async function theoriaText(w,l){if(w.chapter_manifest){const m=await readChapter
 function option(label,load){return {label,load}}
 async function exportsFor(r){
  const id=r.id, opts=[], page=location.href;
- if(section==='theoria'){
+ if(section==='acta'||periodicalPage){
+  const w=periodicalPage?window.SLPeriodical?.record:db?.rows?.find(x=>x.id===id),i=periodicalPage?window.SLPeriodical?.issue:issue(w?.issue_id);
+  if(!w||w.id!==id||w.text_status!=='complete'||w.serial_part||w.group||!w.sr_path||rightsBlocked(w))return [];
+  const checked=await fetch('/acta/data/epub-rights.json',{cache:'no-cache'}).then(x=>x.ok?x.json():null),record=checked?.schema==='acta-verified-epub-v1'?checked.records?.[id]:null;
+  if(!record||!permitted({rights:record.rights})||record.source_url!==w.source_url)return [];
+  const meta={id,title:w.title,author:w.original_author||w.author||w.printed_attribution||'',source:record.source_url,edition:[i?.journal,i?.volume,i?.date||i?.year,w.printed_pages].filter(Boolean).join(' · '),rights:record.rights,url:page,revision:record.versions.sr.sha256};
+  for(const l of ['sr','en']){
+   const v=record.versions?.[l],p=w[l+'_path'];if(!v||!p||v.path!==(p.startsWith('/')?p:'/acta/'+p)||!/^([a-f0-9]{64})$/.test(v.sha256)||l==='en'&&w.translation_status!=='complete')continue;
+   if(!(periodicalPage?$('#reader article[lang^="'+l+'"]'):$('.reading[lang^="'+l+'"]')))continue;
+   opts.push(option(l.toUpperCase(),async()=>descriptor({...meta,language:l,version:v.sha256,note:l==='en'?'ChatGPT translation; complete published version, not independently reviewed.':''},await exactText(v.path,v.sha256))));
+  }
+ }else if(section==='theoria'){
   let w=works.find(x=>x.id===id);if(w&&r.params.get('edition')==='raw'&&hasReadingEdition(w))w=philRawWork(w);if(!w||rightsBlocked(w)||!permitted(w)||isIncomplete(w))return [];
   const ver=w.sr_reading_path?'reading edition':'source transcription',right=w.rights||w.rights_sr,meta={id,title:w.title_sr||w.title_latn,author:w.author_sr||w.author_latn,source:sourceUrl(w),edition:w.edition_reference_sr||w.source_edition,rights:right,url:page};
   if($('.reading-text[data-pane="sr"]')&&w.sr_path){opts.push(option((['fr','de','en'].includes(w.original_language)?'SR translation':'SR')+' · '+ver,async()=>descriptor({...meta,language:'sr',version:'sr-'+(w.reading_sha256||w.sha256||ver)},await theoriaText(w,'sr'))))}
@@ -98,11 +109,6 @@ async function exportsFor(r){
   const pair=letterMode==='both'?EpPhilology.pair(l,lang,pairID):null, chosen=EpPhilology.selected(l,letterMode,requested,lang), versions=pair?[pair.left,pair.right]:[chosen];
   for(const v of versions){if(!v?.text||rightsBlocked(v)||(!pair&&requested&&requested!==v.versionId))continue;const source=v.source_url||sourceMeta(l),rights=v.rights||l.rights||l.license||l.rights_status||(/archive\.org/.test(source)&&/^vuk-prepiska-v[1-7]-/.test(l.id)?'Public domain historical edition (1907–1913), source attribution retained.':'');
    const tr=v.record?.translations?.find(t=>t.recordId===v.translationId);if(tr&&(tr.completeness!=='full'&&tr.completeness!=='complete'||tr.needsRecheck))continue;if(!source||!permitted({rights}))continue;opts.push(option(v.label||tr?.language||v.mode||'Original',async()=>descriptor({id,title:title(l),author:title(l),language:tr?.language||v.record?.language||v.language||(v.mode==='en'||v.mode==='sr'?v.mode:null)||(letterMode==='en'?'en':l.language||'sr'),version:v.versionId,source,edition:l.source_edition||l.date,rights,url:page,note:[tr?.translator,tr?.translationStatus,tr?.sourceVersionId].filter(Boolean).join(' · ')},v.text)))}
- }else if(section==='acta'){
-  const w=db.rows.find(x=>x.id===id);if(!w?.sr_path||rightsBlocked(w))return [];
-  const i=issue(w.issue_id), right=w.rights||w.license||w.rights_status||i?.rights||i?.license||(w.text_status==='complete'&&/^skg-1901-/.test(w.issue_id)&&/archive\.org/.test(w.source_url||'')?'Public domain historical print (1901); independently transcribed, source attribution retained.':'');if(!permitted({rights:right})||w.text_status!=='complete')return [];
-  const meta={id,title:T(w),author:A(w),source:sourceMeta(w),edition:[issueName(i),i?.date,pages(w)].join(' · '),rights:right,url:page};
-  for(const l of ['sr','en'])if(w[l+'_path']&&$('.reading[lang^="'+l+'"]'))opts.push(option(l.toUpperCase(),async()=>descriptor({...meta,language:l,version:l,note:l==='en'?'ChatGPT translation; as published in Acta':''},await exactText(w[l+'_path'],w[l+'_sha256']||w[l==='sr'?'source_sha256':'translation_sha256']))));
  }else{
   const all=JSON.parse(await exactText('catalog.json')),w=all.find(x=>x.id===id);if(!w||rightsBlocked(w))return [];
   const revisionURL=v=>/^\d+$/.test(String(v))?'https://sr.wikisource.org/w/index.php?oldid='+encodeURIComponent(v):/^https?:\/\//.test(String(v))?String(v):'';
@@ -126,7 +132,7 @@ const textSelectors='.passage, .vline, [data-line], .paragraph, .verse-line, p';
 const visible=e=>!!e&&e.getClientRects().length&&!e.closest('[hidden]');
 const rid=()=>{const r=route();return section+':'+r.name+'/'+r.id};
 function routeURL(){return location.pathname+location.search+location.hash}
-function safeRoute(u){try{const v=new URL(u,location.origin);return v.origin===location.origin&&v.pathname.split('/')[1]===section&&config.routes.includes(v.hash.slice(1).split(/[/?]/)[0])?v:null}catch{return null}}
+function safeRoute(u){try{const v=new URL(u,location.origin);return v.origin===location.origin&&v.pathname.split('/')[1]===section&&(periodicalPage?/\/periodika\.html$/.test(v.pathname)&&!!v.searchParams.get('id'):config.routes.includes(v.hash.slice(1).split(/[/?]/)[0]))?v:null}catch{return null}}
 const cap=obj=>Object.fromEntries(Object.entries(obj).sort((a,b)=>(b[1].time||0)-(a[1].time||0)).slice(0,250));
 function activePane(){return ctx?.panes.find(x=>x.contains(document.activeElement))||ctx?.panes[0]}
 function scrollBox(p){for(let n=p;n&&n!==document.body;n=n.parentElement){const o=getComputedStyle(n).overflowY;if(/auto|scroll/.test(o)&&n.scrollHeight>n.clientHeight+15)return n}return window}
@@ -157,7 +163,7 @@ function showMessage(s){const el=$('.sl-reader-status');if(el)el.textContent=s}
 function updateStyle(){root.style.setProperty('--sl-reader-scale',Math.max(85,Math.min(170,Number(cfg.size)||100))/100);root.classList.toggle('sl-reader-dark',!!cfg.dark&&!!ctx);for(const p of ctx?.panes||[]){if(!p.classList.contains('sl-reader-content')){p.style.setProperty('--sl-reader-base',getComputedStyle(p).fontSize);p.classList.add('sl-reader-content')}}const b=$('#sl-dark');if(b)b.setAttribute('aria-pressed',String(!!cfg.dark));const size=$('#sl-size');if(size){const value=Math.max(85,Math.min(170,Number(cfg.size)||100))+'%';if(size.textContent!==value)size.textContent=value}}
 function setCfg(changes){cfg={...cfg,...changes};putStore(settingsKey,cfg);updateStyle()}
 function setScript(which){
- const isCy=which==='cy', sel=$('#reader-script');
+ const isCy=which==='cy', sel=$('#reader-script');if(periodicalPage&&window.SLPeriodical?.setScript){window.SLPeriodical.setScript(which);return}
  if(section==='gens'&&typeof state!=='undefined'){const r=route(),p=byId.get(duplicateById.get(r.id)?.variant_id||r.id);if(p&&sourceCollection(p)==='sanu'&&p.language_code!=='SH')return showMessage(tx('Ovo izdanje zadržava izvorno pismo.','This edition retains the original script.','Ово издање задржава изворно писмо.'));state.gpTranslit=!isCy;if(r.name==='delo')showReader(r.id,r.parts[2]);else showTale(r.id,r.parts[2]);return}
  if(sel){const val=isCy?'cy':'lat';if(Array.from(sel.options).some(o=>o.value===val)){sel.value=val;sel.dispatchEvent(new Event('change',{bubbles:true}));return}}
  // Existing specialized reader controls and the native site switch preserve source/translation policies.
@@ -180,7 +186,7 @@ function toolbar(){
  let dark=button(tx('Tamna tema','Dark theme','Тамна тема'),null,()=>setCfg({dark:!cfg.dark}));dark.id='sl-dark';
  let resume=button(tx('Nastavi čitanje','Resume reading','Настави читање'),null,()=>{let p=readStore(placeKey,{})[ctx.id];if(p)restore(p);else showMessage(tx('Još nema sačuvanog mesta.','No saved reading position yet.','Још нема сачуваног места.'))});
  let mark=button('★ '+tx('Obeleži mesto','Bookmark','Обележи место'),null,()=>{const p=capture();if(!p)return showMessage(tx('Otvorite tekst da biste obeležili mesto.','Open the text to bookmark a position.','Отворите текст да бисте обележили место.'));const arr=readStore(markKey,[]);if(putStore(markKey,[{...p,uid:Date.now().toString(36)+Math.random().toString(36).slice(2,7)},...arr].slice(0,250))){bookmarksUI(bookmarkList);showMessage(tx('Mesto je sačuvano na ovom uređaju.','Saved on this device.','Место је сачувано на овом уређају.'))}else showMessage(tx('Čuvanje nije dostupno u ovom pregledaču.','Storage is unavailable in this browser.','Чување није доступно у овом прегледачу.'))});
- let epub=button('↓ EPUB',tx('Preuzmi celovit tekst, bez interneta','Download complete text for offline reading','Преузми целовит текст, без интернета'),async()=>{if(epubPanel.hidden===false){epubPanel.hidden=true;return}epubPanel.replaceChildren();epubPanel.hidden=false;epubPanel.textContent=tx('Provera izdanja i prava…','Checking editions and rights…','Провера издања и права…');try{const list=await exportsFor(route());epubPanel.replaceChildren();if(!list.length){epubPanel.textContent=tx('EPUB je dostupan samo za celovite, lokalno objavljene tekstove sa potvrđenim pravima.','EPUB is available only for complete hosted text with verified rights.','EPUB је доступан само за целовите, локално објављене текстове са потврђеним правима.');return}for(const o of list){const b=button(o.label,tx('Preuzmi ovu verziju','Download this version','Преузми ову верзију'),()=>downloadChoice(o,b));epubPanel.append(b)}}catch(e){console.warn('Reader EPUB adapter:',e.message);epubPanel.textContent=tx('Nije moguće potvrditi dostupnu verziju.','Unable to verify the available version.','Није могуће потврдити доступну верзију.')}});
+ let epub=button('↓ EPUB',tx('Preuzmi celovit tekst, bez interneta','Download complete text for offline reading','Преузми целовит текст, без интернета'),async()=>{if(epubPanel.hidden===false){epubPanel.hidden=true;return}epubPanel.replaceChildren();epubPanel.hidden=false;epubPanel.textContent=tx('Provera izdanja i prava…','Checking editions and rights…','Провера издања и права…');try{const list=await exportsFor(route());epubPanel.replaceChildren();if(!list.length){epubPanel.textContent=tx('EPUB je dostupan samo za celovite tekstove sa potvrđenim pravima.','EPUB is available only for complete texts with verified rights.','EPUB је доступан само за целовите текстове са потврђеним правима.');return}for(const o of list){const b=button(o.label,tx('Preuzmi ovu verziju','Download this version','Преузми ову верзију'),()=>downloadChoice(o,b));epubPanel.append(b)}}catch(e){console.warn('Reader EPUB adapter:',e.message);epubPanel.textContent=tx('Nije moguće potvrditi dostupnu verziju.','Unable to verify the available version.','Није могуће потврдити доступну верзију.')}});
  const smaller=button('A−',tx('Smanji slova','Decrease text size','Смањи слова'),()=>setCfg({size:Math.max(85,cfg.size-10)}));
  const larger=button('A+',tx('Povećaj slova','Increase text size','Повећај слова'),()=>setCfg({size:Math.min(170,cfg.size+10)}));
  controls.append(smaller,size,larger,dark,button('Ћир',tx('Ćirilica','Cyrillic','Ћирилица'),()=>setScript('cy')),button('Lat',tx('Latinica','Latin','Латиница'),()=>setScript('lat')),resume,mark,epub);
@@ -195,7 +201,7 @@ function scan(){
  // Shared, optional word-origin reading mode. Only fetch its lightweight
  // control on reader routes; the dictionary remains click-to-load.
  if(r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
-  const el=document.createElement('script');el.id='sl-origin-loader';el.src='/word-origin-loader.js?v=20261228origin1';el.onerror=()=>el.remove();document.head.append(el)
+  const el=document.createElement('script');el.id='sl-origin-loader';el.src='/word-origin-loader.js?v=20261229morph1';el.onerror=()=>el.remove();document.head.append(el)
  }
  const valid=panes.length&&panes.some(p=>anchorNodes(p).length>0)&&!panes.some(x=>x.getAttribute('aria-busy')==='true');
  if(!valid){
