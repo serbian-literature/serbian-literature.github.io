@@ -6,6 +6,8 @@ const code=encodeURIComponent;
 const alphabet=Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш').map((x,i)=>[x,'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
 function lat(s){return String(s??'').replace(/[а-яА-ЯђјљњћџЂЈЉЊЋЏ]/gu,(c,i,a)=>{let v=alphabet[c.toLowerCase()];return !v?c:c===c.toLowerCase()?v:/[А-ЯЂЈЉЊЋЏ]/u.test(a[i+1]||'')?v.toUpperCase():v[0].toUpperCase()+v.slice(1)})}
 function norm(s){return lat(s).toLowerCase().replaceAll('đ','dj').normalize('NFD').replace(/\p{M}/gu,'').replace(/\s+/g,' ').trim()}
+const canonicalAuthor=a=>['jelena j. dimitrijevic','jelena j dimitrijevic','jelena dimitrijevic'].includes(norm(a))?'Јелена Димитријевић':a;
+const authorMatch=(w,q)=>norm(w.title+' '+w.author+' '+(w.source_author||'')+(w.author==='Јелена Димитријевић'?' Јелена Ј. Димитријевић Јелена Ј Димитријевић':'')).includes(q);
 const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const key=sec+'.saved';
 let lang=new URLSearchParams(location.search).get('lang')||get('serbian-literature-lang','sr-Cyrl');
@@ -42,7 +44,7 @@ function catalog(list,heading=''){
  function apply(){
  const q=norm($('#q').value),a=$('#author').value,g=$('#genre').value,o=$('#order').selectedIndex-(fab?0:1),s=$('#scope')?.selectedIndex||0;
  const tf=$('#trfilter')?.selectedIndex||0;
- const found=list.filter(w=>(!tf||(tf===1?!!translations[w.id]:!translations[w.id]))&&(!a||a===w.author)&&(!g||g===w.genre)&&norm(w.title+' '+w.author).includes(q)&&(!s||[true,w.text||w.parts||w.text_files?.length,w.tei,!available(w)][s])).sort((a,b)=>o===-1?(orderRank(a)-orderRank(b)||a.title.localeCompare(b.title,'sr-Cyrl')):o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
+ const found=list.filter(w=>(!tf||(tf===1?!!translations[w.id]:!translations[w.id]))&&(!a||a===w.author)&&(!g||g===w.genre)&&authorMatch(w,q)&&(!s||[true,w.text||w.parts||w.text_files?.length,w.tei,!available(w)][s])).sort((a,b)=>o===-1?(orderRank(a)-orderRank(b)||a.title.localeCompare(b.title,'sr-Cyrl')):o===2?b.words-a.words:o===3?(parseInt(a.year)||9999)-(parseInt(b.year)||9999):lat(o?a.author:a.title).localeCompare(lat(o?b.author:b.title),'sr-Latn'));
  $('#rows').innerHTML='<small>'+t('Број записа','Records')+' · '+found.length+'</small>'+(vita?view.cards(found.slice(0,limit)):'<div class="edition-grid">'+found.slice(0,limit).map(row).join('')+'</div>')+(found.length>limit?'<div class="actions"><button id="more">'+t('Прикажи још','Show more')+'</button></div>':'');
  if($('#more'))$('#more').onclick=()=>{limit+=25;apply()}
  }
@@ -95,7 +97,7 @@ async function work(w,anchor,token){
  (a?'<div id="reader"></div>':'<div class="notice">'+(failed?t('Текст није учитан. Проверите извор или покушајте поново.','Text unavailable. Check the source or try again.'):w.analysis_only?t('Извор је у Стилусу означен само за анализу.','Stilus marks this source for analysis only.'):t('Ово је запис о издању. Текст је доступан преко извора када га установа нуди.','Edition record. Consult the source for text availability.'))+' '+external(w.parts?wiki(w.parts[0][1]):w.source_url,t('Извор','Source'))+(failed?' <button id="retry">'+t('Понови','Retry')+'</button>':'')+'</div>');
  if($('#retry'))$('#retry').onclick=render;
  $('#save').onclick=()=>{if(saved.has(w.id))saved.delete(w.id);else saved.add(w.id);put(key,JSON.stringify([...saved]));$('#save').textContent=saved.has(w.id)?t('Уклони из сачуваног','Remove from saved'):t('Сачувај','Save')};
- $('#cite').onclick=()=>{const text=[w.author,w.title,w.year,w.edition,w.source,w.license,name+' · Serbian Literature',location.href,...(w.parts?w.parts.map(p=>wiki(p[1])):[w.source_url])].filter(Boolean).join('\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=w.id+'-citation.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+ $('#cite').onclick=()=>{const text=[w.source_author||w.author,w.title,w.year,w.edition,w.source,w.license,name+' · Serbian Literature',location.href,...(w.parts?w.parts.map(p=>wiki(p[1])):[w.source_url])].filter(Boolean).join('\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));link.download=w.id+'-citation.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
  if(!a)return;
  if(vita)await view.ready();if(token!==rev)return;
  let parts=w.parts||w.chapters||a.chapters||[];
@@ -178,7 +180,7 @@ function search(){
    const rows=await Promise.all(works.slice(j,j+5).map(async w=>{
     let hits=[];
     if(w.parts||w.text||w.text_files?.length)try{const a=await lines(w);a.forEach((x,i)=>{if(norm(x).includes(q))hits.push(i)})}catch{fail++}
-    if(!hits.length&&!norm(w.title+' '+w.author).includes(q))return '';
+    if(!hits.length&&!authorMatch(w,q))return '';
     count++;return row(w)+(hits.length?'<div class="meta">'+t('Пасуси','Paragraphs')+' ('+hits.length+') · '+hits.slice(0,8).map(i=>local('delo/'+code(w.id)+'/p'+i,i+1)).join(' · ')+'</div>':'')
    }));
    if(!node.isConnected||mine!==run)return;node.insertAdjacentHTML('beforeend',rows.join(''))
@@ -202,7 +204,7 @@ async function render(){
   const w=works.find(w=>w.id===id);if(!w)throw Error('id');busy();await work(w,anchor,token)
  }else if(vita&&r==='pisci')view.authors();
  else if(r==='pisci')main.innerHTML=title(menus().pisci)+tiles(uniq(works.map(w=>w.author)),'pisac','author');
- else if(r==='pisac')catalog(works.filter(w=>w.author===id),d(id));
+ else if(r==='pisac'){const a=canonicalAuthor(id);if(a!==id)history.replaceState(null,'','#pisac/'+code(a));catalog(works.filter(w=>w.author===a),d(a));}
  else if(r==='sacuvano'){if(vita){location.replace('#dela');return;}catalog(works.filter(w=>saved.has(w.id)),menus().sacuvano);}
  else if(r==='mesta'&&vita){busy();await view.map(token)}
  else if(r==='mesto'&&vita)view.place(id);
