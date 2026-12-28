@@ -1,0 +1,3 @@
+Global search snapshot, 28 December 2026.
+Metadata derives from the existing unified catalogue source adapter, the public central author/person index and Theoria concepts. Variant and shared-work links follow catalogue canonical grouping; Acta origin is retained as a secondary collection. Both documented aliases of Jelena Dimitrijević resolve to one central author profile; source-authored names remain in work records.
+No original text or translation is copied into this metadata index. The optional text mode uses the existing N-gram positional concordance: exact forms of 1–5 words in indexed dated originals, preserving document boundaries and exact deduplication. Undated texts, translations and inaccessible source files are not in text-mode scope.

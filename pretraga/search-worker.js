@@ -1,0 +1,19 @@
+'use strict';
+/* The N-gram positional index already contains exact positions in dated originals.
+   This worker reports matching source documents rather than annual aggregates. */
+importScripts('/ngram/worker.js?v=20261228-fast1');
+onmessage=async({data})=>{
+ try{
+  queries=[normal(data.query)];if(queries[0].length<1||queries[0].length>5)throw Error('query length');
+  const sOrder=['theoria','epistulae','poesia','gens','drama','fabula','vita','acta'],selected=sOrder.filter(s=>data.sections.includes(s)),index=await indexJson('manifest.json'),preparing=new Map();
+  for(const s of selected)if(index.sections?.[s])preparing.set(s,prepareIndexed(s,index.sections[s]).then(x=>({value:x}),e=>({error:String(e.message||e)})));
+  let rows=[],seen=new Set(),seenPath=new Set(),failed=[],checked=0,dated=0,words=0;
+  for(const s of selected){let pending=preparing.get(s);if(!pending){failed.push(s);continue}let p=await pending;if(p.error){failed.push(s);continue}const {records,positions}=p.value;
+   let docs=records.filter(d=>d.s==='dated').sort((a,b)=>a.o-b.o),counts=indexedMatches(docs,positions,queries[0]);checked+=records.length;
+   for(let i=0;i<docs.length;i++){let d=docs[i],k=String(d.y)+':'+d.k;if((d.h&&seen.has(d.h))||(d.k&&seenPath.has(k)))continue;if(d.h)seen.add(d.h);if(d.k)seenPath.add(k);dated++;words+=d.n;if(counts[i])rows.push([0,d.t,'',String(d.y),[s],d.u,'local','','',String(counts[i])])}
+   postMessage({kind:'progress',section:s,checked})
+  }
+  rows.sort((a,b)=>Number(b[9])-Number(a[9])||a[1].localeCompare(b[1],'sr'));
+  postMessage({kind:'done',rows,checked,dated,words,failed,date:index.date})
+ }catch(e){postMessage({kind:'error',message:String(e.message||e)})}
+};
