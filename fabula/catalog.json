@@ -562,7 +562,7 @@
   {
     "id": "SRP19012",
     "title": "Ђул-Марикина прикажња : приповетка",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Приповетка",
     "year": 1901,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19012_JelenaD_DjulMarika.xml",
@@ -571,7 +571,8 @@
     "words": 19296,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "SRP19021",
@@ -702,7 +703,7 @@
   {
     "id": "SRP19070",
     "title": "Фати-султан",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Роман",
     "year": 1903,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19070_JelenaD_FatiSultan.xml",
@@ -711,7 +712,8 @@
     "words": 25762,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "SRP19071",
@@ -786,7 +788,7 @@
   {
     "id": "SRP19120",
     "title": "Нове : роман",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Роман",
     "year": 1912,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19120_JelenaD-Nove.xml",
@@ -795,7 +797,8 @@
     "words": 92443,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "SRP19121",
@@ -1234,7 +1237,7 @@
   {
     "id": "SRP1918a",
     "title": "Американка",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Роман",
     "year": 1918,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP1918a_Amerikanka.xml",
@@ -1243,7 +1246,8 @@
     "words": 7770,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "SRP19191",

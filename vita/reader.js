@@ -6,8 +6,8 @@ const code=encodeURIComponent;
 const alphabet=Object.fromEntries(Array.from('абвгдђежзијклљмнњопрстћуфхцчџш').map((x,i)=>[x,'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
 function lat(s){return String(s??'').replace(/[а-яА-ЯђјљњћџЂЈЉЊЋЏ]/gu,(c,i,a)=>{let v=alphabet[c.toLowerCase()];return !v?c:c===c.toLowerCase()?v:/[А-ЯЂЈЉЊЋЏ]/u.test(a[i+1]||'')?v.toUpperCase():v[0].toUpperCase()+v.slice(1)})}
 function norm(s){return lat(s).toLowerCase().replaceAll('đ','dj').normalize('NFD').replace(/\p{M}/gu,'').replace(/\s+/g,' ').trim()}
-const canonicalAuthor=a=>['jelena j. dimitrijevic','jelena j dimitrijevic','jelena dimitrijevic'].includes(norm(a))?'Јелена Димитријевић':a;
-const authorMatch=(w,q)=>norm(w.title+' '+w.author+' '+(w.source_author||'')+(w.author==='Јелена Димитријевић'?' Јелена Ј. Димитријевић Јелена Ј Димитријевић':'')).includes(q);
+const canonicalAuthor=a=>['jelena j. dimitrijevic','jelena j dimitrijevic','jelena dimitrijevic'].includes(norm(a))?'Јелена Ј. Димитријевић':a;
+const authorMatch=(w,q)=>norm(w.title+' '+w.author+' '+(w.source_author||'')+(w.author==='Јелена Ј. Димитријевић'?' Јелена Димитријевић Јелена Ј Димитријевић':'')).includes(q);
 const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const key=sec+'.saved';
 let lang=new URLSearchParams(location.search).get('lang')||get('serbian-literature-lang','sr-Cyrl');

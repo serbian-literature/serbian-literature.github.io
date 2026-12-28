@@ -4076,7 +4076,7 @@
   {
     "id": "vita-dimitrijevic-pisma-indija",
     "title": "Писма из Индије",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Путопис",
     "year": "1928",
     "edition": "Београд, 1928. Штампане стр. 3–31 (оба писма).",
@@ -4103,7 +4103,8 @@
     "ocr_status": "OCR · читљив коригован радни препис; делимично сравњен са штампом",
     "pages": "3–31",
     "events": "1927",
-    "place": "Индија"
+    "place": "Индија",
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "vita-matavulj-boka-i-bokelji",
@@ -6812,7 +6813,7 @@
   {
     "id": "vita-jelena-dimitrijevic-sedam-mora-i-tri-okeana-knjiga-1",
     "title": "Седам мора и три океана — књига I",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Путопис",
     "year": "1940",
     "edition": "Седам мора и три океана: путем око света, прва књига, Државна штампарија, Београд, 1940.",
@@ -7022,7 +7023,8 @@
       "vita-jelena-dimitrijevic-sedam-mora-i-tri-okeana-knjiga-1-07.txt",
       "vita-jelena-dimitrijevic-sedam-mora-i-tri-okeana-knjiga-1-08.txt"
     ],
-    "source_author": "Јелена Ј. Димитријевић"
+    "source_author": "Јелена Ј. Димитријевић",
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "vita-zivojin-misic-moje-uspomene",
@@ -7104,7 +7106,7 @@
   {
     "id": "vita-jelena-dimitrijevic-novi-svet",
     "title": "Нови свет или У Америци годину дана",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Путопис",
     "year": "1934",
     "edition": "Нови свет или У Америци годину дана, Београд, 1934.",
@@ -7325,7 +7327,8 @@
       "vita-jelena-dimitrijevic-novi-svet-08.txt",
       "vita-jelena-dimitrijevic-novi-svet-09.txt"
     ],
-    "source_author": "Јелена Ј. Димитријевић"
+    "source_author": "Јелена Ј. Димитријевић",
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "vita-jovan-ducic-grof-sava-vladislavic",
@@ -7925,7 +7928,7 @@
   {
     "id": "vita-jelena-dimitrijevic-pisma-iz-nisa-o-haremima",
     "title": "Писма из Ниша о харемима",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Путопис",
     "year": "1897",
     "edition": "Београд, Парна радикална штампарија, 1897, стр. 3–225; према фототипском издању из 1986. и оригиналу НБС.",
@@ -8028,12 +8031,13 @@
       "vita-jelena-dimitrijevic-pisma-iz-nisa-o-haremima-03.txt",
       "vita-jelena-dimitrijevic-pisma-iz-nisa-o-haremima-04.txt"
     ],
-    "source_author": "Јелена Ј. Димитријевић"
+    "source_author": "Јелена Ј. Димитријевић",
+    "catalog_author_form": "Јелена Димитријевић"
   },
   {
     "id": "vita-jelena-dimitrijevic-pisma-iz-soluna",
     "title": "Писма из Солуна",
-    "author": "Јелена Димитријевић",
+    "author": "Јелена Ј. Димитријевић",
     "genre": "Путопис",
     "year": "1908–1909",
     "edition": "Прво часописно издање: Српски књижевни гласник, XXI (1908), стр. 801–808, 881–886; XXII (1909), стр. 13–21, 88–96, 171–178, 253–257, 332–336, 415–420, 487–494, 567–577. Упоредна провера са књишким издањем (1918).",
@@ -8105,6 +8109,7 @@
       "vita-jelena-dimitrijevic-pisma-iz-soluna-02.txt",
       "vita-jelena-dimitrijevic-pisma-iz-soluna-03.txt"
     ],
-    "source_author": "Јелена Ј. Димитријевић"
+    "source_author": "Јелена Ј. Димитријевић",
+    "catalog_author_form": "Јелена Димитријевић"
   }
 ]
