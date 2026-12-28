@@ -219,3 +219,6 @@ addEventListener('scroll',onScroll,{capture:true,passive:true});addEventListener
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&ctx&&lastCaptured?.key===ctx.id)save(capture()||lastCaptured)});
 schedule();
 })();
+
+// Global search passage resolver is loaded only for an explicit verified-index link.
+if(typeof document!=='undefined'&&new URLSearchParams(location.search).has('slpos')){const s=document.createElement('script');s.src='/search-passage.js?v=20261228-passage1';document.head.append(s)}
