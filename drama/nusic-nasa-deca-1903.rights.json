@@ -1,0 +1,3273 @@
+{
+  "witness_id": "nusic-nasa-deca-1903",
+  "work_id": "bib-dab7e1f8283c0",
+  "author": "Бранислав Нушић (1864–1938)",
+  "edition": "Бранислав Ђ. Нушић, Наша деца: хумореска у једном чину, Дело, књ. XXVII, Београд, 1903, стр. 209–222.",
+  "source_url": "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216",
+  "rights_summary": "The exact underlying original literary text printed in 1903 is public domain in Serbia and USA (author died 1938; published more than 95 years ago). The scan and artwork are not republished.",
+  "credit": "University of Toronto Libraries via Internet Archive and University Library Svetozar Marković, Prеtraživa digitalna biblioteka. All 14 pages transcribed and directly ChatGPT translated.",
+  "publication_evidence": [
+    "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216",
+    "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229",
+    "https://teatroslov.mpus.org.rs/publikacije/114.pdf (Dragoljub Vlatković, bibliography entry 868, Delo volume XXVII pp209–222)",
+    "https://snp.org.rs/enciklopedija/?p=7814"
+  ],
+  "source_document_sha256": "6901c578d5de2c19d377b39cd0ab0489ff606e3483b7a29181efada9c1178c10",
+  "source_sha256": "aca4c07d91753fc502d94cc253916d0d402447ba5207169bdd7da908c0e476a7",
+  "translation_sha256": "b5b6f881291f08e5a946536713295c4c4e6594b4894de0828b22a841e42fbd10",
+  "source_words": 2033,
+  "translation_words": 2417,
+  "segments": 243,
+  "scene_offsets_zero_based": {
+    "I": 10,
+    "II": 20,
+    "III": 26
+  },
+  "source_method": "Printed pages 209–222, PDF pages 216–229, verified start title and end curtain, next PDF page 230 is unrelated poem. Source line wrapping joined; beginning of page 214 joined to preceding page 213 to restore word главобољу. Cast braces rendered as three rows. Speaker headings uppercase for reader and navigation, with dialogue spelling and punctuation preserved; no scanner marks, folios, running headings, decoration. The first printed witness changes the ages of the characters vs the later edition and contains distinct language.",
+  "page_map": [
+    {
+      "line": 1,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 2,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 3,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 4,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 5,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 6,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 7,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 8,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 9,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 10,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 11,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 12,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 13,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 14,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 15,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 16,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 17,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 18,
+      "pdf_pages": [
+        216
+      ],
+      "printed_pages": [
+        209
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216"
+      ]
+    },
+    {
+      "line": 19,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 20,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 21,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 22,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 23,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 24,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 25,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 26,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 27,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 28,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 29,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 30,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 31,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 32,
+      "pdf_pages": [
+        217
+      ],
+      "printed_pages": [
+        210
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=217"
+      ]
+    },
+    {
+      "line": 33,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 34,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 35,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 36,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 37,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 38,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 39,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 40,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 41,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 42,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 43,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 44,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 45,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 46,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 47,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 48,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 49,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 50,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 51,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 52,
+      "pdf_pages": [
+        218
+      ],
+      "printed_pages": [
+        211
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=218"
+      ]
+    },
+    {
+      "line": 53,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 54,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 55,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 56,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 57,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 58,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 59,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 60,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 61,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 62,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 63,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 64,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 65,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 66,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 67,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 68,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 69,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 70,
+      "pdf_pages": [
+        219
+      ],
+      "printed_pages": [
+        212
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=219"
+      ]
+    },
+    {
+      "line": 71,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 72,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 73,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 74,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 75,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 76,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 77,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 78,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 79,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 80,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 81,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 82,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 83,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 84,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 85,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 86,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 87,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 88,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 89,
+      "pdf_pages": [
+        220
+      ],
+      "printed_pages": [
+        213
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220"
+      ]
+    },
+    {
+      "line": 90,
+      "pdf_pages": [
+        220,
+        221
+      ],
+      "printed_pages": [
+        213,
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=220",
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 91,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 92,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 93,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 94,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 95,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 96,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 97,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 98,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 99,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 100,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 101,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 102,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 103,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 104,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 105,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 106,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 107,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 108,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 109,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 110,
+      "pdf_pages": [
+        221
+      ],
+      "printed_pages": [
+        214
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=221"
+      ]
+    },
+    {
+      "line": 111,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 112,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 113,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 114,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 115,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 116,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 117,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 118,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 119,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 120,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 121,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 122,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 123,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 124,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 125,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 126,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 127,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 128,
+      "pdf_pages": [
+        222
+      ],
+      "printed_pages": [
+        215
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=222"
+      ]
+    },
+    {
+      "line": 129,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 130,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 131,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 132,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 133,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 134,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 135,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 136,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 137,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 138,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 139,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 140,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 141,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 142,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 143,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 144,
+      "pdf_pages": [
+        223
+      ],
+      "printed_pages": [
+        216
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=223"
+      ]
+    },
+    {
+      "line": 145,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 146,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 147,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 148,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 149,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 150,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 151,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 152,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 153,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 154,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 155,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 156,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 157,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 158,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 159,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 160,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 161,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 162,
+      "pdf_pages": [
+        224
+      ],
+      "printed_pages": [
+        217
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=224"
+      ]
+    },
+    {
+      "line": 163,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 164,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 165,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 166,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 167,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 168,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 169,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 170,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 171,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 172,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 173,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 174,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 175,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 176,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 177,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 178,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 179,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 180,
+      "pdf_pages": [
+        225
+      ],
+      "printed_pages": [
+        218
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=225"
+      ]
+    },
+    {
+      "line": 181,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 182,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 183,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 184,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 185,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 186,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 187,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 188,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 189,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 190,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 191,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 192,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 193,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 194,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 195,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 196,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 197,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 198,
+      "pdf_pages": [
+        226
+      ],
+      "printed_pages": [
+        219
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=226"
+      ]
+    },
+    {
+      "line": 199,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 200,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 201,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 202,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 203,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 204,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 205,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 206,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 207,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 208,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 209,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 210,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 211,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 212,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 213,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 214,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 215,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 216,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 217,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 218,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 219,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 220,
+      "pdf_pages": [
+        227
+      ],
+      "printed_pages": [
+        220
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=227"
+      ]
+    },
+    {
+      "line": 221,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 222,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 223,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 224,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 225,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 226,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 227,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 228,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 229,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 230,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 231,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 232,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 233,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 234,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 235,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 236,
+      "pdf_pages": [
+        228
+      ],
+      "printed_pages": [
+        221
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=228"
+      ]
+    },
+    {
+      "line": 237,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 238,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 239,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 240,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 241,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 242,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    },
+    {
+      "line": 243,
+      "pdf_pages": [
+        229
+      ],
+      "printed_pages": [
+        222
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=229"
+      ]
+    }
+  ],
+  "ocr_comparison": [
+    {
+      "pdf_page": 216,
+      "printed_page": 209,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9357,
+      "source_words": 107,
+      "ocr_words": 112
+    },
+    {
+      "pdf_page": 217,
+      "printed_page": 210,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9181,
+      "source_words": 210,
+      "ocr_words": 257
+    },
+    {
+      "pdf_page": 218,
+      "printed_page": 211,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9432,
+      "source_words": 119,
+      "ocr_words": 144
+    },
+    {
+      "pdf_page": 219,
+      "printed_page": 212,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9051,
+      "source_words": 175,
+      "ocr_words": 217
+    },
+    {
+      "pdf_page": 220,
+      "printed_page": 213,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9833,
+      "source_words": 146,
+      "ocr_words": 153
+    },
+    {
+      "pdf_page": 221,
+      "printed_page": 214,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.926,
+      "source_words": 115,
+      "ocr_words": 144
+    },
+    {
+      "pdf_page": 222,
+      "printed_page": 215,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9711,
+      "source_words": 170,
+      "ocr_words": 187
+    },
+    {
+      "pdf_page": 223,
+      "printed_page": 216,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9094,
+      "source_words": 203,
+      "ocr_words": 266
+    },
+    {
+      "pdf_page": 224,
+      "printed_page": 217,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9795,
+      "source_words": 158,
+      "ocr_words": 164
+    },
+    {
+      "pdf_page": 225,
+      "printed_page": 218,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.8824,
+      "source_words": 153,
+      "ocr_words": 203
+    },
+    {
+      "pdf_page": 226,
+      "printed_page": 219,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9812,
+      "source_words": 190,
+      "ocr_words": 200
+    },
+    {
+      "pdf_page": 227,
+      "printed_page": 220,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9194,
+      "source_words": 86,
+      "ocr_words": 113
+    },
+    {
+      "pdf_page": 228,
+      "printed_page": 221,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.9655,
+      "source_words": 161,
+      "ocr_words": 179
+    },
+    {
+      "pdf_page": 229,
+      "printed_page": 222,
+      "visually_read": true,
+      "ocr_comparison_ratio": 0.6318,
+      "source_words": 38,
+      "ocr_words": 99
+    }
+  ],
+  "archived_witness": {
+    "id": "nusic-nasa-deca-i-1931-ocr",
+    "text": "bib-dab7e1f8283c0.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "pages": "PDF стр. 9–26",
+    "sha256": "017e5a3302e3fc2b35c218751a429a3fbd1e56cc0da4c635c2fc515e42e5268c",
+    "status": "later-provisional-witness",
+    "page_spans": [
+      {
+        "pdf_page": 9,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 10,
+        "line": 4,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 11,
+        "line": 7,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 12,
+        "line": 17,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 13,
+        "line": 41,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 14,
+        "line": 73,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 15,
+        "line": 99,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 16,
+        "line": 125,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 17,
+        "line": 156,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 18,
+        "line": 183,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 19,
+        "line": 221,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 20,
+        "line": 263,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 21,
+        "line": 292,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 22,
+        "line": 329,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 23,
+        "line": 357,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 24,
+        "line": 392,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 25,
+        "line": 423,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 26,
+        "line": 465,
+        "ocr": "re-OCR"
+      }
+    ],
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС"
+  },
+  "previous_record": {
+    "id": "bib-dab7e1f8283c0",
+    "title": "Наша деца I",
+    "author": "Бранислав Нушић",
+    "genre": "Једночинка",
+    "words": 2030,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "source": "Народна библиотека Србије · историјско издање",
+    "source_review": "Цео распон страна издања; OCR комбинује дигитални текстуални слој и поновно препознавање српске ћирилице. Потребно је независно сравњење са скеном.",
+    "text": "bib-dab7e1f8283c0.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "ocr_status": "provisional",
+    "pages": "PDF стр. 9–26",
+    "page_spans": [
+      {
+        "pdf_page": 9,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 10,
+        "line": 4,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 11,
+        "line": 7,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 12,
+        "line": 17,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 13,
+        "line": 41,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 14,
+        "line": 73,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 15,
+        "line": 99,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 16,
+        "line": 125,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 17,
+        "line": 156,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 18,
+        "line": 183,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 19,
+        "line": 221,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 20,
+        "line": 263,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 21,
+        "line": 292,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 22,
+        "line": 329,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 23,
+        "line": 357,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 24,
+        "line": 392,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 25,
+        "line": 423,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 26,
+        "line": 465,
+        "ocr": "re-OCR"
+      }
+    ]
+  },
+  "translation_method": "Direct ChatGPT, literary English of complete 1903 periodical original, all stage directions and speaker exchanges; no external translation provider.",
+  "review_status": "All 14 printed pages visually transcribed, independent human philological review not yet conducted."
+}

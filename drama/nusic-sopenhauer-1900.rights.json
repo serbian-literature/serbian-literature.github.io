@@ -1,0 +1,3247 @@
+{
+  "witness_id": "nusic-sopenhauer-1900",
+  "work_id": "bib-d9e1aa303a46a",
+  "author": "Бранислав Нушић (1864–1938)",
+  "edition": "Бранислав Ђ. Нушић, Шопенхауер: хумореска у једном чину, Звезда, год. IV, књ. II, св. III (септембар), Београд, 1900, стр. 243–265.",
+  "source_url": "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630",
+  "rights_summary": "First published in the September 1900 Zvezda periodical, evidenced by original complete print witness and contemporary announcement in Glas Crnogorca. The underlying authorial literary text is public domain in Serbia and USA; no scan images or other periodical contributions redistributed.",
+  "credit": "Универзитетска библиотека „Светозар Марковић“ / Претражива дигитална библиотека; original physical source scan, direct visual text transcription and ChatGPT literary English translation.",
+  "first_publication_evidence": [
+    "https://www.dlib.me/fajlovi/p1gii1ic6j1glsq7k1fqugc83j25.pdf#page=84",
+    "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630",
+    "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+  ],
+  "source_sha256": "650fca40cde419243ebd87e5228b92c6dd1b0ab37b563853d6bf439ac9ac3ecf",
+  "translation_sha256": "db940978e0115dc299c618ee3acc75ebfef3a1c042abbd60469d5cb15d9757a0",
+  "source_words": 4153,
+  "translation_words": 4735,
+  "segments": 222,
+  "scene_offsets_zero_based": {
+    "I. ПОЈАВА": 12,
+    "II. ПОЈАВА": 57,
+    "III. ПОЈАВА": 68,
+    "IV. ПОЈАВА": 112,
+    "V. ПОЈАВА": 179,
+    "VI. ПОЈАВА": 202
+  },
+  "source_method": "Direct visual transcription of all 23 pages. Page break continuation fragments rejoined from PDF p635,637,644,645. Running headers, folios, ornaments and scanner watermark not part of literary text. Cast in two columns read left then right. Speech names separated by a colon in transcript. Printed unusual forms Д(осећа се), Сужица preserved, corresponding English interpreted. The final dialogue is self-referential about curtain; no added stage directions or artificial end marker. Schopenhauer quotations are fictional inventions by the character, not genuine citations.",
+  "source_documents": [
+    {
+      "url": "https://pretraziva.rs/show/zvezda--1900-01-01.pdf",
+      "sha256": "15ec93740a8b2bfb01ef9b31e166428e00ae68de63d4c5bbab39ac3c42917b3c",
+      "pdf_page_range": [
+        630,
+        652
+      ],
+      "printed_page_range": [
+        243,
+        265
+      ]
+    }
+  ],
+  "page_map": [
+    {
+      "line": 1,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 2,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 3,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 4,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 5,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 6,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 7,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 8,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 9,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 10,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 11,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 12,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 13,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 14,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 15,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 16,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 17,
+      "pdf_pages": [
+        630
+      ],
+      "printed_pages": [
+        243
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630"
+      ]
+    },
+    {
+      "line": 18,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 19,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 20,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 21,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 22,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 23,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 24,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 25,
+      "pdf_pages": [
+        631
+      ],
+      "printed_pages": [
+        244
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=631"
+      ]
+    },
+    {
+      "line": 26,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 27,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 28,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 29,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 30,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 31,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 32,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 33,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 34,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 35,
+      "pdf_pages": [
+        632
+      ],
+      "printed_pages": [
+        245
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=632"
+      ]
+    },
+    {
+      "line": 36,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 37,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 38,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 39,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 40,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 41,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 42,
+      "pdf_pages": [
+        633
+      ],
+      "printed_pages": [
+        246
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=633"
+      ]
+    },
+    {
+      "line": 43,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 44,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 45,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 46,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 47,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 48,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 49,
+      "pdf_pages": [
+        634
+      ],
+      "printed_pages": [
+        247
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634"
+      ]
+    },
+    {
+      "line": 50,
+      "pdf_pages": [
+        634,
+        635
+      ],
+      "printed_pages": [
+        247,
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=634",
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 51,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 52,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 53,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 54,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 55,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 56,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 57,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 58,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 59,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 60,
+      "pdf_pages": [
+        635
+      ],
+      "printed_pages": [
+        248
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=635"
+      ]
+    },
+    {
+      "line": 61,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 62,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 63,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 64,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 65,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 66,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 67,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 68,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 69,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 70,
+      "pdf_pages": [
+        636
+      ],
+      "printed_pages": [
+        249
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636"
+      ]
+    },
+    {
+      "line": 71,
+      "pdf_pages": [
+        636,
+        637
+      ],
+      "printed_pages": [
+        249,
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=636",
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 72,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 73,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 74,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 75,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 76,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 77,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 78,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 79,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 80,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 81,
+      "pdf_pages": [
+        637
+      ],
+      "printed_pages": [
+        250
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=637"
+      ]
+    },
+    {
+      "line": 82,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 83,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 84,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 85,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 86,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 87,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 88,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 89,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 90,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 91,
+      "pdf_pages": [
+        638
+      ],
+      "printed_pages": [
+        251
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=638"
+      ]
+    },
+    {
+      "line": 92,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 93,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 94,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 95,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 96,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 97,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 98,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 99,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 100,
+      "pdf_pages": [
+        639
+      ],
+      "printed_pages": [
+        252
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=639"
+      ]
+    },
+    {
+      "line": 101,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 102,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 103,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 104,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 105,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 106,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 107,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 108,
+      "pdf_pages": [
+        640
+      ],
+      "printed_pages": [
+        253
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=640"
+      ]
+    },
+    {
+      "line": 109,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 110,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 111,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 112,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 113,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 114,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 115,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 116,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 117,
+      "pdf_pages": [
+        641
+      ],
+      "printed_pages": [
+        254
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=641"
+      ]
+    },
+    {
+      "line": 118,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 119,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 120,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 121,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 122,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 123,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 124,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 125,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 126,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 127,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 128,
+      "pdf_pages": [
+        642
+      ],
+      "printed_pages": [
+        255
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=642"
+      ]
+    },
+    {
+      "line": 129,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 130,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 131,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 132,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 133,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 134,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 135,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 136,
+      "pdf_pages": [
+        643
+      ],
+      "printed_pages": [
+        256
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643"
+      ]
+    },
+    {
+      "line": 137,
+      "pdf_pages": [
+        643,
+        644
+      ],
+      "printed_pages": [
+        256,
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=643",
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 138,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 139,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 140,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 141,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 142,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 143,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 144,
+      "pdf_pages": [
+        644
+      ],
+      "printed_pages": [
+        257
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644"
+      ]
+    },
+    {
+      "line": 145,
+      "pdf_pages": [
+        644,
+        645
+      ],
+      "printed_pages": [
+        257,
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=644",
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 146,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 147,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 148,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 149,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 150,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 151,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 152,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 153,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 154,
+      "pdf_pages": [
+        645
+      ],
+      "printed_pages": [
+        258
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=645"
+      ]
+    },
+    {
+      "line": 155,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 156,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 157,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 158,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 159,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 160,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 161,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 162,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 163,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 164,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 165,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 166,
+      "pdf_pages": [
+        646
+      ],
+      "printed_pages": [
+        259
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=646"
+      ]
+    },
+    {
+      "line": 167,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 168,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 169,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 170,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 171,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 172,
+      "pdf_pages": [
+        647
+      ],
+      "printed_pages": [
+        260
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=647"
+      ]
+    },
+    {
+      "line": 173,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 174,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 175,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 176,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 177,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 178,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 179,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 180,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 181,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 182,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 183,
+      "pdf_pages": [
+        648
+      ],
+      "printed_pages": [
+        261
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=648"
+      ]
+    },
+    {
+      "line": 184,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 185,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 186,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 187,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 188,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 189,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 190,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 191,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 192,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 193,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 194,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 195,
+      "pdf_pages": [
+        649
+      ],
+      "printed_pages": [
+        262
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=649"
+      ]
+    },
+    {
+      "line": 196,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 197,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 198,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 199,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 200,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 201,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 202,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 203,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 204,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 205,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 206,
+      "pdf_pages": [
+        650
+      ],
+      "printed_pages": [
+        263
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=650"
+      ]
+    },
+    {
+      "line": 207,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 208,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 209,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 210,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 211,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 212,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 213,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 214,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 215,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 216,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 217,
+      "pdf_pages": [
+        651
+      ],
+      "printed_pages": [
+        264
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=651"
+      ]
+    },
+    {
+      "line": 218,
+      "pdf_pages": [
+        652
+      ],
+      "printed_pages": [
+        265
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+      ]
+    },
+    {
+      "line": 219,
+      "pdf_pages": [
+        652
+      ],
+      "printed_pages": [
+        265
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+      ]
+    },
+    {
+      "line": 220,
+      "pdf_pages": [
+        652
+      ],
+      "printed_pages": [
+        265
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+      ]
+    },
+    {
+      "line": 221,
+      "pdf_pages": [
+        652
+      ],
+      "printed_pages": [
+        265
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+      ]
+    },
+    {
+      "line": 222,
+      "pdf_pages": [
+        652
+      ],
+      "printed_pages": [
+        265
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=652"
+      ]
+    }
+  ],
+  "ocr_comparison": [
+    {
+      "pdf_page": 630,
+      "printed_page": 243,
+      "source_tokens": 133,
+      "ocr_tokens": 133,
+      "ordered_ocr_token_recall": 0.9023,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 631,
+      "printed_page": 244,
+      "source_tokens": 220,
+      "ocr_tokens": 226,
+      "ordered_ocr_token_recall": 0.9818,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 632,
+      "printed_page": 245,
+      "source_tokens": 146,
+      "ocr_tokens": 152,
+      "ordered_ocr_token_recall": 0.9726,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 633,
+      "printed_page": 246,
+      "source_tokens": 254,
+      "ocr_tokens": 263,
+      "ordered_ocr_token_recall": 0.9882,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 634,
+      "printed_page": 247,
+      "source_tokens": 217,
+      "ocr_tokens": 226,
+      "ordered_ocr_token_recall": 0.9908,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 635,
+      "printed_page": 248,
+      "source_tokens": 177,
+      "ocr_tokens": 189,
+      "ordered_ocr_token_recall": 0.9661,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 636,
+      "printed_page": 249,
+      "source_tokens": 183,
+      "ocr_tokens": 189,
+      "ordered_ocr_token_recall": 0.9836,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 637,
+      "printed_page": 250,
+      "source_tokens": 158,
+      "ocr_tokens": 171,
+      "ordered_ocr_token_recall": 0.9747,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 638,
+      "printed_page": 251,
+      "source_tokens": 201,
+      "ocr_tokens": 212,
+      "ordered_ocr_token_recall": 0.995,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 639,
+      "printed_page": 252,
+      "source_tokens": 193,
+      "ocr_tokens": 209,
+      "ordered_ocr_token_recall": 0.9845,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 640,
+      "printed_page": 253,
+      "source_tokens": 216,
+      "ocr_tokens": 220,
+      "ordered_ocr_token_recall": 0.9861,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 641,
+      "printed_page": 254,
+      "source_tokens": 193,
+      "ocr_tokens": 197,
+      "ordered_ocr_token_recall": 0.9896,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 642,
+      "printed_page": 255,
+      "source_tokens": 186,
+      "ocr_tokens": 196,
+      "ordered_ocr_token_recall": 0.9785,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 643,
+      "printed_page": 256,
+      "source_tokens": 211,
+      "ocr_tokens": 227,
+      "ordered_ocr_token_recall": 0.9763,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 644,
+      "printed_page": 257,
+      "source_tokens": 192,
+      "ocr_tokens": 205,
+      "ordered_ocr_token_recall": 0.9792,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 645,
+      "printed_page": 258,
+      "source_tokens": 192,
+      "ocr_tokens": 215,
+      "ordered_ocr_token_recall": 0.9844,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 646,
+      "printed_page": 259,
+      "source_tokens": 126,
+      "ocr_tokens": 134,
+      "ordered_ocr_token_recall": 0.9683,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 647,
+      "printed_page": 260,
+      "source_tokens": 221,
+      "ocr_tokens": 239,
+      "ordered_ocr_token_recall": 0.9774,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 648,
+      "printed_page": 261,
+      "source_tokens": 177,
+      "ocr_tokens": 183,
+      "ordered_ocr_token_recall": 0.9774,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 649,
+      "printed_page": 262,
+      "source_tokens": 133,
+      "ocr_tokens": 145,
+      "ordered_ocr_token_recall": 0.985,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 650,
+      "printed_page": 263,
+      "source_tokens": 163,
+      "ocr_tokens": 165,
+      "ordered_ocr_token_recall": 0.9816,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 651,
+      "printed_page": 264,
+      "source_tokens": 159,
+      "ocr_tokens": 169,
+      "ordered_ocr_token_recall": 0.9748,
+      "visual_collation": true
+    },
+    {
+      "pdf_page": 652,
+      "printed_page": 265,
+      "source_tokens": 98,
+      "ocr_tokens": 112,
+      "ordered_ocr_token_recall": 0.9796,
+      "visual_collation": true
+    }
+  ],
+  "archived_witness": {
+    "id": "nusic-sopenhauer-1931-ocr",
+    "text": "bib-d9e1aa303a46a.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "pages": "PDF стр. 129–159",
+    "sha256": "42abfab1c0992f54e60850e0a17586b18b26ac0c9a2c57c340a542477604543e",
+    "status": "later-provisional-witness",
+    "page_spans": [
+      {
+        "pdf_page": 129,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 130,
+        "line": 3,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 131,
+        "line": 5,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 132,
+        "line": 15,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 133,
+        "line": 38,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 134,
+        "line": 64,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 135,
+        "line": 91,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 136,
+        "line": 117,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 137,
+        "line": 158,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 138,
+        "line": 188,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 139,
+        "line": 230,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 140,
+        "line": 255,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 141,
+        "line": 280,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 142,
+        "line": 304,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 143,
+        "line": 330,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 144,
+        "line": 354,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 145,
+        "line": 379,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 146,
+        "line": 407,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 147,
+        "line": 447,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 148,
+        "line": 474,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 149,
+        "line": 500,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 150,
+        "line": 528,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 151,
+        "line": 569,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 152,
+        "line": 595,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 153,
+        "line": 623,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 154,
+        "line": 650,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 155,
+        "line": 674,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 156,
+        "line": 701,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 157,
+        "line": 729,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 158,
+        "line": 757,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 159,
+        "line": 798,
+        "ocr": "re-OCR"
+      }
+    ],
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС"
+  },
+  "previous_record": {
+    "id": "bib-d9e1aa303a46a",
+    "title": "Шопенхауер",
+    "author": "Бранислав Нушић",
+    "genre": "Једночинка",
+    "words": 4109,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "source": "Народна библиотека Србије · историјско издање",
+    "source_review": "Цео распон страна издања; OCR комбинује дигитални текстуални слој и поновно препознавање српске ћирилице. Потребно је независно сравњење са скеном.",
+    "text": "bib-d9e1aa303a46a.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "ocr_status": "provisional",
+    "pages": "PDF стр. 129–159",
+    "page_spans": [
+      {
+        "pdf_page": 129,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 130,
+        "line": 3,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 131,
+        "line": 5,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 132,
+        "line": 15,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 133,
+        "line": 38,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 134,
+        "line": 64,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 135,
+        "line": 91,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 136,
+        "line": 117,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 137,
+        "line": 158,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 138,
+        "line": 188,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 139,
+        "line": 230,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 140,
+        "line": 255,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 141,
+        "line": 280,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 142,
+        "line": 304,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 143,
+        "line": 330,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 144,
+        "line": 354,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 145,
+        "line": 379,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 146,
+        "line": 407,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 147,
+        "line": 447,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 148,
+        "line": 474,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 149,
+        "line": 500,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 150,
+        "line": 528,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 151,
+        "line": 569,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 152,
+        "line": 595,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 153,
+        "line": 623,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 154,
+        "line": 650,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 155,
+        "line": 674,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 156,
+        "line": 701,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 157,
+        "line": 729,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 158,
+        "line": 757,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 159,
+        "line": 798,
+        "ocr": "re-OCR"
+      }
+    ]
+  },
+  "translation_method": "Direct ChatGPT literary rendering of the complete first 1900 printed scene text; all cast, dialogue, stage directions and invented philosophical attributions retained; source and English aligned; no external translator.",
+  "review_status": "All 23 printed pages visually transcribed from the September 1900 Zvezda scan. Original unusual spellings retained. No independent human philological review."
+}

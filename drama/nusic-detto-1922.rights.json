@@ -1,0 +1,2022 @@
+{
+  "witness_id": "nusic-detto-1922",
+  "work_id": "bib-e754cecf00129",
+  "author": "Бранислав Нушић (1864–1938)",
+  "edition": "Бранислав Нушић, Detto, Српски књижевни гласник, нова серија, књ. III, бр. 6 (16. март 1922), стр. 401–412.",
+  "source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406",
+  "rights_summary": "Exact authorial literary text published in March 1922, in public domain in Serbia and USA. Underlying text only; no scans or other periodical contents redistributed.",
+  "credit": "University Library Svetozar Marković; digitized periodical; direct visual transcription and ChatGPT English translation.",
+  "publication_evidence": [
+    "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406",
+    "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417",
+    "https://teatroslov.mpus.org.rs/publikacije/114.pdf (Dragoljub Vlatković, bibliography entry 427; actual first source corrects its volume and end page)"
+  ],
+  "source_document_sha256": "f210ada6a7b19b7f849cfea3d074467c3ab60091b35e73f2d4f69cb22b094ec9",
+  "source_sha256": "95197e481893ccd9ef4d3ee6b3af030fe767856f5fc13bb019ac59b9c3c68e84",
+  "translation_sha256": "cc78bbd75a628d7dbda0c976c2867f1b39560b6431c49e0e7d038216e006b641",
+  "source_words": 4020,
+  "translation_words": 4560,
+  "segments": 132,
+  "scene_offsets_zero_based": {
+    "I": 4,
+    "II": 6,
+    "III": 8,
+    "IV": 10,
+    "V": 12,
+    "VI": 14
+  },
+  "source_method": "Every page visually checked against facsimile, pp401–412 (PDF406–417). All continuation paragraphs joined at page boundaries (407,408,409,410,411,417); cut word госпођице mended at 409. Speaker headings capitalized for reader. Running headers, issue masthead, folios, ornamental lines and next contribution excluded. No artificial curtain inserted; final signed dialogue and author signature retained. Vlatković bibliography identifies title and date but its volume and end page differ from the actual facsimile; actual issue header says volume III, no. 6 March 16 and p412 contains final speech and signature.",
+  "page_map": [
+    {
+      "line": 1,
+      "pdf_pages": [
+        406
+      ],
+      "printed_pages": [
+        401
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406"
+      ]
+    },
+    {
+      "line": 2,
+      "pdf_pages": [
+        406
+      ],
+      "printed_pages": [
+        401
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406"
+      ]
+    },
+    {
+      "line": 3,
+      "pdf_pages": [
+        406
+      ],
+      "printed_pages": [
+        401
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406"
+      ]
+    },
+    {
+      "line": 4,
+      "pdf_pages": [
+        406
+      ],
+      "printed_pages": [
+        401
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406"
+      ]
+    },
+    {
+      "line": 5,
+      "pdf_pages": [
+        406
+      ],
+      "printed_pages": [
+        401
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406"
+      ]
+    },
+    {
+      "line": 6,
+      "pdf_pages": [
+        406,
+        407,
+        408
+      ],
+      "printed_pages": [
+        401,
+        402,
+        403
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=407",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=408"
+      ]
+    },
+    {
+      "line": 7,
+      "pdf_pages": [
+        408
+      ],
+      "printed_pages": [
+        403
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=408"
+      ]
+    },
+    {
+      "line": 8,
+      "pdf_pages": [
+        408
+      ],
+      "printed_pages": [
+        403
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=408"
+      ]
+    },
+    {
+      "line": 9,
+      "pdf_pages": [
+        408
+      ],
+      "printed_pages": [
+        403
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=408"
+      ]
+    },
+    {
+      "line": 10,
+      "pdf_pages": [
+        408,
+        409,
+        410
+      ],
+      "printed_pages": [
+        403,
+        404,
+        405
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=408",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=409",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=410"
+      ]
+    },
+    {
+      "line": 11,
+      "pdf_pages": [
+        410
+      ],
+      "printed_pages": [
+        405
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=410"
+      ]
+    },
+    {
+      "line": 12,
+      "pdf_pages": [
+        410
+      ],
+      "printed_pages": [
+        405
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=410"
+      ]
+    },
+    {
+      "line": 13,
+      "pdf_pages": [
+        410
+      ],
+      "printed_pages": [
+        405
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=410"
+      ]
+    },
+    {
+      "line": 14,
+      "pdf_pages": [
+        410,
+        411
+      ],
+      "printed_pages": [
+        405,
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=410",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 15,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 16,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 17,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 18,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 19,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 20,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 21,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 22,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 23,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 24,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 25,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 26,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 27,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 28,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 29,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 30,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 31,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 32,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 33,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 34,
+      "pdf_pages": [
+        411
+      ],
+      "printed_pages": [
+        406
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=411"
+      ]
+    },
+    {
+      "line": 35,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 36,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 37,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 38,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 39,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 40,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 41,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 42,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 43,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 44,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 45,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 46,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 47,
+      "pdf_pages": [
+        412
+      ],
+      "printed_pages": [
+        407
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=412"
+      ]
+    },
+    {
+      "line": 48,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 49,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 50,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 51,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 52,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 53,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 54,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 55,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 56,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 57,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 58,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 59,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 60,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 61,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 62,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 63,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 64,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 65,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 66,
+      "pdf_pages": [
+        413
+      ],
+      "printed_pages": [
+        408
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=413"
+      ]
+    },
+    {
+      "line": 67,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 68,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 69,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 70,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 71,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 72,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 73,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 74,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 75,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 76,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 77,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 78,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 79,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 80,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 81,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 82,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 83,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 84,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 85,
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        409
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=414"
+      ]
+    },
+    {
+      "line": 86,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 87,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 88,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 89,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 90,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 91,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 92,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 93,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 94,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 95,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 96,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 97,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 98,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 99,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 100,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 101,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 102,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 103,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 104,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 105,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 106,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 107,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 108,
+      "pdf_pages": [
+        415
+      ],
+      "printed_pages": [
+        410
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=415"
+      ]
+    },
+    {
+      "line": 109,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 110,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 111,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 112,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 113,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 114,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 115,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 116,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 117,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 118,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 119,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 120,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 121,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 122,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 123,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 124,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 125,
+      "pdf_pages": [
+        416
+      ],
+      "printed_pages": [
+        411
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416"
+      ]
+    },
+    {
+      "line": 126,
+      "pdf_pages": [
+        416,
+        417
+      ],
+      "printed_pages": [
+        411,
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=416",
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 127,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 128,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 129,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 130,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 131,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    },
+    {
+      "line": 132,
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        412
+      ],
+      "source_urls": [
+        "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=417"
+      ]
+    }
+  ],
+  "ocr_comparison": [
+    {
+      "pdf_page": 406,
+      "printed_page": 401,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9731,
+      "source_words": 241,
+      "ocr_words": 251
+    },
+    {
+      "pdf_page": 407,
+      "printed_page": 402,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9937,
+      "source_words": 422,
+      "ocr_words": 423
+    },
+    {
+      "pdf_page": 408,
+      "printed_page": 403,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9949,
+      "source_words": 368,
+      "ocr_words": 368
+    },
+    {
+      "pdf_page": 409,
+      "printed_page": 404,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9931,
+      "source_words": 433,
+      "ocr_words": 435
+    },
+    {
+      "pdf_page": 410,
+      "printed_page": 405,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9963,
+      "source_words": 393,
+      "ocr_words": 396
+    },
+    {
+      "pdf_page": 411,
+      "printed_page": 406,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9876,
+      "source_words": 292,
+      "ocr_words": 297
+    },
+    {
+      "pdf_page": 412,
+      "printed_page": 407,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9953,
+      "source_words": 371,
+      "ocr_words": 369
+    },
+    {
+      "pdf_page": 413,
+      "printed_page": 408,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9894,
+      "source_words": 326,
+      "ocr_words": 329
+    },
+    {
+      "pdf_page": 414,
+      "printed_page": 409,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9973,
+      "source_words": 338,
+      "ocr_words": 338
+    },
+    {
+      "pdf_page": 415,
+      "printed_page": 410,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9877,
+      "source_words": 307,
+      "ocr_words": 310
+    },
+    {
+      "pdf_page": 416,
+      "printed_page": 411,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.9971,
+      "source_words": 340,
+      "ocr_words": 339
+    },
+    {
+      "pdf_page": 417,
+      "printed_page": 412,
+      "visual_collation": true,
+      "embedded_ocr_ratio": 0.7401,
+      "source_words": 186,
+      "ocr_words": 315
+    }
+  ],
+  "archived_witness": {
+    "id": "nusic-detto-1931-ocr",
+    "text": "bib-e754cecf00129.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "pages": "PDF стр. 257–282",
+    "sha256": "c035209d5592ea05116073e4a2c0cb86cf86bfa20c508742618e6d558f9f5a6d",
+    "status": "later-provisional-witness",
+    "page_spans": [
+      {
+        "pdf_page": 257,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 258,
+        "line": 3,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 259,
+        "line": 8,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 260,
+        "line": 26,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 261,
+        "line": 50,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 262,
+        "line": 73,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 263,
+        "line": 109,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 264,
+        "line": 132,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 265,
+        "line": 157,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 266,
+        "line": 181,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 267,
+        "line": 216,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 268,
+        "line": 241,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 269,
+        "line": 278,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 270,
+        "line": 306,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 271,
+        "line": 341,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 272,
+        "line": 374,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 273,
+        "line": 403,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 274,
+        "line": 437,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 275,
+        "line": 468,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 276,
+        "line": 492,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 277,
+        "line": 528,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 278,
+        "line": 555,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 279,
+        "line": 585,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 280,
+        "line": 622,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 281,
+        "line": 668,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 282,
+        "line": 710,
+        "ocr": "embedded OCR"
+      }
+    ],
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС"
+  },
+  "previous_record": {
+    "id": "bib-e754cecf00129",
+    "title": "Detto",
+    "author": "Бранислав Нушић",
+    "genre": "Једночинка",
+    "words": 4018,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "source": "Народна библиотека Србије · историјско издање",
+    "source_review": "Цео распон страна издања; OCR комбинује дигитални текстуални слој и поновно препознавање српске ћирилице. Потребно је независно сравњење са скеном.",
+    "text": "bib-e754cecf00129.txt",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "ocr_status": "provisional",
+    "pages": "PDF стр. 257–282",
+    "page_spans": [
+      {
+        "pdf_page": 257,
+        "line": 0,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 258,
+        "line": 3,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 259,
+        "line": 8,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 260,
+        "line": 26,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 261,
+        "line": 50,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 262,
+        "line": 73,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 263,
+        "line": 109,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 264,
+        "line": 132,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 265,
+        "line": 157,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 266,
+        "line": 181,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 267,
+        "line": 216,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 268,
+        "line": 241,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 269,
+        "line": 278,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 270,
+        "line": 306,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 271,
+        "line": 341,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 272,
+        "line": 374,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 273,
+        "line": 403,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 274,
+        "line": 437,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 275,
+        "line": 468,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 276,
+        "line": 492,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 277,
+        "line": 528,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 278,
+        "line": 555,
+        "ocr": "embedded OCR"
+      },
+      {
+        "pdf_page": 279,
+        "line": 585,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 280,
+        "line": 622,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 281,
+        "line": 668,
+        "ocr": "re-OCR"
+      },
+      {
+        "pdf_page": 282,
+        "line": 710,
+        "ocr": "embedded OCR"
+      }
+    ]
+  },
+  "translation_method": "Direct ChatGPT literary English translation of complete March 1922 print witness; every speech and stage direction, no external translation provider.",
+  "review_status": "All 12 printed pages visually transcribed, no independent human philological review."
+}
