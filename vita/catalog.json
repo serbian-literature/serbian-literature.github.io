@@ -7413,5 +7413,123 @@
       "vita-jovan-ducic-grof-sava-vladislavic-07.txt",
       "vita-jovan-ducic-grof-sava-vladislavic-08.txt"
     ]
+  },
+  {
+    "id": "vita-ljubomir-nenadovic-o-crnogorcima",
+    "title": "О Црногорцима",
+    "author": "Љубомир П. Ненадовић",
+    "genre": "Путопис",
+    "year": "1889",
+    "edition": "О Црногорцима, Писма са Цетиња 1878. године; Институт за националну историју, 2024, стр. 5–172. Издање наводи 1889. као годину првог издања.",
+    "source": "Институт за националну историју · Ордени",
+    "source_url": "https://drive.google.com/file/d/1YVwICeZg69ueXGg4YmOksamDckgJCJLK/view",
+    "license": "Јавни домен — искључиво ауторски текст Љ. П. Ненадовића (1826–1895); издавач нуди PDF за бесплатно преузимање.",
+    "pages": "5–172",
+    "source_review": "Целовит ауторски текст према електронском издању из 2024. године, 18 писама, I–XVIII, све 168 странице текста. Извор: https://ordeni.rs/proizvod/o-crnogorcima/ . Издвојен текстуални слој, исправљене мешовите латиничко-ћириличке ознаке, преломне цртице и очигледне словне грешке; сачувани цитирани стихови. Без савремених издавачких додатака. Нису у целини сравњени текст из 2024. и прво издање; могуће заостале грешке у самом издању.",
+    "ocr_status": "Текстуални слој · коригован радни препис; није критичко издање",
+    "original_language": "sr",
+    "chapter_count": 18,
+    "chapters": [
+      [
+        "I",
+        "Писмо I",
+        0
+      ],
+      [
+        "II",
+        "Писмо II",
+        28
+      ],
+      [
+        "III",
+        "Писмо III",
+        58
+      ],
+      [
+        "IV",
+        "Писмо IV",
+        86
+      ],
+      [
+        "V",
+        "Писмо V",
+        128
+      ],
+      [
+        "VI",
+        "Писмо VI",
+        180
+      ],
+      [
+        "VII",
+        "Писмо VII",
+        232
+      ],
+      [
+        "VIII",
+        "Писмо VIII",
+        260
+      ],
+      [
+        "IX",
+        "Писмо IX",
+        300
+      ],
+      [
+        "X",
+        "Писмо X",
+        358
+      ],
+      [
+        "XI",
+        "Писмо XI",
+        483
+      ],
+      [
+        "XII",
+        "Писмо XII",
+        519
+      ],
+      [
+        "XIII",
+        "Писмо XIII",
+        661
+      ],
+      [
+        "XIV",
+        "Писмо XIV",
+        770
+      ],
+      [
+        "XV",
+        "Писмо XV",
+        849
+      ],
+      [
+        "XVI",
+        "Писмо XVI",
+        902
+      ],
+      [
+        "XVII",
+        "Писмо XVII",
+        1192
+      ],
+      [
+        "XVIII",
+        "Писмо XVIII",
+        1263
+      ]
+    ],
+    "words": 75284,
+    "sha256": "4d07729d1df0b31554e7b44b8309790e57ee9a852d0dac30d662c23d06aeec24",
+    "text_files": [
+      "vita-ljubomir-nenadovic-o-crnogorcima-01.txt",
+      "vita-ljubomir-nenadovic-o-crnogorcima-02.txt",
+      "vita-ljubomir-nenadovic-o-crnogorcima-03.txt",
+      "vita-ljubomir-nenadovic-o-crnogorcima-04.txt",
+      "vita-ljubomir-nenadovic-o-crnogorcima-05.txt",
+      "vita-ljubomir-nenadovic-o-crnogorcima-06.txt"
+    ]
   }
 ]
