@@ -192,6 +192,11 @@ function toolbar(){
 function scan(){
  observing=0;
  const r=route(),host=config.routes.includes(r.name)&&r.id?$(config.host):null,panes=host?$$(config.panes).filter(visible):[];
+ // Shared, optional word-origin reading mode. Only fetch its lightweight
+ // control on reader routes; the dictionary remains click-to-load.
+ if(r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
+  const el=document.createElement('script');el.id='sl-origin-loader';el.src='/word-origin-loader.js?v=20261228origin1';el.onerror=()=>el.remove();document.head.append(el)
+ }
  const valid=panes.length&&panes.some(p=>anchorNodes(p).length>0)&&!panes.some(x=>x.getAttribute('aria-busy')==='true');
  if(!valid){
   root.classList.remove('sl-reader-dark');ctx=null;const stale=$('.sl-reader-tools');if(stale)stale.remove();
