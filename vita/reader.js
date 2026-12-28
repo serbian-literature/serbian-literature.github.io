@@ -48,7 +48,7 @@ function catalog(list,heading=''){
  }
  $('form').oninput=()=>{limit=25;apply()};$('form').onreset=()=>setTimeout(apply);$('form').onsubmit=ev=>ev.preventDefault();apply()
 }
-async function read(url){const r=await fetch(url);if(!r.ok)throw Error(url);return r.text()}
+async function read(url,options){const r=await fetch(url,options);if(!r.ok)throw Error(url);return r.text()}
 async function sha256(text){return [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text)))].map(n=>n.toString(16).padStart(2,"0")).join("")}
 async function lines(w){
  if(cache.has(w.id))return cache.get(w.id);
@@ -227,7 +227,7 @@ const artReady=new Promise(resolve=>{
  if(vita){resolve();return}
  picture.src='/gens/art/'+art[0]+'.jpg';
 });
-Promise.all([read('catalog.json?v=20261227-vita10acta').then(JSON.parse),vita?[]:read('/acta/data/contributions.json').then(JSON.parse).catch(()=>[]),(!location.hash||location.hash==='#dela')?artReady:null,(drama||vita)?read('translations/index.json?v=20261227-vita-acta1').then(JSON.parse).catch(()=>({})):{}]).then(async ([a,b,_art,tr])=>{
+Promise.all([read('catalog.json?v=20261228-vita-corpus',{cache:'no-cache'}).then(JSON.parse),vita?[]:read('/acta/data/contributions.json').then(JSON.parse).catch(()=>[]),(!location.hash||location.hash==='#dela')?artReady:null,(drama||vita)?read('translations/index.json?v=20261227-vita-acta1').then(JSON.parse).catch(()=>({})):{}]).then(async ([a,b,_art,tr])=>{
  translations=tr;
  works=a;
  if(vita&&!window.vitaViews){
