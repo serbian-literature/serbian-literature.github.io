@@ -207,9 +207,9 @@ mt=data('metrum/author-aggregates.json')
 for aid,a in mt.items():
  i=aliases['poesia'].get(aid)
  if not i:continue
- v=sec(i,'metrum',link=href('metrum','statistics',params={'author':aid}));v['source']='/metrum/data/manifest.json'
+ v=sec(i,'metrum',link=href('rhythmus','statistics',params={'author':aid}));v['source']='/rhythmus/data/manifest.json'
  metric(v,'Анализиране песме','Analysed poems',a['poems'],v['url']);metric(v,'Стихови','Verse lines',a['lines'],v['url']);metric(v,'Стихови са измереним слоговима','Lines with measured syllable count',a['measured'],v['url'])
- group(v,'Најчешће дужине стихова','Most frequent verse lengths',top(a['hist'],lambda n:(str(n)+' слогова',str(n)+' syllables'),lambda n:href('metrum','examples',params={'author':aid,'n':n})),maxrows=8)
+ group(v,'Најчешће дужине стихова','Most frequent verse lengths',top(a['hist'],lambda n:(str(n)+' слогова',str(n)+' syllables'),lambda n:href('rhythmus','examples',params={'author':aid,'n':n})),maxrows=8)
  note(v,'Аутоматска мерења; примењене исправке преломљених стихова и искључивања паратекста. Нису независно стручно оцењена.','Automatic measurements include the published line-joining and paratext exclusions; they have not been independently expert-reviewed.')
 # DRAMA: checked speaker labels, speech counts, source-described professions and roles.
 chars=data('root/drama/characters.json')

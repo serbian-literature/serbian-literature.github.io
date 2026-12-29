@@ -2,13 +2,13 @@
 (function(){
 'use strict';
 const valid=x=>['sr-Cyrl','sr-Latn','en'].includes(x),canonical=x=>({'cy':'sr-Cyrl','cyr':'sr-Cyrl','sr-cyr':'sr-Cyrl','sr-cyrl':'sr-Cyrl','la':'sr-Latn','lat':'sr-Latn','sr-lat':'sr-Latn','sr-latn':'sr-Latn','en':'en'})[String(x||'').toLowerCase()]||null;
-const key='serbian-literature-lang',section=location.pathname.split('/').filter(Boolean)[0]||'main',localKeys={theoria:'theoria-language',gens:'gens-lang',epistulae:'epistulae-lang',poesia:'poesia-lang',acta:'acta.lang',stilus:'stilus-language',metrum:'metrum-lang',drama:'drama-lang',fabula:'fabula-lang',vita:'vita-lang'};
+const key='serbian-literature-lang',section=location.pathname.split('/').filter(Boolean)[0]||'main',localKeys={theoria:'theoria-language',gens:'gens-lang',epistulae:'epistulae-lang',poesia:'poesia-lang',acta:'acta.lang',stilus:'stilus-language',rhythmus:'metrum-lang',drama:'drama-lang',fabula:'fabula-lang',vita:'vita-lang'};
 function get(k){try{return localStorage.getItem(k)}catch{return null}}
 function save(k,v){try{localStorage.setItem(k,v)}catch{}}
 function put(value,updateURL=true){if(!valid(value))return;current=value;save(key,value);for(const [s,k] of Object.entries(localKeys))save(k,s==='stilus'?(value==='sr-Cyrl'?'cy':value==='sr-Latn'?'la':'en'):s==='theoria'?JSON.stringify(value):value);if(updateURL){try{const u=new URL(location.href);if(u.searchParams.get('lang')!==value){u.searchParams.set('lang',value);history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch{}}}
 const requested=canonical(new URLSearchParams(location.search).get('lang'));let current=requested||canonical(get(key))||canonical(section==='theoria'?(()=>{try{return JSON.parse(get(localKeys[section]))}catch{return get(localKeys[section])}})():get(localKeys[section]))||'sr-Cyrl';
 document.documentElement.lang=current;put(current);
-const sections=new Set(['','theoria','gens','epistulae','poesia','acta','stilus','metrum','drama','fabula','vita','autori','korpus','pretraga','ngram','tei']);
+const sections=new Set(['','theoria','gens','epistulae','poesia','acta','stilus','rhythmus','drama','fabula','vita','autori','korpus','pretraga','ngram','tei']);
 function destination(a){
  if(!a?.matches('a[href]')||a.hasAttribute('download')||a.matches('[data-lang],[data-language],[hreflang]'))return;
  const raw=a.getAttribute('href');if(!raw||raw[0]==='#'||raw.startsWith('javascript:')||raw.startsWith('mailto:'))return;

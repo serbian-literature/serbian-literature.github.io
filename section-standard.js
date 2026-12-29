@@ -1,20 +1,20 @@
 /* Section standard adapters: semantic, scoped, and content preserving. */
 (function(){
 'use strict';
-const section=location.pathname.split('/').filter(Boolean)[0]||'',sections=new Set(['theoria','gens','epistulae','poesia','acta','stilus','metrum','drama','fabula','vita']);
+const section=location.pathname.split('/').filter(Boolean)[0]||'',sections=new Set(['theoria','gens','epistulae','poesia','acta','stilus','rhythmus','drama','fabula','vita']);
 if(!sections.has(section))return;
 const root=document.documentElement;root.classList.add('sl-section-standard');root.dataset.slSection=section;
 const art={
  theoria:['/theoria/art/design/resnik-pigment.jpg','#254d3466'],gens:['/gens/art/fragment-epic-court.jpg','#912d2f66'],
  epistulae:['/epistulae/assets/art/predic-angelina-1884.jpg','#73476f66'],stilus:['/theoria/art/design/gallery/milicevic-beograd.jpg','#c2972566'],
- poesia:['/gens/art/ostrvo-ljubavi.jpg','#2f5c8e66'],acta:['/acta/art/paintings/zmaj-caricature-p25.webp','#25232199'],metrum:['/metrum/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
+ poesia:['/gens/art/ostrvo-ljubavi.jpg','#2f5c8e66'],acta:['/acta/art/paintings/zmaj-caricature-p25.webp','#25232199'],rhythmus:['/rhythmus/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
  fabula:['/gens/art/devojka-plavo.jpg','#20686566'],drama:['/theoria/art/design/gallery/jaksic-knez.jpg','#772a4266'],vita:['/gens/art/zetva.jpg','#58377966']
 };
-const [src,tint]=art[section];const templateArt='linear-gradient('+tint+','+tint+'),url("'+src+'")';root.style.setProperty('--sl-template-art',templateArt);if(['acta','metrum','stilus','drama','epistulae','poesia'].includes(section))root.style.setProperty('--sl-section-art',templateArt);
+const [src,tint]=art[section];const templateArt='linear-gradient('+tint+','+tint+'),url("'+src+'")';root.style.setProperty('--sl-template-art',templateArt);if(['acta','rhythmus','stilus','drama','epistulae','poesia'].includes(section))root.style.setProperty('--sl-section-art',templateArt);
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>Array.from(e.querySelectorAll(s));
 const text=e=>String(e?.textContent||'').trim().replace(/\s+/g,' '),lang=()=>root.lang==='en'?'en':/lat/i.test(root.lang)?'lat':'cy';
 const tr=(cy,lat,en)=>lang()==='en'?en:lang()==='lat'?lat:cy;
-const route=()=>location.hash.slice(1).split('?')[0].split('/')[0]||({theoria:'dela',gens:'home',epistulae:'home',poesia:'pocetna',acta:'pocetna',stilus:'home',metrum:'statistics',drama:'dela',fabula:'dela',vita:'dela'}[section]);
+const route=()=>location.hash.slice(1).split('?')[0].split('/')[0]||({theoria:'dela',gens:'home',epistulae:'home',poesia:'pocetna',acta:'pocetna',stilus:'home',rhythmus:'statistics',drama:'dela',fabula:'dela',vita:'dela'}[section]);
 const about=()=>['o','about','o-projektu','project'].includes(route()),search=()=>['pretraga','search','trazi'].includes(route()),home=()=>['home','pocetna','dela','statistics'].includes(route())&&!location.hash.slice(1).includes('/');
 const isVisible=e=>!!e&&e.getClientRects().length&&!e.closest('[hidden]');
 const artLink=()=>'/theoria/?lang='+(window.SLSectionLanguage?.get()||root.lang||'sr-Cyrl')+'#o/design';
@@ -61,10 +61,10 @@ const openingCopy={
  vita:['Мемоари, аутобиографије, биографије и путописи српских писаца.','Memoari, autobiografije, biografije i putopisi srpskih pisaca.','Memoirs, autobiographies, biographies and travel writing by Serbian authors.'],
  acta:['Окупља периодику и чува њену грађу.','Okuplja periodiku i čuva njenu građu.','Collects periodicals and preserves their material.'],
  epistulae:['Преписка српских писаца, њихове везе и места из којих су писали.','Prepiska srpskih pisaca, njihove veze i mesta iz kojih su pisali.','Correspondence of Serbian writers, their connections and the places from which they wrote.'],
- metrum:['Метричка анализа ауторских и народних песама.','Metrička analiza autorskih i narodnih pesama.','Metrical analysis of authored and oral poetry.']
+ rhythmus:['Метричка анализа ауторских и народних песама.','Metrička analiza autorskih i narodnih pesama.','Metrical analysis of authored and oral poetry.']
 };
 function openingDescription(main){
- if(!home()&&!(section==='metrum'&&route()==='statistics')&&!(section==='stilus'&&route()==='mreza'))return;
+ if(!home()&&!(section==='rhythmus'&&route()==='statistics')&&!(section==='stilus'&&route()==='mreza'))return;
  const hero=$('.hero-row,.hero,.df-hero,.section-hero,.poetry-hero,.vcover',main);if(!hero)return;
  const h=hero.querySelector('h1');
  if(text(h).toLowerCase()!==section||h.nextElementSibling?.classList.contains('sl-opening-description'))return;

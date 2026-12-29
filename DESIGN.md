@@ -42,7 +42,7 @@ header .portal-return a:focus-visible { color:var(--accent); text-decoration:und
 
 ## Identitet odeljaka
 
-Theoria — zelena; Gens — crvena; Stilus — žuta/zlatna; Poesia — plava; Acta — crna, pisaća mašina; Metrum — narandžasta; Epistulae — šljiva. Koristiti suptilne akcente, odgovarajuća umetnička dela i naslovne fontove sa ispravnom srpskom ćirilicom, bez promene zajedničkog rasporeda.
+Theoria — zelena; Gens — crvena; Stilus — žuta/zlatna; Poesia — plava; Acta — crna, pisaća mašina; Rhythmus — narandžasta; Epistulae — šljiva. Koristiti suptilne akcente, odgovarajuća umetnička dela i naslovne fontove sa ispravnom srpskom ćirilicom, bez promene zajedničkog rasporeda.
 
 ## Provera pre objave
 

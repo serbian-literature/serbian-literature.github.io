@@ -102,7 +102,7 @@ addEventListener('resize',sizeBands);
 new MutationObserver(cutBands).observe(groupsBox,{childList:true});
 
 /* Збирке */
-const rooms={acta:'boj-kosovo',drama:'jug-bogdan',letters:'dositej',fabula:'put',gens:'kosovka',metrum:'anastas-guslar',poesia:'autoportret',stilus:'hilandar',theoria:'zica',vita:'zetva'};
+const rooms={acta:'boj-kosovo',drama:'jug-bogdan',letters:'dositej',fabula:'put',gens:'kosovka',rhythmus:'anastas-guslar',poesia:'autoportret',stilus:'hilandar',theoria:'zica',vita:'zetva'};
 const view=$('.gallery .view'),viewCredit=$('.gallery .credit');
 const cards=$$('.projects .card');
 function enter(card,i){const id=rooms[Object.keys(rooms).find(k=>card.classList.contains(k))];if(!id||view.dataset.art===id)return;

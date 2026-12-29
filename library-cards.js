@@ -9,7 +9,7 @@
   stilus:'.work-card,.measure-card:has(h3 a[href]),.v2-mode-card',
   poesia:'a.pcard.poem-card,a.pcard.collection-card,a.pcard.collection-poem,a.pcard.poet-card,.row-card[data-sl-availability]',
   acta:'a.card.link,.record:has(.record-title),.card.person-tile:has(.person-card-title)',
-  metrum:'a.analysis-card,button.analysis-card',
+  rhythmus:'a.analysis-card,button.analysis-card',
   fabula:'a.edition-card,.row:has(h3 a[href]),.row:has(h3):has(a.button[href])',
   drama:'a.edition-card,button.edition-card,.row:has(h3 a[href]),.row:has(h3):has(a.button[href]),.speech-card:has(.speech-heading a[href])',
   vita:'.vcard:has(.vbody),button.vcard.spot,a.vita-letter-card',
@@ -27,7 +27,7 @@
   stilus:['/theoria/art/design/gallery/milicevic-beograd.jpg','#c2972566'],
   poesia:['/gens/art/ostrvo-ljubavi.jpg','#2f5c8e66'],
   acta:['/acta/art/paintings/zmaj-caricature-p25.webp','#25232199'],
-  metrum:['/metrum/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
+  rhythmus:['/rhythmus/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
   fabula:['/gens/art/devojka-plavo.jpg','#20686566'],
   drama:['/theoria/art/design/gallery/jaksic-knez.jpg','#772a4266'],
   vita:['/gens/art/zetva.jpg','#58377966']
