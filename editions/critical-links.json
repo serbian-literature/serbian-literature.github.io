@@ -5632,6 +5632,195 @@
           "edition": "Petar Kočić, “Konstantin Jireček’s History of the Serbs”, Bosanska vila, year XXVI, 1911. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
         }
+      ],
+      "T089": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "мојему, и чинио ме је чезнути жељом за знати која је и каква је то красноречива Богиња",
+          "paragraph": "p-4ddb7db84a0c2bd9-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-4ddb7db84a0c2bd9-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p-9c34f6d389b75ba0-1",
+              "target_excerpt": "мојему, и чинио ме је чезнути жељом за знати која је и каква је то красноречива богиња",
+              "target_sha256": "985b9a876a58ba91bba98f3475f17c7739b19a4d635d7ebcbad9569abcb9b3b2",
+              "citation_paragraph": "p-4ddb7db84a0c2bd9-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-4ddb7db84a0c2bd9-1",
+              "citation_excerpt": "мојему, и чинио ме је чезнути жељом за знати која је и каква је то красноречива Богиња"
+            }
+          ]
+        }
+      ],
+      "T242": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "опрости: то није за Сербље сељане, за које смо ми дужни много старати се и трудити, зашто је у сваком народу сељана највише и",
+          "paragraph": "p-ec253de283076d3d-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-ec253de283076d3d-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p-008de8498f77de2f-1",
+              "target_excerpt": "опрости; то није за Сербље сељане, за које смо ми дужни много старати се и трудити зашто је у сваком народу сељана највише и",
+              "target_sha256": "2a0a40ffd4bc0d77d2665434ec5445f7e2d60db984756a90ebf477932ee77bf2",
+              "citation_paragraph": "p-ec253de283076d3d-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-ec253de283076d3d-1",
+              "citation_excerpt": "опрости: то није за Сербље сељане, за које смо ми дужни много старати се и трудити, зашто је у сваком народу сељана највише и"
+            }
+          ]
+        }
+      ],
+      "T243": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "који заисто нити трошка штеди, ни труда жали да је у цветуће состојаније и совершенство доведе",
+          "paragraph": "p-072bac587cd76488-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-072bac587cd76488-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p-aed0499bd90a9390-1",
+              "target_excerpt": "који заисто нити трошка штеди, ни труда жали да је у цветуће состојаније и совершенство доведе",
+              "target_sha256": "8bafba81338168c4b9e9f2412c8e16d594f0ef33d4f1b229578361fede11f323",
+              "citation_paragraph": "p-072bac587cd76488-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-072bac587cd76488-1",
+              "citation_excerpt": "који заисто нити трошка штеди, ни труда жали да је у цветуће состојаније и совершенство доведе"
+            }
+          ]
+        }
+      ],
+      "T241": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Боље је много једну паметну и полезну књигу с коликим му драго трошком дати да се на наш језик преведе и наштампа, него дванаест звонара сазидати и у све њи",
+          "paragraph": "p-6ff3b05b53fa4590-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-6ff3b05b53fa4590-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p-7fb2e84e9a5442d8-1",
+              "target_excerpt": "боље је много једну паметну и полезну књигу, с коликим му драго трошком, дати да се на наш језик преведе и наштампа, него дванаест звонара сазидати и у све њи",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-6ff3b05b53fa4590-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-6ff3b05b53fa4590-1",
+              "citation_excerpt": "Боље је много једну паметну и полезну књигу с коликим му драго трошком дати да се на наш језик преведе и наштампа, него дванаест звонара сазидати и у све њи"
+            },
+            {
+              "target_paragraph": "p-30f03917056633f5-1",
+              "target_excerpt": "Књиге, браћо моја, књиге! а не звона и прапорце; књиге! предраги и непрецјењени небесни дар, просвјештени[х] умова поносите кћери! оне сад на земљи и на мору царствују и премудре законе дају! оне војују и побјеждавају! оне славу благополучни",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-6ff3b05b53fa4590-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-6ff3b05b53fa4590-1",
+              "citation_excerpt": "Књиге, браћо моја, књиге, а не звона и прапорце! Књиге, предраги и непрецењени небесни дар, просвјештени умова поносите кћери! Оне сад на земљи и на мору царствују и премудре законе дају! Оне војују и побјеждавају! Оне славу благополучни"
+            },
+            {
+              "target_paragraph": "p-76c4c3796f906e2c-1",
+              "target_excerpt": "имам богодану и природну власт другима мисли моје сприопштавати, и што сам добро и паметно од други",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-13e3d6c7064ff7d5-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-13e3d6c7064ff7d5-1",
+              "citation_excerpt": "имам богодану и природну власт другима мисли моје сприопштавати и што сам добро и паметно од други"
+            },
+            {
+              "target_paragraph": "p-0bd712b99032b57d-1",
+              "target_excerpt": "Сад се међу просвештеним људма не пита ко је восточне, ко ли је западне цркве, но ко је добродјетељан, поштен и вредан човек",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-d889de6100798745-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-d889de6100798745-1",
+              "citation_excerpt": "Сад се међу просвештеним људма не пита ко је восточне, ко ли је западне цркве, но ко је добродјетељан, поштен и вредан човек"
+            }
+          ]
+        },
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "називље се втора, јер, њојзи второј после прве матере наше пристоји по",
+          "paragraph": "p-bc3fa490eba1e77d-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-bc3fa490eba1e77d-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p-8de9da575631abbb-1",
+              "target_excerpt": "називље се Втора, јер њојзи второј после прве матере наше пристоји по",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-bc3fa490eba1e77d-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-bc3fa490eba1e77d-1",
+              "citation_excerpt": "називље се втора, јер, њојзи второј после прве матере наше пристоји по"
+            },
+            {
+              "target_paragraph": "p-c81cb7a4de860b71-1",
+              "target_excerpt": "су Србљи Давора и Коледа за своје богове имали; пак и данашњи дан чућеш од Далмације до Баната у усти гдикоје старе баке: „Ај Даворе, мили бого!” А да је запиташ, ко је и шта је тај Давор",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-b678b7840d559a39-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-b678b7840d559a39-1",
+              "citation_excerpt": "су Србљи Давора и Коледа за своје богове имали; пак и данашњи дан чућеш од Далмације до Баната из уста гдекоје старе баке: ој Даворе мили бого! А да је запиташ ко је и шта је тај Давор"
+            },
+            {
+              "target_paragraph": "p-560fd6b63b94dc06-1",
+              "target_excerpt": "Наш је владика гори од Турчина: не да нам коледа играти, ни",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-b678b7840d559a39-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-b678b7840d559a39-1",
+              "citation_excerpt": "Наш је владика гори од Турчина не да нам коледа играти, ни"
+            },
+            {
+              "target_paragraph": "p-621793463c7e7889-1",
+              "target_excerpt": "расуждавати и говорити! И кад душа наша ову богодану и себи природну свободу позна и окуси, никако се и нипошто",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-12b21c1490aae20f-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-12b21c1490aae20f-1",
+              "citation_excerpt": "расуждавати и говорити! И кад душа наша ову богодану и себи природну свободу позна и окуси, никако се и нипошто"
+            },
+            {
+              "target_paragraph": "p-909501634ad7ec24-1",
+              "target_excerpt": "су такове књиге на свет произишле, да су људи почели спуже јести. „Ајме, црн вам образ!” (подвикне) „могаше свет јошт коју стотину година постајати, да му ви с таким књигама хака не дођосте",
+              "target_sha256": "91d4cd16e45f5f877c5796f25dd0176f19c241f4ae32768958937df83efc1a52",
+              "citation_paragraph": "p-75318187ccae358e-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-75318187ccae358e-1",
+              "citation_excerpt": "су такове књиге на свет произишле, да су људи почели спуже јести; ајме, црн вам образ, (подвикне), могаше свет јошт коју стотину година постајати да му ви с таким књигама хака не дођосте"
+            }
+          ]
+        }
       ]
     },
     "vita": {
@@ -6138,6 +6327,483 @@
           "target_sha256": "40f8904196c4b3a1d36ff523b8315c5abf0ca836573556dc31c2616226425df2",
           "target_title": "Љубомир Ненадовић → Павле Поповић, 7. септембар 1893.",
           "target_title_en": "Ljubomir Nenadović to Pavle Popović, 7 September 1893"
+        }
+      ],
+      "njegos-18471101-karadzic": [
+        {
+          "id": "T065",
+          "section": "theoria",
+          "title": "Вукова преписка",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Бог и ја сасвим знамо моје положеније. Паклена се мрежа разастире — стари су се ђаволи бојали крста, данашњи се боје свободе — да је човјек постојан што би требало да је, ја бих јој најусрднији жрец био, али ми кад и кад крвава и тврда борба досади, те проклињем час у који је скочила ова искра у наше горе, из гомилах пепела величине Душанове, рашта и она није умрла ђе се огњиште србско угасило, но се припела на гору, те бјеска и довукује на себе громове злобе и зависти, како златна игла потресне стријеле облачне. — Не, Боже ме сачувај, ја сам највиши грешник на земљи, када што противу ње помислим; она једина нас одваја од проче животиње. Е! да је груба маса дивљине, злобе, тиранства и глупости слијепе не окружава, ово би била најсветија, најсилнија одаја душевно-електрическога телеграфа",
+          "paragraph": "p-5ac5cbc0c5868647-1",
+          "sha256": "f729eaf090a9e97054f5e444e004cf161ba7e6d1845e62c56ce57fdd70dfc55d",
+          "source_path": "corpus/sr_reading/T065.txt",
+          "href": "/theoria/#delo/T065/sr/p-5ac5cbc0c5868647-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 7 - Jovan Skerlic.pdf; source volume 1922, printed pages 47–59; page boundaries checked against table of contents/headings",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p1",
+              "target_excerpt": "Бог и ја сасвим знамо моје положеније. Паклена се мрежа разастире. Стари су се ђаволи бојали крста, а данашњи се боје свободе. Даје човјек постојан, што би требало даје, ја бих јој најусрднији жрец био, али ми кад и кад крвава и тврда борба досади, те проклињем час у који је скочила ова искра у наше горе из гомилах пепела величине Душанове, рашта и она није умрла ђе се огњиште српско угасило, но се припела на гору те бјеска и довукује на себе громове, злобе и зависти, како златна игла потресне стријеле облачне. Не, Боже ме сачувај! Ја сам највиши грешник на земљи када што противу ње помислим, - она једина нас издваја од проче животиње. Е, даје груба маса дивљине, злобе, тирјанства и глупости слијепе не окружава, ово би била најсветија, најсилнија одаја душевно-електрическога телеграфа",
+              "target_sha256": "37883cd1111d482f89347afa2019fdf83603d11d71ad9d25794bedb49cf4f96a",
+              "citation_paragraph": "p-5ac5cbc0c5868647-1",
+              "citation_href": "/theoria/#delo/T065/sr/p-5ac5cbc0c5868647-1",
+              "citation_excerpt": "Бог и ја сасвим знамо моје положеније. Паклена се мрежа разастире — стари су се ђаволи бојали крста, данашњи се боје свободе — да је човјек постојан што би требало да је, ја бих јој најусрднији жрец био, али ми кад и кад крвава и тврда борба досади, те проклињем час у који је скочила ова искра у наше горе, из гомилах пепела величине Душанове, рашта и она није умрла ђе се огњиште србско угасило, но се припела на гору, те бјеска и довукује на себе громове злобе и зависти, како златна игла потресне стријеле облачне. — Не, Боже ме сачувај, ја сам највиши грешник на земљи, када што противу ње помислим; она једина нас одваја од проче животиње. Е! да је груба маса дивљине, злобе, тиранства и глупости слијепе не окружава, ово би била најсветија, најсилнија одаја душевно-електрическога телеграфа"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-003": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "наш је покојни господин Орфелин блаженији и благополучнији од свију његовога времена сродни. Нека се дакле радује његова бесмртна и благополучна душа. Нека прими из вечног небесног оца обиталишта овај тамјан и жртву наше благодарности. Гоње-није силнији и ситији од њега није њега могло уплашити! Гвоздене вериге сиромаштва и скудости нису кадре биле",
+          "paragraph": "p-b3d861b6711e124e-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-b3d861b6711e124e-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "наш је покојни господин ОрФелин блаженији и благополучнији од свију његовога времена сродни. Нека се дакле радује његова бесмртна. и благополучна. душа! Нека прими из вечни небесног оца обиталишта овај тимијан и жртву наше благодарности! Гоњеније силнији и ситији од њега није њега могло уплашити ! Гвоздене вериге сиромаштва и скудости нису кадре биле",
+              "target_sha256": "23e96fe4f76b5f2840fecc980d55d27b414d42fed35145bcf181905def1b1c6b",
+              "citation_paragraph": "p-b3d861b6711e124e-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-b3d861b6711e124e-1",
+              "citation_excerpt": "наш је покојни господин Орфелин блаженији и благополучнији од свију његовога времена сродни. Нека се дакле радује његова бесмртна и благополучна душа. Нека прими из вечног небесног оца обиталишта овај тамјан и жртву наше благодарности. Гоње-није силнији и ситији од њега није њега могло уплашити! Гвоздене вериге сиромаштва и скудости нису кадре биле"
+            }
+          ]
+        },
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "од њега није њега могло уплашити! Гвоздене вериге сиромаштва и скудости нису кадре биле свезати руке његове, да он за опште добро што не пише. Нек’ посвећено буде пречесно име његово вечном воспоминанију и високом почитанију",
+          "paragraph": "p-a0729fdf03af263d-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-a0729fdf03af263d-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "од њега није њега могло уплашити ! Гвоздене вериге сиромаштва и скудости нису кадре биле свезати руке његове, да он за опште добро што не пише. Нек посвећено буде пречесно име његово вечном воспоминанију и високом почитанију",
+              "target_sha256": "23e96fe4f76b5f2840fecc980d55d27b414d42fed35145bcf181905def1b1c6b",
+              "citation_paragraph": "p-a0729fdf03af263d-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-a0729fdf03af263d-1",
+              "citation_excerpt": "од њега није њега могло уплашити! Гвоздене вериге сиромаштва и скудости нису кадре биле свезати руке његове, да он за опште добро што не пише. Нек’ посвећено буде пречесно име његово вечном воспоминанију и високом почитанију"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-004": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "то су речи у ветар, и морао би ко пуну главу ветра имати",
+          "paragraph": "p-3d8a45eadb45aad6-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-3d8a45eadb45aad6-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "то су речи у ветар, и морао би ко пуну главу ветра имати",
+              "target_sha256": "f77d5bc3930119893e07bcd7487584941cb8676ba5af79cedac473b71f946dcf",
+              "citation_paragraph": "p-3d8a45eadb45aad6-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-3d8a45eadb45aad6-1",
+              "citation_excerpt": "то су речи у ветар, и морао би ко пуну главу ветра имати"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-036": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "бити општега добра, соједините се у једно дружество и пошљите цену за коју стотину ови наши сочиненија",
+          "paragraph": "p-c2039a1060ae6af8-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-c2039a1060ae6af8-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "бити општега добра, соједините се у једно дружество и пошљите цену за коју стотину ови наши сочиненија",
+              "target_sha256": "bf8a622119a10ec654ae1d7ce3e0e1b00efd7a5c63a43af95d322a13d9713acd",
+              "citation_paragraph": "p-c2039a1060ae6af8-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-c2039a1060ae6af8-1",
+              "citation_excerpt": "бити општега добра, соједините се у једно дружество и пошљите цену за коју стотину ови наши сочиненија"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-055": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "год не би од мене бежале\nИл' под растом на трави заспале",
+          "paragraph": "p-f7d0b785d63228b5-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-f7d0b785d63228b5-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "год не би од мене бежале\nИл под растом на трави заспале",
+              "target_sha256": "5e405e12a10351a60d04ef06510990210bbaec9b20abc7e287fd75ea624907d6",
+              "citation_paragraph": "p-f7d0b785d63228b5-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-f7d0b785d63228b5-1",
+              "citation_excerpt": "год не би од мене бежале\nИл' под растом на трави заспале"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-067": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "звао би се „моц пан доброцеј“; около Пожуна звали би ме „штренгер хер“, а у Влашкој викали би ме „домнуле",
+          "paragraph": "p-f79eef97a9e3f5dd-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-f79eef97a9e3f5dd-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p3",
+              "target_excerpt": "звао би се „моц пан доброцеј“ ; около Пожуна звали би ме „штренгер хер“, а у Влашкој викали би ме „домнуле",
+              "target_sha256": "88d89354ac569684caa0f5d0808e6c6402791b41d6fcff5da42e8c96b8912546",
+              "citation_paragraph": "p-f79eef97a9e3f5dd-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-f79eef97a9e3f5dd-1",
+              "citation_excerpt": "звао би се „моц пан доброцеј“; около Пожуна звали би ме „штренгер хер“, а у Влашкој викали би ме „домнуле"
+            },
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "поћи! — AKO се овде наскоро каква уредба не уведе и ако се штампарија не намести — с Богом, моји бели",
+              "target_sha256": "88d89354ac569684caa0f5d0808e6c6402791b41d6fcff5da42e8c96b8912546",
+              "citation_paragraph": "p-da954a79cde6746f-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-da954a79cde6746f-1",
+              "citation_excerpt": "поћи! — Ако се овде наскоро каква уредба не уведе, и ако се штампарија не намести — с Богом моји бели"
+            },
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "шарену краву и шарено теле, што ми је војвода Молер поклонио. Свему ћу томе окренути леђа и гди му драго штампарији поћи",
+              "target_sha256": "88d89354ac569684caa0f5d0808e6c6402791b41d6fcff5da42e8c96b8912546",
+              "citation_paragraph": "p-837ca448a3db6630-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-837ca448a3db6630-1",
+              "citation_excerpt": "шарену краву и шарено теле, што ми је војвода Молер поклонио. Свему ћу томе окренути леђа и гди му драго штампарији поћи"
+            }
+          ]
+        }
+      ],
+      "dositej-1899-068": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "ако је што достојно било у мојим начертанијам, све то приписати ваља оним шчастљивим опстојатељствам и оној великој, јединој души блаженаго Јосифа втораго, који је у своје време премноге одушевљавао и умове восперјавао, без којега многе ствари не би коме ни на ум пале",
+          "paragraph": "p-dc2cd13c470d232b-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-dc2cd13c470d232b-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p1",
+              "target_excerpt": "ако је што достојно било у мојим начертанијам, све то приписати ваља оним шчастљивим опсто- јатељствам и оној великој, јединој души блаженаго Јосифа втораго, који је у своје време премноге одушевљавао и умове восперјавао, без којега многе ствари не би коме ни на ум пале",
+              "target_sha256": "30f4f87db57223d7d48b37d9db9e5247b029523579a2a3ba7a1aeb3d2d5b1176",
+              "citation_paragraph": "p-dc2cd13c470d232b-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-dc2cd13c470d232b-1",
+              "citation_excerpt": "ако је што достојно било у мојим начертанијам, све то приписати ваља оним шчастљивим опстојатељствам и оној великој, јединој души блаженаго Јосифа втораго, који је у своје време премноге одушевљавао и умове восперјавао, без којега многе ствари не би коме ни на ум пале"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v1-s17-n001": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "возблагодарити могао што сте ви мене удостоили участником бити тога славнога, и сваку",
+          "paragraph": "p-24d25122a41ee58c-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-24d25122a41ee58c-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p1",
+              "target_excerpt": "возблагодарити могао што сте Ви мене удостоили участником\nбити тога славнога, и сваку",
+              "target_sha256": "5fc64154df37134b12b6d88ee81f0b4f4908c0bf00b64accec6a51b973e441b2",
+              "citation_paragraph": "p-24d25122a41ee58c-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-24d25122a41ee58c-1",
+              "citation_excerpt": "возблагодарити могао што сте ви мене удостоили участником бити тога славнога, и сваку"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v2-s25-n076": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "за читатељима, ја би морао постати луд као и они што су, па би напошљетку виђео да им не могу угодити",
+          "paragraph": "p-fec1a814f8bd7714-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-fec1a814f8bd7714-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "за читатељима, ја би морао постати луд као и они што\nсу, па би напошљетку виђео, да им не могу угодити",
+              "target_sha256": "2683f14f82ca4e85b80e3c2f945d2fcbad9eb88aa4625b818a3bc61daa6097cc",
+              "citation_paragraph": "p-fec1a814f8bd7714-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-fec1a814f8bd7714-1",
+              "citation_excerpt": "за читатељима, ја би морао постати луд као и они што су, па би напошљетку виђео да им не могу угодити"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v2-s25-n101": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "сам ја сад невољи. Вјерујте ми, да на Божић нијесам имао зашто купити фунте меса, а камо ли печенице! Мислећи, који је онда дан, и гледајући на ђецу моју, плакао сам као лудо дијете. Све, што се могло продати или заложити, заложио сам или",
+          "paragraph": "p-88bd0a4534dd75d5-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-88bd0a4534dd75d5-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "сам ја сад невољи. Вјерујте ми, да на Божић\nнијесам имао зашто купити фунте меса, а камо ли печенице!\nМислећи, који је онда дан, и гледајући на ђецу моју, плакао\nсам као лудо дијете. Све, што се могло продати или заложити,\nзаложио сам или",
+              "target_sha256": "9c902a56e3643cf29936038f820a50895cc541d0e1388c08e10fd874dd7f2739",
+              "citation_paragraph": "p-88bd0a4534dd75d5-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-88bd0a4534dd75d5-1",
+              "citation_excerpt": "сам ја сад невољи. Вјерујте ми, да на Божић нијесам имао зашто купити фунте меса, а камо ли печенице! Мислећи, који је онда дан, и гледајући на ђецу моју, плакао сам као лудо дијете. Све, што се могло продати или заложити, заложио сам или"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v2-s25-n135": [
+        {
+          "id": "T523",
+          "section": "theoria",
+          "title": "Година Његошева рођења",
+          "author": "Андра Гавриловић",
+          "kind": "quotation",
+          "excerpt": "Овде је пре шест недеља био црногорски управитељ, архимандрит и будући владика, Петар Петровић, коме нема још пуни двадесет година, а већи је и",
+          "paragraph": "p-ad74cdf3a6c4fbb6-1",
+          "sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+          "source_path": "corpus/sr/T523.txt",
+          "href": "/theoria/#delo/T523/sr/p-ad74cdf3a6c4fbb6-1",
+          "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+          "edition": "Андра Гавриловић, Година Његошева рођења, Годишњица Николе Чупића, књ. XXIX, Београд 1910, стр. 171–176.",
+          "rights": "Independent transcription of the 1910 public-domain original printed article; author died 1929; complete six printed pages visually compared. No redistribution of scan images.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p1",
+              "target_excerpt": "Овде је пре шест недеља био црногорски управитељ архимандрит и будући владика, Петар Петровић, коме нема још\nпуни двадесет година, а већи је и",
+              "target_sha256": "8c38b0ef1ba088d83cbc1b7d7595ccaff6f0a38762a3f949868245d8a88d97a1",
+              "citation_paragraph": "p-ad74cdf3a6c4fbb6-1",
+              "citation_href": "/theoria/#delo/T523/sr/p-ad74cdf3a6c4fbb6-1",
+              "citation_excerpt": "Овде је пре шест недеља био црногорски управитељ, архимандрит и будући владика, Петар Петровић, коме нема још пуни двадесет година, а већи је и"
+            }
+          ]
+        },
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "вашега зна наизуст и обожава вас за ваше родољубиве мисли, него му је мало жао што још простије српски не пишете, јер он мисли да на",
+          "paragraph": "p-2f5bccca121e8dc9-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-2f5bccca121e8dc9-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p1",
+              "target_excerpt": "вашега\nзна наизуст и обожава вас за ваше родољубиве мисли, него му\nје мало жао, што још простије српски не пишете, јер он мисли,\nда на",
+              "target_sha256": "8c38b0ef1ba088d83cbc1b7d7595ccaff6f0a38762a3f949868245d8a88d97a1",
+              "citation_paragraph": "p-2f5bccca121e8dc9-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-2f5bccca121e8dc9-1",
+              "citation_excerpt": "вашега зна наизуст и обожава вас за ваше родољубиве мисли, него му је мало жао што још простије српски не пишете, јер он мисли да на"
+            }
+          ]
+        },
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ваља да вам је познато, да се у Србији штампају на ново",
+          "paragraph": "p-38f6a73ecc45d2a0-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-38f6a73ecc45d2a0-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "Ваља да вам је познато, да се у Србији штампају на ново\nсве Доситијеве књиге",
+              "target_sha256": "8c38b0ef1ba088d83cbc1b7d7595ccaff6f0a38762a3f949868245d8a88d97a1",
+              "citation_paragraph": "p-38f6a73ecc45d2a0-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-38f6a73ecc45d2a0-1",
+              "citation_excerpt": "Ваља да вам је познато, да се у Србији штампају на ново"
+            },
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "не би допустио, јер су се калуђери у\nСрбији, особито како је Милош обладао",
+              "target_sha256": "8c38b0ef1ba088d83cbc1b7d7595ccaff6f0a38762a3f949868245d8a88d97a1",
+              "citation_paragraph": "p-2212a496f679e88f-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-2212a496f679e88f-1",
+              "citation_excerpt": "не би допустио, јер су се калуђери у Србији, особито како је Милош обладао"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v1-s20-n035": [
+        {
+          "id": "T229",
+          "section": "theoria",
+          "title": "Историјски преглед српске штампе 1791–1911",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "нема способнијег од тебе, нити би икоме тако\nлако пало наставити као теби",
+          "paragraph": "p-68195b31211659ed-1",
+          "sha256": "6f84e51703695dc06c0cae417c327555409e579729d045f779483a9f1941318b",
+          "source_path": "corpus/sr/T229.txt",
+          "href": "/theoria/#delo/T229/sr/p-68195b31211659ed-1",
+          "source_url": "https://pretraziva.rs/browse/istorijski-pregled-srpske-stampe-1791-1911",
+          "edition": "Historical source edition 1911, PDF pages 5–109",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "нема способнијег од тебе нити би икоме тако лако\nпало наставити као теби",
+              "target_sha256": "d70c14c81a83254e25b3206a215b894b7517e6659f12e27aea02960ccfd44587",
+              "citation_paragraph": "p-68195b31211659ed-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-68195b31211659ed-1",
+              "citation_excerpt": "нема способнијег од тебе, нити би икоме тако\nлако пало наставити као теби"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v4-s101-n004": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "у овој историји мојој да оставим примјер српским реторима и историцима, него сам се трудио да опишем све онако просто, без икаке мајсторије и философије, као што би Србин Србину приповиједао; а закон сам себи поставио да нити кога валим ни кудим, нити да се чему подсмијевам ни чудим, него само да кажем како је било, па читатељи сами нека суде што је за валу, што ли за куђење, што ли је за чудо, што ли за подсмије",
+          "paragraph": "p-a686c75d863f10cb-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-a686c75d863f10cb-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p0",
+              "target_excerpt": "у овој историји мојој, да оставим примјер\nСрпским реторима и историцима, него сам се трудио да опишем све онако просто, без икаке мајсторије и философије, као\nшто би Србин Србину прицовиједао; а закон сам себи поставио, да нити кога валим ни кудим, нити да се чему подсмијевам, ни чудим, него само да кажем како је било, па читатељи сами нека суде, што је за валу, што ли за куђење,\nшто ли је за чудо, што ли за подсмије",
+              "target_sha256": "e80769a708b7973dd173beb6c7a9c83a8c7f535ae875202e5de21f01ad2416dc",
+              "citation_paragraph": "p-a686c75d863f10cb-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-a686c75d863f10cb-1",
+              "citation_excerpt": "у овој историји мојој да оставим примјер српским реторима и историцима, него сам се трудио да опишем све онако просто, без икаке мајсторије и философије, као што би Србин Србину приповиједао; а закон сам себи поставио да нити кога валим ни кудим, нити да се чему подсмијевам ни чудим, него само да кажем како је било, па читатељи сами нека суде што је за валу, што ли за куђење, што ли је за чудо, што ли за подсмије"
+            }
+          ]
+        }
+      ],
+      "vuk-prepiska-v3-s57-n006": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "паметни, али у напредак, од дана до дана, све друштво паметни расте, а лудије се умаљује, и тако разум и истина с временом надвлађују",
+          "paragraph": "p-8e1f27106fcc98bc-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-8e1f27106fcc98bc-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p2",
+              "target_excerpt": "паметни, али у напредак, од дана до\nдана, све друштво паметни расте, а лудије се умаљује, и тако\nразум и истина с временом надвлађују",
+              "target_sha256": "31050f98e2ff348a1dca4248edee4fe4ad7c25957014464b65b5b685869e30b6",
+              "citation_paragraph": "p-8e1f27106fcc98bc-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-8e1f27106fcc98bc-1",
+              "citation_excerpt": "паметни, али у напредак, од дана до дана, све друштво паметни расте, а лудије се умаљује, и тако разум и истина с временом надвлађују"
+            }
+          ]
         }
       ]
     },
