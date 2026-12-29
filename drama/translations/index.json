@@ -1396,5 +1396,32 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2738 ; https://snp.org.rs/enciklopedija/?p=7888 ; https://sr.wikisource.org/w/index.php?oldid=69874 ; https://sr.wikisource.org/w/index.php?oldid=70063",
     "source_revision": "70063; child revisions 69874, 65297, 70456, 70311, 70318, 70319, 70314, 70320, 70451, 70452, 70454, 70457, 70458, 70459, 70460, 70461, 70462, 70463, 70465, 70466, 70467, 70468, 70519, 70489, 70490, 70491, 70516, 70517, 70518, 70520, 70521, 70522, 70523, 70524, 70526, 70527, 70528, 70529, 70530, 70531, 70532, 70533, 70534, 70535, 70536, 70537, 70538, 70539, 70540, 70541, 70543, 70544, 70546, 70547, 70548, 70549, 70550, 70551"
+  },
+  "d2-5f2795d069b30": {
+    "path": "translations/d2-5f2795d069b30.en.txt",
+    "source_path": "d2-5f2795d069b30.txt",
+    "source_sha256": "dbd40ffedf1fa4dee42c6db0c8dbbaa52a43a50536613ac0171d07b09b458268",
+    "translation_sha256": "8d290862f3080a530eba40ea4414940ee4d29f18292848ee63270d31857f9c10",
+    "lines": 3059,
+    "words": 19455,
+    "source_words": 15524,
+    "status": "complete",
+    "method": "Direct meaning-oriented English translation from exact hosted text, not Microsoft or other translation API. Neither metre nor rhyme recreation. Not independently reviewed.",
+    "review_status": "AI revised against exact hosted witness; independent human review not documented. Existing source repeats 106 rows after Part V and omits front matter (as shown in the source notice); all unique dramatic rows approx-aligned to 150 dramatic pages of separate 1863 first edition. No diplomatic collation or translation of a complete first edition claimed.",
+    "segments": 3059,
+    "source_revision": "145480",
+    "source_declared_edition": "Dela Đure Jakšića VIII, 1883 (digital transcription explicitly identifies this edition; full scan not independently located)",
+    "historical_edition_url": "https://digital.bms.rs/ebiblioteka/publications/view/1527/numid%3A",
+    "duplicate_rows": {
+      "rows": [
+        2954,
+        3059
+      ],
+      "identical_to_rows": [
+        2298,
+        2403
+      ],
+      "source_sha256": "b8f7c87236d57dd5b3fe102b24f49ac4e9403c9b062d295a7ed2f3a8d794a0ec"
+    }
   }
 }
