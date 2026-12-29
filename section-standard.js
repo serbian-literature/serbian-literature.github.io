@@ -53,11 +53,12 @@ function collapsibles(main){
  if(!about())for(const g of $$('.sl-standard-stats',main))setCollapsible(g,'stats');
  for(const g of $$('.sl-critical-notes,.critical-notes-card:not(.recording-reader-card)',main))setCollapsible(g,'critical');
 }
-// Use the Gens-style single caption after a section's opening, without replacing native copy.
+// Keep the concise section description directly under its title, preserving native/user copy.
 const openingCopy={
  theoria:['Теоријска, критичка и научна проза српских писаца, са појмовима и полемикама.','Teorijska, kritička i naučna proza srpskih pisaca, sa pojmovima i polemikama.','Serbian theoretical, critical and scholarly prose, with concepts and debates.'],
  drama:['Драмска дела српских писаца, са лицима, репликама и позоришном критиком.','Dramska dela srpskih pisaca, sa licima, replikama i pozorišnom kritikom.','Serbian plays, with characters, dialogue and theatre criticism.'],
  fabula:['Романи, новеле и приповетке српских писаца.','Romani, novele i pripovetke srpskih pisaca.','Novels, novellas and short stories by Serbian writers.'],
+ vita:['Мемоари, аутобиографије, биографије и путописи српских писаца.','Memoari, autobiografije, biografije i putopisi srpskih pisaca.','Memoirs, autobiographies, biographies and travel writing by Serbian authors.'],
  acta:['Окупља периодику и чува њену грађу.','Okuplja periodiku i čuva njenu građu.','Collects periodicals and preserves their material.'],
  epistulae:['Преписка српских писаца, њихове везе и места из којих су писали.','Prepiska srpskih pisaca, njihove veze i mesta iz kojih su pisali.','Correspondence of Serbian writers, their connections and the places from which they wrote.'],
  metrum:['Метричка анализа ауторских и народних песама.','Metrička analiza autorskih i narodnih pesama.','Metrical analysis of authored and oral poetry.']
@@ -65,17 +66,18 @@ const openingCopy={
 function openingDescription(main){
  if(!home()&&!(section==='metrum'&&route()==='statistics')&&!(section==='stilus'&&route()==='mreza'))return;
  const hero=$('.hero-row,.hero,.df-hero,.section-hero,.poetry-hero,.vcover',main);if(!hero)return;
- // A subsection may also have a hero; only act on the section's own opening title.
- if(text(hero.querySelector('h1')).toLowerCase()!==section)return;
- if(hero.nextElementSibling?.classList.contains('sl-opening-description'))return;
+ const h=hero.querySelector('h1');
+ if(text(h).toLowerCase()!==section||h.nextElementSibling?.classList.contains('sl-opening-description'))return;
+ const prior=hero.nextElementSibling?.classList.contains('sl-opening-description')?hero.nextElementSibling:null;
  const native=$('p.project-intro,p.hero-description,p.intro,p.lede',hero);
  if(section==='poesia'){$('.hero-kicker',hero)?.setAttribute('hidden','')}
- if(section==='epistulae'){for(const top of $$('.hero > h2,.hero > p',hero))top.hidden=true}
+ if(section==='epistulae'){for(const top of $$('.hero > h2,.hero > p:not(.sl-opening-description)',hero))top.hidden=true}
+ if(prior){h.insertAdjacentElement('afterend',prior);return}
  if(['stilus','poesia'].includes(section)&&native&&text(native)){
-   native.classList.add('sl-opening-description');hero.insertAdjacentElement('afterend',native);return
+   native.classList.add('sl-opening-description');h.insertAdjacentElement('afterend',native);return
  }
  if(!openingCopy[section]||native&&text(native)||main.querySelector('.vita-dictated-description,.sl-opening-description,.section-description,.collection-description,.home-description'))return;
- const p=document.createElement('p');p.className='sl-opening-description';p.textContent=tr(...openingCopy[section]);hero.insertAdjacentElement('afterend',p)
+ const p=document.createElement('p');p.className='sl-opening-description';p.textContent=tr(...openingCopy[section]);h.insertAdjacentElement('afterend',p)
 }
 function standardCards(main){
  const groups=$$('.grid,.cards,.vcards,.edition-grid,.writer-grid,.people-grid,.person-grid,.author-grid,.poem-grid,.work-grid,.catalog-grid,.record-grid,#work-list',main);

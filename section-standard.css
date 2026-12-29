@@ -86,8 +86,10 @@ html.sl-section-standard .sl-collapsible-critical[data-sl-collapsed=true] > :not
 @media(max-width:760px){html[data-sl-section=stilus] #v2-inspector.v2-inspector-open,html[data-sl-section=vita] #panel.vita-place-open{position:fixed!important;inset:auto 0 0!important;z-index:200!important;width:100%!important;max-width:100%!important;max-height:75dvh!important;overflow-y:auto!important;overscroll-behavior:contain;box-sizing:border-box!important;background:var(--sl-sheet,#fffdf8)!important;border:1px solid var(--sl-line,#c7c3b7)!important;border-radius:12px 12px 0 0!important;box-shadow:0 -8px 32px #241e2533!important;padding:18px!important}
 html[data-sl-section=stilus] #v2-inspector:not(.v2-inspector-open),html[data-sl-section=vita] #panel:not(.vita-place-open){display:none!important}}
 
-html.sl-section-standard main .sl-opening-description{display:block;max-width:72ch;margin:12px auto 26px;padding:0 12px;text-align:center;color:var(--sl-text,#555);font:italic 1.12rem/1.6 Georgia,serif;overflow-wrap:break-word;box-sizing:border-box}
+html.sl-section-standard main .sl-opening-description{display:block;max-width:48ch;margin:12px 0 0;padding:0;text-align:left;color:var(--sl-text,#555);font:italic 1.12rem/1.55 Georgia,serif;overflow-wrap:break-word;box-sizing:border-box}
 html.sl-section-standard :is(.poetry-hero .hero-kicker,.hero-row .hero>h2,.hero-row .hero>p)[hidden]{display:none!important}
 @media(max-width:480px){html.sl-section-standard .sl-standard-grid:not(.sl-standard-people){grid-template-columns:minmax(0,1fr)!important}}
 
 @media(max-width:720px){html.sl-section-standard .sl-standard-stats:not(.sl-scroll-stats)>.sl-standard-stat:last-child:nth-child(odd){grid-column:1/-1}}
+/* Native view switches use hidden; never let decorative grid overrides resurrect a hidden view. */
+html.sl-section-standard main .sl-standard-grid[hidden],html.sl-section-standard[data-sl-section="drama"] main > [hidden]{display:none!important}
