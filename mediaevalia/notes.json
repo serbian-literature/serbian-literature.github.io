@@ -378,5 +378,125 @@
     "url": "https://rsh.inion.ru/publications/download/1996/#page=175",
     "quote": "Подъ сими числами сокрыто имя Исаіа 8=и; 200=с; 1=а; 10=і; 1=а.",
     "note_sr": "Востоков у бројевним знацима препознаје име Исаија."
+  },
+  {
+    "id": "med-critical-bs-01",
+    "work_id": "m064",
+    "source_sha256": "8ebb778f6735601fcf76c554a76c5b635309a49b364bee5eed34a73d02830625",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 2,
+        "form": "игоумении вь ѡбштежилиште чрьньцемь",
+        "offset": 736
+      }
+    ],
+    "source_author": "Ђорђе Бубало",
+    "title": "Светостефанска хрисовуља, у: Српско уметничко наслеђе на Косову и Метохији",
+    "year": "2017",
+    "page": "152",
+    "url": "https://megatrend.edu.rs/student/wp-content/uploads/2020/04/Katalog-Kosovo-2017.pdf#page=154",
+    "quote": "не буде седиште епархије већ игуменија са општежићем",
+    "note_sr": "Бубало тумачи одредбу као правно утемељење манастира Бањске: уместо епископског седишта Милутин установљава игумански манастир са заједничким животом монаха."
+  },
+  {
+    "id": "med-critical-gr-01",
+    "work_id": "m065",
+    "source_sha256": "7e583cfe470475c35c88a38784304c0e72a449919e6ce53f7683fcea86df6e51",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 3,
+        "form": "А писа вь лѣто 6830.",
+        "offset": 622
+      }
+    ],
+    "source_author": "Institut für Mittelalterforschung, ÖAW",
+    "title": "Foundation of the monastery of Gračanica",
+    "year": "",
+    "page": "TIB Balkan, запис 19425",
+    "url": "https://tib.oeaw.ac.at/balkan/explore/entity/19425",
+    "quote": "The years 1315 or 1321 come into consideration.",
+    "note_sr": "Пошто пергаментни оригинал није сачуван и текст познајемо са зидног натписа, датовање повеље остаје спорно. Научни регистар TIB наводи 1315. и 1321. као могућности."
+  },
+  {
+    "id": "med-critical-gr-02",
+    "work_id": "m065",
+    "source_sha256": "7e583cfe470475c35c88a38784304c0e72a449919e6ce53f7683fcea86df6e51",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 2,
+        "form": "Одриньскои црьковь светаго Дмитрша",
+        "offset": 4927
+      }
+    ],
+    "source_author": "Institut für Mittelalterforschung, ÖAW",
+    "title": "Odri",
+    "year": "",
+    "page": "TIB Balkan, запис 11014",
+    "url": "https://tib.oeaw.ac.at/balkan/explore/entity/11014",
+    "quote": "an exchange of property between Gračanica and the Bishopric of Debar",
+    "note_sr": "TIB идентификује Одри у Пологу са црквом Светог Димитрија и поседом који је Грачаница добила у замену са Дебарском епископијом."
+  },
+  {
+    "id": "med-critical-dh-01",
+    "work_id": "m248",
+    "source_sha256": "76d380c3eefdc522a78ef9c33b312d87139368f47dde5e0ecc8720dc7bd0c830",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 4,
+        "form": "Палежи",
+        "offset": 10680
+      }
+    ],
+    "source_author": "Institut für Mittelalterforschung, ÖAW",
+    "title": "Donation of Paleži u Brskovskoj Župi",
+    "year": "",
+    "page": "TIB Balkan, запис 119135; DH 58",
+    "url": "https://tib.oeaw.ac.at/balkan/explore/entity/119135",
+    "quote": "The village of Paleži in Brskovska Župa was donated",
+    "note_sr": "Научни регистар TIB тумачи овај део као даривање села Палежи у Брсковској жупи манастиру Дечанима."
+  },
+  {
+    "id": "med-critical-dh-02",
+    "work_id": "m248",
+    "source_sha256": "76d380c3eefdc522a78ef9c33b312d87139368f47dde5e0ecc8720dc7bd0c830",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 4,
+        "form": "Марько Костикь",
+        "offset": 10755
+      }
+    ],
+    "source_author": "Institut für Mittelalterforschung, ÖAW",
+    "title": "Donation of Jablčno u Ljubovnićkoj",
+    "year": "",
+    "page": "TIB Balkan, запис 118970; DH 58",
+    "url": "https://tib.oeaw.ac.at/balkan/explore/entity/118970",
+    "quote": "The village belonged to Marko Kostić",
+    "note_sr": "Регистар TIB повезује ово име са селом Јаблчно у Љубовићкој жупи, које је 1330. даровано Дечанима; Марко Костић се наводи са породицом и заселком."
+  },
+  {
+    "id": "med-critical-dh-03",
+    "work_id": "m248",
+    "source_sha256": "76d380c3eefdc522a78ef9c33b312d87139368f47dde5e0ecc8720dc7bd0c830",
+    "kind": "critical",
+    "anchors": [
+      {
+        "paragraph": 5,
+        "form": "Вельблоуждь",
+        "offset": 2224
+      }
+    ],
+    "source_author": "Милица Грковић",
+    "title": "Прва хрисовуља манастира Дечани / The Dečani Charter",
+    "year": "2004",
+    "page": "PDF стр. 24",
+    "url": "https://pokretzaodbranukosovaimetohije.rs/wp-content/uploads/2024/02/decanska-povelja-decani-charter-2004.pdf#page=24",
+    "quote": "this autobiographical account was written in a style on par with that of other medieval biographies",
+    "note_sr": "Грковић истиче да се у завршници повеље налази аутобиографски приказ победе код Велбужда, стилски сродан средњовековним житијима; овај одломак је важан и за датирање повеље."
   }
 ]
