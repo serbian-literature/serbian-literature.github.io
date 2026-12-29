@@ -76,8 +76,8 @@ header nav a:hover,header nav a:focus-visible{color:inherit;background-size:100%
 .moving-letters:is(:hover,:focus-within,.whole) a.purpose-letter:before{clip-path:inset(0 -1px 0 0)}
 .moving-letters a.purpose-letter img{position:relative;width:min(46%,150px);height:auto;aspect-ratio:310/362;margin:0 0 22px;transition:translate .45s var(--ease),scale .45s var(--ease);transform-origin:50% 100%;box-shadow:0 10px 24px -8px #0009}
 .moving-letters a.purpose-letter:is(:hover,:focus-visible) img{translate:0 -10px;scale:1.12}
-.corpus-group .moving-letters .purpose-tip{bottom:auto;top:16px;background:var(--lime);border:0;border-radius:0;box-shadow:none;padding:16px 18px;font:400 16px/1.42 Vollkorn,serif;color:var(--ink);width:min(290px,calc(100% - 24px));max-width:none}
-.purpose-tip strong{font:900 27px/1.1 var(--display)}.purpose-tip:after{display:none}
+.corpus-group .moving-letters .purpose-tip{bottom:auto;top:16px;background:var(--purpose-color,var(--lapis-deep));border:0;border-radius:0;box-shadow:none;padding:16px 18px;font:400 16px/1.42 Vollkorn,serif;color:#fff;width:min(290px,calc(100% - 24px));max-width:none}
+.corpus-group .moving-letters .purpose-tip strong{font:900 27px/1.1 var(--display);color:#fff}.purpose-tip:after{display:none}
 .corpus-group h3{font:800 clamp(30px,3.3vw,54px)/1.04 var(--display);letter-spacing:-.012em;margin:0 0 14px;text-wrap:balance}
 .corpus-group p{font-size:19px;line-height:1.5;margin:0 0 18px;max-width:34ch}
 
