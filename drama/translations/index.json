@@ -1441,5 +1441,28 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra ; https://pretraziva.rs/prikaz/strazilovo/1888-11-03/1 ; https://pretraziva.rs/show/strazilovo--1888-12-01.pdf#page=4 ; https://pretraziva.rs/show/%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B8%D0%BB%D0%BE%D0%B2%D0%BE/1888-12-08/5 ; https://pretraziva.rs/show/strazilovo--1888-12-22.pdf#page=6 ; https://sr.wikisource.org/w/index.php?oldid=63882",
     "source_revision": "63882; child revisions 63914, 63885, 63888, 111839, 63891, 63890, 63892, 63897, 63895, 63898, 63899, 63900, 63901, 63905, 63907, 63908, 63910, 111658, 111660, 70786, 63919, 63920, 63921, 63922, 64752, 70796, 70798, 70799, 70800, 70801, 70802, 70803, 70804, 70805, 70806, 70807, 70808, 70809, 70810, 70811, 70812, 70813, 70814, 70815, 70816, 70817, 70818, 70819, 70820, 70821, 64749, 64748, 64750, 64751, 70822, 70823, 70824, 64747, 64746, 64745, 64744, 64743, 64742, 64739, 64740"
+  },
+  "d2-03678265e0462": {
+    "path": "translations/d2-03678265e0462.en.txt",
+    "source_path": "d2-03678265e0462.txt",
+    "source_sha256": "19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f",
+    "translation_sha256": "1199e6f20ecf24da0c7aeb0d50004692be72bd889fdefa4847b433de110ac93d",
+    "lines": 3554,
+    "words": 19417,
+    "source_words": 16004,
+    "status": "complete",
+    "method": "Direct AI literary English meaning translation of the exact hosted witness, 3554 source-aligned rows; no Microsoft or other translation API. All five acts and 27 pinned scenes.",
+    "review_status": "AI revision and independent alignment checks against exact hosted witness; independent human review not documented. Pinned Wikisource title identifies 1889 edition, confirmed bibliographically; historical full-view book was identified but PDF access was unavailable, no print collation claimed. The source repeats 260 rows, translated identically, and labels two scenes of Act IV II; the original source and anchors are unchanged.",
+    "segments": 3554,
+    "source_revision": "58403",
+    "historical_edition_url": "https://books.google.com/books/about/Djela.html?id=SzkEAAAAYAAJ",
+    "bibliographic_source": "https://snp.org.rs/enciklopedija/?p=15575",
+    "duplicate": {
+      "first": 1761,
+      "last": 2020,
+      "original_first": 1501,
+      "original_last": 1760,
+      "source_sha256": "19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f"
+    }
   }
 }
