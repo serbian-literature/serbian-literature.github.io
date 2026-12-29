@@ -1,0 +1,211 @@
+/* Serbian Literature · shared reader typography and study map.
+ * Extends existing local preferences/bookmarks; no source text or identifiers are rewritten.
+ */
+(() => {
+'use strict';
+if(window.SLReaderStudy)return;
+const sec=location.pathname.split('/').filter(Boolean)[0];
+if(!['theoria','gens','epistulae','poesia','acta','drama','vita','fabula'].includes(sec))return;
+const root=document.documentElement, $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const K='sl.reader.v1.study',MARKS='sl.reader.v1.bookmarks',LAST='sl.reader.v1.positions',ANNO='sl.reader.v1.annotations';
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(cfg));return true}catch{return false}};
+const defaults={family:'original',spacing:'original',width:'original',margin:'original',align:'original'};
+let cfg={...defaults,...read(K,{})},focus=false,study=false,settingsOpen=false,mapOpen=false,paneHint=null,bar=null,parts=null,raf=0,lastUpdate=0,mapKey='',scrollRAF=0;
+const lang=()=>root.lang||'sr-Latn';
+const t=(lat,cy,en)=>lang().startsWith('en')?en:lang().toLowerCase().includes('cyrl')?cy:lat;
+const options={
+family:[['original','Izvorni font','Изворни фонт','Original font'],['serif','Serif','Серифни','Serif'],['sans','Bez serifa','Без серифа','Sans serif'],['mono','Monospace','Моноспејс','Monospace']],
+spacing:[['original','Izvorni prored','Изворни проред','Original spacing'],['1.35','Zbijen · 1,35','Збијен · 1,35','Compact · 1.35'],['1.65','Umeren · 1,65','Умерен · 1,65','Comfortable · 1.65'],['2','Širi · 2','Шири · 2','Wide · 2']],
+width:[['original','Izvorna širina','Изворна ширина','Original width'],['48ch','Uža · 48 znakova','Ужа · 48 знакова','Narrow · 48 characters'],['65ch','Umerena · 65 znakova','Умерена · 65 знакова','Medium · 65 characters'],['84ch','Šira · 84 znaka','Шира · 84 знака','Wide · 84 characters']],
+margin:[['original','Izvorne margine','Изворне маргине','Original margins'],['0px','Bez dodatka','Без додатка','No extra margin'],['12px','Male · 12 px','Мале · 12 px','Small · 12 px'],['28px','Šire · 28 px','Шире · 28 px','Wide · 28 px']],
+align:[['original','Izvorno poravnanje','Изворно поравнање','Original alignment'],['start','Levo','Лево','Left'],['justify','Obostrano','Обострано','Justified']]
+};
+for(const [k,v] of Object.entries(options))if(!v.some(a=>a[0]===cfg[k]))cfg[k]='original';
+const fonts={serif:'Georgia, "Times New Roman", serif',sans:'system-ui, Arial, sans-serif',mono:'ui-monospace, "Courier New", monospace'};
+const make=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
+const btn=(txt,fn,cls='')=>{const b=make('button',cls,txt);b.type='button';b.addEventListener('click',fn);return b};
+const visible=n=>n&&n.isConnected&&n.getClientRects().length&&!n.closest('[hidden]');
+function route(){
+ if(sec==='fabula'&&/\/periodika\.html$/.test(location.pathname)){const id=new URLSearchParams(location.search).get('id');return id?{id,key:sec+':periodical/'+id}:null}
+ const p=location.hash.slice(1).split('?')[0].split('/');if(!['delo','pesma','letter','prilog','pripovetka'].includes(p[0])||!p[1])return null;
+ let id;try{id=decodeURIComponent(p[1])}catch{id=p[1]}
+ return {id,key:sec+':'+p[0]+'/'+id}
+}
+const panes=()=>$$('.sl-reader-content').filter(visible);
+function currentPane(){const ps=panes();return ps.find(p=>p===paneHint||p.contains(document.activeElement))||ps[0]||null}
+const witness=p=>p?.dataset.col||p?.dataset.pane||p?.getAttribute('lang')||'';
+function scrollBox(p){for(let e=p;e&&e!==document.body;e=e.parentElement){const v=getComputedStyle(e).overflowY;if(/auto|scroll/.test(v)&&e.scrollHeight>e.clientHeight+8)return e}return window}
+function units(p){
+ if(!p)return [];
+ const selector='.passage,.vline,.verse,.verse-line,[data-line],.paragraph,p[id],p';
+ return $$(selector,p).filter(n=>visible(n)&&n.textContent.trim()&&!n.closest('.sl-reader-tools,.sl-study-root,[role=tooltip],.sl-critical-tip,.note-popover,.footnote-popover,[data-sl-paratext],.reader-paratext,.chapter-heading')&&!n.parentElement?.closest(selector));
+}
+function locate(){
+ const p=currentPane();if(!p)return null;
+ const b=scrollBox(p),r=p.getBoundingClientRect(),top=b===window?Math.max(65,r.top):Math.max(10,b.getBoundingClientRect().top);
+ const node=units(p).find(n=>n.getBoundingClientRect().bottom>top+3);
+ return node?{p,b,node,offset:node.getBoundingClientRect().top-top}:null;
+}
+function preserve(mut){
+ const a=locate();mut();
+ if(!a)return;
+ requestAnimationFrame(()=>{if(!a.node.isConnected||!a.p.isConnected||!visible(a.node))return;
+ const b=scrollBox(a.p),top=b===window?Math.max(65,a.p.getBoundingClientRect().top):Math.max(10,b.getBoundingClientRect().top);
+ const d=a.node.getBoundingClientRect().top-top-a.offset;if(Math.abs(d)>1){if(b===window)window.scrollBy(0,d);else b.scrollTop+=d}
+ });
+}
+function css(){
+ if($('#sl-study-style'))return;
+ const s=make('style');s.id='sl-study-style';s.textContent=
+ '.sl-study-root{border-top:1px solid color-mix(in srgb,currentColor 20%,transparent);padding-top:.55rem;margin-top:.65rem;min-width:0;font:normal .91rem/1.45 system-ui,sans-serif;color:inherit}.sl-study-actions{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.sl-study-root button:focus-visible,.sl-study-root select:focus-visible,.sl-study-root input:focus-visible,#sl-study-focus-exit:focus-visible{outline:2px solid currentColor;outline-offset:3px}.sl-study-root [hidden]{display:none!important}.sl-study-status{font-size:.8rem;opacity:.85;margin-top:.35rem}.sl-study-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.6rem .9rem;margin-top:.65rem;padding:.6rem;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:.35rem}.sl-study-settings label{min-width:0;display:flex;flex-direction:column;gap:.24rem;font-size:.83rem;font-weight:600}.sl-study-settings select{width:100%;font:inherit;font-weight:400;background:var(--paper,#fbf9f4);color:inherit;border:1px solid currentColor;border-radius:.28rem;padding:.35rem;min-height:2rem}.sl-study-map,.sl-study-context{min-width:0;border:1px solid color-mix(in srgb,currentColor 22%,transparent);padding:.65rem;border-radius:.35rem;margin-top:.65rem}.sl-study-map h3,.sl-study-context h3{font:600 .94rem/1.3 system-ui,sans-serif;margin:0 0 .5rem;color:inherit}.sl-study-track{position:relative;min-width:0;padding:.2rem 0 .5rem}.sl-study-track input{display:block;width:100%;min-height:28px;accent-color:currentColor;cursor:pointer;margin:0}.sl-study-ticks{position:relative;height:8px;margin:0 8px}.sl-study-ticks i{position:absolute;top:0;width:2px;height:7px;background:currentColor;transform:translateX(-50%)}.sl-study-ticks i.annotation{width:5px;border-radius:50%;background:#b16d29}.sl-study-map output{font-size:.83rem;display:block;margin-bottom:.3rem}.sl-study-links{display:flex;flex-wrap:wrap;gap:.35rem;max-height:10rem;overflow:auto;padding:3px}.sl-study-links button{font-size:.81rem;text-align:start;overflow-wrap:anywhere}.sl-study-links button[aria-current=true]{font-weight:700;border-width:2px}.sl-study-map small,.sl-study-context small{display:block;margin:.4rem 0;font-size:.8rem}.sl-study-dashboard{min-width:0}.sl-study-study .sl-study-dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.7rem}.sl-study-context ul{margin:.25rem 0 .2rem;padding-inline-start:1.25em;max-height:12rem;overflow:auto}.sl-study-context li{margin:.35rem 0}.sl-study-context a{color:inherit;text-decoration:underline;overflow-wrap:anywhere}.sl-study-context button{margin:.2rem .2rem .2rem 0}.sl-study-focus body>header,.sl-study-focus body>footer{display:none!important}.sl-study-focus [data-sl-study-action="focus"]{display:none!important}#sl-study-focus-exit{position:fixed;right:12px;top:12px;z-index:1000;max-width:calc(100vw - 24px);min-height:44px;background:var(--paper,#fbf9f4);color:var(--ink,#282421);border:1px solid currentColor;border-radius:.4rem;padding:.45rem .65rem;font:600 .86rem/1.4 system-ui,sans-serif;box-shadow:0 1px 5px #0003;cursor:pointer}#sl-study-focus-exit[hidden]{display:none!important}.sl-reader-dark .sl-study-settings select,.sl-reader-dark #sl-study-focus-exit{background:#171b20!important;color:#e8e3d9!important}.sl-study-family .sl-reader-content,.sl-study-family .sl-reader-content :is(p,.passage,.vline,.paragraph,.verse-text,.verse-line,.speech-text){font-family:var(--sl-study-family)!important}.sl-study-spacing .sl-reader-content,.sl-study-spacing .sl-reader-content :is(p,.passage,.vline,.paragraph,.verse-text,.verse-line,.speech-text){line-height:var(--sl-study-spacing)!important}.sl-study-width .sl-reader-content :is(p,.passage,.paragraph,.speech-text){max-inline-size:min(100%,var(--sl-study-width))!important;margin-inline:auto!important}.sl-study-margin .sl-reader-content{box-sizing:border-box;padding-inline:min(var(--sl-study-margin),5vw)!important}.sl-study-align .sl-reader-content :is(p,.passage,.paragraph,.speech-text):not(.verse-text):not(.verse-line):not(.vline){text-align:var(--sl-study-align)!important}.sl-study-align .sl-reader-content :is(.verse,.vline,.verse-line,.verse-text) p{text-align:inherit!important}@media(max-width:650px){.sl-study-study .sl-study-dashboard{grid-template-columns:minmax(0,1fr)}.sl-study-root button,.sl-study-settings select{min-height:44px}.sl-study-links{max-height:8rem}.sl-study-settings{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sl-study-root .sl-study-actions>*{flex:0 1 auto}}@media(max-width:350px){.sl-study-settings{grid-template-columns:minmax(0,1fr)}}';
+ document.head.append(s);
+}
+function apply(){
+ const active=!!route()&&panes().length>0;
+ for(const k of Object.keys(defaults)){
+  const on=active&&cfg[k]!=='original';
+  root.classList.toggle('sl-study-'+k,on);
+  if(on)root.style.setProperty('--sl-study-'+k,k==='family'?fonts[cfg[k]]:cfg[k]);
+  else root.style.removeProperty('--sl-study-'+k)
+ }
+ root.classList.toggle('sl-study-focus',active&&focus);
+ root.classList.toggle('sl-study-study',active&&study);
+ const exit=$('#sl-study-focus-exit');if(exit){exit.hidden=!active||!focus;exit.textContent=t('Izađi iz fokusa','Изађи из фокуса','Exit focus')}
+}
+function setFocus(v){preserve(()=>{focus=!!v;apply()});const back=bar&&$('[data-sl-study-action=focus]',bar),exit=$('#sl-study-focus-exit');requestAnimationFrame(()=>{const target=focus?exit:back;if(target&&!target.hidden)target.focus({preventScroll:true})})}
+function stateButton(b,on){b.setAttribute('aria-pressed',String(!!on))}
+function setExpanded(b,p,on){p.hidden=!on;b.setAttribute('aria-expanded',String(!!on))}
+function setStatus(txt){const n=parts?.status;if(n)n.textContent=txt}
+const chapterSelect=()=>$('#reader-chapter-select')||$('#part');
+function workBookmarks(r){return read(MARKS,[]).filter(x=>x&&x.key===r.key)}
+function workNotes(r){
+ const a=read(ANNO,[]);
+ return Array.isArray(a)?a.filter(x=>x&&x.section===sec&&x.workId===r.id):[];
+}
+function descriptor(p){
+ const b=scrollBox(p);const local=b!==window;
+ const height=local?b.clientHeight:innerHeight, rect=p.getBoundingClientRect();
+ const total=local?Math.max(0,b.scrollHeight-height):Math.max(0,p.scrollHeight-Math.max(1,height-65));
+ const pos=local?b.scrollTop:Math.max(0,65-rect.top);
+ return {b,total,pos:Math.max(0,Math.min(total,pos)),height}
+}
+function seek(p,ratio){
+ const a=descriptor(p),target=Math.max(0,Math.min(1,ratio))*a.total;
+ if(a.b===window)window.scrollBy(0,target-a.pos);else a.b.scrollTop=target;
+}
+function nodeRatio(p,n){const a=descriptor(p);if(!a.total)return 0;let top=a.b===window?p.getBoundingClientRect().top:a.b.getBoundingClientRect().top-a.b.scrollTop;return Math.min(1,Math.max(0,(n.getBoundingClientRect().top-top)/a.total))}
+function jumpNode(p,n){if(!n||!visible(n))return;const b=scrollBox(p);if(b===window)window.scrollBy(0,n.getBoundingClientRect().top-86);else b.scrollTop+=n.getBoundingClientRect().top-b.getBoundingClientRect().top-12}
+function exactBookmark(p,m){
+ const a=m.marker||{};
+ if(m.witness&&m.witness!==witness(p))return null;
+ const c=chapterSelect();if(m.chapter&&c&&m.chapter!==c.value)return null;
+ let n=null;
+ if(a.id){n=document.getElementById(a.id);if(!n&&p)n=$('#'+CSS.escape(a.id),p)}
+ else if(a.line)n=$$('[data-line]',p).find(n=>n.dataset.line===a.line);
+ else if(a.order)n=$$('[data-order]',p).find(n=>n.dataset.order===a.order);
+ return n&&p.contains(n)&&visible(n)?n:null;
+}
+function exactAnnotation(p,m){
+ if(m.witness&&typeof m.witness==='string'&&m.witness!==witness(p))return null;
+ const c=chapterSelect();if(m.chapter&&c&&String(m.chapter)!==c.value)return null;
+ const ids=(m.passages||[]).map(a=>typeof a==='string'?a:a.id||a.passageId).filter(Boolean);
+ for(const id of ids){let n=document.getElementById(id);if(!n||!p.contains(n))n=$$('[data-line]',p).find(x=>x.dataset.line===id);if(n&&p.contains(n)&&visible(n))return n}
+ return null;
+}
+function currentMap(p){
+ if(!parts||!p||parts.map.hidden)return;
+ const a=descriptor(p),ratio=a.total?100*a.pos/a.total:100;
+ if(document.activeElement!==parts.range)parts.range.value=String(Math.round(ratio));
+ parts.progress.value=Math.round(ratio)+'%';
+ parts.progressLabel.textContent=t('Položaj u prikazanom tekstu','Положај у приказаном тексту','Position in the displayed text')+(panes().length>1?' · '+(witness(p)||t('aktivni panel','активни панел','active pane')):'');
+ parts.range.setAttribute('aria-label',parts.progressLabel.textContent);
+ parts.range.setAttribute('aria-valuetext',Math.round(ratio)+'%');
+}
+function updateMap(){
+ if(!parts||parts.map.hidden)return;
+ const p=currentPane(),r=route();if(!p||!r)return;currentMap(p);
+ const c=chapterSelect(), marks=workBookmarks(r),notes=workNotes(r),last=read(LAST,{})[r.key];
+ const key=[r.key,witness(p),c?.value,c?.options?.length,marks.map(m=>m.uid||m.time).join('/'),notes.map(m=>m.id+':'+m.updated).join('/'),last?.marker?.id||'',units(p).length].join('|');
+ if(mapKey===key)return;mapKey=key;
+ parts.chapters.replaceChildren();parts.bookmarks.replaceChildren();parts.ticks.replaceChildren();
+ const tick=(p,n,type)=>{const el=make('i',type||'bookmark');el.style.left=(100*nodeRatio(p,n))+'%';el.setAttribute('aria-hidden','true');parts.ticks.append(el)};
+ parts.chapterLabel.hidden=!c||c.options.length<2;
+ if(c&&c.options.length>=2){
+  for(const o of Array.from(c.options).slice(0,300)){
+   const b=btn(o.textContent,()=>{const target=chapterSelect();if(!target||!Array.from(target.options).some(x=>x.value===o.value))return;target.value=o.value;target.dispatchEvent(new Event('change',{bubbles:true}));mapKey='';schedule()});
+   b.setAttribute('aria-current',String(o.selected));parts.chapters.append(b)
+  }
+ }
+ if(last){const node=exactBookmark(p,last);if(node){tick(p,node,'last');parts.bookmarks.append(btn(t('Poslednje sačuvano mesto','Последње сачувано место','Last saved position'),()=>jumpNode(p,node)))}}
+ let nmarks=0;for(const m of marks){const n=exactBookmark(p,m);if(!n)continue;tick(p,n,'bookmark');nmarks++;parts.bookmarks.append(btn('★ '+(m.title||t('Obeleživač','Обележивач','Bookmark')),()=>jumpNode(p,n)))}
+ let nnotes=0;for(const m of notes){const n=exactAnnotation(p,m);if(!n)continue;tick(p,n,'annotation');nnotes++;parts.bookmarks.append(btn('✎ '+String(m.note||m.quote||t('Beleška','Белешка','Note')).slice(0,76),()=>jumpNode(p,n)))}
+ const missing=marks.length-nmarks+notes.length-nnotes;
+ parts.markSummary.textContent=nmarks+' '+t('obeleživača','обележивача','bookmarks')+' · '+nnotes+' '+t('beležaka/oznaka','бележака/ознака','notes/marks')+(missing?' · '+t('ostale oznake nisu precizno vezane za ovaj prikaz','остале ознаке нису прецизно везане за овај приказ','other marks are not precisely located in this view'):'');
+ if(marks.length>nmarks){const old=$('.sl-bookmarks',bar);if(old)parts.bookmarks.append(btn(t('Svi obeleživači','Сви обележивачи','All bookmarks'),()=>{old.open=true;old.querySelector('summary')?.focus()}))}
+}
+function context(){
+ if(!parts||parts.context.hidden)return;parts.links.replaceChildren();parts.commands.replaceChildren();
+ const host=$('main')||currentPane()?.closest('.reader, #reader,.reader-card,.tale-reader');
+ const notes=host?$$('.sl-critical-card,.critical-card,.critical-note a[href]',host).filter(a=>a.matches('a[href]')).slice(0,24):[];
+ for(const a of notes){const u=new URL(a.href,location.href);if(u.origin!==location.origin)continue;const li=make('li'),link=make('a','',a.querySelector('h3')?.textContent.trim()||a.textContent.trim().slice(0,110));link.href=u.pathname+u.search+u.hash;link.target='_blank';link.rel='noopener';li.append(link);parts.links.append(li)}
+ const labels=[
+ ['.sl-bookmarks summary',t('Obeleživači','Обележивачи','Bookmarks')],
+ ['[data-sl-reader-search],#sl-reader-search-toggle,.sl-reader-search-toggle',t('Pretraga dela','Претрага дела','Search within work')],
+ ['[data-sl-annotation-action],#sl-annotation-toggle,.sl-annotation-toggle',t('Lične beleške','Личне белешке','Personal notes')]
+ ];
+ for(const [sel,name] of labels){const control=$(sel);if(control&&control!==parts.commands&&!parts.commands.contains(control))parts.commands.append(btn(name,()=>{if(control.isConnected){control.scrollIntoView({block:'nearest'});control.focus({preventScroll:true});control.click()}}))}
+ parts.contextEmpty.hidden=!!parts.links.children.length;
+}
+function toggleStudy(v){study=!!v;if(study)focus=false;mapOpen=study||mapOpen;apply();if(parts){stateButton(parts.study,study);setExpanded(parts.mapButton,parts.map,mapOpen);parts.context.hidden=!study;mapKey='';updateMap();context()}}
+function build(b){
+ const block=make('section','sl-study-root'),actions=make('div','sl-study-actions');
+ block.setAttribute('aria-label',t('Tipografija i studijski prikaz','Типографија и студијски приказ','Typography and study view'));
+ const settings=make('div','sl-study-settings');settings.id='sl-study-settings';settings.hidden=!settingsOpen;
+ const map=make('div','sl-study-map');map.id='sl-study-map';map.hidden=!mapOpen;
+ const contextBox=make('div','sl-study-context');contextBox.hidden=!study;
+ const status=make('div','sl-study-status');status.setAttribute('role','status');
+ const settingsButton=btn(t('Tipografija','Типографија','Typography'),()=>{settingsOpen=!settingsOpen;setExpanded(settingsButton,settings,settingsOpen)});
+ settingsButton.setAttribute('aria-controls',settings.id);setExpanded(settingsButton,settings,settingsOpen);
+ const mapButton=btn(t('Mapa čitanja','Мапа читања','Reading map'),()=>{mapOpen=!mapOpen;setExpanded(mapButton,map,mapOpen);if(mapOpen){mapKey='';updateMap()}});
+ mapButton.setAttribute('aria-controls',map.id);setExpanded(mapButton,map,mapOpen);
+ const focusButton=btn(t('Fokus','Фокус','Focus'),()=>setFocus(true));focusButton.dataset.slStudyAction='focus';
+ const studyButton=btn(t('Studijski prikaz','Студијски приказ','Study view'),()=>toggleStudy(!study));stateButton(studyButton,study);
+ actions.append(settingsButton,mapButton,studyButton,focusButton);
+ const captions={family:t('Font','Фонт','Font family'),spacing:t('Prored','Проред','Line spacing'),width:t('Širina reda','Ширина реда','Line width'),margin:t('Margine','Маргине','Margins'),align:t('Poravnanje','Поравнање','Alignment')},selects={};
+ for(const [k,list] of Object.entries(options)){const lab=make('label','',captions[k]),s=make('select');s.setAttribute('aria-label',captions[k]);for(const row of list){const o=make('option','',t(row[1],row[2],row[3]));o.value=row[0];s.append(o)}s.value=cfg[k];s.addEventListener('change',()=>{preserve(()=>{cfg[k]=s.value;apply()});if(!save())setStatus(t('Podešavanje nije sačuvano na uređaju.','Подешавање није сачувано на уређају.','Settings could not be saved on this device.'));mapKey=''});lab.append(s);settings.append(lab);selects[k]=s}
+ settings.append(btn(t('Vrati izvorna podešavanja','Врати изворна подешавања','Restore original typography'),()=>{preserve(()=>{cfg={...defaults};for(const k of Object.keys(selects))selects[k].value=cfg[k];apply();save()});mapKey=''}));
+ const track=make('div','sl-study-track'),range=make('input');range.type='range';range.min='0';range.max='100';range.step='1';range.value='0';const ticks=make('div','sl-study-ticks');ticks.setAttribute('aria-hidden','true');track.append(range,ticks);
+ const progressLabel=make('small','',t('Položaj u prikazanom tekstu','Положај у приказаном тексту','Position in the displayed text')),progress=make('output','');
+ progressLabel.id='sl-study-progress-label';range.setAttribute('aria-labelledby',progressLabel.id);range.addEventListener('input',()=>{progress.value=range.value+'%';range.setAttribute('aria-valuetext',range.value+'%')});range.addEventListener('change',()=>{const p=currentPane();if(p)seek(p,Number(range.value)/100)});
+ const chapterLabel=make('small','',t('Odeljci dela','Одељци дела','Work sections')),chapters=make('div','sl-study-links'),markSummary=make('small'),bookmarks=make('div','sl-study-links');
+ map.append(make('h3','',t('Mapa čitanja','Мапа читања','Reading map')),progressLabel,progress,track,chapterLabel,chapters,markSummary,bookmarks);
+ const links=make('ul'),commands=make('div'),empty=make('small','',t('U ovom prikazu nema povezanih kritičkih tekstova.','У овом приказу нема повезаних критичких текстова.','No linked critical studies are shown in this view.'));
+ contextBox.append(make('h3','',t('Kontekst i beleške','Контекст и белешке','Context and notes')),commands,links,empty);
+ const dash=make('div','sl-study-dashboard');dash.append(map,contextBox);block.append(actions,settings,dash,status);b.append(block);
+ parts={block,settings,map,context:contextBox,status,range,ticks,progress,progressLabel,chapters,chapterLabel,bookmarks,markSummary,study:studyButton,mapButton,links,commands,contextEmpty:empty};mapKey='';
+}
+function scan(){
+ raf=0;const b=$('.sl-reader-tools'),r=route(),ps=panes();
+ if(!r||!b||!ps.length){if(bar&&parts?.block?.isConnected)parts.block.remove();bar=null;parts=null;paneHint=null;focus=false;study=false;mapKey='';apply();return}
+ if(b!==bar||!parts?.block?.isConnected||parts.block.dataset.slLang!==lang()){
+  if(parts?.block?.isConnected)parts.block.remove();bar=b;build(b);parts.block.dataset.slLang=lang()
+ }
+ if(!$('#sl-study-focus-exit')){const exit=btn(t('Izađi iz fokusa','Изађи из фокуса','Exit focus'),()=>setFocus(false));exit.id='sl-study-focus-exit';exit.hidden=true;document.body.append(exit)}
+ apply();if(mapOpen)updateMap();if(study){const key=r.key+'|'+$$('.sl-critical-card').length+'|'+lang();if(parts.context.dataset.key!==key){parts.context.dataset.key=key;context()}}
+}
+function schedule(){if(!raf)raf=requestAnimationFrame(scan)}
+function queueScroll(){if(scrollRAF)return;scrollRAF=requestAnimationFrame(()=>{scrollRAF=0;if(parts&&!parts.map.hidden){const p=currentPane();if(p)currentMap(p)}})}
+document.addEventListener('pointerdown',e=>{const p=e.target.closest?.('.sl-reader-content');if(p)paneHint=p},{passive:true});
+document.addEventListener('focusin',e=>{const p=e.target.closest?.('.sl-reader-content');if(p){paneHint=p;mapKey='';schedule()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&focus&&!e.defaultPrevented&&!e.target.closest?.('[role=dialog],.sl-critical-tip,.note-popover,.footnote-popover')&&!document.querySelector('[role=dialog][aria-modal=true]:not([hidden])')){e.preventDefault();setFocus(false)}});
+addEventListener('hashchange',()=>{paneHint=null;mapKey='';schedule()});
+addEventListener('resize',()=>{mapKey='';schedule()},{passive:true});
+addEventListener('scroll',queueScroll,{capture:true,passive:true});
+addEventListener('sl-reader-annotations-change',()=>{mapKey='';schedule()});
+document.addEventListener('click',e=>{if(e.target.closest?.('.sl-reader-tools button')&&!e.target.closest('.sl-study-root'))setTimeout(()=>{mapKey='';schedule()},300)});
+new MutationObserver(records=>{if(records.some(r=>!(r.target.closest?.('.sl-study-root')||r.target.id==='sl-study-focus-exit')))schedule()}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['lang','aria-busy','hidden']});
+new MutationObserver(schedule).observe(root,{attributes:true,attributeFilter:['lang']});
+window.SLReaderStudy={refresh:()=>{mapKey='';schedule()}};
+css();schedule();
+})();
