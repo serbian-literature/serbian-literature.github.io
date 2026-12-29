@@ -1905,7 +1905,23 @@
           "href": "/theoria/#delo/T036/sr/p-2f298600be7e7353-1",
           "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
           "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
-          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24029-523010c569874514",
+              "lines": [
+                "PV-24029-6448000fd4ed0913-l004"
+              ],
+              "texts": [
+                "Саранио сам љубав што се не разуме."
+              ],
+              "source_sha256": "7903f1e5fe76ab22e3127bc82ede837975df4eece9f2e5262bd76972d1e199da",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1c85d676b9ebcffb-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-1c85d676b9ebcffb-1",
+              "citation_excerpt": "Саранио сам љубав што се не разуме"
+            }
+          ]
         }
       ],
       "PW-exp-af2b75f59072": [
@@ -2096,6 +2112,36 @@
               "citation_paragraph": "p-4d391c1d00f8d8ff-1",
               "citation_href": "/theoria/#delo/T278/sr/p-4d391c1d00f8d8ff-1",
               "citation_excerpt": "А ти беж’ ил’ лети, ако имаш крила,\nЗаборави да си икад овде била"
+            },
+            {
+              "version": "PV-17314-11eede42b5434258",
+              "lines": [
+                "PV-17314-11eede42b5434258-l002"
+              ],
+              "texts": [
+                "Моје ломне груди порушена црква,"
+              ],
+              "source_sha256": "1335802b6c2f0d06ce9a09a16a8509a8e3d9c1efbc84f900ee2ad2393da48a1f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-992e8e8b435bea95-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-992e8e8b435bea95-1",
+              "citation_excerpt": "Моје ломне груди порушена црква"
+            },
+            {
+              "version": "PV-17314-11eede42b5434258",
+              "lines": [
+                "PV-17314-11eede42b5434258-l006",
+                "PV-17314-11eede42b5434258-l007"
+              ],
+              "texts": [
+                "Само још у цркви мали жижак тиња.",
+                "Куд ћеш, момо, куд ћеш у пустињу ову?"
+              ],
+              "source_sha256": "1335802b6c2f0d06ce9a09a16a8509a8e3d9c1efbc84f900ee2ad2393da48a1f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-992e8e8b435bea95-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-992e8e8b435bea95-1",
+              "citation_excerpt": "само још у цркви мали\nжижак тиња.” Сад међутим, она долази; она треба, сва ведра, чиста и невина, да уђе у живот\nњегов, и он онда зажали, очајно зажали:\nКуд ћеш, момо, куд ћеш у пустињу ову"
             }
           ]
         }
@@ -2969,6 +3015,20 @@
             {
               "version": "PV-20798-1b2ef3aa0d186e59",
               "lines": [
+                "PV-20798-d70a0d2f4ad2b680-l001"
+              ],
+              "texts": [
+                "Умре један Србин, не зна се од чега,"
+              ],
+              "source_sha256": "eac4e97e1b51e7acbf9a9fca3cf621350a4c3930b212f4555b0e513c1ab29201",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-27f3cf62870322a9-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-27f3cf62870322a9-1",
+              "citation_excerpt": "Умре један Србин, не зна се од чега"
+            },
+            {
+              "version": "PV-20798-1b2ef3aa0d186e59",
+              "lines": [
                 "PV-20798-d70a0d2f4ad2b680-l004",
                 "PV-20798-d70a0d2f4ad2b680-l005",
                 "PV-20798-d70a0d2f4ad2b680-l006",
@@ -3131,6 +3191,20 @@
               "citation_paragraph": "p-715c035425fbbdc6-1",
               "citation_href": "/theoria/#delo/T221/sr/p-715c035425fbbdc6-1",
               "citation_excerpt": "Твоје је лице као љупка фреска\nНа чађавоме зиду старог храма.\nДобра си као Дантова Франческа"
+            },
+            {
+              "version": "PV-roster-19c91fda8cbed69b",
+              "lines": [
+                "PV-roster-19c91fda8cbed69b-l006"
+              ],
+              "texts": [
+                "А лице ти је као љупка фреска."
+              ],
+              "source_sha256": "19c91fda8cbed69b60b7f4d0b7a97915dc20e7d4ff2143734ca8fd7a25e9f2e3",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-715c035425fbbdc6-1",
+              "citation_href": "/theoria/#delo/T221/sr/p-715c035425fbbdc6-1",
+              "citation_excerpt": "А лице ти је као љупка фреска"
             }
           ]
         }
@@ -3172,6 +3246,48 @@
               "citation_paragraph": "p-29fa23ef1802d01d-1",
               "citation_href": "/theoria/#delo/T061/sr/p-29fa23ef1802d01d-1",
               "citation_excerpt": "Востани, Сербије, мати наша мила!\nИ постани опет, што си прије била!\nСербска теби вопију искрена чада,\nКоја храбро војују за тебе сада.\n    Востани, Сербије"
+            },
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l030"
+              ],
+              "texts": [
+                "Босна, сестра твоја, на тебе гледа,"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-293034a9224bccd0-1",
+              "citation_href": "/theoria/#delo/T061/sr/p-293034a9224bccd0-1",
+              "citation_excerpt": "Босна, сестра твоја, на тебе гледа"
+            },
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l036"
+              ],
+              "texts": [
+                "Далеке државе и острови мора —"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-293034a9224bccd0-1",
+              "citation_href": "/theoria/#delo/T061/sr/p-293034a9224bccd0-1",
+              "citation_excerpt": "Далеке државе и острови мора"
+            },
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l038"
+              ],
+              "texts": [
+                "Све добре душе теби се веселе и"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-293034a9224bccd0-1",
+              "citation_href": "/theoria/#delo/T061/sr/p-293034a9224bccd0-1",
+              "citation_excerpt": "Све добре душе теби се веселе"
             }
           ]
         }
@@ -3444,6 +3560,20 @@
             {
               "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
               "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l053"
+              ],
+              "texts": [
+                "„Код мене кад си, мило злато моје,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Код мене кад си, мило злато моје"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
                 "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l056",
                 "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l057"
               ],
@@ -3456,6 +3586,20 @@
               "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
               "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
               "citation_excerpt": "Залуду небо шири звезда сплет,\nКрасоте залуд лисна гора своје"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l059"
+              ],
+              "texts": [
+                "Узалуд цвета онда цвеће разно,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Узалуд цвета онда цвеће разно"
             },
             {
               "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
@@ -3554,6 +3698,20 @@
             {
               "version": "PV-exp-1690d8782ff0",
               "lines": [
+                "PV-exp-829973cddff8-l064"
+              ],
+              "texts": [
+                "„Код мене кад си, мило злато моје,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Код мене кад си, мило злато моје"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
                 "PV-exp-829973cddff8-l067",
                 "PV-exp-829973cddff8-l068"
               ],
@@ -3566,6 +3724,20 @@
               "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
               "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
               "citation_excerpt": "Залуду небо шири звезда сплет,\nКрасоте залуд лисна гора своје"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l070"
+              ],
+              "texts": [
+                "Узалуд цвета онда цвеће разно,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Узалуд цвета онда цвеће разно"
             },
             {
               "version": "PV-exp-1690d8782ff0",
@@ -3638,6 +3810,202 @@
               "citation_paragraph": "p-a273ce5d35cb5fca-1",
               "citation_href": "/theoria/#delo/T265/sr/p-a273ce5d35cb5fca-1",
               "citation_excerpt": "А траве витке сјајне сузе роне,\nСвечана лежи свуда тад тишина,\nСлавуја само слатки поји звоне"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l001"
+              ],
+              "texts": [
+                "Одавна већ су ошли крути мрази,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-20e17228718e2e47-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-20e17228718e2e47-1",
+              "citation_excerpt": "одавна већ су ошли крути мрази"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l101"
+              ],
+              "texts": [
+                "И кад је дошла недељица света,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0d837e97ec7c510e-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-0d837e97ec7c510e-1",
+              "citation_excerpt": "И кад је дошла недељица света"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l128"
+              ],
+              "texts": [
+                "А њу би пратјо врулни звуче мој;"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-871b8770bf4c42a0-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-871b8770bf4c42a0-1",
+              "citation_excerpt": "а њу би пратјо врулни звуче мој"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l252"
+              ],
+              "texts": [
+                "И једва ми је драге било жао."
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0d8b98a2d90225ca-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-0d8b98a2d90225ca-1",
+              "citation_excerpt": "и једва ми је драге било жао"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l259"
+              ],
+              "texts": [
+                "Менека тамо не знам шта је вукло,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-c21aca36a6cecb0c-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-c21aca36a6cecb0c-1",
+              "citation_excerpt": "Менека тамо не знам шта је вукло"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l266"
+              ],
+              "texts": [
+                "Кроз грање сунце слободно улеће,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-19f61eb214b3d0fb-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-19f61eb214b3d0fb-1",
+              "citation_excerpt": "Кроз грање сунце слободно улеће"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l317"
+              ],
+              "texts": [
+                "Ње више нема — то је био звук,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-54d72c5f1168ccaf-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-54d72c5f1168ccaf-1",
+              "citation_excerpt": "Ње више нема, то је био звук"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l002"
+              ],
+              "texts": [
+                "Oдавна већ су ошли крути мрази,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-20e17228718e2e47-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-20e17228718e2e47-1",
+              "citation_excerpt": "одавна већ су ошли крути мрази"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l118"
+              ],
+              "texts": [
+                "И кад је дошла недељица света,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0d837e97ec7c510e-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-0d837e97ec7c510e-1",
+              "citation_excerpt": "И кад је дошла недељица света"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l148"
+              ],
+              "texts": [
+                "А њу би пратјо врулни звуче мој;"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-871b8770bf4c42a0-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-871b8770bf4c42a0-1",
+              "citation_excerpt": "а њу би пратјо врулни звуче мој"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l288"
+              ],
+              "texts": [
+                "И једва ми је драге било жао."
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0d8b98a2d90225ca-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-0d8b98a2d90225ca-1",
+              "citation_excerpt": "и једва ми је драге било жао"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l296"
+              ],
+              "texts": [
+                "Менека тамо не знам шта је вукло,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-c21aca36a6cecb0c-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-c21aca36a6cecb0c-1",
+              "citation_excerpt": "Менека тамо не знам шта је вукло"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l304"
+              ],
+              "texts": [
+                "Кроз грање сунце слободно улеће,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-19f61eb214b3d0fb-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-19f61eb214b3d0fb-1",
+              "citation_excerpt": "Кроз грање сунце слободно улеће"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l362"
+              ],
+              "texts": [
+                "Ње више нема — то је био звук,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-54d72c5f1168ccaf-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-54d72c5f1168ccaf-1",
+              "citation_excerpt": "Ње више нема, то је био звук"
             }
           ]
         }
@@ -3710,6 +4078,20 @@
               "citation_paragraph": "p-7e4f0df7247e3ac0-1",
               "citation_href": "/theoria/#delo/T170/sr/p-7e4f0df7247e3ac0-1",
               "citation_excerpt": "Покажи ми само оно доба старо:\nЗа час бих се јунак у њему одмар'о\nК'о што ми се деди одмараху седи"
+            },
+            {
+              "version": "PV-11462-4ea4f83b3b49e7bc",
+              "lines": [
+                "PV-11462-4ea4f83b3b49e7bc-l055"
+              ],
+              "texts": [
+                "— Ал' збогом, витези, соколови моји!"
+              ],
+              "source_sha256": "b8e66b853ce45b3d5c99b7747c2777686ffb750da4d7cf40ad2da6519e7b7855",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-b7a7bd3ae1ad658e-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-b7a7bd3ae1ad658e-1",
+              "citation_excerpt": "Ал' збогом витези, соколови моји"
             }
           ]
         }
@@ -3894,6 +4276,20 @@
               "citation_excerpt": "Ах, због народности гњави се човечество.\nГледај грозно бојиште, јунаци су покрили поље,\nМртва у крви својој нага телеса леже"
             },
             {
+              "version": "PV-59672-ced9f27edd78ed8b",
+              "lines": [
+                "PV-59672-ced9f27edd78ed8b-l070"
+              ],
+              "texts": [
+                "Пријатељ, противник једнако право има."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-093772a42203cdfe-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-093772a42203cdfe-1",
+              "citation_excerpt": "Пријатељ, противник једнако право има"
+            },
+            {
               "version": "PV-59672-e4cf216dbb09f9ec",
               "lines": [
                 "PV-59672-f5f3fcf78d9342b6-l025",
@@ -3928,6 +4324,20 @@
               "citation_paragraph": "p-093772a42203cdfe-1",
               "citation_href": "/theoria/#delo/T184/sr/p-093772a42203cdfe-1",
               "citation_excerpt": "Ах, због народности гњави се човечество.\nГледај грозно бојиште, јунаци су покрили поље,\nМртва у крви својој нага телеса леже"
+            },
+            {
+              "version": "PV-59672-e4cf216dbb09f9ec",
+              "lines": [
+                "PV-59672-f5f3fcf78d9342b6-l071"
+              ],
+              "texts": [
+                "Пријатељ, противник једнако право има."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-093772a42203cdfe-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-093772a42203cdfe-1",
+              "citation_excerpt": "Пријатељ, противник једнако право има"
             }
           ]
         }
@@ -4816,6 +5226,288 @@
               "citation_paragraph": "p-067e6cecda6f54b6-1",
               "citation_href": "/theoria/#delo/T371/sr/p-067e6cecda6f54b6-1",
               "citation_excerpt": "Месец јасни, звезда̑ јато"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17345": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "ситне, мале, нек јој боље личе",
+          "paragraph": "p-fd7caa750f2c4f61-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-fd7caa750f2c4f61-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17345-54f7a9577be43140",
+              "lines": [
+                "PV-17345-54f7a9577be43140-l003"
+              ],
+              "texts": [
+                "Ситне, мале, нек јој боље личе,"
+              ],
+              "source_sha256": "1405b87bef77c1b10482af97cb79a53650794ab820dd0896fde96a805e3c48cd",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-fd7caa750f2c4f61-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-fd7caa750f2c4f61-1",
+              "citation_excerpt": "ситне, мале, нек јој боље личе"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24011": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "И плаве мисли, и све оне пруге",
+          "paragraph": "p-adad8cda1a6a667b-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-adad8cda1a6a667b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24011-e439b37e762c4c24",
+              "lines": [
+                "PV-24011-83dedce1d7953d6d-l092"
+              ],
+              "texts": [
+                "И плаве мисли, и све оне пруге"
+              ],
+              "source_sha256": "946b8411e2fc501eb5a05c19802d3d1a284a3b4002de411b0a3ff789d56f15d4",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-adad8cda1a6a667b-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-adad8cda1a6a667b-1",
+              "citation_excerpt": "И плаве мисли, и све оне пруге"
+            }
+          ]
+        }
+      ],
+      "PW-ws-60877": [
+        {
+          "id": "T112",
+          "section": "theoria",
+          "title": "„Пјесме” Јована Дучића",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Мокре су стазе и блатњави пути",
+          "paragraph": "p-ed845b246e513ee5-1",
+          "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+          "source_path": "corpus/sr/T112.txt",
+          "href": "/theoria/#delo/T112/sr/p-ed845b246e513ee5-1",
+          "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+          "edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-60877-c5a20563d4e2acd6",
+              "lines": [
+                "PV-60877-c5a20563d4e2acd6-l010"
+              ],
+              "texts": [
+                "Мокре су стазе и блатњави пути."
+              ],
+              "source_sha256": "8c8c9e89c11515912c96502112ca1efc8157733e681b9d22a6dbca02804b4e82",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ed845b246e513ee5-1",
+              "citation_href": "/theoria/#delo/T112/sr/p-ed845b246e513ee5-1",
+              "citation_excerpt": "Мокре су стазе и блатњави пути"
+            },
+            {
+              "version": "PV-60877-c5a20563d4e2acd6",
+              "lines": [
+                "PV-60877-c5a20563d4e2acd6-l015"
+              ],
+              "texts": [
+                "И не знам зашто тражим да се скријем,"
+              ],
+              "source_sha256": "8c8c9e89c11515912c96502112ca1efc8157733e681b9d22a6dbca02804b4e82",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ef6c2ae6c086cec0-1",
+              "citation_href": "/theoria/#delo/T112/sr/p-ef6c2ae6c086cec0-1",
+              "citation_excerpt": "И не знам зашто тражим да се скријем"
+            }
+          ]
+        }
+      ],
+      "PW-ws-61771": [
+        {
+          "id": "T112",
+          "section": "theoria",
+          "title": "„Пјесме” Јована Дучића",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ни гласа, ни шума. . . Још се чуо само",
+          "paragraph": "p-ef359728400c46a8-1",
+          "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+          "source_path": "corpus/sr/T112.txt",
+          "href": "/theoria/#delo/T112/sr/p-ef359728400c46a8-1",
+          "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+          "edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-acta-skg-1901-01-04-036-252adbe997eded5e",
+              "lines": [
+                "PV-acta-skg-1901-01-04-036-252adbe997eded5e-l019"
+              ],
+              "texts": [
+                "Ни гласа, ни шума... Још се чуо само"
+              ],
+              "source_sha256": "252adbe997eded5e4004e590c43caa14a02fbcdd7ca3f978cc0dc8584b4ddb40",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ef359728400c46a8-1",
+              "citation_href": "/theoria/#delo/T112/sr/p-ef359728400c46a8-1",
+              "citation_excerpt": "Ни гласа, ни шума. . . Још се чуо само"
+            }
+          ]
+        }
+      ],
+      "PW-ws-14998": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Шарке пушке и бритке сабље положили",
+          "paragraph": "p-854b13b4abd4ae7f-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-854b13b4abd4ae7f-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-14998-8407f73bc71964c2",
+              "lines": [
+                "PV-14998-fa9cd6367eb10423-l081",
+                "PV-14998-fa9cd6367eb10423-l082",
+                "PV-14998-fa9cd6367eb10423-l083"
+              ],
+              "texts": [
+                "Шарке пушке и бритке сабље положили",
+                "пред ногами врагов си, имати мислили",
+                "каквог тиме покоја илити слободе,"
+              ],
+              "source_sha256": "79212c2c16b0bc3fee0d4ddb2de2a8b35bf4a9853c22ce13f1fc995d7ea77960",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-854b13b4abd4ae7f-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-854b13b4abd4ae7f-1",
+              "citation_excerpt": "Шарке пушке и бритке сабље положили Врагом полагајут Пред ногами врагов си имати мислили Ишчушче покоја Каквог тиме покоја илити слободе"
+            }
+          ]
+        }
+      ],
+      "PW-ws-20799": [
+        {
+          "id": "T060",
+          "section": "theoria",
+          "title": "Обнова наше родољубиве поезије",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ласкао је подло у песмама роду",
+          "paragraph": "p-f5d5f4289c92cf37-1",
+          "sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+          "source_path": "corpus/sr_reading/T060.txt",
+          "href": "/theoria/#delo/T060/sr/p-f5d5f4289c92cf37-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige IV (1909), pp. 113–131; aggregate scan physical 117–135.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-20799-310f57407ff70073",
+              "lines": [
+                "PV-20799-bfee9218452f73ef-l041"
+              ],
+              "texts": [
+                "Ласкао је подло у песмама роду,"
+              ],
+              "source_sha256": "de192323f346c7f1eac035007f7359df8946cc834fd6a49de29d54df98d0983f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-f5d5f4289c92cf37-1",
+              "citation_href": "/theoria/#delo/T060/sr/p-f5d5f4289c92cf37-1",
+              "citation_excerpt": "Ласкао је подло у песмама роду"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11434": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Све је прошло што ми се милило",
+          "paragraph": "p-4cce519be9580cd4-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-4cce519be9580cd4-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-11434-8526818d8b632276",
+              "lines": [
+                "PV-11434-8526818d8b632276-l001"
+              ],
+              "texts": [
+                "Све је прошло што ми се милило,"
+              ],
+              "source_sha256": "0f632699fabb0d0b72501d192a8930aea9cb0718dfa012be50f88680ee912904",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4cce519be9580cd4-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-4cce519be9580cd4-1",
+              "citation_excerpt": "Све је прошло што ми се милило"
+            }
+          ]
+        }
+      ],
+      "PW-ws-20852": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "И сад, у позне дане, кад ветрић таласе нија",
+          "paragraph": "p-93b1a0b513a542d6-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-93b1a0b513a542d6-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-20852-ce0a048a64d3be1f",
+              "lines": [
+                "PV-20852-80f83dc4c8dafb31-l006"
+              ],
+              "texts": [
+                "И сад, у позне дане, кад ветрић таласе нија,"
+              ],
+              "source_sha256": "03503ebd50b2eb6a1884fc703be4973c9d3c7217aa968f47fbef62519dec2ca1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-93b1a0b513a542d6-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-93b1a0b513a542d6-1",
+              "citation_excerpt": "И сад, у позне дане, кад ветрић таласе нија"
             }
           ]
         }
