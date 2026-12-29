@@ -1483,5 +1483,24 @@
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2572 ; https://snp.org.rs/enciklopedija/?p=14458 ; https://sr.wikisource.org/w/index.php?oldid=45705 ; https://sr.wikisource.org/w/index.php?oldid=71685",
     "source_revision": "71685; child revisions 45705, 45715, 45716, 45717, 45718, 45719, 45720, 45721, 45722, 45723, 45724, 45726, 45727, 45728, 45729, 45731, 45732, 45734, 45735, 45736, 57618, 57619, 57620, 57621, 57623, 57624, 57626, 57627, 61683, 61685, 61686, 61688, 61689, 61690, 61691, 61692",
     "source_path": "d2-949a0f85e1dab.txt"
+  },
+  "d2-5955769e6417a": {
+    "path": "translations/d2-5955769e6417a.en.txt",
+    "source_sha256": "2658bc655ca5534086017e1ae401b9a3214265ce6f71c89e1d90afdc4437c049",
+    "translation_sha256": "587fdecffe25e0ea749d49b0998e9825cac0dde0a9c0a091ce1c4aa0a7392f56",
+    "lines": 4244,
+    "segments": 4244,
+    "words": 21929,
+    "source_words": 17821,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation of all aligned rows of the exact existing hosted Wikisource transcription, including cast, dialogue, verse and stage directions in five acts. No external translator.",
+    "review_status": "AI revised and structurally checked against the exact hosted witness; no independent human review. Wikisource explicitly identifies the 1881 Slovinac serial, five acts in issues 11–15 (printed pp.193–202, 214–225, 241–251, 265–273, 289–295). All act boundaries and ending were verified from the historical periodical. Private OCR-token alignment to the serial across all five acts showed similarity of 95.2%, 94.5%, 94.6%, 94.5%, 93.3%, no unmatched run longer than 30 tokens; longer inserted headers account for the remaining 16–30 token runs. In Act III the original printed p.245 (issue 13 PDF p.7) proceeds directly from scene II to scene IV, on the same page, with no missing scene dialogue; the hosted Scene III/Ne postoji placeholder is a transcription annotation, not a missing scene. Minor transcription/OCR variants and modernized Cyrillic transliteration remain in the source (including the cast Anica versus Ana, and Jelena for one speaker); original bytes unchanged. This is an exact-hosted-witness translation, not a fully diplomatic and manually collated 1881 edition.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=80579",
+    "source_witness_id": "d2-5955769e6417a",
+    "source_license": "Matija Ban died in 1903; original public-domain text published in Slovinac in 1881. Existing Wikisource transcription CC BY-SA. NBS scans and OCR consulted for private verification only; not reproduced.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://sr.wikisource.org/w/index.php?oldid=80414 ; https://sr.wikisource.org/w/index.php?oldid=80579 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B011 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B012 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B013 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B014 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-08-B015",
+    "source_revision": "80579; child revisions 80414, 77814, 77830, 80415, 80541, 80542, 80543, 80544, 80548, 80546, 80547, 80550, 80551, 80552, 80555, 80556, 80558, 80559, 80560, 80561, 80562, 80563, 80566, 80565, 80568, 80570, 80572, 80573, 80574, 80575, 80576, 80577",
+    "source_path": "d2-5955769e6417a.txt"
   }
 }
