@@ -1325,5 +1325,23 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2530 ; https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=2530&m=2#page/5/mode/2up ; https://snp.org.rs/enciklopedija/?p=17253 ; https://sr.wikisource.org/w/index.php?oldid=71686",
     "source_revision": "71686; child revisions 45601, 45603, 45607, 45608, 45609, 45610, 45612, 45613, 45614, 45615, 45617, 45619, 45620, 45622, 45625, 45626, 45627, 45629, 45631, 45632, 45633, 45636, 45637, 45638, 45639, 45641, 45642, 45643, 45644, 45645, 45653, 45649, 45650, 45655, 45648, 45651, 45647, 45646"
+  },
+  "d2-d9a821a0f0064": {
+    "path": "translations/d2-d9a821a0f0064.en.txt",
+    "source_sha256": "23db29e86149cac23e39ae19977e4f3d8fe87ef76a76919de6fb8a9477cc2932",
+    "translation_sha256": "15358ce968bca5b91995241e7253d282152ffeed4ec8898fbac7038c6de30fdc",
+    "lines": 1465,
+    "segments": 1465,
+    "words": 10803,
+    "source_words": 8739,
+    "status": "complete",
+    "method": "Direct ChatGPT meaning-oriented literary English translation, line-aligned to all 1465 rows of the unchanged hosted Wikisource witness; no external translation provider.",
+    "review_status": "AI line-aligned translation of the exact hosted modernized digital transcription. No independent human review and no full diplomatic collation. Underlying print edition of hosted transcription is unidentified. 80 historical print pages have monotonic approximate anchors in hosted text, but the 1848 original title subtitle and performance notice are omitted and hosted closing curtain direction is absent in 1848. Source OCR defects interpreted in context; original not modified.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=57597",
+    "source_witness_id": "d2-d9a821a0f0064",
+    "source_revision": "57597; pages 57613, 57601, 57600, 57603, 57604, 57605, 57607, 57609, 57610, 57611, 57715, 57612, 57716, 57717, 62427, 62429, 57617, 57616, 57614",
+    "source_license": "Historical authorial work first printed 1848, author died 1856; Wikisource pinned digital transcription attributed under CC BY-SA 4.0. Underlying edition of hosted modernized text unidentified.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "Historical 1848 first-edition witness (BMS, volume id 2568, scans 7–88 / printed pp1–80): https://digital.bms.rs/ebiblioteka/publications/view/2568 ; independent theatre bibliography https://snp.org.rs/enciklopedija/?p=15281 ; exact digital source https://sr.wikisource.org/w/index.php?oldid=57597 (Wikisource PD authorial-work notice and CC BY-SA). No facsimile images republished. Historical witness cited separately, not claimed as source of hosted modernized witness."
   }
 }
