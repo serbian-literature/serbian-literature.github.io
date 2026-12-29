@@ -35,7 +35,7 @@ window.SLActaLive=(()=>{
      profiles.push(p);byId.set(pid,p);byName.set(k,new Set([pid]));newIds.add(pid);matchQuality='printed-attribution';
     }
    }
-   if(!p.image&&person.portrait_url&&person.portrait_source&&(matchQuality==='archive-id'||["skg-index-силипридом", "skg-index-хајнриххајне", "skg-index-анатолфранс"].includes(person.id))){p.image=person.portrait_url;p.image_source=person.portrait_source;p.image_credit=person.portrait_credit_sr||'';p.image_credit_en=person.portrait_credit_en||'';p.image_license=person.portrait_license||'';p.image_license_url=person.portrait_license_url||'';}
+   if(!p.image&&person.portrait_url&&person.portrait_source&&(matchQuality==='archive-id'||["skg-index-силипридом", "skg-index-хајнриххајне", "skg-index-анатолфранс","skg-index-милутинјовановић","skg-index-вељкопетровић","skg-index-симапандуровић","skg-index-рикардниколић","skg-index-фрањапрешерн"].includes(person.id))){p.image=person.portrait_url;p.image_source=person.portrait_source;p.image_credit=person.portrait_credit_sr||'';p.image_credit_en=person.portrait_credit_en||'';p.image_license=person.portrait_license||'';p.image_license_url=person.portrait_license_url||'';}
    maps.set(person.id,pid);let m=add.get(pid);if(!m){m={ids:[],links:[]};add.set(pid,m)}m.ids.push(...ids);m.links.push({name:person.name,id:person.id,count:ids.length,quality:matchQuality});
    const section=p.sections.acta??={link:'/acta/#saradnik/'+encodeURIComponent(person.id),count:0};section.count+=ids.length;p.count+=ids.length;p.live_acta_count=(p.live_acta_count||0)+ids.length;
    if(matchQuality!=='archive-id')p.live_acta_printed_count=(p.live_acta_printed_count||0)+ids.length;
