@@ -1,0 +1,748 @@
+{
+  "schema": "cross-critical-v1",
+  "sections": {
+    "fabula": {
+      "SRP18630": [
+        {
+          "id": "T008",
+          "section": "theoria",
+          "title": "Певање и мишљење",
+          "author": "Светозар Марковић",
+          "kind": "mention",
+          "excerpt": "Изузетак чини Јаша Игњатовић у својим причама и у роману „Милан Наранџић,“",
+          "paragraph": "p-e6d6eab04f77db4a-1",
+          "sha256": "c04181db95d7ffdd84e55986a5f34b3962a6502de576496a56733d4629e6d62a",
+          "source_path": "corpus/sr_reading/T008.txt",
+          "href": "/theoria/#delo/T008/sr/p-e6d6eab04f77db4a-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D0%B2%D0%B0%D1%9A%D0%B5_%D0%B8_%D0%BC%D0%B8%D1%88%D1%99%D0%B5%D1%9A%D0%B5",
+          "edition": "Матица, 20. новембар 1868. Број 32. Година трећа, стр. 745-749. | Матица, 30. новембар 1868. Број 33. Година трећа, стр. 769-771. | Матица, 30. новембар 1868. Број 33. Година трећа, стр. 771-772.\nМатица, 10. децембар 1868. Број 34. Година трећа, стр. 793-795. | Матица, 10. децембар 1868. Број 34. Година трећа, стр. 795.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP18950": [
+        {
+          "id": "T108",
+          "section": "theoria",
+          "title": "Српски писци у страним преводима",
+          "author": "Љубомир Недић",
+          "kind": "mention",
+          "excerpt": "Ивкова Слава, — да се може превести",
+          "paragraph": "p-ec5a0af6ae933eca-1",
+          "sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
+          "source_path": "corpus/sr/T108.txt",
+          "href": "/theoria/#delo/T108/sr/p-ec5a0af6ae933eca-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
+          "edition": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        },
+        {
+          "id": "T323",
+          "section": "theoria",
+          "title": "Стеван Сремац",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Ивкова слава, та дубока и несташна историја необичног нишког живота, који се губи, ишчезава",
+          "paragraph": "p-56279dfe3d7d303d-1",
+          "sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
+          "source_path": "corpus/sr/T323.txt",
+          "href": "/theoria/#delo/T323/sr/p-56279dfe3d7d303d-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#6",
+          "edition": "Petar Kočić, “Stevan Sremac”, Bosanska vila, year XXI, no. 17. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "SRP19101": [
+        {
+          "id": "T115",
+          "section": "theoria",
+          "title": "Нечиста крв, од Борисава Станковића",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "„Нечиста крв” је двострука добит за српску књижевност",
+          "paragraph": "p-053a9cbb0a2c0191-1",
+          "sha256": "d6021956702769c1df86a1244881a4bb2cfce14a47b342c26e63f36f904e1cb5",
+          "source_path": "corpus/sr/T115.txt",
+          "href": "/theoria/#delo/T115/sr/p-053a9cbb0a2c0191-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D1%87%D0%B8%D1%81%D1%82%D0%B0_%D0%BA%D1%80%D0%B2%2C_%D0%BE%D0%B4_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2%D0%B0_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_%28%D0%88._%D0%A1%D0%BA%D0%B5%D1%80%D0%BB%D0%B8%D1%9B%29",
+          "edition": "Српски књижевни гласник, 16. април 1910. Књига XXIV, Број 8. Стр. 629-631.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP19000": [
+        {
+          "id": "T503",
+          "section": "theoria",
+          "title": "Порушени идеали од Светолика Ранковића",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "Али има има нешто у Порушеним идеалима што је симпатичније од најлепших страна романсијерових, то је Светолик Ранковић.",
+          "paragraph": "p-da337432b843801b-1",
+          "sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+          "source_path": "corpus/sr/T503.txt",
+          "href": "/theoria/#delo/T503/sr/p-da337432b843801b-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n318/mode/1up",
+          "edition": "Српски књижевни гласник, књ. III, св. 4 (1901-08-16), стр. 307–313.",
+          "rights": "Original publication 1901; author died 1952. Historical transcription; original source note and quotations preserved."
+        }
+      ],
+      "wiki-lazarevic-082af1f37de4": [
+        {
+          "id": "T556",
+          "section": "theoria",
+          "title": "Људско срце. Приповетке и слике Илије Вукићевића (приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "с много сличности у целом склопу са Лазаревићевом приповетком Први пут с оцем на јутрење.",
+          "paragraph": "p-20508a44e4395af2-1",
+          "sha256": "c973fa942cbd9c17507bcc5c0e5298f4da3466de4a8e7c5e6cbf89f4ced69697",
+          "source_path": "corpus/sr/T556.txt",
+          "href": "/theoria/#delo/T556/sr/p-20508a44e4395af2-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1270/mode/1up",
+          "edition": "Милан Грол, Људско срце. Приповетке и слике Илије Вукићевића (приказ), Српски књижевни гласник, књ. VI, св. 8 (1902), стр. 1270–1273.",
+          "rights": "Public-domain original signed 1902 review by Milan Grol (1876–1952); independent full transcription, no scan reproduction. Quoted preface author Ljubomir Jovanović died in 1928; reviewed collection author Ilija Vukićević died in 1899."
+        },
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "У првој и најбољој приповетци његовој, Први пут с оцем на јутрење",
+          "paragraph": "p-31f15178dafba8c3-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-31f15178dafba8c3-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "matavulj-528226242": [
+        {
+          "id": "T576",
+          "section": "theoria",
+          "title": "Симо Матавуљ: Пошљедњи витезови (приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "Матавуљеви „Пошљедњи витезови“ сликају исто доба и исти свет.",
+          "paragraph": "p-9e71984aeb694478-1",
+          "sha256": "3781cb0ed8c8764e38a884103fb837c6a7dc4d11e4b1ec6170e0069af967fa32",
+          "source_path": "corpus/sr/T576.txt",
+          "href": "/theoria/#delo/T576/sr/p-9e71984aeb694478-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+          "edition": "Милан Грол, Симо Матавуљ: Пошљедњи витезови (приказ), Српски књижевни гласник, књ. IX, св. 4 (1903), стр. 316–319.",
+          "rights": "Public-domain original signed 1903 review by Milan Grol (1876–1952), reviewing Simo Matavulj (1852–1908) and comparing Ivo Vojnović (1857–1929); their quotations are historical public-domain prose. Literary context only; no musical transcription or score."
+        }
+      ],
+      "wiki-lazarevic-ab7e48138552": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Или постаје готово наивно мелодраматичан као на свршетку приповетке Он зна све.",
+          "paragraph": "p-6818d3d53a857a3b-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-6818d3d53a857a3b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "wiki-lazarevic-db6f0ed82bb4": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "И, на послетку, то се исто опажа и у оној слици Све ће то народ позлатити",
+          "paragraph": "p-31f15178dafba8c3-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-31f15178dafba8c3-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "wiki-lazarevic-a88231af6afd": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "У другој приповетци, На бунару, Анока, размажена, самовољна и без срца, постаје преко ноћ послушна, смерна",
+          "paragraph": "p-31f15178dafba8c3-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-31f15178dafba8c3-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP18811": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Тако се и Јанко, у Вертеру, пролази својих млаких, сентименталних сањарија",
+          "paragraph": "p-31f15178dafba8c3-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-31f15178dafba8c3-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP18971": [
+        {
+          "id": "T503",
+          "section": "theoria",
+          "title": "Порушени идеали од Светолика Ранковића",
+          "author": "Милан Грол",
+          "kind": "mention",
+          "excerpt": "писац Горског Цара и Сеоске Учитељице",
+          "paragraph": "p-2026764e8a3aaf7e-1",
+          "sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+          "source_path": "corpus/sr/T503.txt",
+          "href": "/theoria/#delo/T503/sr/p-2026764e8a3aaf7e-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n318/mode/1up",
+          "edition": "Српски књижевни гласник, књ. III, св. 4 (1901-08-16), стр. 307–313.",
+          "rights": "Original publication 1901; author died 1952. Historical transcription; original source note and quotations preserved."
+        }
+      ],
+      "SRP18993": [
+        {
+          "id": "T503",
+          "section": "theoria",
+          "title": "Порушени идеали од Светолика Ранковића",
+          "author": "Милан Грол",
+          "kind": "mention",
+          "excerpt": "писац Горског Цара и Сеоске Учитељице",
+          "paragraph": "p-2026764e8a3aaf7e-1",
+          "sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+          "source_path": "corpus/sr/T503.txt",
+          "href": "/theoria/#delo/T503/sr/p-2026764e8a3aaf7e-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n318/mode/1up",
+          "edition": "Српски књижевни гласник, књ. III, св. 4 (1901-08-16), стр. 307–313.",
+          "rights": "Original publication 1901; author died 1952. Historical transcription; original source note and quotations preserved."
+        }
+      ],
+      "SRP18941": [
+        {
+          "id": "T323",
+          "section": "theoria",
+          "title": "Стеван Сремац",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Затим се редају његова овећа књижевна дјела: Поп Ћиро и поп Спиро, Вукадин, Чича Јордан, Зона Замфирова",
+          "paragraph": "p-56279dfe3d7d303d-1",
+          "sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
+          "source_path": "corpus/sr/T323.txt",
+          "href": "/theoria/#delo/T323/sr/p-56279dfe3d7d303d-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#6",
+          "edition": "Petar Kočić, “Stevan Sremac”, Bosanska vila, year XXI, no. 17. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "SRP19071": [
+        {
+          "id": "T323",
+          "section": "theoria",
+          "title": "Стеван Сремац",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Затим се редају његова овећа књижевна дјела: Поп Ћиро и поп Спиро, Вукадин, Чича Јордан, Зона Замфирова",
+          "paragraph": "p-56279dfe3d7d303d-1",
+          "sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
+          "source_path": "corpus/sr/T323.txt",
+          "href": "/theoria/#delo/T323/sr/p-56279dfe3d7d303d-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#6",
+          "edition": "Petar Kočić, “Stevan Sremac”, Bosanska vila, year XXI, no. 17. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "bib-sremac-vukadin-1903": [
+        {
+          "id": "T323",
+          "section": "theoria",
+          "title": "Стеван Сремац",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Затим се редају његова овећа књижевна дјела: Поп Ћиро и поп Спиро, Вукадин, Чича Јордан, Зона Замфирова",
+          "paragraph": "p-56279dfe3d7d303d-1",
+          "sha256": "d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da",
+          "source_path": "corpus/sr/T323.txt",
+          "href": "/theoria/#delo/T323/sr/p-56279dfe3d7d303d-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#6",
+          "edition": "Petar Kočić, “Stevan Sremac”, Bosanska vila, year XXI, no. 17. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "SRP19100": [
+        {
+          "id": "T329",
+          "section": "theoria",
+          "title": "Кад руже цветају",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Многе стране из романа \"Дошљаци\" и досадне су и празне су и могле су изостати.",
+          "paragraph": "p-535a6a3b3fb074a1-1",
+          "sha256": "a33605d160d8024cccfa718595c3fe44434f08135dbe425bc2139e72118a74a0",
+          "source_path": "corpus/sr/T329.txt",
+          "href": "/theoria/#delo/T329/sr/p-535a6a3b3fb074a1-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#14",
+          "edition": "Petar Kočić, “When Roses Bloom”, Otadžbina, year I, no. 27; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "wiki-glisic-d5af04008083": [
+        {
+          "id": "T324",
+          "section": "theoria",
+          "title": "Милован Ђ. Глишић",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Мало је у њега приповиједака са озбиљном садржином, двије-три само, у које долази и Прва бразда, која му је много прештампавана и хваљена",
+          "paragraph": "p-09fb8e4bf78803b9-1",
+          "sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+          "source_path": "corpus/sr/T324.txt",
+          "href": "/theoria/#delo/T324/sr/p-09fb8e4bf78803b9-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
+          "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "wiki-glisic-9269c03baafa": [
+        {
+          "id": "T324",
+          "section": "theoria",
+          "title": "Милован Ђ. Глишић",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "симпатичном и ведром приповједачу \"Прве бразде\", \"Роге\", и \"Брате Мате\"",
+          "paragraph": "p-c47c43a05a3b3d81-1",
+          "sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+          "source_path": "corpus/sr/T324.txt",
+          "href": "/theoria/#delo/T324/sr/p-c47c43a05a3b3d81-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
+          "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ]
+    },
+    "drama": {
+      "exp-548526e58939": [
+        {
+          "id": "T108",
+          "section": "theoria",
+          "title": "Српски писци у страним преводима",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Горски Вијенац, доиста велико књижевно дело, какво би у свакој, и највећој књижевности, важило као класично",
+          "paragraph": "p-ec5a0af6ae933eca-1",
+          "sha256": "32bd2e37e6a59d29a89ce1b1daa20f9baef668faff13dfe00dc8c45ab26a3c6c",
+          "source_path": "corpus/sr/T108.txt",
+          "href": "/theoria/#delo/T108/sr/p-ec5a0af6ae933eca-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B8_%D0%BF%D0%B8%D1%81%D1%86%D0%B8_%D1%83_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%B0",
+          "edition": "Зора, 1. 7. 1900. Година V, Број VII, стр. 233-236.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "bib-8490ce98d0fa0": [
+        {
+          "id": "T571",
+          "section": "theoria",
+          "title": "Под старост Бранислава Нушића (позоришни приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "Почетак је комада једна сентиментална идила.",
+          "paragraph": "p-6e3e448ae4c010d0-1",
+          "sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+          "source_path": "corpus/sr/T571.txt",
+          "href": "/theoria/#delo/T571/sr/p-6e3e448ae4c010d0-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+          "edition": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
+          "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play."
+        }
+      ],
+      "d2-b65d7755dbf8f": [
+        {
+          "id": "T362",
+          "section": "theoria",
+          "title": "Босна и Херцеговина",
+          "author": "Владимир Ћоровић",
+          "kind": "performance",
+          "excerpt": "Кад је на позорници извођен Суботићев Крст и круна, публика, патријархална и сва у традицији гусала, саосећала је живо са сваком казаном речју",
+          "paragraph": "p-d3ee104926555e21-1",
+          "sha256": "34ca1edd024b740c93c16a5c2ccda743825711cbc4d4cd6c3b919ddb8b4a8fd1",
+          "source_path": "corpus/sr/T362.txt",
+          "href": "/theoria/#delo/T362/sr/p-d3ee104926555e21-1",
+          "source_url": "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-index.html",
+          "edition": "Vladimir Ćorović, Serbian Literary Cooperative, Belgrade, 1925; collected works, 1999.",
+          "rights": "Historical authorial text; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "exp-70a596bb7694": [
+        {
+          "id": "T040",
+          "section": "theoria",
+          "title": "Родољупци — предговор",
+          "author": "Јован Стерија Поповић",
+          "kind": "self",
+          "excerpt": "Настојеће позорје нисам измислио, него све што се у њему находи, пак и саме изразе и речи, покупио сам које из живота, које из новина",
+          "paragraph": "p-efcec8a986681bf4-1",
+          "sha256": "86dbf2bd38e67ac3d656afd00ce6d560287c06319025add6d2f832be3e1fba5a",
+          "source_path": "corpus/sr/T040.txt",
+          "href": "/theoria/#delo/T040/sr/p-efcec8a986681bf4-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%BE%D0%B4%D0%BE%D1%99%D1%83%D0%BF%D1%86%D0%B8/%D0%BF%D1%80%D0%B5%D0%B4%D0%B3%D0%BE%D0%B2%D0%BE%D1%80",
+          "edition": "",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "bib-glisic-podvala-1885": [
+        {
+          "id": "T324",
+          "section": "theoria",
+          "title": "Милован Ђ. Глишић",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "писцу \"Подвале\" и \"Два Цванцика\"",
+          "paragraph": "p-c47c43a05a3b3d81-1",
+          "sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+          "source_path": "corpus/sr/T324.txt",
+          "href": "/theoria/#delo/T324/sr/p-c47c43a05a3b3d81-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
+          "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ]
+    },
+    "poesia": {
+      "PW-ws-1447": [
+        {
+          "id": "T328",
+          "section": "theoria",
+          "title": "Пјесме Алексе Шантића",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Почетни и завршни стихови, као и сва топла садржина ове пјесме, нешто је ново и особено у поезији Шантићевој:",
+          "paragraph": "p-10aea7defca8c664-1",
+          "sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
+          "source_path": "corpus/sr/T328.txt",
+          "href": "/theoria/#delo/T328/sr/p-10aea7defca8c664-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#13",
+          "edition": "Petar Kočić, “Poems by Aleksa Šantić”, Otadžbina, year I, no. 23. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko.",
+          "anchor": {
+            "version": "PV-1447-3f80f9052b0ee12f",
+            "lines": [
+              "PV-1447-3f80f9052b0ee12f-l001",
+              "PV-1447-3f80f9052b0ee12f-l002",
+              "PV-1447-3f80f9052b0ee12f-l003"
+            ],
+            "texts": [
+              "О класје моје испод голих брда,",
+              "Мој црни хљебе, крвљу поштрапани,",
+              "Ко ми те штеди, ко ли ми те брани"
+            ],
+            "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd"
+          }
+        },
+        {
+          "id": "T362",
+          "section": "theoria",
+          "title": "Босна и Херцеговина",
+          "author": "Владимир Ћоровић",
+          "kind": "criticism",
+          "excerpt": "Алекса Шантић дао је искрено саосећајни вапај тежака На њиви:",
+          "paragraph": "p-df9591fbf180465d-1",
+          "sha256": "34ca1edd024b740c93c16a5c2ccda743825711cbc4d4cd6c3b919ddb8b4a8fd1",
+          "source_path": "corpus/sr/T362.txt",
+          "href": "/theoria/#delo/T362/sr/p-df9591fbf180465d-1",
+          "source_url": "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-index.html",
+          "edition": "Vladimir Ćorović, Serbian Literary Cooperative, Belgrade, 1925; collected works, 1999.",
+          "rights": "Historical authorial text; modern editorial contributions excluded. Digital source: Project Rastko.",
+          "anchor": {
+            "version": "PV-1447-3f80f9052b0ee12f",
+            "lines": [
+              "PV-1447-3f80f9052b0ee12f-l001",
+              "PV-1447-3f80f9052b0ee12f-l002",
+              "PV-1447-3f80f9052b0ee12f-l003"
+            ],
+            "texts": [
+              "О класје моје испод голих брда,",
+              "Мој црни хљебе, крвљу поштрапани,",
+              "Ко ми те штеди, ко ли ми те брани"
+            ],
+            "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd"
+          }
+        }
+      ],
+      "PW-ws-24023": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-24025": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-2035": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-24022": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-12560": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-61056": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "Г. Пандуровић је своје песме називао: „На гробу велике страсти”, „Песме таме”, „Мртви пламенови”, „Резигнација”, „Miserere”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-16705": [
+        {
+          "id": "T067",
+          "section": "theoria",
+          "title": "Песме Милутина Бојића",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Те године изишла је његова песма! Вране, добро стилизована и са јаком песничком идејом:",
+          "paragraph": "p-7bd7dd3f4e2b7ab2-1",
+          "sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13",
+          "source_path": "corpus/sr/T067.txt",
+          "href": "/theoria/#delo/T067/sr/p-7bd7dd3f4e2b7ab2-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%B0_%D0%91%D0%BE%D1%98%D0%B8%D1%9B%D0%B0",
+          "edition": "Српски књижевни гласник, 1. мај 1914. Књига XXXII, Број 9. Стр. 714-716.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchor": {
+            "version": "PV-16705-671009906c3a4504",
+            "lines": [
+              "PV-16705-671009906c3a4504-l006",
+              "PV-16705-671009906c3a4504-l007",
+              "PV-16705-671009906c3a4504-l008"
+            ],
+            "texts": [
+              "Црне, истоветне, страшну причу зборе,",
+              "Како је ужасно с другим једнак бити.",
+              "Тишина: пролазност И вечност се боре."
+            ],
+            "source_sha256": "f6ce3f4986cf8d54c3050a2d17ce3d771fa6da91cfdce2a8535da2bbd8a29dc8"
+          }
+        }
+      ]
+    },
+    "theoria": {
+      "T033": [
+        {
+          "id": "T327",
+          "section": "theoria",
+          "title": "Писци и књиге, V",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Поред капиталних дјела од велике књижевноисторијске вриједности, као што су \"Јаков Игњатовић\", Омладина и њена књижевност\", \"Српска књижевност у XVIII веку\", \"Светозар Марковић - његов живот, рад и идеје\"",
+          "paragraph": "p-4ecf11cde195c7c0-1",
+          "sha256": "f4a4e105ef2e8ed27231bca430fab1e0c9054b14e4b43fa96a9551fb9c01cfe1",
+          "source_path": "corpus/sr/T327.txt",
+          "href": "/theoria/#delo/T327/sr/p-4ecf11cde195c7c0-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#12",
+          "edition": "Petar Kočić, “Writers and Books, V”, Otadžbina, year I, no. 20; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "T129": [
+        {
+          "id": "T327",
+          "section": "theoria",
+          "title": "Писци и књиге, V",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Поред капиталних дјела од велике књижевноисторијске вриједности, као што су \"Јаков Игњатовић\", Омладина и њена књижевност\", \"Српска књижевност у XVIII веку\", \"Светозар Марковић - његов живот, рад и идеје\"",
+          "paragraph": "p-4ecf11cde195c7c0-1",
+          "sha256": "f4a4e105ef2e8ed27231bca430fab1e0c9054b14e4b43fa96a9551fb9c01cfe1",
+          "source_path": "corpus/sr/T327.txt",
+          "href": "/theoria/#delo/T327/sr/p-4ecf11cde195c7c0-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#12",
+          "edition": "Petar Kočić, “Writers and Books, V”, Otadžbina, year I, no. 20; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "T061": [
+        {
+          "id": "T327",
+          "section": "theoria",
+          "title": "Писци и књиге, V",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Навешћемо само пошљедњи став из чланка \"Србија, њена култура и њена књижевност\"",
+          "paragraph": "p-6d6cf06c6c7571d8-1",
+          "sha256": "f4a4e105ef2e8ed27231bca430fab1e0c9054b14e4b43fa96a9551fb9c01cfe1",
+          "source_path": "corpus/sr/T327.txt",
+          "href": "/theoria/#delo/T327/sr/p-6d6cf06c6c7571d8-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#12",
+          "edition": "Petar Kočić, “Writers and Books, V”, Otadžbina, year I, no. 20; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "T008": [
+        {
+          "id": "T009",
+          "section": "theoria",
+          "title": "Реалност у поезији",
+          "author": "Светозар Марковић",
+          "kind": "self",
+          "excerpt": "Ја сам изрекао у чланку Певање и мишљење да се код нас поезија схвата наопачке",
+          "paragraph": "p-f9d2383e7fa212fc-1",
+          "sha256": "cc47af8cd638625db116388bdbcb1480fb520f8eecd8f9ca525735bd278c6528",
+          "source_path": "corpus/sr/T009.txt",
+          "href": "/theoria/#delo/T009/sr/p-f9d2383e7fa212fc-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B5%D0%B0%D0%BB%D0%BD%D0%BE%D1%81%D1%82_%D1%83_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B8",
+          "edition": "Матица, 31. мај 1870. Број 15. Година пета, стр. 344-348.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "T385": [
+        {
+          "id": "T386",
+          "section": "theoria",
+          "title": "Народна књижевност и „национализам“",
+          "author": "Марко Цар",
+          "kind": "self",
+          "excerpt": "koji je u glavnom branio načelo da je literatura najbolje mjerilo kulturne snage jednoga naroda",
+          "paragraph": "p-aabd293486d5352c-1",
+          "sha256": "e02378ad0f31ba36e900cb137a7324462bd40525c35a9ff8e2d75ad1a1d17213",
+          "source_path": "corpus/sr/T386.txt",
+          "href": "/theoria/#delo/T386/sr/p-aabd293486d5352c-1",
+          "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
+          "edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, pp. 21–33.",
+          "rights": "1914 historical publication, author died in 1953; public domain in Serbia and the United States."
+        }
+      ]
+    },
+    "vita": {
+      "vita-milicevic-pomenik": [
+        {
+          "id": "T496",
+          "section": "theoria",
+          "title": "Додатак Поменику од 1888 од М. Ђ. Милићевића",
+          "author": "Станоје Станојевић",
+          "kind": "criticism",
+          "excerpt": "Ако се за Милићевићев Поменик може рећи, да покрај свих мана и недостатака има велике вредности због прибраног материјала за нову нашу историју",
+          "paragraph": "p-a7e8db0c4c111a0d-1",
+          "sha256": "3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+          "source_path": "corpus/sr/T496.txt",
+          "href": "/theoria/#delo/T496/sr/p-a7e8db0c4c111a0d-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+          "edition": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 454–461.",
+          "rights": "Original publication 1901; author died 1937. Historical transcription; no modern editorial additions."
+        }
+      ],
+      "zivot": [
+        {
+          "id": "T026",
+          "section": "theoria",
+          "title": "Живот и прикљученија — предисловије",
+          "author": "Доситеј Обрадовић",
+          "kind": "preface",
+          "excerpt": "Слатка је ствар, и пуна безлобне забаве и утешенија, спомињати се своји[х] прошасти[х] времена",
+          "paragraph": "p-7bd9dbf7832dab63-1",
+          "sha256": "6993a57a7f7a2ae17e9a821854be58ba1f06aa7be3951511f36c1584d27e7b2e",
+          "source_path": "corpus/sr/T026.txt",
+          "href": "/theoria/#delo/T026/sr/p-7bd9dbf7832dab63-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5",
+          "edition": "Антологија српске књижевности [1]",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ]
+    }
+  }
+}

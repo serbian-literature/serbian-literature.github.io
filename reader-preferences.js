@@ -228,3 +228,46 @@ schedule();
 
 // Global search passage resolver is loaded only for an explicit verified-index link.
 if(typeof document!=='undefined'&&new URLSearchParams(location.search).has('slpos')){const s=document.createElement('script');s.src='/search-passage.js?v=20261228-passage1';document.head.append(s)}
+/* Cross-corpus, source-bound critical notes. An unanchored record is a work-level note. */
+(()=>{
+'use strict';
+const sec=location.pathname.split('/')[1];
+if(!['drama','fabula','vita','poesia','theoria'].includes(sec))return;
+const key=()=>{const m=location.hash.match(/^#(?:delo|pesma)\/([^/?#]+)/);try{return m?decodeURIComponent(m[1]):''}catch{return ''}};
+let data,loading=false,raf=0;
+const lang=()=>document.documentElement.lang||'sr-Latn';
+const label=(lat,cy,en)=>lang().startsWith('en')?en:lang().includes('Cyrl')?cy:lat;
+const kinds={criticism:['Kritika','Критика','Criticism'],mention:['Pomen dela','Помен дела','Mention'],performance:['Izvođenje','Извођење','Performance'],preface:['Predgovor','Предговор','Preface'],self:['Autor o svom delu','Аутор о свом делу','Author on their work']};
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
+const href=x=>{const u=new URL(x.href,location.origin);if(u.origin!==location.origin||u.pathname!='/theoria/'||!/^#delo\/T\d+\/sr\/p-[a-f0-9]{16}-\d+$/.test(u.hash))return '';u.searchParams.set('lang',lang());return u.pathname+u.search+u.hash};
+const link=(x,cls,txt)=>{const a=el('a',cls,txt);a.href=href(x);a.target='_blank';a.rel='noopener';return a};
+const css=()=>{if(document.getElementById('sl-critical-style'))return;const s=el('style');s.id='sl-critical-style';s.textContent='.sl-critical-notes{margin:2rem 0;min-width:0}.sl-critical-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}.sl-critical-card{display:block;min-width:0;overflow-wrap:anywhere;padding:1rem 1.2rem;border:1px solid #9a7aafa0;border-top:4px solid #79528d;border-radius:.45rem;text-decoration:none;color:inherit;background:var(--paper,transparent)}.sl-critical-card:hover,.sl-critical-card:focus-visible{border-color:#79528d;box-shadow:0 2px 10px #79528d30}.sl-critical-card h3{margin:.45rem 0;font-size:1.13rem;line-height:1.3}.sl-critical-card p,.sl-critical-card blockquote{margin:.5rem 0;line-height:1.5}.sl-critical-card blockquote{padding:.25rem .7rem;border-inline-start:2px solid #79528d}.sl-critical-card small{display:block;line-height:1.4}.sl-critical-group{border-inline-start:2px solid #79528d;padding-inline-start:.35rem}.sl-critical-marker{position:relative;display:inline-block;color:#79528d;border-bottom:1px dotted currentColor;font-size:.73em;margin-inline-start:.55em;padding:.15rem;vertical-align:middle}.sl-critical-tip{display:none;position:absolute;inset-inline-start:0;bottom:100%;z-index:20;width:min(22rem,72vw);max-width:75vw;padding:.8rem;color:#28202a;background:#fdf8ff;border:1px solid #79528d;box-shadow:0 4px 16px #0003;white-space:normal;overflow-wrap:anywhere;text-align:start;line-height:1.4;font-size:1rem}.sl-critical-marker:hover .sl-critical-tip,.sl-critical-marker:focus-visible .sl-critical-tip{display:block}@media(max-width:600px){.sl-critical-tip{position:fixed;left:4vw;right:4vw;bottom:1rem;width:auto;max-width:none}}';document.head.append(s)};
+const kind=x=>label(...(kinds[x.kind]||kinds.criticism));
+function buildCard(x){const a=link(x,'sl-critical-card edition-card');a.append(el('small','',kind(x)+' · Theoria'),el('h3','',x.title),el('p','',x.author),el('blockquote','',x.excerpt),el('small','',x.edition));return a}
+const letterMap=Object.fromEntries([...('абвгдђежзијклљмнњопрстћуфхцчџш')].map((c,i)=>[c,'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
+const normalizeLine=s=>String(s||'').normalize('NFC').toLowerCase().split('').map(c=>letterMap[c]||c).join('').replace(/[^\p{L}\p{N}]/gu,'');
+function annotate(rows,host){
+ if(sec!=='poesia'||!host)return;
+ const byGroup=new Map();
+ for(const x of rows){const a=x.anchor;if(!a||!a.lines?.length)continue;const k=a.version+'|'+a.lines.join('|');if(!byGroup.has(k))byGroup.set(k,[]);byGroup.get(k).push(x)}
+ for(const group of byGroup.values()){
+  const a=group[0].anchor, nodes=a.lines.map(id=>[...host.querySelectorAll('.verse')].find(n=>n.dataset.version===a.version&&n.dataset.line===id));
+  if(nodes.some((n,i)=>!n||!normalizeLine(n.querySelector('.verse-text')?.textContent).startsWith(normalizeLine(a.texts[i])))||nodes[0].querySelector('.sl-critical-marker'))continue;
+  nodes.forEach(n=>n.classList.add('sl-critical-group'));
+  for(const x of group){const aa=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);aa.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);aa.append(tip);nodes[0].append(aa)}
+ }
+}
+function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-1').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
+ const rows=(data[id]||[]).filter(x=>href(x));if(!rows.length)return;const host=main.querySelector(sec==='theoria'?'.reader':sec==='poesia'?'.reader':'#reader');if(!main.querySelector('h1'))return;css();annotate(rows,host);
+ if(main.querySelector('.sl-critical-notes[data-work="'+CSS.escape(id)+'"]'))return;
+ const old=main.querySelector('.sl-critical-notes');if(old)old.remove();
+ // Retain existing section-specific critical links: do not duplicate a source already shown as a linked card.
+ const known=new Set([...main.querySelectorAll('.df-related a')].map(a=>a.hash.match(/^#delo\/(T\d+)/)?.[1]).filter(Boolean));
+ const additional=rows.filter(x=>!known.has(x.id));if(!additional.length)return;
+ const panel=el('section','sl-critical-notes');panel.dataset.work=id;panel.append(el('h2','',label('Kritičke napomene','Критичке напомене','Critical notes')));const grid=el('div','sl-critical-grid');additional.forEach(x=>grid.append(buildCard(x)));panel.append(grid);
+ if(sec==='theoria'&&host)host.append(panel);else if(host)host.after(panel);else main.append(panel)
+}
+function schedule(){if(!raf)raf=requestAnimationFrame(scan)}
+new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});
+addEventListener('hashchange',schedule);schedule();
+})();
