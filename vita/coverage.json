@@ -333,8 +333,8 @@
     },
     "v2-1b49122795ef3": {
       "sha256": "a76b6565c31a62febd9e00b3e6f7aeb24838fc95300471854ddd75961bac6e22",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "v2-111b44cab2f73": {
       "sha256": "6b636d547cdcf7f1b50b65d276b0ac1dde7acd33203aaf94bf58a08606fc64f8",
@@ -353,8 +353,8 @@
     },
     "v2-ccc742004e720": {
       "sha256": "82c0e88bb039b1a0bc9b58b2bd445dacf4a2dc26db3f20b8c56c8fbaca003328",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "v2-36c15eae9bb8f": {
       "sha256": "eb7ba8df6177acf79aa2177507cd07e1c63f8dd09324a0ad95e943721098783d",
@@ -703,8 +703,8 @@
     },
     "vita-gavrilovic-znameniti-iii-56": {
       "sha256": "a0d309ba420efd7d9a2aeea7c0c8d0d9826946387c1ae0df649530110b2b1729",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-i-05": {
       "sha256": "7fdcb2a5cda5e977786c362d04211178bdba6ba6d0bbd812e6a5d100b2ec0754",
@@ -808,8 +808,8 @@
     },
     "vita-gavrilovic-znameniti-i-21": {
       "sha256": "cb8e00f725424273cc7d683f2ff31b0fbd3ef8a038c6e1fe0d33870d42ebb456",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-iii-46": {
       "sha256": "72fad1e54fe67c993d6505dee4fd6f97857f2b508f876a08f5f1212bb01b3ac3",
@@ -858,8 +858,8 @@
     },
     "vita-gavrilovic-znameniti-iii-13": {
       "sha256": "e4cebdff408d04c4b573646cc35d725ada8163d1bae6a991f557a432057820c0",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-iii-18": {
       "sha256": "725495c08f7e96b1cf8c23b5f0cf65dc562d83bc6edc841b4f67101703efcb51",
