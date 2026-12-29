@@ -198,8 +198,8 @@
     },
     "v2-b13eabe7be4e6": {
       "sha256": "a297c907cd2f2ffb0865a7e4ae315aba82f3fa5ae1bc7742a6fc915acbf8fdba",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "v2-642627200496f": {
       "sha256": "07cc4dd306ebc97938ca6ed1696d2e6b1ef70a135c13aefaf613f9bfcff4bda2",
@@ -438,13 +438,13 @@
     },
     "v2-926ebfb14ad54": {
       "sha256": "41c009932718d8d5e5e4d709d1293b50da9b7b5f2c991be0c00605c275e6eec9",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "v2-7d58f1f2b964b": {
       "sha256": "851e34d2b77faa1bf7a2759b6e6c2ad7ff495595f0da4a5b4567f52bf34ecef6",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "v2-2e0d6bd021bd3": {
       "sha256": "58537dd6e926eca3426fdcfcd5e07a6c864fc8cfea42c5e60e1b8dae0b9a2781",
@@ -773,8 +773,8 @@
     },
     "vita-gavrilovic-znameniti-iii-47": {
       "sha256": "2f197cc9433a40dac3a03fa6ebd662123745b31143aff0e85c23c0a10071a8b9",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-iii-15": {
       "sha256": "20ed90328625822acaea2064aefc3909ad77d849d42a7c348dc9320a786ded80",
@@ -793,8 +793,8 @@
     },
     "vita-gavrilovic-znameniti-i-19": {
       "sha256": "a8a2b309f531249acd5a4d84ca209998433a459c0fb0d13f174ba0c822a0e66f",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-iii-31": {
       "sha256": "5cc622e44c37c9eef1efa0926df2e2a1b4f56a153b062dfcbaf72ed7c143c5db",
@@ -883,8 +883,8 @@
     },
     "vita-gavrilovic-znameniti-i-13": {
       "sha256": "64be2a8aac65d1db1dda629777e37db03b57af3e816f19287b265af7808e930c",
-      "english_complete": false,
-      "basis": null
+      "english_complete": true,
+      "basis": "Vita translation index"
     },
     "vita-gavrilovic-znameniti-i-31": {
       "sha256": "7e003ee75e8d9de31f8b1feeef5485be3864d1c31f1b5d805508815e1de7508e",
