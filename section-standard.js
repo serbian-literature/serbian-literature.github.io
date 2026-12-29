@@ -6,11 +6,11 @@ if(!sections.has(section))return;
 const root=document.documentElement;root.classList.add('sl-section-standard');root.dataset.slSection=section;
 const art={
  theoria:['/theoria/art/design/resnik-pigment.jpg','#254d3466'],gens:['/gens/art/fragment-epic-court.jpg','#912d2f66'],
- epistulae:['/epistulae/assets/art/teodorovic-dositej-1818.jpg','#73476f66'],stilus:['/theoria/art/design/gallery/petrovic-suncobran.jpg','#c2972566'],
- poesia:['/theoria/art/design/gallery/petrovic-put.jpg','#2f5c8e66'],acta:['/acta/art/masthead.jpg','#25232199'],metrum:['/theoria/art/design/gallery/petrovic-suncobran.jpg','#b9621766'],
- fabula:['/gens/art/devojka-plavo.jpg','#20686566'],drama:['/gens/art/guslar.jpg','#772a4266'],vita:['/gens/art/zetva.jpg','#58377966']
+ epistulae:['/epistulae/assets/art/predic-angelina-1884.jpg','#73476f66'],stilus:['/theoria/art/design/gallery/milicevic-beograd.jpg','#c2972566'],
+ poesia:['/gens/art/ostrvo-ljubavi.jpg','#2f5c8e66'],acta:['/acta/art/paintings/zmaj-caricature-p25.webp','#25232199'],metrum:['/metrum/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
+ fabula:['/gens/art/devojka-plavo.jpg','#20686566'],drama:['/theoria/art/design/gallery/jaksic-knez.jpg','#772a4266'],vita:['/gens/art/zetva.jpg','#58377966']
 };
-const [src,tint]=art[section];root.style.setProperty('--sl-template-art','linear-gradient('+tint+','+tint+'),url("'+src+'")');
+const [src,tint]=art[section];const templateArt='linear-gradient('+tint+','+tint+'),url("'+src+'")';root.style.setProperty('--sl-template-art',templateArt);if(['acta','metrum','stilus','drama','epistulae','poesia'].includes(section))root.style.setProperty('--sl-section-art',templateArt);
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>Array.from(e.querySelectorAll(s));
 const text=e=>String(e?.textContent||'').trim().replace(/\s+/g,' '),lang=()=>root.lang==='en'?'en':/lat/i.test(root.lang)?'lat':'cy';
 const tr=(cy,lat,en)=>lang()==='en'?en:lang()==='lat'?lat:cy;
@@ -52,6 +52,30 @@ function setCollapsible(target,kind){
 function collapsibles(main){
  if(!about())for(const g of $$('.sl-standard-stats',main))setCollapsible(g,'stats');
  for(const g of $$('.sl-critical-notes,.critical-notes-card:not(.recording-reader-card)',main))setCollapsible(g,'critical');
+}
+// Use the Gens-style single caption after a section's opening, without replacing native copy.
+const openingCopy={
+ theoria:['Теоријска, критичка и научна проза српских писаца, са појмовима и полемикама.','Teorijska, kritička i naučna proza srpskih pisaca, sa pojmovima i polemikama.','Serbian theoretical, critical and scholarly prose, with concepts and debates.'],
+ drama:['Драмска дела српских писаца, са лицима, репликама и позоришном критиком.','Dramska dela srpskih pisaca, sa licima, replikama i pozorišnom kritikom.','Serbian plays, with characters, dialogue and theatre criticism.'],
+ fabula:['Романи, новеле и приповетке српских писаца.','Romani, novele i pripovetke srpskih pisaca.','Novels, novellas and short stories by Serbian writers.'],
+ acta:['Окупља периодику и чува њену грађу.','Okuplja periodiku i čuva njenu građu.','Collects periodicals and preserves their material.'],
+ epistulae:['Преписка српских писаца, њихове везе и места из којих су писали.','Prepiska srpskih pisaca, njihove veze i mesta iz kojih su pisali.','Correspondence of Serbian writers, their connections and the places from which they wrote.'],
+ metrum:['Метричка анализа ауторских и народних песама.','Metrička analiza autorskih i narodnih pesama.','Metrical analysis of authored and oral poetry.']
+};
+function openingDescription(main){
+ if(!home()&&!(section==='metrum'&&route()==='statistics')&&!(section==='stilus'&&route()==='mreza'))return;
+ const hero=$('.hero-row,.hero,.df-hero,.section-hero,.poetry-hero,.vcover',main);if(!hero)return;
+ // A subsection may also have a hero; only act on the section's own opening title.
+ if(text(hero.querySelector('h1')).toLowerCase()!==section)return;
+ if(hero.nextElementSibling?.classList.contains('sl-opening-description'))return;
+ const native=$('p.project-intro,p.hero-description,p.intro,p.lede',hero);
+ if(section==='poesia'){$('.hero-kicker',hero)?.setAttribute('hidden','')}
+ if(section==='epistulae'){for(const top of $$('.hero > h2,.hero > p',hero))top.hidden=true}
+ if(['stilus','poesia'].includes(section)&&native&&text(native)){
+   native.classList.add('sl-opening-description');hero.insertAdjacentElement('afterend',native);return
+ }
+ if(!openingCopy[section]||native&&text(native)||main.querySelector('.vita-dictated-description,.sl-opening-description,.section-description,.collection-description,.home-description'))return;
+ const p=document.createElement('p');p.className='sl-opening-description';p.textContent=tr(...openingCopy[section]);hero.insertAdjacentElement('afterend',p)
 }
 function standardCards(main){
  const groups=$$('.grid,.cards,.vcards,.edition-grid,.writer-grid,.people-grid,.person-grid,.author-grid,.poem-grid,.work-grid,.catalog-grid,.record-grid,#work-list',main);
@@ -169,7 +193,7 @@ function backTop(){if(!topButton){topButton=document.createElement('button');top
  topButton.hidden=window.scrollY<600||document.documentElement.scrollHeight<1800||!!$('.split-panel:focus-within,.side-panel:focus-within');
 }
 function refresh(){
- const main=$('main');if(!main)return;root.dataset.slRoute=route();removeDev(main);standardStats(main);collapsibles(main);standardCards(main);languageHeader();saveControls(main);resetSearch(main);sortRight(main);searchLayout(main);typography(main);margins(main);backTop();
+ const main=$('main');if(!main)return;root.dataset.slRoute=route();removeDev(main);standardStats(main);collapsibles(main);openingDescription(main);standardCards(main);languageHeader();saveControls(main);resetSearch(main);sortRight(main);searchLayout(main);typography(main);margins(main);backTop();
 }
 let frame=0;function queue(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;refresh()})}
 new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});

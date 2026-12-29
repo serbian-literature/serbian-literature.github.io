@@ -1,7 +1,7 @@
 /* Theoria archive template, with the original section-specific palette and artwork.
    Concrete reference: Theoria .grid/.card/.writer-grid/.writer-card/.corpus-stat-grid/.search-intro. */
 html[data-section="drama"],html[data-section="fabula"]{--df-sheet:#fffdf8;--df-paper:#f7f4ed;--df-ink:#333b31;--df-line:#d9d2c5;--df-muted:#64665e;--df-crop:var(--sl-uniform-art)}
-html[data-section="drama"]{--df-crop:url('/gens/art/guslar.jpg')}html[data-section="fabula"]{--df-crop:url('/gens/art/devojka-plavo.jpg')}
+html[data-section="drama"]{--df-crop:url('/theoria/art/design/gallery/jaksic-knez.jpg')}html[data-section="fabula"]{--df-crop:url('/gens/art/devojka-plavo.jpg')}
 .df-hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(24px,4.8vw,74px);align-items:center;padding:clamp(22px,4vw,55px) 0 28px;margin:0 0 22px;border-bottom:1px solid var(--df-line);min-width:0}
 .df-hero-text{min-width:0}.df-hero h1{font:600 clamp(3.35rem,5.75vw,6.05rem)/1.05 Lora,Georgia,serif;letter-spacing:-.025em;color:var(--tone);margin:0 0 14px;overflow-wrap:anywhere}
 .df-hero-text small{font:italic clamp(1.23rem,2.03vw,1.72rem)/1.34 Lora,Georgia,serif;color:var(--df-muted)}

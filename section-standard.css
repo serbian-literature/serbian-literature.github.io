@@ -68,8 +68,8 @@ html.sl-section-standard .sl-painterly-margin.left{left:0}html.sl-section-standa
  html.sl-section-standard .sl-standard-people :is(h2,h3,h4){font-size:1.2rem}
  html.sl-section-standard .sl-standard-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
  html.sl-section-standard .sl-standard-stats>.sl-standard-stat{min-height:94px;padding:20px 12px 12px!important}
- html[data-sl-section=acta] .sl-standard-stats,html.sl-section-standard .sl-standard-stats.sl-scroll-stats{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(144px,1fr);overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding-bottom:8px!important}
- html[data-sl-section=acta] .sl-standard-stats>.sl-standard-stat,html.sl-section-standard .sl-scroll-stats>.sl-standard-stat{scroll-snap-align:start}
+ html.sl-section-standard .sl-standard-stats.sl-scroll-stats{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(144px,1fr);overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding-bottom:8px!important}
+ html.sl-section-standard .sl-scroll-stats>.sl-standard-stat{scroll-snap-align:start}
  html.sl-section-standard .sl-search-layout{grid-template-columns:minmax(0,1fr);gap:18px}
  html.sl-section-standard .sl-search-art{max-width:340px}
  html.sl-section-standard header :where(.portal-return,.back-portal,.portal-link) a{font-size:.7rem}
@@ -85,3 +85,9 @@ html.sl-section-standard .sl-collapsible-stats[data-sl-collapsed=true]{display:n
 html.sl-section-standard .sl-collapsible-critical[data-sl-collapsed=true] > :not(h2):not(h3):not(h4):not(.sl-collapse-control){display:none!important}
 @media(max-width:760px){html[data-sl-section=stilus] #v2-inspector.v2-inspector-open,html[data-sl-section=vita] #panel.vita-place-open{position:fixed!important;inset:auto 0 0!important;z-index:200!important;width:100%!important;max-width:100%!important;max-height:75dvh!important;overflow-y:auto!important;overscroll-behavior:contain;box-sizing:border-box!important;background:var(--sl-sheet,#fffdf8)!important;border:1px solid var(--sl-line,#c7c3b7)!important;border-radius:12px 12px 0 0!important;box-shadow:0 -8px 32px #241e2533!important;padding:18px!important}
 html[data-sl-section=stilus] #v2-inspector:not(.v2-inspector-open),html[data-sl-section=vita] #panel:not(.vita-place-open){display:none!important}}
+
+html.sl-section-standard main .sl-opening-description{display:block;max-width:72ch;margin:12px auto 26px;padding:0 12px;text-align:center;color:var(--sl-text,#555);font:italic 1.12rem/1.6 Georgia,serif;overflow-wrap:break-word;box-sizing:border-box}
+html.sl-section-standard :is(.poetry-hero .hero-kicker,.hero-row .hero>h2,.hero-row .hero>p)[hidden]{display:none!important}
+@media(max-width:480px){html.sl-section-standard .sl-standard-grid:not(.sl-standard-people){grid-template-columns:minmax(0,1fr)!important}}
+
+@media(max-width:720px){html.sl-section-standard .sl-standard-stats:not(.sl-scroll-stats)>.sl-standard-stat:last-child:nth-child(odd){grid-column:1/-1}}

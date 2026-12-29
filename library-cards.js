@@ -23,13 +23,13 @@
  const art={
   theoria:['/theoria/art/design/resnik-pigment.jpg','#254d3466'],
   gens:['/gens/art/fragment-epic-court.jpg','#912d2f66'],
-  epistulae:['/epistulae/assets/art/teodorovic-dositej-1818.jpg','#73476f66'],
-  stilus:['/theoria/art/design/gallery/petrovic-suncobran.jpg','#c2972566'],
-  poesia:['/theoria/art/design/gallery/petrovic-put.jpg','#2f5c8e66'],
-  acta:['/acta/art/masthead.jpg','#25232199'],
-  metrum:['/theoria/art/design/gallery/petrovic-suncobran.jpg','#b9621766'],
+  epistulae:['/epistulae/assets/art/predic-angelina-1884.jpg','#73476f66'],
+  stilus:['/theoria/art/design/gallery/milicevic-beograd.jpg','#c2972566'],
+  poesia:['/gens/art/ostrvo-ljubavi.jpg','#2f5c8e66'],
+  acta:['/acta/art/paintings/zmaj-caricature-p25.webp','#25232199'],
+  metrum:['/metrum/art/rista-vukanovic-guslar-1899.jpg','#b9621766'],
   fabula:['/gens/art/devojka-plavo.jpg','#20686566'],
-  drama:['/gens/art/guslar.jpg','#772a4266'],
+  drama:['/theoria/art/design/gallery/jaksic-knez.jpg','#772a4266'],
   vita:['/gens/art/zetva.jpg','#58377966']
  };
  const interactive='a[href],button,input,select,textarea,label,summary,[role="button"],[role="link"],[contenteditable]:not([contenteditable="false"]),[data-action],.bookmark,.bookmark-button,.card-bookmark';
