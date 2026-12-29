@@ -67,16 +67,19 @@
     "date": "",
     "original_language": "српскословенски",
     "category": "Житија и биографије",
-    "source_edition": "Свети Сава, Сабрани списи, прир. Д. Богдановић, савремена језичка верзија Л. Мирковић и Д. Богдановић, Београд: Просвета и СКЗ, 1986.",
-    "source_url": "https://www.rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06.html",
-    "source_page": "",
-    "rights": "Средњовековни изворник у јавном домену, савремени превод и редакција нису проверено под слободном лиценцом; само веза.",
-    "status": "external",
-    "text_file": null,
-    "text_sha256": null,
-    "related_url": null,
-    "notes_sr": "Растко је из књиге из 1986; оригинални текст у В. Ћоровић (прир.), Списи св. Саве, СКА, 1928, стр. 151–175. Први део Студеничког типика.",
-    "central_author_id": "a-381321d640866c17"
+    "source_edition": "П. Ј. Шафарик, Památky dřevního písemnictví Jihoslovanův, Прага, 1851",
+    "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n104/mode/1up",
+    "source_page": "стр. 1–14 (PDF 105–117, 120; 118–119 су дупликати)",
+    "rights": "Јавни домен: средњовековни текст и историјско издање из 1851. Савремени преводи на повезаном извору нису преузети.",
+    "status": "hosted",
+    "text_file": "texts/m004.txt",
+    "text_sha256": "74d9f2540487d414e58a6d9c841279f358a101f73986b5922ff81298fe930794",
+    "related_url": "https://www.rastko.rs/knjizevnost/liturgicka/svsava-sabrana/svsava-sabrana_06.html",
+    "notes_sr": "Целовит текст првог дела Студеничког типика, према издању П. Ј. Шафарика (1851), стр. 1–14; не и читав Студенички типик. Ручни радни препис два читаоца, спојен на прелому стр. 7–8. Појединачне историјске графеме и нумеричке ознаке пренете су у Unicode; нумерал на стр. 14 поново прочитан као 6708. Потребна независна филолошка колација.",
+    "central_author_id": "a-381321d640866c17",
+    "source_pdf_sha256": "4d6e899d848b489cc1517d1b8b693cf85951c181d05ef4d302aa1dbfb3a70e6b",
+    "bcp47": "cu",
+    "transcription_status": "working_transcription"
   },
   {
     "number": 5,
@@ -1562,15 +1565,318 @@
     "date": "средњи век; датовање спорно",
     "original_language": "латински",
     "category": "Натписи, записи, летописи",
-    "source_edition": "Иван Чрнчић, Popa Dukljanina letopis po latinsku…, Краљевица 1874, 59 стр.; Хрватска библиографија",
-    "source_url": "https://books.google.com/books/about/Popa_Dukljanina_letopis_po_latinsku_i_to.html?id=9YDQPgAACAAJ",
-    "source_page": null,
-    "rights": "Историјско дело; права конкретне репродукције/издања нису утврђена. Само библиографски подаци и веза, без преузимања.",
-    "status": "catalogue",
-    "text_file": null,
-    "text_sha256": null,
+    "source_edition": "Иван Чрнчић (прир.), Popa Dukljanina letopis po latinsku i toga nekoliko i još nešto po hrvatsku, Краљевица, 1874, стр. 1–59.",
+    "source_url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n32/mode/2up",
+    "source_page": "стр. 1–59 (PDF 33–91); предговор и поглавља I–XLVII",
+    "rights": "Јавни домен: средњовековно дело, историјско издање из 1874. године; приређивач Иван Чрнчић (1830–1897).",
+    "status": "hosted",
+    "text_file": "texts/m078.txt",
+    "text_sha256": "cd0cf5c73febd3c7baa11fba123c6b42e612e33ddf256c2018f95f3c77346cc3",
     "related_url": null,
-    "notes_sr": "Латинска редакција Gesta regum Sclavorum; ауторство и датум спорни. Издање потврђено, не и доступност потпуног дигиталног оригинала."
+    "notes_sr": "Целовита латинска редакција (Gesta regum Sclavorum): предговор и 47 поглавља проверени према свих 59 страница историјског издања из 1874. Задржани су облици речи, лакуне и ограде у телу текста; изостављени су знаци приређивачевих фуснота, паралелни хрватски текст и критички апарат. На стр. 55 померен је шести ред сходно штампаној исправци. Датовање и ауторство средњовековног дела су спорни. Даља независна филолошка колација је пожељна.",
+    "source_sha256": "1de91be98dd1866397cc711e917430f2b745231c429e422dc5cc2091588e08e2",
+    "source_version": "CRNCIC-1874-1-59-LATIN",
+    "language_bcp47": "la",
+    "source_pdf_sha256": "1de91be98dd1866397cc711e917430f2b745231c429e422dc5cc2091588e08e2",
+    "bcp47": "la",
+    "source_pages": [
+      {
+        "page": 1,
+        "offset": 0,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n32/mode/1up"
+      },
+      {
+        "page": 2,
+        "offset": 795,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n33/mode/1up"
+      },
+      {
+        "page": 3,
+        "offset": 1500,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n34/mode/1up"
+      },
+      {
+        "page": 4,
+        "offset": 2750,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n35/mode/1up"
+      },
+      {
+        "page": 5,
+        "offset": 3917,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n36/mode/1up"
+      },
+      {
+        "page": 6,
+        "offset": 4023,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n37/mode/1up"
+      },
+      {
+        "page": 7,
+        "offset": 4354,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n38/mode/1up"
+      },
+      {
+        "page": 8,
+        "offset": 5094,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n39/mode/1up"
+      },
+      {
+        "page": 9,
+        "offset": 6240,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n40/mode/1up"
+      },
+      {
+        "page": 10,
+        "offset": 7407,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n41/mode/1up"
+      },
+      {
+        "page": 11,
+        "offset": 8281,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n42/mode/1up"
+      },
+      {
+        "page": 12,
+        "offset": 8834,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n43/mode/1up"
+      },
+      {
+        "page": 13,
+        "offset": 10031,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n44/mode/1up"
+      },
+      {
+        "page": 14,
+        "offset": 11180,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n45/mode/1up"
+      },
+      {
+        "page": 15,
+        "offset": 12239,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n46/mode/1up"
+      },
+      {
+        "page": 16,
+        "offset": 13391,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n47/mode/1up"
+      },
+      {
+        "page": 17,
+        "offset": 14290,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n48/mode/1up"
+      },
+      {
+        "page": 18,
+        "offset": 15238,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n49/mode/1up"
+      },
+      {
+        "page": 19,
+        "offset": 15555,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n50/mode/1up"
+      },
+      {
+        "page": 20,
+        "offset": 16796,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n51/mode/1up"
+      },
+      {
+        "page": 21,
+        "offset": 17360,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n52/mode/1up"
+      },
+      {
+        "page": 22,
+        "offset": 17887,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n53/mode/1up"
+      },
+      {
+        "page": 23,
+        "offset": 18684,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n54/mode/1up"
+      },
+      {
+        "page": 24,
+        "offset": 19480,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n55/mode/1up"
+      },
+      {
+        "page": 25,
+        "offset": 20149,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n56/mode/1up"
+      },
+      {
+        "page": 26,
+        "offset": 20945,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n57/mode/1up"
+      },
+      {
+        "page": 27,
+        "offset": 22004,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n58/mode/1up"
+      },
+      {
+        "page": 28,
+        "offset": 23117,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n59/mode/1up"
+      },
+      {
+        "page": 29,
+        "offset": 23587,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n60/mode/1up"
+      },
+      {
+        "page": 30,
+        "offset": 24317,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n61/mode/1up"
+      },
+      {
+        "page": 31,
+        "offset": 24951,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n62/mode/1up"
+      },
+      {
+        "page": 32,
+        "offset": 26157,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n63/mode/1up"
+      },
+      {
+        "page": 33,
+        "offset": 27260,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n64/mode/1up"
+      },
+      {
+        "page": 34,
+        "offset": 28508,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n65/mode/1up"
+      },
+      {
+        "page": 35,
+        "offset": 29576,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n66/mode/1up"
+      },
+      {
+        "page": 36,
+        "offset": 30687,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n67/mode/1up"
+      },
+      {
+        "page": 37,
+        "offset": 31820,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n68/mode/1up"
+      },
+      {
+        "page": 38,
+        "offset": 32224,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n69/mode/1up"
+      },
+      {
+        "page": 39,
+        "offset": 34265,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n70/mode/1up"
+      },
+      {
+        "page": 40,
+        "offset": 35094,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n71/mode/1up"
+      },
+      {
+        "page": 41,
+        "offset": 37447,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n72/mode/1up"
+      },
+      {
+        "page": 42,
+        "offset": 39769,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n73/mode/1up"
+      },
+      {
+        "page": 43,
+        "offset": 42390,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n74/mode/1up"
+      },
+      {
+        "page": 44,
+        "offset": 44948,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n75/mode/1up"
+      },
+      {
+        "page": 45,
+        "offset": 47733,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n76/mode/1up"
+      },
+      {
+        "page": 46,
+        "offset": 50018,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n77/mode/1up"
+      },
+      {
+        "page": 47,
+        "offset": 52542,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n78/mode/1up"
+      },
+      {
+        "page": 48,
+        "offset": 54982,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n79/mode/1up"
+      },
+      {
+        "page": 49,
+        "offset": 57231,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n80/mode/1up"
+      },
+      {
+        "page": 50,
+        "offset": 59974,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n81/mode/1up"
+      },
+      {
+        "page": 51,
+        "offset": 62344,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n82/mode/1up"
+      },
+      {
+        "page": 52,
+        "offset": 64413,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n83/mode/1up"
+      },
+      {
+        "page": 53,
+        "offset": 66409,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n84/mode/1up"
+      },
+      {
+        "page": 54,
+        "offset": 68792,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n85/mode/1up"
+      },
+      {
+        "page": 55,
+        "offset": 71133,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n86/mode/1up"
+      },
+      {
+        "page": 56,
+        "offset": 73861,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n87/mode/1up"
+      },
+      {
+        "page": 57,
+        "offset": 76321,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n88/mode/1up"
+      },
+      {
+        "page": 58,
+        "offset": 78514,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n89/mode/1up"
+      },
+      {
+        "page": 59,
+        "offset": 80851,
+        "url": "https://archive.org/details/popa_dukljanina_letopis_po_latinsku_1874-ivan_crncic/page/n90/mode/1up"
+      }
+    ],
+    "transcription_status": "working_transcription"
   },
   {
     "number": 79,
@@ -1967,5 +2273,115 @@
     "text_sha256": null,
     "related_url": null,
     "notes_sr": "Житије (мученије), не служба; потребно идентификовати тачно старо издање. Заједничка јужнословенска традиција."
+  },
+  {
+    "number": 101,
+    "id": "m101",
+    "title_sr": "Повеља Стефана Првовенчаног о накнади штете дубровачким трговцима",
+    "date": "1195–1228 (датовање издања)",
+    "source_page": "бр. XIX, стр. 16",
+    "author_sr": "Стефан Првовенчани",
+    "original_language": "старосрпски",
+    "category": "Повеље и хрисовуље",
+    "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n33/mode/1up",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m101.txt",
+    "text_sha256": "1811b9da43c0fd316e27d91bfeac66d820cfd9ba212b40d5a170e2fc7c16ccc7",
+    "related_url": null,
+    "notes_sr": "Целовит штампани текст засебне правне исправе, не приватног писма. Ручно прочитано са снимка историјског издања, уз Unicode пренос типографских варијанти. Датовање издавача пренето без додатне претпоставке.",
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n33.jpg"
+    ],
+    "source_image_sha256": [
+      "88e70726a6a731061c9d748f3ddd5f5b7b00e2229c7a446748fe16a3f657bcf1"
+    ],
+    "transcription_status": "working_transcription",
+    "bcp47": "sr-Cyrl-x-medieval"
+  },
+  {
+    "number": 102,
+    "id": "m102",
+    "title_sr": "Повеља Стефана Првовенчаног о споровима Дубровчана и Срба",
+    "date": "1222–1228 (датовање издања)",
+    "source_page": "бр. XX, стр. 16",
+    "author_sr": "Стефан Првовенчани",
+    "original_language": "старосрпски",
+    "category": "Повеље и хрисовуље",
+    "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n33/mode/1up",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m102.txt",
+    "text_sha256": "e7e94b7aa736ca1b7909312a6cc5abe64b1f558a83cd173fedb19d41bea0ba3b",
+    "related_url": null,
+    "notes_sr": "Целовит штампани текст засебне правне исправе, не приватног писма. Ручно прочитано са снимка историјског издања, уз Unicode пренос типографских варијанти. Датовање издавача пренето без додатне претпоставке.",
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n33.jpg"
+    ],
+    "source_image_sha256": [
+      "88e70726a6a731061c9d748f3ddd5f5b7b00e2229c7a446748fe16a3f657bcf1"
+    ],
+    "transcription_status": "working_transcription",
+    "bcp47": "sr-Cyrl-x-medieval"
+  },
+  {
+    "number": 103,
+    "id": "m103",
+    "title_sr": "Повеља Стефана Првовенчаног о продаји вина и меда у Брскову",
+    "author_sr": "Стефан Првовенчани",
+    "date": "1222–1228 (датовање издања)",
+    "source_page": "бр. XXI, стр. 17",
+    "original_language": "старосрпски (са српскословенским елементима)",
+    "category": "Повеље и хрисовуље",
+    "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n34/mode/2up",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m103.txt",
+    "text_sha256": "ed3fa1894ca084a021e89cd036c57a881c7b91bee63b16e29b67fda79057ed04",
+    "related_url": null,
+    "notes_sr": "Целовит штампани текст засебне правне исправе. Ручно читање штампе уз Unicode пренос типографских варијанти.",
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n34.jpg"
+    ],
+    "source_image_sha256": [
+      "9f8d232738406d4e08aad36af5706c30e7489267e4bdf3de04d87a335274a91e"
+    ],
+    "transcription_status": "working_transcription",
+    "bcp47": "sr-Cyrl-x-medieval"
+  },
+  {
+    "number": 104,
+    "id": "m104",
+    "title_sr": "Повеља Светог Саве манастиру Светог Николе на Врањини",
+    "author_sr": "Свети Сава",
+    "date": "1233 (датовање издања)",
+    "source_page": "бр. XXII, стр. 17–19",
+    "notes_sr": "Целовит штампани сведок са бројним лакунама и допунама у заградама. Издавач га је пренео из преписа старог преписа који му је саопштио Петар II Петровић Његош; не представља потпуно очуван оригинал. Ручно читање штампе; Unicode пренос типографских варијанти.",
+    "original_language": "старосрпски (са српскословенским елементима)",
+    "category": "Повеље и хрисовуље",
+    "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n34/mode/2up",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m104.txt",
+    "text_sha256": "47562e67236a474b91f1481d1008dfc9068d5c77bbe15090e13745e8efe71c3a",
+    "related_url": null,
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n34.jpg",
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n35.jpg",
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n36.jpg"
+    ],
+    "source_image_sha256": [
+      "9f8d232738406d4e08aad36af5706c30e7489267e4bdf3de04d87a335274a91e",
+      "2fe8c7c3209b62268b73fb014b92b1e820be3fa886e12b56988b9dbca5a84889",
+      "2175d23591d3bbf89e6d39bf597673ecb5ba8d7abd150eafeef51b7fafa50904"
+    ],
+    "transcription_status": "working_transcription",
+    "bcp47": "sr-Cyrl-x-medieval",
+    "completeness": "extant_witness",
+    "central_author_id": "a-381321d640866c17"
   }
 ]
