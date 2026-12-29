@@ -498,5 +498,225 @@
     "url": "https://pokretzaodbranukosovaimetohije.rs/wp-content/uploads/2024/02/decanska-povelja-decani-charter-2004.pdf#page=24",
     "quote": "this autobiographical account was written in a style on par with that of other medieval biographies",
     "note_sr": "Грковић истиче да се у завршници повеље налази аутобиографски приказ победе код Велбужда, стилски сродан средњовековним житијима; овај одломак је важан и за датирање повеље."
+  },
+  {
+    "id": "m053-critical-sebri-loma",
+    "work_id": "m053",
+    "kind": "critical",
+    "source_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "anchors": [
+      {
+        "paragraph": 177,
+        "form": "Себрова сьбора да нѣсть",
+        "offset": 4
+      }
+    ],
+    "source_author": "Александар Лома",
+    "title": "Стсрп. себрь, с.-х. заст. с(р)ебар у општесловенском и индоевропском контексту",
+    "year": 2018,
+    "page": "13",
+    "url": "https://www.maticasrpska.org.rs/stariSajt/casopisi/ZMSZS_93.pdf#page=13",
+    "quote": "Забрана себрова збора очито је ограничење слободе окупљања и говора у јавности.",
+    "note_sr": "Лома тумачи забрану збора као ограничење јавног окупљања и говора (у Новаковићевој нумерацији чл. 69)."
+  },
+  {
+    "id": "m053-critical-sud-joksic",
+    "work_id": "m053",
+    "kind": "critical",
+    "source_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "anchors": [
+      {
+        "paragraph": 522,
+        "form": "Вьсакы соудїа да соуди по законьникоу",
+        "offset": 5
+      }
+    ],
+    "source_author": "Иван Јоксић",
+    "title": "State-legal foundation of medieval Serbia in the provisions of Dušan’s Code",
+    "year": 2022,
+    "page": "67",
+    "url": "https://scindeks-clanci.ceon.rs/data/pdf/0352-3713/2022/0352-37132204059J.pdf#page=9",
+    "quote": "Emperor Dušan purposefully de iure rejects the possibility of interfering in the work of courts and the decisions of judges.",
+    "note_sr": "Јоксић тумачи захтев да судије суде по закону без обзира на цареву вољу као одредбу о независности судства (чл. 172 у Новаковићевој нумерацији)."
+  },
+  {
+    "id": "m053-critical-sirota-miskic",
+    "work_id": "m053",
+    "kind": "critical",
+    "source_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "anchors": [
+      {
+        "paragraph": 179,
+        "form": "да даѥ прьца",
+        "offset": 45
+      }
+    ],
+    "source_author": "Мирјана Мишкић",
+    "title": "Заступање у Српском грађанском законику",
+    "year": 2024,
+    "page": "33",
+    "url": "https://mnsisc.pf.unibl.org/2024/mirjana-miskic-zastupanje-u-srpskom-gradjanskom-zakoniku.pdf#page=3",
+    "quote": "Ни Душаново законодавство не помиње заступање као општи правни институт, већ само процесног заступника.",
+    "note_sr": "Мишкић у одредби о сироти препознаје процесно заступање жене без процесне способности (чл. 73 у Новаковићевој нумерацији)."
+  },
+  {
+    "id": "m053-critical-kudeljnica-krsljanin",
+    "work_id": "m053",
+    "kind": "critical",
+    "source_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "anchors": [
+      {
+        "paragraph": 157,
+        "form": "Сирота коудѣлница да есть свободна",
+        "offset": 4
+      }
+    ],
+    "source_author": "Нина В. Кршљанин",
+    "title": "Српске средњовековне повеље као извор Душановог законика",
+    "year": 2013,
+    "page": "189",
+    "url": "https://fileserver-az.core.ac.uk/download/pdf/296572134.pdf#page=190",
+    "quote": "у питању је било каква сирота – то јест, удовица.",
+    "note_sr": "Кршљанин сматра да се одредба не односи само на жене које преду кудељу, већ на удовице; претпоставља да је реч о удовици без деце (чл. 64 у Новаковићевој нумерацији)."
+  },
+  {
+    "id": "m053-critical-merops-stojanovic",
+    "work_id": "m053",
+    "kind": "critical",
+    "source_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "anchors": [
+      {
+        "paragraph": 169,
+        "form": "вь недели да работаю два дни пронїароу",
+        "offset": 36
+      }
+    ],
+    "source_author": "Стефан В. Стојановић",
+    "title": "Православље и Српска православна црква у Душановом законику",
+    "year": 2021,
+    "page": "23",
+    "url": "https://www.prafak.ni.ac.rs/files/disertacije/dis-dd-sstojanovic.pdf#page=29",
+    "quote": "Хиландарске повеље цара Душана издате на сабору у Крупиштима 2. и 17. маја, предвиђају исто радно оптерећење зависних сељака.",
+    "note_sr": "Стојановић наводи хиландарске повеље као сведочанство примене законских радних обавеза меропаха."
+  },
+  {
+    "id": "m007-critical-strez-komatina",
+    "work_id": "m007",
+    "kind": "critical",
+    "source_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "anchors": [
+      {
+        "paragraph": 36,
+        "form": "рекомомоу стрѣзоу",
+        "offset": 130
+      }
+    ],
+    "source_author": "Ивана Коматина",
+    "title": "Историјска подлога чудâ Св. Симеона у Житију Симеоновом од Стефана Првовенчаног",
+    "year": 2014,
+    "page": "125",
+    "url": "https://doiserbia.nb.rs/img/doi/0584-9888/2014/0584-98881451111K.pdf#page=15",
+    "quote": "Стрез вероватно тек после 1211. г. пребегао код Стефана",
+    "note_sr": "Коматина на основу других извора оспорава раније датовање Стрезовог доласка на Стефанов двор; његов долазак смешта после 1211."
+  },
+  {
+    "id": "m007-critical-skadar-komatina",
+    "work_id": "m007",
+    "kind": "critical",
+    "source_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "anchors": [
+      {
+        "paragraph": 38,
+        "form": "скьдрь глаголѥми",
+        "offset": 852
+      }
+    ],
+    "source_author": "Ивана Коматина",
+    "title": "Историјска подлога чудâ Св. Симеона у Житију Симеоновом од Стефана Првовенчаног",
+    "year": 2014,
+    "page": "127",
+    "url": "https://doiserbia.nb.rs/img/doi/0584-9888/2014/0584-98881451111K.pdf#page=17",
+    "quote": "напад на Скадар и „велико острво“ извршен 1214. г.",
+    "note_sr": "Коматина повезује опис Михаиловог напада са документом из фебруара 1215. у којем је већ поменут његов наследник и догађај датира у 1214."
+  },
+  {
+    "id": "m007-critical-rastko-krstic",
+    "work_id": "m007",
+    "kind": "critical",
+    "source_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "anchors": [
+      {
+        "paragraph": 20,
+        "form": "и вьзмь крьсть свои и абиѥ изиде невидимо",
+        "offset": 1153
+      }
+    ],
+    "source_author": "Дарко Крстић",
+    "title": "Растково монашење у Животу светог Симеона Стефана Првовенчаног у светлу јовановске теологије",
+    "year": 2017,
+    "page": "125",
+    "url": "https://bogoslovlje.pbf.rs/wp-content/uploads/2024/08/09-II-2017.pdf#page=2",
+    "quote": "Растково монашење представља одлучујући мотивациони фактор за Немањин силазак са престола и монашење",
+    "note_sr": "Крстић чита Растков одлазак на Свету Гору као непосредну духовну припрему за Немањино монашење."
+  },
+  {
+    "id": "m007-critical-orao-spadijer",
+    "work_id": "m007",
+    "kind": "critical",
+    "source_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "anchors": [
+      {
+        "paragraph": 18,
+        "form": "небопарьноу орьлоу",
+        "offset": 3998
+      }
+    ],
+    "source_author": "Ирена Шпадијер",
+    "title": "Homo scribens — homo praesens: Стефан Првовенчани",
+    "year": 2022,
+    "page": "17",
+    "url": "https://www.maticasrpska.org.rs/stariSajt/casopisi/ZMSZS_102.pdf#page=17",
+    "quote": "инсистирање ауторово на личном виђењу које сведочи колико о симболичној толико, а можда и више, о чудесној сцени.",
+    "note_sr": "Шпадијер тумачи слику орла у сцени подизања Студенице као место на ком Стефан непосредним сведочењем дочарава Немањино духовно уздизање."
+  },
+  {
+    "id": "m007-critical-pohvala-simic",
+    "work_id": "m007",
+    "kind": "critical",
+    "source_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "anchors": [
+      {
+        "paragraph": 40,
+        "form": "Которѣи ли оустнѣ отьврьзета се на твою похвалоу прѣподобьне?",
+        "offset": 472
+      }
+    ],
+    "source_author": "Анка Ж. Симић",
+    "title": "Стефан Првовенчани: први српски краљ и други српски биограф у рецептивној мисли XX века",
+    "year": 2023,
+    "page": "25",
+    "url": "https://scidar.kg.ac.rs/bitstream/123456789/18664/1/UZDANICA_XX-1-21-32.pdf#page=5",
+    "quote": "Реторичко и песничко својство Стефана Првовенчаног као писца Трифуновић нарочито открива у Похвали Светом Симеону.",
+    "note_sr": "Симић преноси Трифуновићев суд о реторичкој и песничкој вредности похвале; низ питања и обраћања светитељу део је те стилске целине."
+  },
+  {
+    "id": "m135-critical-gorazde-samardzic",
+    "work_id": "m135",
+    "kind": "critical",
+    "source_sha256": "451cbf6f8600f506047603e83a2fb583b9b18f0eb33aa546831fa406f8b65cf7",
+    "anchors": [
+      {
+        "paragraph": 22,
+        "form": "словоущи Бѣльградь",
+        "offset": 360
+      }
+    ],
+    "source_author": "Биљана Самарџић",
+    "title": "Свједочанства штампане средњовјековне писмености као чувар српске културне баштине",
+    "year": 2025,
+    "page": "сажетак",
+    "url": "https://doisrpska.nub.rs/index.php/VRZ/article/view/12915",
+    "quote": "Запису о паду Београда под Турке и похари Срема",
+    "note_sr": "Самарџић издваја овај запис као оригиналан ванбогослужбени прилог Горажданског псалтира из 1521, који га разликује од других штампаних псалтира."
   }
 ]
