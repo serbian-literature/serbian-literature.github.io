@@ -1378,5 +1378,23 @@
     "historical_edition_url": "https://digital.bms.rs/ebiblioteka/publications/view/2569",
     "source_note_ref": "decanski-1849-source-note-704",
     "source_note_required": true
+  },
+  "d2-af16c1a0c6a99": {
+    "path": "translations/d2-af16c1a0c6a99.en.txt",
+    "source_sha256": "f0279a095699cb62caf47ad5397daab9d8127df45c60511dfe20c21a4e6a8fe0",
+    "translation_sha256": "54ad5fd62030c30b3d70911017c06726e1da66aa41ceccfba3de1dbf2d82f7dc",
+    "lines": 3545,
+    "segments": 3545,
+    "words": 20774,
+    "source_words": 16765,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation, one aligned row per row of the exact existing hosted Cyrillic transcription, including cast, all five acts, 56 scene headings, dialogue and stage directions; verse metre and rhyme not replicated. No external translator.",
+    "review_status": "AI revised and structurally checked against the exact hosted text; no independent human review. Historical 1863 BMS scan volume title, play title, epigraph, cast, five act boundaries and final dialogue checked visually (scan pp3,5–7,37–38,67–68,96–97,132–133,169; final printed p365). The hosted transcription omits the volume title-page author credit and the printed non-dramatic errata (scan171); it contains spelling/OCR and speaker-label variations (e.g. row663 names Prince Vladislav although the scene concerns Prince Vladimir). These are not silently amended. Not a fully collated or diplomatic edition. Translation is complete only for the exact hosted witness, whose source text is unchanged.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=70063",
+    "source_witness_id": "d2-af16c1a0c6a99",
+    "source_license": "Jovan Subotić died 1886; the drama was published Novi Sad 1863, Episkopska tipografija, Dela vol.4, pp[201]–365, BMS item 2738. Existing hosted Wikisource transcription is licensed CC BY-SA 4.0. No BMS scan or OCR reproduced.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2738 ; https://snp.org.rs/enciklopedija/?p=7888 ; https://sr.wikisource.org/w/index.php?oldid=69874 ; https://sr.wikisource.org/w/index.php?oldid=70063",
+    "source_revision": "70063; child revisions 69874, 65297, 70456, 70311, 70318, 70319, 70314, 70320, 70451, 70452, 70454, 70457, 70458, 70459, 70460, 70461, 70462, 70463, 70465, 70466, 70467, 70468, 70519, 70489, 70490, 70491, 70516, 70517, 70518, 70520, 70521, 70522, 70523, 70524, 70526, 70527, 70528, 70529, 70530, 70531, 70532, 70533, 70534, 70535, 70536, 70537, 70538, 70539, 70540, 70541, 70543, 70544, 70546, 70547, 70548, 70549, 70550, 70551"
   }
 }
