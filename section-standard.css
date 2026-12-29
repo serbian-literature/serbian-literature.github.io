@@ -93,3 +93,6 @@ html.sl-section-standard :is(.poetry-hero .hero-kicker,.hero-row .hero>h2,.hero-
 @media(max-width:720px){html.sl-section-standard .sl-standard-stats:not(.sl-scroll-stats)>.sl-standard-stat:last-child:nth-child(odd){grid-column:1/-1}}
 /* Native view switches use hidden; never let decorative grid overrides resurrect a hidden view. */
 html.sl-section-standard main .sl-standard-grid[hidden],html.sl-section-standard[data-sl-section="drama"] main > [hidden]{display:none!important}
+html.sl-section-standard[data-sl-section="drama"] #character-grid[hidden],
+html.sl-section-standard[data-sl-section="drama"] #drama-pair-register[hidden]{display:none!important}
+html.sl-section-standard[data-sl-section="drama"] #character-grid .character-card{display:flex!important;flex-direction:column;justify-content:flex-start;align-items:stretch}
