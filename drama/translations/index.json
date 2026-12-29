@@ -9,7 +9,15 @@
     "method": "AI literary translation, line-aligned",
     "review_status": "AI revised; no human review; metre and rhyme not fully replicated",
     "segments": 148,
-    "translation_sha256": "33e409816575161675cad60658be21fd155efc8139bc9beb66172f6ba7f04099"
+    "translation_sha256": "33e409816575161675cad60658be21fd155efc8139bc9beb66172f6ba7f04099",
+    "source_path": "d2-8972d2614ccf2.txt",
+    "source_rows": 159,
+    "translation_rows": 159,
+    "source_nonblank_rows": 159,
+    "translation_nonblank_rows": 159,
+    "source_words_whitespace": 681,
+    "translation_words_whitespace": 920,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-4064c9b62ed86": {
     "path": "translations/d2-4064c9b62ed86.en.txt",
@@ -21,7 +29,15 @@
     "method": "AI literary translation, line-aligned",
     "review_status": "AI revised; no human review; metre not replicated",
     "segments": 88,
-    "translation_sha256": "00c06b6fb3987b034c9f901807bdfc4c87986413e2c9b518f9fb72afde3445db"
+    "translation_sha256": "00c06b6fb3987b034c9f901807bdfc4c87986413e2c9b518f9fb72afde3445db",
+    "source_path": "d2-4064c9b62ed86.txt",
+    "source_rows": 91,
+    "translation_rows": 91,
+    "source_nonblank_rows": 91,
+    "translation_nonblank_rows": 91,
+    "source_words_whitespace": 498,
+    "translation_words_whitespace": 645,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-58fd80fab6b2": {
     "path": "translations/exp-58fd80fab6b2.en.txt",
@@ -33,7 +49,15 @@
     "method": "AI literary translation, line-aligned; Latin code-switching retained and glossed",
     "review_status": "AI revised against source; no human review; uncertain OCR readings require collation",
     "segments": 275,
-    "translation_sha256": "ddaf2600a455ad9c9bd3a8747bd7071a4977320afaeb9452b3cef8299b9471e9"
+    "translation_sha256": "ddaf2600a455ad9c9bd3a8747bd7071a4977320afaeb9452b3cef8299b9471e9",
+    "source_path": "exp-58fd80fab6b2.txt",
+    "source_rows": 138,
+    "translation_rows": 138,
+    "source_nonblank_rows": 138,
+    "translation_nonblank_rows": 138,
+    "source_words_whitespace": 1997,
+    "translation_words_whitespace": 2497,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-6cd32af39d7c": {
     "path": "translations/exp-6cd32af39d7c.en.txt",
@@ -45,7 +69,15 @@
     "method": "AI literary translation, line-aligned",
     "review_status": "AI revised against source; no human review",
     "segments": 90,
-    "translation_sha256": "2d540647314f07bf7602403593bb71c42c1ee30db83e57862ad2bc0da8672b86"
+    "translation_sha256": "2d540647314f07bf7602403593bb71c42c1ee30db83e57862ad2bc0da8672b86",
+    "source_path": "exp-6cd32af39d7c.txt",
+    "source_rows": 36,
+    "translation_rows": 36,
+    "source_nonblank_rows": 36,
+    "translation_nonblank_rows": 36,
+    "source_words_whitespace": 1461,
+    "translation_words_whitespace": 1599,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-49c7376d5d973": {
     "path": "translations/d2-49c7376d5d973.en.txt",
@@ -58,7 +90,15 @@
     "review_status": "AI revised against the exact hosted transcription; no human review; verse rhyme and metre not fully replicated when applicable",
     "segments": 30,
     "translation_sha256": "6780c71f191f9641f52ebad59e41d3ca473d871ff0cc35b7ed3bb875b266852b",
-    "rights_evidence": "First publication 1901 in Dubrovnik; 1902 collection U časovima odmora. https://snp.org.rs/enciklopedija/?p=1689"
+    "rights_evidence": "First publication 1901 in Dubrovnik; 1902 collection U časovima odmora. https://snp.org.rs/enciklopedija/?p=1689",
+    "source_path": "d2-49c7376d5d973.txt",
+    "source_rows": 30,
+    "translation_rows": 30,
+    "source_nonblank_rows": 30,
+    "translation_nonblank_rows": 30,
+    "source_words_whitespace": 909,
+    "translation_words_whitespace": 1137,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-121de91dc805b": {
     "path": "translations/d2-121de91dc805b.en.txt",
@@ -71,7 +111,15 @@
     "review_status": "AI revised against the exact hosted transcription; no human review; verse rhyme and metre not fully replicated when applicable",
     "segments": 113,
     "translation_sha256": "526ec8f85baaacccc64bbb8b3c55ca0f4bb0f2141db3f828f69c224794b04ba3",
-    "rights_evidence": "Written Mostar 1919, documented play 1921; https://www.ceeol.com/search/article-detail?id=858726"
+    "rights_evidence": "Written Mostar 1919, documented play 1921; https://www.ceeol.com/search/article-detail?id=858726",
+    "source_path": "d2-121de91dc805b.txt",
+    "source_rows": 113,
+    "translation_rows": 113,
+    "source_nonblank_rows": 113,
+    "translation_nonblank_rows": 113,
+    "source_words_whitespace": 770,
+    "translation_words_whitespace": 1013,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-224fc2c060471": {
     "path": "translations/d2-224fc2c060471.en.txt",
@@ -84,7 +132,15 @@
     "review_status": "AI revised; no human review; metre and rhyme not fully replicated",
     "segments": 189,
     "translation_sha256": "6d9bf72565bc92387c6ffa5a91306f8f79ddc71c251703c80d822e3436a35d7c",
-    "rights_evidence": "Vojislav Ilić (d.1894), historical poem dated 14 January 1887; pinned Wikisource original revision 47794 explicitly marked public domain Serbia and US: https://sr.wikisource.org/w/index.php?oldid=47794 . Vojislav Ilić's complete writings published in 1922 per Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/licnost.php?id=13285 . Existing CC BY-SA transcription attributed; print not independently collated. Narrative verse, not a play; retained in the existing catalogue pending genre/cross-section audit."
+    "rights_evidence": "Vojislav Ilić (d.1894), historical poem dated 14 January 1887; pinned Wikisource original revision 47794 explicitly marked public domain Serbia and US: https://sr.wikisource.org/w/index.php?oldid=47794 . Vojislav Ilić's complete writings published in 1922 per Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/licnost.php?id=13285 . Existing CC BY-SA transcription attributed; print not independently collated. Narrative verse, not a play; retained in the existing catalogue pending genre/cross-section audit.",
+    "source_path": "d2-224fc2c060471.txt",
+    "source_rows": 189,
+    "translation_rows": 189,
+    "source_nonblank_rows": 189,
+    "translation_nonblank_rows": 189,
+    "source_words_whitespace": 991,
+    "translation_words_whitespace": 1216,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-cf06393a56f52": {
     "path": "translations/d2-cf06393a56f52.en.txt",
@@ -97,7 +153,15 @@
     "review_status": "AI revised; no human review; obvious digital transcription errors interpreted contextually (not silently corrected in source), original print not independently collated",
     "segments": 316,
     "translation_sha256": "0904c2e33a8bbc20411e306153a150a9870cec68ed11235521ff5e305f9ac5ef",
-    "rights_evidence": "Jovan Subotić (d.1886), performed/published 1865, exact source title page in oldid70509 and explicit public-domain original Serbia/US in pinned Wikisource revision https://sr.wikisource.org/w/index.php?oldid=70469; CC BY-SA transcription attribution retained. No protected modern translation used."
+    "rights_evidence": "Jovan Subotić (d.1886), performed/published 1865, exact source title page in oldid70509 and explicit public-domain original Serbia/US in pinned Wikisource revision https://sr.wikisource.org/w/index.php?oldid=70469; CC BY-SA transcription attribution retained. No protected modern translation used.",
+    "source_path": "d2-cf06393a56f52.txt",
+    "source_rows": 316,
+    "translation_rows": 316,
+    "source_nonblank_rows": 316,
+    "translation_nonblank_rows": 316,
+    "source_words_whitespace": 1606,
+    "translation_words_whitespace": 1981,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-3ee4b5e5d2271": {
     "path": "translations/d2-3ee4b5e5d2271.en.txt",
@@ -110,7 +174,15 @@
     "review_status": "AI revised; no independent human review. Exact hosted digital transcription; apparent source typos interpreted in context, not silently altered. Printed edition not independently collated.",
     "segments": 308,
     "translation_sha256": "ba332f1b1758e1d77bec63928dde82037991beb4bf0bf169a62f1e0413f7589d",
-    "rights_evidence": "Jovan Subotić (d.1886); performed July 19, 1866, published 1866 Narodne novine as Prolog u živih slikah, and 1871 Djela Jovana Subbotića VII Pjesne dramske, Novi Sad, verified by historical bibliography https://hrcak.srce.hr/file/151981 p.14 note4. Exact Wikisource revision https://sr.wikisource.org/w/index.php?oldid=101370 credited, CC BY-SA transcription. Authorial text public domain."
+    "rights_evidence": "Jovan Subotić (d.1886); performed July 19, 1866, published 1866 Narodne novine as Prolog u živih slikah, and 1871 Djela Jovana Subbotića VII Pjesne dramske, Novi Sad, verified by historical bibliography https://hrcak.srce.hr/file/151981 p.14 note4. Exact Wikisource revision https://sr.wikisource.org/w/index.php?oldid=101370 credited, CC BY-SA transcription. Authorial text public domain.",
+    "source_path": "d2-3ee4b5e5d2271.txt",
+    "source_rows": 308,
+    "translation_rows": 308,
+    "source_nonblank_rows": 308,
+    "translation_nonblank_rows": 308,
+    "source_words_whitespace": 1700,
+    "translation_words_whitespace": 2165,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-d9684a5702bce": {
     "path": "translations/d2-d9684a5702bce.en.txt",
@@ -123,7 +195,15 @@
     "review_status": "AI revised; no independent human review. Exact hosted digital transcription; not independently print-collated.",
     "segments": 195,
     "translation_sha256": "054bf4bd1e50109a9ede6c2987e2737aea2e2c1e7795edd83bb5d42575d25336",
-    "rights_evidence": "Svetozar Ćorović (d.1919), Wikisource explicit public-domain notice Serbia and United States at https://sr.wikisource.org/wiki/Наше_позориште, exact revision 62960 and subpages 62962,62965. Source references Celokupna dela VII Narodna prosveta pp547–557, bibliographic edition cataloged 1930 at https://openlibrary.org/works/OL11995394W/Celokupna_dela. First performed 1914 confirmed by Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/predstave.php?id=460."
+    "rights_evidence": "Svetozar Ćorović (d.1919), Wikisource explicit public-domain notice Serbia and United States at https://sr.wikisource.org/wiki/Наше_позориште, exact revision 62960 and subpages 62962,62965. Source references Celokupna dela VII Narodna prosveta pp547–557, bibliographic edition cataloged 1930 at https://openlibrary.org/works/OL11995394W/Celokupna_dela. First performed 1914 confirmed by Museum of Theatre Arts Serbia https://teatroslov.mpus.org.rs/predstave.php?id=460.",
+    "source_path": "d2-d9684a5702bce.txt",
+    "source_rows": 195,
+    "translation_rows": 195,
+    "source_nonblank_rows": 195,
+    "translation_nonblank_rows": 195,
+    "source_words_whitespace": 1970,
+    "translation_words_whitespace": 2383,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-51821751bc00f": {
     "path": "translations/d2-51821751bc00f.en.txt",
@@ -138,7 +218,15 @@
     "translation_sha256": "2d0d038326c0b4bfe725bcfeb61d9d38fa735f9c1e24b8244b8b9408b539a876",
     "rights_evidence": "Kosta Trifković (d.1875), author adaptation of Karl August Görner (d.1884); explicit public-domain authorial work notice on exact Wikisource revision 101430. Original 1872 adaptation; printed 1875 in Pozorište, 1884 in Zbornik pozorišnih dela, supported by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693 and https://snp.org.rs/enciklopedija/?p=17752. Modern 1987 scholarly notes from Nolit Posrbe were incorrectly included in earlier import (4 rows, 216 words); removed only those notes from reader, no dramatic text omitted.",
     "prior_import_sha256": "e9958744539da9dfd793279fa4517408a74dcff04697018ff88bd43889c8e124",
-    "removed_editorial_rows": 4
+    "removed_editorial_rows": 4,
+    "source_path": "d2-51821751bc00f.txt",
+    "source_rows": 296,
+    "translation_rows": 296,
+    "source_nonblank_rows": 296,
+    "translation_nonblank_rows": 296,
+    "source_words_whitespace": 2058,
+    "translation_words_whitespace": 2409,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-10d29f437d21": {
     "path": "translations/exp-10d29f437d21.en.txt",
@@ -151,7 +239,15 @@
     "review_status": "AI revised; no independent human review. Exact hosted digital transcription; seven scenes and terminal text confirmed against original Wikisource revision 45366. No independent print collation.",
     "segments": 91,
     "translation_sha256": "fcd59047bb837d060413ca1e366637dc3325274f9b807cf95756b1ad4aaf2e75",
-    "rights_evidence": "Jovan Sterija Popović (d.1856), Wikisource explicit public-domain notice at https://sr.wikisource.org/sr/Превара_за_превару and all exact source revisions 45358–45366. Historical 1841/42 composition and first theater in 1842 confirmed by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=452, early collected volume III documented Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf. Existing CC BY-SA transcription attribution retained."
+    "rights_evidence": "Jovan Sterija Popović (d.1856), Wikisource explicit public-domain notice at https://sr.wikisource.org/sr/Превара_за_превару and all exact source revisions 45358–45366. Historical 1841/42 composition and first theater in 1842 confirmed by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=452, early collected volume III documented Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf. Existing CC BY-SA transcription attribution retained.",
+    "source_path": "exp-10d29f437d21.txt",
+    "source_rows": 91,
+    "translation_rows": 91,
+    "source_nonblank_rows": 91,
+    "translation_nonblank_rows": 91,
+    "source_words_whitespace": 2325,
+    "translation_words_whitespace": 2766,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-9b4544189bce4": {
     "path": "translations/d2-9b4544189bce4.en.txt",
@@ -164,7 +260,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 21 scenes, cast, stage directions and songs retained, through curtain.",
     "segments": 189,
-    "rights_evidence": "Svetozar Ćorović (d.1919); 1891 Javor first publication confirmed by the Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice on https://sr.wikisource.org/wiki/Љубомора; existing 1967 edition authorial text only, attribution CC BY-SA 4.0; no modern scholarly notes."
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1891 Javor first publication confirmed by the Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice on https://sr.wikisource.org/wiki/Љубомора; existing 1967 edition authorial text only, attribution CC BY-SA 4.0; no modern scholarly notes.",
+    "source_path": "d2-9b4544189bce4.txt",
+    "source_rows": 189,
+    "translation_rows": 189,
+    "source_nonblank_rows": 189,
+    "translation_nonblank_rows": 189,
+    "source_words_whitespace": 2437,
+    "translation_words_whitespace": 2940,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-05fd01ce5e60": {
     "path": "translations/exp-05fd01ce5e60.en.txt",
@@ -177,7 +281,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Seven scenes, entire dramatic text through final speech.",
     "segments": 162,
-    "rights_evidence": "Jovan Sterija Popović (d.1856); 1909 Dramatski spisi III (SKZ) publication explicitly documented by Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Волшебни_магарац. Existing CC BY-SA transcription attribution retained."
+    "rights_evidence": "Jovan Sterija Popović (d.1856); 1909 Dramatski spisi III (SKZ) publication explicitly documented by Matica Srpska https://www.maticasrpska.org.rs/stariSajt/casopisi/muzika_43.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Волшебни_магарац. Existing CC BY-SA transcription attribution retained.",
+    "source_path": "exp-05fd01ce5e60.txt",
+    "source_rows": 162,
+    "translation_rows": 162,
+    "source_nonblank_rows": 162,
+    "translation_nonblank_rows": 162,
+    "source_words_whitespace": 2563,
+    "translation_words_whitespace": 3172,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-d2c1d15eaa372": {
     "path": "translations/d2-d2c1d15eaa372.en.txt",
@@ -190,7 +302,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Eight scenes, cast, original authorial note and curtain.",
     "segments": 291,
-    "rights_evidence": "Svetozar Ćorović (d.1919); 1899 first print documented in Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Original authorial note and work-specific PD assertion at https://sr.wikisource.org/wiki/Поремећен_план; source collected edition vol.7 pp413–428, CC BY-SA transcription."
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1899 first print documented in Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Original authorial note and work-specific PD assertion at https://sr.wikisource.org/wiki/Поремећен_план; source collected edition vol.7 pp413–428, CC BY-SA transcription.",
+    "source_path": "d2-d2c1d15eaa372.txt",
+    "source_rows": 291,
+    "translation_rows": 291,
+    "source_nonblank_rows": 291,
+    "translation_nonblank_rows": 291,
+    "source_words_whitespace": 3044,
+    "translation_words_whitespace": 3686,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-00294c3529a39": {
     "path": "translations/d2-00294c3529a39.en.txt",
@@ -203,7 +323,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All stage directions, dialogue and traditional textual song passages, through Dudiya's final sob; line parity retained and original source speaker-label inconsistency not silently changed.",
     "segments": 219,
-    "rights_evidence": "Svetozar Ćorović (d.1919), first printed in Srđ (1904), confirmed Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689; exact cited Wikisource revision 128074, original authorial text and CC BY-SA transcription attribution."
+    "rights_evidence": "Svetozar Ćorović (d.1919), first printed in Srđ (1904), confirmed Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689; exact cited Wikisource revision 128074, original authorial text and CC BY-SA transcription attribution.",
+    "source_path": "d2-00294c3529a39.txt",
+    "source_rows": 219,
+    "translation_rows": 219,
+    "source_nonblank_rows": 219,
+    "translation_nonblank_rows": 219,
+    "source_words_whitespace": 3482,
+    "translation_words_whitespace": 4127,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-b136831f12ae1": {
     "path": "translations/d2-b136831f12ae1.en.txt",
@@ -216,7 +344,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 201 source lines, stage directions, dialogue, final textual song.",
     "segments": 201,
-    "rights_evidence": "Svetozar Ćorović (d.1919); first printed 1906 Nova iskra documented Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific PD assertion in https://sr.wikisource.org/w/index.php?oldid=128096, source collected edition vol.2 pp433–448; CC BY-SA transcription attribution retained."
+    "rights_evidence": "Svetozar Ćorović (d.1919); first printed 1906 Nova iskra documented Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific PD assertion in https://sr.wikisource.org/w/index.php?oldid=128096, source collected edition vol.2 pp433–448; CC BY-SA transcription attribution retained.",
+    "source_path": "d2-b136831f12ae1.txt",
+    "source_rows": 201,
+    "translation_rows": 201,
+    "source_nonblank_rows": 201,
+    "translation_nonblank_rows": 201,
+    "source_words_whitespace": 3540,
+    "translation_words_whitespace": 4283,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-ba71c459a0ce1": {
     "path": "translations/d2-ba71c459a0ce1.en.txt",
@@ -229,7 +365,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Complete cast, 523 lines, dialogue, liturgical text, stage directions and curtain. Meaning-oriented; no claim to reproduce verse forms.",
     "segments": 523,
-    "rights_evidence": "Aleksa Šantić (d.1924); 1920 drama attested by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=16114; first print in Dečje novine 1920 documented scholarly bibliography https://digitalnabiblioteka.rs/wp-content/uploads/2022/03/ogledi-s.pdf. Explicit PD work notice https://sr.wikisource.org/wiki/Немања_(Алекса_Шантић); source oldid71311; CC BY-SA transcription attribution retained."
+    "rights_evidence": "Aleksa Šantić (d.1924); 1920 drama attested by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=16114; first print in Dečje novine 1920 documented scholarly bibliography https://digitalnabiblioteka.rs/wp-content/uploads/2022/03/ogledi-s.pdf. Explicit PD work notice https://sr.wikisource.org/wiki/Немања_(Алекса_Шантић); source oldid71311; CC BY-SA transcription attribution retained.",
+    "source_path": "d2-ba71c459a0ce1.txt",
+    "source_rows": 523,
+    "translation_rows": 523,
+    "source_nonblank_rows": 523,
+    "translation_nonblank_rows": 523,
+    "source_words_whitespace": 3058,
+    "translation_words_whitespace": 3837,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-d036841c0c072": {
     "path": "translations/d2-d036841c0c072.en.txt",
@@ -242,7 +386,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Complete cast, 613 lines, dialogue, stage directions and final date. Meaning-oriented; no claim to reproduce metre or rhyme.",
     "segments": 613,
-    "rights_evidence": "Aleksa Šantić (d.1924); first edition Belgrade Demokratska štamparija 1907, 30 pp, official bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2018/kij-2018-65-3_4-12.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Под_маглом; exact revision 56632; CC BY-SA source attribution."
+    "rights_evidence": "Aleksa Šantić (d.1924); first edition Belgrade Demokratska štamparija 1907, 30 pp, official bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2018/kij-2018-65-3_4-12.pdf; work-specific PD notice https://sr.wikisource.org/wiki/Под_маглом; exact revision 56632; CC BY-SA source attribution.",
+    "source_path": "d2-d036841c0c072.txt",
+    "source_rows": 613,
+    "translation_rows": 613,
+    "source_nonblank_rows": 613,
+    "translation_nonblank_rows": 613,
+    "source_words_whitespace": 3452,
+    "translation_words_whitespace": 4221,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-2a27997063daa": {
     "path": "translations/d2-2a27997063daa.en.txt",
@@ -255,7 +407,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All ten scenes, dialogue, lyrics and curtain. Spira Grabić is present throughout the play but omitted from the original printed cast list (see theatre cast and https://corpusdramaticum.com/dela/cestitam.html); the source cast has not been silently altered.",
     "segments": 425,
-    "rights_evidence": "Kosta Trifković (d.1875); first publication 1872, reprint 1884, Serbian National Theatre publications https://snp.org.rs/enciklopedija/?p=17752 and theatre encyclopedia https://snp.org.rs/enciklopedija/?p=813. Original authorial text in Wikisource revision 101323 and scene subpages; CC BY-SA transcription attribution retained."
+    "rights_evidence": "Kosta Trifković (d.1875); first publication 1872, reprint 1884, Serbian National Theatre publications https://snp.org.rs/enciklopedija/?p=17752 and theatre encyclopedia https://snp.org.rs/enciklopedija/?p=813. Original authorial text in Wikisource revision 101323 and scene subpages; CC BY-SA transcription attribution retained.",
+    "source_path": "d2-2a27997063daa.txt",
+    "source_rows": 425,
+    "translation_rows": 425,
+    "source_nonblank_rows": 425,
+    "translation_nonblank_rows": 425,
+    "source_words_whitespace": 3618,
+    "translation_words_whitespace": 4162,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-658a0b9aa6c46": {
     "path": "translations/d2-658a0b9aa6c46.en.txt",
@@ -268,7 +428,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All ten scenes, cast, stage directions, comic verse and final lines. Meaning-oriented, no claim of rhyme reproduction.",
     "segments": 404,
-    "rights_evidence": "Kosta Trifković (d.1875); historic print published by Serbian National Theatre in Zbornik pozorišnih dela, attested https://snp.org.rs/enciklopedija/?p=16664 and item-specific work PD notice https://sr.wikisource.org/wiki/Пола_вина,_пола_воде revision 101246; CC BY-SA transcription attribution retained."
+    "rights_evidence": "Kosta Trifković (d.1875); historic print published by Serbian National Theatre in Zbornik pozorišnih dela, attested https://snp.org.rs/enciklopedija/?p=16664 and item-specific work PD notice https://sr.wikisource.org/wiki/Пола_вина,_пола_воде revision 101246; CC BY-SA transcription attribution retained.",
+    "source_path": "d2-658a0b9aa6c46.txt",
+    "source_rows": 404,
+    "translation_rows": 404,
+    "source_nonblank_rows": 404,
+    "translation_nonblank_rows": 404,
+    "source_words_whitespace": 3793,
+    "translation_words_whitespace": 4296,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-6cb616062e5c1": {
     "path": "translations/d2-6cb616062e5c1.en.txt",
@@ -281,7 +449,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. All 205 source lines including stage directions and final tableau. Original inconsistent Obrad/Obren speaker names left as transmitted; historical prejudicial expressions translated as dialogue, not endorsement.",
     "segments": 205,
-    "rights_evidence": "Svetozar Ćorović (d.1919); 1903 in U časovima odmora I documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice https://sr.wikisource.org/wiki/Владика_у_Пољицама; existing CC BY-SA transcription attribution retained."
+    "rights_evidence": "Svetozar Ćorović (d.1919); 1903 in U časovima odmora I documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689. Work-specific public-domain notice https://sr.wikisource.org/wiki/Владика_у_Пољицама; existing CC BY-SA transcription attribution retained.",
+    "source_path": "d2-6cb616062e5c1.txt",
+    "source_rows": 205,
+    "translation_rows": 205,
+    "source_nonblank_rows": 205,
+    "translation_nonblank_rows": 205,
+    "source_words_whitespace": 3861,
+    "translation_words_whitespace": 4793,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-deb65523766bd": {
     "path": "translations/d2-deb65523766bd.en.txt",
@@ -294,7 +470,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves speaker labels embedded in dialogue as in source.",
     "segments": 663,
-    "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871; separate printed edition 1876 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource."
+    "rights_evidence": "Kosta Trifković, Na badnji dan, first performed 1871; separate printed edition 1876 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; source work marked public domain on Serbian Wikisource.",
+    "source_path": "d2-deb65523766bd.txt",
+    "source_rows": 663,
+    "translation_rows": 663,
+    "source_nonblank_rows": 663,
+    "translation_nonblank_rows": 663,
+    "source_words_whitespace": 4388,
+    "translation_words_whitespace": 4837,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-b2cb32a7a34de": {
     "path": "translations/d2-b2cb32a7a34de.en.txt",
@@ -307,7 +491,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Source has several typographical errors and differing bacon weights; preserved differing weights.",
     "segments": 403,
-    "rights_evidence": "Kosta Trifković, Školski nadzornik, first performed 1871 and published by 1872: Pozorište 1 September 1872 p.8 https://pretraziva.rs/show/позориште/1872-09-01/8; source work marked public domain on Serbian Wikisource."
+    "rights_evidence": "Kosta Trifković, Školski nadzornik, first performed 1871 and published by 1872: Pozorište 1 September 1872 p.8 https://pretraziva.rs/show/позориште/1872-09-01/8; source work marked public domain on Serbian Wikisource.",
+    "source_path": "d2-b2cb32a7a34de.txt",
+    "source_rows": 403,
+    "translation_rows": 403,
+    "source_nonblank_rows": 403,
+    "translation_nonblank_rows": 403,
+    "source_words_whitespace": 4812,
+    "translation_words_whitespace": 5504,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-0a28d9b837503": {
     "path": "translations/d2-0a28d9b837503.en.txt",
@@ -320,7 +512,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dialect rendered idiomatically with reconstructed puns where possible.",
     "segments": 202,
-    "rights_evidence": "Jovan Jovanović Zmaj, Šaran, written and printed 1864; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=5234 and historical 1872 reprint advertisement https://pretraziva.rs/show/позориште/1872-09-01/8."
+    "rights_evidence": "Jovan Jovanović Zmaj, Šaran, written and printed 1864; Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=5234 and historical 1872 reprint advertisement https://pretraziva.rs/show/позориште/1872-09-01/8.",
+    "source_path": "d2-0a28d9b837503.txt",
+    "source_rows": 202,
+    "translation_rows": 202,
+    "source_nonblank_rows": 202,
+    "translation_nonblank_rows": 202,
+    "source_words_whitespace": 4925,
+    "translation_words_whitespace": 5776,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-a5ce34f699875": {
     "path": "translations/d2-a5ce34f699875.en.txt",
@@ -333,7 +533,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves the hosted cast's Milav spelling (Milan in dialogue), and occasional corrupt source phrasing is rendered according to context.",
     "segments": 479,
-    "rights_evidence": "Kosta Trifković, Ljubavno pismo, historical 1874 and 1884 printed editions per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; NBS historical edition record https://digitalna.nb.rs/view/URN:NB:RS:ND_343D77D6143D568D7F5823918FAC8452."
+    "rights_evidence": "Kosta Trifković, Ljubavno pismo, historical 1874 and 1884 printed editions per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693; NBS historical edition record https://digitalna.nb.rs/view/URN:NB:RS:ND_343D77D6143D568D7F5823918FAC8452.",
+    "source_path": "d2-a5ce34f699875.txt",
+    "source_rows": 479,
+    "translation_rows": 479,
+    "source_nonblank_rows": 479,
+    "translation_nonblank_rows": 479,
+    "source_words_whitespace": 6468,
+    "translation_words_whitespace": 7326,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-4f51265e93d1": {
     "path": "translations/exp-4f51265e93d1.en.txt",
@@ -346,7 +554,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Historical satirical medical terminology belongs to fictional dialogue, not medical advice. Source pseudo-Latin kept in Latin.",
     "segments": 458,
-    "rights_evidence": "Jovan Sterija Popović, Simpatija i antipatija ili Čudnovata bolest, first printed 1909 in Dramatski spisi III, confirmed by contemporary SKZ notice 1910 p.106 https://pretraziva.rs/show/sluzbeni-list-srpske-knjizevne-zadruge--1910-01-01.pdf#page=114 and Wikisource public-domain statement."
+    "rights_evidence": "Jovan Sterija Popović, Simpatija i antipatija ili Čudnovata bolest, first printed 1909 in Dramatski spisi III, confirmed by contemporary SKZ notice 1910 p.106 https://pretraziva.rs/show/sluzbeni-list-srpske-knjizevne-zadruge--1910-01-01.pdf#page=114 and Wikisource public-domain statement.",
+    "source_path": "exp-4f51265e93d1.txt",
+    "source_rows": 458,
+    "translation_rows": 458,
+    "source_nonblank_rows": 458,
+    "translation_nonblank_rows": 458,
+    "source_words_whitespace": 6249,
+    "translation_words_whitespace": 7306,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-800f5577cd729": {
     "path": "translations/d2-800f5577cd729.en.txt",
@@ -359,7 +575,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retaining character and stage-direction structure; not presented as metrical or rhymed adaptation.",
     "segments": 1109,
-    "rights_evidence": "Aleksa Šantić, Hasanaginica, first performed 1910 and published Novi Sad 1911, documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=275; Wikisource source explicitly public domain. Author died 1924."
+    "rights_evidence": "Aleksa Šantić, Hasanaginica, first performed 1910 and published Novi Sad 1911, documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?page_id=19&paged=275; Wikisource source explicitly public domain. Author died 1924.",
+    "source_path": "d2-800f5577cd729.txt",
+    "source_rows": 1109,
+    "translation_rows": 1109,
+    "source_nonblank_rows": 1109,
+    "translation_nonblank_rows": 1109,
+    "source_words_whitespace": 4834,
+    "translation_words_whitespace": 5988,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-d96cfa82de8fd": {
     "path": "translations/d2-d96cfa82de8fd.en.txt",
@@ -372,7 +596,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Meaning-oriented verse rendering, retains the corresponding theatrical and character structure, not a rhymed adaptation.",
     "segments": 1327,
-    "rights_evidence": "Aleksa Šantić, Anđelija, historical 1912 publication, documented at https://srpskaenciklopedija.org/doku.php?id=алекса_шантић; 1927 collected dramas edition also predates 1931; Serbian Wikisource explicit public-domain statement, author died 1924."
+    "rights_evidence": "Aleksa Šantić, Anđelija, historical 1912 publication, documented at https://srpskaenciklopedija.org/doku.php?id=алекса_шантић; 1927 collected dramas edition also predates 1931; Serbian Wikisource explicit public-domain statement, author died 1924.",
+    "source_path": "d2-d96cfa82de8fd.txt",
+    "source_rows": 1327,
+    "translation_rows": 1327,
+    "source_nonblank_rows": 1327,
+    "translation_nonblank_rows": 1327,
+    "source_words_whitespace": 5154,
+    "translation_words_whitespace": 6404,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-23890b6a77e7a": {
     "path": "translations/d2-23890b6a77e7a.en.txt",
@@ -385,7 +617,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Songs rendered as meaning-oriented text; no musical reconstruction or rhyme claim; source cast spelling Malić retained, Milić in dialogue.",
     "segments": 663,
-    "rights_evidence": "Dragutin Ilić, Otmica, published 1887 Otadžbina volume 16 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=4839; explicit public-domain statement on Serbian Wikisource."
+    "rights_evidence": "Dragutin Ilić, Otmica, published 1887 Otadžbina volume 16 per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=4839; explicit public-domain statement on Serbian Wikisource.",
+    "source_path": "d2-23890b6a77e7a.txt",
+    "source_rows": 663,
+    "translation_rows": 663,
+    "source_nonblank_rows": 663,
+    "translation_nonblank_rows": 663,
+    "source_words_whitespace": 5958,
+    "translation_words_whitespace": 7411,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-98dfaf32eb0ba": {
     "path": "translations/d2-98dfaf32eb0ba.en.txt",
@@ -398,7 +638,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves period attitudes, dialogue, songs, preface, and scene labels; ACT III heading absent in source, with scene numbering restarting after second curtain.",
     "segments": 626,
-    "rights_evidence": "Jovan Sterija Popović, Zla žena, 1838 edition, BMS historical catalogue https://digital.bms.rs/ebiblioteka/publications/view/4540 and NBS historical edition https://digitalna.nb.rs/view/URN:NB:RS:SD_41625DEA63EA7F55572F33918BAC9CB7."
+    "rights_evidence": "Jovan Sterija Popović, Zla žena, 1838 edition, BMS historical catalogue https://digital.bms.rs/ebiblioteka/publications/view/4540 and NBS historical edition https://digitalna.nb.rs/view/URN:NB:RS:SD_41625DEA63EA7F55572F33918BAC9CB7.",
+    "source_path": "d2-98dfaf32eb0ba.txt",
+    "source_rows": 626,
+    "translation_rows": 626,
+    "source_nonblank_rows": 626,
+    "translation_nonblank_rows": 626,
+    "source_words_whitespace": 8530,
+    "translation_words_whitespace": 10185,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-37446e4bb1cac": {
     "path": "translations/d2-37446e4bb1cac.en.txt",
@@ -411,7 +659,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Empty speaker cue in source retained, three parts retained, ending independently verified against source's final scene 23.",
     "segments": 839,
-    "rights_evidence": "Jovan Sterija Popović, Ženidba i udadba, 1853 printed Pozorištna dela vol.3 (historical BMS catalogue), https://gorasavina.com/jovan-sterija-popovic-pozoristna-dela-sv-3-ajduci-zenidba-i-udadba/; explicit public-domain statement on Serbian Wikisource."
+    "rights_evidence": "Jovan Sterija Popović, Ženidba i udadba, 1853 printed Pozorištna dela vol.3 (historical BMS catalogue), https://gorasavina.com/jovan-sterija-popovic-pozoristna-dela-sv-3-ajduci-zenidba-i-udadba/; explicit public-domain statement on Serbian Wikisource.",
+    "source_path": "d2-37446e4bb1cac.txt",
+    "source_rows": 839,
+    "translation_rows": 839,
+    "source_nonblank_rows": 839,
+    "translation_nonblank_rows": 839,
+    "source_words_whitespace": 9186,
+    "translation_words_whitespace": 11268,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-7ed3ffe55f009": {
     "path": "translations/d2-7ed3ffe55f009.en.txt",
@@ -424,7 +680,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves embedded speaker-label anomaly in scene seven, three acts, prose and verse; songs rendered as text only.",
     "segments": 868,
-    "rights_evidence": "Kosta Trifković, Izbiračica, historical 1873 printed edition per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693."
+    "rights_evidence": "Kosta Trifković, Izbiračica, historical 1873 printed edition per Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=2693.",
+    "source_path": "d2-7ed3ffe55f009.txt",
+    "source_rows": 868,
+    "translation_rows": 868,
+    "source_nonblank_rows": 868,
+    "translation_nonblank_rows": 868,
+    "source_words_whitespace": 9581,
+    "translation_words_whitespace": 10913,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-860f61d582ef2": {
     "path": "translations/d2-860f61d582ef2.en.txt",
@@ -437,7 +701,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The hosted transcription begins with Act One and resets scene numbers at row 568 without an explicit Act Two heading; original line structure and spelling anomalies are preserved in the alignment.",
     "segments": 1052,
-    "rights_evidence": "Author died 1856; first edition 1853 documented by Digitalna BMS: https://digital.bms.rs/ebiblioteka/publications/index/collection%3A6/page%3A19/sort%3Acityasc/ ; exact source is hosted Wikisource public-domain transcription, not a collation with the 1853 printing."
+    "rights_evidence": "Author died 1856; first edition 1853 documented by Digitalna BMS: https://digital.bms.rs/ebiblioteka/publications/index/collection%3A6/page%3A19/sort%3Acityasc/ ; exact source is hosted Wikisource public-domain transcription, not a collation with the 1853 printing.",
+    "source_path": "d2-860f61d582ef2.txt",
+    "source_rows": 1052,
+    "translation_rows": 1052,
+    "source_nonblank_rows": 1052,
+    "translation_nonblank_rows": 1052,
+    "source_words_whitespace": 10294,
+    "translation_words_whitespace": 12188,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-3e26c5c207df": {
     "path": "translations/exp-3e26c5c207df.en.txt",
@@ -450,7 +722,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Multilingual registers and malformed foreign words are partly preserved for the comedy; the exact hosted transcription contains later authorial references after 1830, so the first print is not claimed as the specific source witness.",
     "segments": 821,
-    "rights_evidence": "Author died 1856; 1830 first published print documented in Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4625. Hosted public-domain original transcription is source-specific; not claimed to be exact first printing."
+    "rights_evidence": "Author died 1856; 1830 first published print documented in Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4625. Hosted public-domain original transcription is source-specific; not claimed to be exact first printing.",
+    "source_path": "exp-3e26c5c207df.txt",
+    "source_rows": 821,
+    "translation_rows": 821,
+    "source_nonblank_rows": 821,
+    "translation_nonblank_rows": 821,
+    "source_words_whitespace": 11494,
+    "translation_words_whitespace": 13155,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-fcc2bc90463a": {
     "path": "translations/exp-fcc2bc90463a.en.txt",
@@ -463,7 +743,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Kir Janja and Kir Dima's stylized Serbian-Greek diction is partly retained; original footnote fragments, uncertain foreign expressions, intentional account discrepancies and unusual speaker labels remain aligned with the supplied source.",
     "segments": 857,
-    "rights_evidence": "Author died 1856; first edition 1837 and enlarged second edition 1838 documented at Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4636 and https://digital.bms.rs/ebiblioteka/publications/view/4585. The ending corresponds to Wikisource Tvrdica scene 27, https://sr.wikisource.org/wiki/Тврдица/27 . Exact hosted public-domain transcription, not a new print collation."
+    "rights_evidence": "Author died 1856; first edition 1837 and enlarged second edition 1838 documented at Digitalna BMS https://digital.bms.rs/ebiblioteka/publications/view/4636 and https://digital.bms.rs/ebiblioteka/publications/view/4585. The ending corresponds to Wikisource Tvrdica scene 27, https://sr.wikisource.org/wiki/Тврдица/27 . Exact hosted public-domain transcription, not a new print collation.",
+    "source_path": "exp-fcc2bc90463a.txt",
+    "source_rows": 857,
+    "translation_rows": 857,
+    "source_nonblank_rows": 857,
+    "translation_nonblank_rows": 857,
+    "source_words_whitespace": 11689,
+    "translation_words_whitespace": 13233,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-c2ddadd8e893": {
     "path": "translations/exp-c2ddadd8e893.en.txt",
@@ -476,7 +764,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Deliberately erroneous grammatical forms, source line fragmentation and satirical place-name errors are retained or briefly glossed to preserve the linguistic satire; no claim of perfect equivalent for every Serbian wordplay.",
     "segments": 844,
-    "rights_evidence": "Author died 1856; first published 1909 based on the Matica Srpska manuscript, documented by Historical Institute Belgrade, Miscellanea 39 (2018), https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=106. Exact hosted public-domain transcription; not independently collated to print."
+    "rights_evidence": "Author died 1856; first published 1909 based on the Matica Srpska manuscript, documented by Historical Institute Belgrade, Miscellanea 39 (2018), https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=106. Exact hosted public-domain transcription; not independently collated to print.",
+    "source_path": "exp-c2ddadd8e893.txt",
+    "source_rows": 844,
+    "translation_rows": 844,
+    "source_nonblank_rows": 844,
+    "translation_nonblank_rows": 844,
+    "source_words_whitespace": 11339,
+    "translation_words_whitespace": 13385,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-44528214bdd3a": {
     "path": "translations/d2-44528214bdd3a.en.txt",
@@ -489,7 +785,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. The original verse passages are meaning-oriented; the fictional tragedy is translated as the author's literary text, with no added editorial material.",
     "segments": 668,
-    "rights_evidence": "Author died 1926; original play printed in Javor in 1889, documented by Project Rastko https://rastko.rs/rastko/delo/12212 and Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted original authorial text translated; no new modern preface, commentary or edition-specific material included."
+    "rights_evidence": "Author died 1926; original play printed in Javor in 1889, documented by Project Rastko https://rastko.rs/rastko/delo/12212 and Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted original authorial text translated; no new modern preface, commentary or edition-specific material included.",
+    "source_path": "d2-44528214bdd3a.txt",
+    "source_rows": 668,
+    "translation_rows": 668,
+    "source_nonblank_rows": 668,
+    "translation_nonblank_rows": 668,
+    "source_words_whitespace": 11257,
+    "translation_words_whitespace": 13028,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-924a18e747caa": {
     "path": "translations/d2-924a18e747caa.en.txt",
@@ -502,7 +806,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Dramatic verse and embedded quotations translated for meaning, with inconsistent source speaker labels retained in alignment.",
     "segments": 757,
-    "rights_evidence": "Author died 1926; three-act comedy printed in Nada, Sarajevo, 1895, distinct from the lost four-act version of 1884, documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted public-domain authorial text, not independently collated to first print."
+    "rights_evidence": "Author died 1926; three-act comedy printed in Nada, Sarajevo, 1895, distinct from the lost four-act version of 1884, documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=4839. Exact hosted public-domain authorial text, not independently collated to first print.",
+    "source_path": "d2-924a18e747caa.txt",
+    "source_rows": 757,
+    "translation_rows": 757,
+    "source_nonblank_rows": 757,
+    "translation_nonblank_rows": 757,
+    "source_words_whitespace": 12135,
+    "translation_words_whitespace": 13977,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-31b72a0ca0aa8": {
     "path": "translations/d2-31b72a0ca0aa8.en.txt",
@@ -515,7 +827,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Ottoman-era regional vocabulary and titles are retained when purposeful (aga, beg, sevdah, aman), and original source speaker label anomalies are reflected in alignment.",
     "segments": 826,
-    "rights_evidence": "Author died 1919; Zulumćar first printed 1915 Matica srpska, Dubrovnik, as documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=1689. Exact hosted public-domain authorial transcription, not independently collated to first printing."
+    "rights_evidence": "Author died 1919; Zulumćar first printed 1915 Matica srpska, Dubrovnik, as documented by Encyclopedia of Serbian National Theatre https://snp.org.rs/enciklopedija/?p=1689. Exact hosted public-domain authorial transcription, not independently collated to first printing.",
+    "source_path": "d2-31b72a0ca0aa8.txt",
+    "source_rows": 826,
+    "translation_rows": 826,
+    "source_nonblank_rows": 826,
+    "translation_nonblank_rows": 826,
+    "source_words_whitespace": 11212,
+    "translation_words_whitespace": 13079,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-f1ddc997364c": {
     "path": "translations/exp-f1ddc997364c.en.txt",
@@ -528,7 +848,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Period phrasing and character voices retained, including derogatory historical language; OCR ambiguities interpreted conservatively.",
     "segments": 995,
-    "rights_evidence": "Author died 1856; historical publication Drama writings III, Belgrade 1909, SKZ no. 122 documented by SNP https://snp.org.rs/enciklopedija/?p=17800 ; exact hosted authorial text, no modern adaptation."
+    "rights_evidence": "Author died 1856; historical publication Drama writings III, Belgrade 1909, SKZ no. 122 documented by SNP https://snp.org.rs/enciklopedija/?p=17800 ; exact hosted authorial text, no modern adaptation.",
+    "source_path": "exp-f1ddc997364c.txt",
+    "source_rows": 995,
+    "translation_rows": 995,
+    "source_nonblank_rows": 995,
+    "translation_nonblank_rows": 995,
+    "source_words_whitespace": 12192,
+    "translation_words_whitespace": 14593,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "tikva": {
     "path": "translations/tikva.en.txt",
@@ -541,7 +869,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves paratext, verse, character-specific pseudo-French/German, mock-Slavonic and Slovak dialogue; some multilingual puns necessarily approximate.",
     "segments": 1096,
-    "rights_evidence": "Jovan Sterija Popović died 1856; historical 1838 printed work catalogued by National Library of Serbia https://digitalna.nb.rs/sf/NBS/RukopisiIKnjige/stara_stampana?author=&year=1838 ; source authorial preface (1830), addendum (1837), and three acts."
+    "rights_evidence": "Jovan Sterija Popović died 1856; historical 1838 printed work catalogued by National Library of Serbia https://digitalna.nb.rs/sf/NBS/RukopisiIKnjige/stara_stampana?author=&year=1838 ; source authorial preface (1830), addendum (1837), and three acts.",
+    "source_path": "tikva.txt",
+    "source_rows": 1096,
+    "translation_rows": 1096,
+    "source_nonblank_rows": 1096,
+    "translation_nonblank_rows": 1096,
+    "source_words_whitespace": 14258,
+    "translation_words_whitespace": 16711,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-a6ad75af78293": {
     "path": "translations/d2-a6ad75af78293.en.txt",
@@ -554,7 +890,15 @@
     "method": "AI literary translation by ChatGPT, line-aligned",
     "review_status": "AI revised against exact hosted transcription; no independent human review or original-print collation. Preserves stage directions, cultural vocabulary, verse in the historic printed play and final date.",
     "segments": 171,
-    "rights_evidence": "Svetozar Ćorović died 1919; published in Dubrovnik in 1907 as documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689 ; authorial date 1906, no modern adaptations."
+    "rights_evidence": "Svetozar Ćorović died 1919; published in Dubrovnik in 1907 as documented by Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=1689 ; authorial date 1906, no modern adaptations.",
+    "source_path": "d2-a6ad75af78293.txt",
+    "source_rows": 171,
+    "translation_rows": 171,
+    "source_nonblank_rows": 171,
+    "translation_nonblank_rows": 171,
+    "source_words_whitespace": 3607,
+    "translation_words_whitespace": 4054,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-f1f24b6ddcc88": {
     "path": "translations/d2-f1f24b6ddcc88.en.txt",
@@ -569,7 +913,15 @@
     "segments": 581,
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=101367",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights_evidence": "Jovan Subotić's historical drama San na javi (1869), Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=15984 ; source transcription is exact Wikisource revision 101367, CC BY-SA 4.0; attribution and equivalent licence maintained."
+    "rights_evidence": "Jovan Subotić's historical drama San na javi (1869), Serbian National Theatre encyclopedia https://snp.org.rs/enciklopedija/?p=15984 ; source transcription is exact Wikisource revision 101367, CC BY-SA 4.0; attribution and equivalent licence maintained.",
+    "source_path": "d2-f1f24b6ddcc88.txt",
+    "source_rows": 581,
+    "translation_rows": 581,
+    "source_nonblank_rows": 581,
+    "translation_nonblank_rows": 581,
+    "source_words_whitespace": 3475,
+    "translation_words_whitespace": 4399,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "kostic-maksim-crnojevic-1872": {
     "path": "translations/kostic-maksim-crnojevic-1872.en.txt",
@@ -581,7 +933,15 @@
     "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
     "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
     "segments": 560,
-    "translation_sha256": "9b65510f9e97c2ce9524b9d2755a8db20c41f4123af0e2135bafc466699d2659"
+    "translation_sha256": "9b65510f9e97c2ce9524b9d2755a8db20c41f4123af0e2135bafc466699d2659",
+    "source_path": "kostic-maksim-crnojevic-1872.txt",
+    "source_rows": 3062,
+    "translation_rows": 3062,
+    "source_nonblank_rows": 2503,
+    "translation_nonblank_rows": 2503,
+    "source_words_whitespace": 13713,
+    "translation_words_whitespace": 17509,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "kocic-jazavac-pred-sudom": {
     "path": "translations/kocic-jazavac-pred-sudom.en.txt",
@@ -593,7 +953,15 @@
     "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
     "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
     "segments": 262,
-    "translation_sha256": "03edf11f5e9534b59c0984f5a8d906f0652dcb2d7030bfff747c0fea64478ffa"
+    "translation_sha256": "03edf11f5e9534b59c0984f5a8d906f0652dcb2d7030bfff747c0fea64478ffa",
+    "source_path": "kocic-jazavac-pred-sudom.txt",
+    "source_rows": 525,
+    "translation_rows": 525,
+    "source_nonblank_rows": 264,
+    "translation_nonblank_rows": 264,
+    "source_words_whitespace": 7739,
+    "translation_words_whitespace": 9746,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "kostic-pera-segedinac-1922": {
     "path": "translations/kostic-pera-segedinac-1922.en.txt",
@@ -605,7 +973,15 @@
     "method": "Direct ChatGPT contextual literary translation, line-aligned; no external translator",
     "review_status": "AI revised; no independent human review; metre and rhyme not claimed replicated",
     "segments": 634,
-    "translation_sha256": "a722e5d9636a2b7c7e973e17bd298add37d7cfead91a5d7cf9a5d70144c890f0"
+    "translation_sha256": "a722e5d9636a2b7c7e973e17bd298add37d7cfead91a5d7cf9a5d70144c890f0",
+    "source_path": "kostic-pera-segedinac-1922.txt",
+    "source_rows": 3210,
+    "translation_rows": 3210,
+    "source_nonblank_rows": 2577,
+    "translation_nonblank_rows": 2577,
+    "source_words_whitespace": 14361,
+    "translation_words_whitespace": 18379,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-81ed34552feb": {
     "path": "translations/exp-81ed34552feb.en.txt",
@@ -629,7 +1005,15 @@
     ],
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=61574",
     "source_license": "Wikisource public-domain author text and CC BY-SA 4.0 transcription; source witness not claimed scan-collated",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "exp-81ed34552feb.txt",
+    "source_rows": 203,
+    "translation_rows": 203,
+    "source_nonblank_rows": 203,
+    "translation_nonblank_rows": 203,
+    "source_words_whitespace": 2610,
+    "translation_words_whitespace": 2907,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "exp-e9fe56c227ac": {
     "path": "translations/exp-e9fe56c227ac.en.txt",
@@ -650,7 +1034,15 @@
     ],
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=63334",
     "source_license": "Wikisource public-domain author text and CC BY-SA 4.0 transcription; source witness not claimed scan-collated",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "exp-e9fe56c227ac.txt",
+    "source_rows": 185,
+    "translation_rows": 185,
+    "source_nonblank_rows": 185,
+    "translation_nonblank_rows": 185,
+    "source_words_whitespace": 3283,
+    "translation_words_whitespace": 3784,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "tudjince": {
     "path": "translations/tudjince.en.txt",
@@ -677,7 +1069,15 @@
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=61591",
     "source_license": "Wikisource public-domain author text; transcription licensed CC BY-SA 4.0",
     "content_note": "Historical fiction depicts non-graphic sexual assault, domestic threats and wartime trauma; not documentary reporting.",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "tudjince.txt",
+    "source_rows": 300,
+    "translation_rows": 300,
+    "source_nonblank_rows": 300,
+    "translation_nonblank_rows": 300,
+    "source_words_whitespace": 3482,
+    "translation_words_whitespace": 4218,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-470d5f0a653eb": {
     "path": "translations/stankovic-kostana-1924.en.txt",
@@ -693,7 +1093,15 @@
     "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_245B01B04AADEAD457CFAD7E3008DAF8",
     "source_witness_id": "stankovic-kostana-1924",
     "source_license": "Public-domain 1924 authorial text; NBS PDM 1.0",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "stankovic-kostana-1924.txt",
+    "source_rows": 626,
+    "translation_rows": 626,
+    "source_nonblank_rows": 626,
+    "translation_nonblank_rows": 626,
+    "source_words_whitespace": 10799,
+    "translation_words_whitespace": 13087,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-6ffabe1558248": {
     "path": "translations/d2-6ffabe1558248.en.txt",
@@ -712,7 +1120,15 @@
     "source_url": "https://sr.wikisource.org/w/index.php?oldid=101365",
     "source_edition_evidence": "First performance 1866; printed 1871 in Djela Jovana Subbotića VII Pjesne dramske, Novi Sad (bibliographical evidence https://hrcak.srce.hr/file/151981#page=14); exact print edition behind digital transcription not independently collated.",
     "source_license": "Authorial public-domain text; source transcription attribution and CC BY-SA 4.0",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "d2-6ffabe1558248.txt",
+    "source_rows": 610,
+    "translation_rows": 610,
+    "source_nonblank_rows": 610,
+    "translation_nonblank_rows": 610,
+    "source_words_whitespace": 3448,
+    "translation_words_whitespace": 4288,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-f14b058c4b843": {
     "path": "translations/nusic-svet-1906.en.txt",
@@ -728,7 +1144,15 @@
     "source_url": "https://www.gutenberg.org/files/15008/15008-h/15008-h.htm",
     "source_witness_id": "nusic-svet-1906",
     "source_license": "Public domain, 1906 edition (Project Gutenberg #15008)",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-svet-1906.txt",
+    "source_rows": 1348,
+    "translation_rows": 1348,
+    "source_nonblank_rows": 1348,
+    "translation_nonblank_rows": 1348,
+    "source_words_whitespace": 19137,
+    "translation_words_whitespace": 22256,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-0185bbe43bb59": {
     "path": "translations/nusic-obican-covek-1900.en.txt",
@@ -744,7 +1168,15 @@
     "source_url": "https://pretraziva.rs/prikaz/nova-iskra/1900-06-16/21",
     "source_witness_id": "nusic-obican-covek-1900",
     "source_license": "Public-domain 1900 publication (underlying historical authorial text only)",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-obican-covek-1900.txt",
+    "source_rows": 894,
+    "translation_rows": 894,
+    "source_nonblank_rows": 894,
+    "translation_nonblank_rows": 894,
+    "source_words_whitespace": 14204,
+    "translation_words_whitespace": 16359,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-9c1cd98205c9d": {
     "path": "translations/d2-9c1cd98205c9d.en.txt",
@@ -1077,7 +1509,15 @@
       668,
       1334
     ],
-    "source_token_match_total": 7671
+    "source_token_match_total": 7671,
+    "source_path": "d2-9c1cd98205c9d.txt",
+    "source_rows": 1910,
+    "translation_rows": 1910,
+    "source_nonblank_rows": 1910,
+    "translation_nonblank_rows": 1910,
+    "source_words_whitespace": 7547,
+    "translation_words_whitespace": 9220,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-763ef2f1097d6": {
     "path": "translations/d2-763ef2f1097d6.en.txt",
@@ -1170,7 +1610,15 @@
         "exact_sequence_match": true,
         "source_url": "https://sr.wikisource.org/w/index.php?oldid=62578"
       }
-    ]
+    ],
+    "source_path": "d2-763ef2f1097d6.txt",
+    "source_rows": 816,
+    "translation_rows": 816,
+    "source_nonblank_rows": 816,
+    "translation_nonblank_rows": 816,
+    "source_words_whitespace": 15256,
+    "translation_words_whitespace": 18069,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "bib-d9e1aa303a46a": {
     "path": "translations/nusic-sopenhauer-1900.en.txt",
@@ -1186,7 +1634,15 @@
     "source_url": "https://pretraziva.rs/show/zvezda--1900-01-01.pdf#page=630",
     "source_witness_id": "nusic-sopenhauer-1900",
     "source_license": "Public-domain historical authorial text of 1900; no scan images republished.",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-sopenhauer-1900.txt",
+    "source_rows": 222,
+    "translation_rows": 222,
+    "source_nonblank_rows": 222,
+    "translation_nonblank_rows": 222,
+    "source_words_whitespace": 4311,
+    "translation_words_whitespace": 4686,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "bib-dab7e1f8283c0": {
     "path": "translations/nusic-nasa-deca-1903.en.txt",
@@ -1202,7 +1658,15 @@
     "source_url": "https://pretraziva.rs/show/delo--1903-04-01.pdf#page=216",
     "source_witness_id": "nusic-nasa-deca-1903",
     "source_license": "Public-domain original text (1903); no scan images redistributed.",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-nasa-deca-1903.txt",
+    "source_rows": 243,
+    "translation_rows": 243,
+    "source_nonblank_rows": 243,
+    "translation_nonblank_rows": 243,
+    "source_words_whitespace": 2040,
+    "translation_words_whitespace": 2419,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "bib-e754cecf00129": {
     "path": "translations/nusic-detto-1922.en.txt",
@@ -1218,7 +1682,15 @@
     "source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik--1922-01-01.pdf#page=406",
     "source_witness_id": "nusic-detto-1922",
     "source_license": "Public-domain historical original (1922); no images republished.",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-detto-1922.txt",
+    "source_rows": 132,
+    "translation_rows": 132,
+    "source_nonblank_rows": 132,
+    "translation_nonblank_rows": 132,
+    "source_words_whitespace": 4159,
+    "translation_words_whitespace": 4702,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-aaed87e61267f": {
     "path": "translations/nusic-pucina-1902.en.txt",
@@ -1234,7 +1706,15 @@
     "source_url": "https://archive.org/download/delolistzanaukuk23beoguoft/delolistzanaukuk23beoguoft.pdf#page=12",
     "source_witness_id": "nusic-pucina-1902",
     "source_license": "Public-domain historical original (1902); no scans republished.",
-    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_path": "nusic-pucina-1902.txt",
+    "source_rows": 1115,
+    "translation_rows": 1115,
+    "source_nonblank_rows": 1115,
+    "translation_nonblank_rows": 1115,
+    "source_words_whitespace": 18038,
+    "translation_words_whitespace": 20307,
+    "declared_word_count_convention": "unicode_letter_tokens_with_internal_apostrophes_and_hyphens"
   },
   "d2-6051c3aa4e6d8": {
     "path": "translations/d2-6051c3aa4e6d8.en.txt",
@@ -1252,7 +1732,15 @@
     "source_revision": "101325; pages 101310, 101309, 101312, 101314, 101337",
     "source_license": "Historical work (first publication 1872, author died 1875), Wikisource public domain notice; transcription source CC BY-SA 4.0.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights_evidence": "https://snp.org.rs/enciklopedija/?p=3038 (1872 printed publication); https://sr.wikisource.org/w/index.php?oldid=101325 (public-domain authorial work and attributed transcription)."
+    "rights_evidence": "https://snp.org.rs/enciklopedija/?p=3038 (1872 printed publication); https://sr.wikisource.org/w/index.php?oldid=101325 (public-domain authorial work and attributed transcription).",
+    "source_path": "d2-6051c3aa4e6d8.txt",
+    "source_rows": 621,
+    "translation_rows": 621,
+    "source_nonblank_rows": 621,
+    "translation_nonblank_rows": 621,
+    "source_words_whitespace": 3580,
+    "translation_words_whitespace": 4110,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-e79eb43a179f3": {
     "path": "translations/d2-e79eb43a179f3.en.txt",
@@ -1270,7 +1758,15 @@
     "source_license": "Author died 1899; separately printed historical edition Novi Sad, 1928, documented by the Serbian National Theatre encyclopedia; exact hosted Wikisource witness marked public domain, transcription source CC BY-SA 4.0.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=18995 ; https://sr.wikisource.org/w/index.php?oldid=56601",
-    "source_revision": "56601; child page revisions 56604, 63991, 63992, 63993, 63994, 64003, 63995, 64002, 63996, 64001, 63997, 64000, 63998, 63999, 63960"
+    "source_revision": "56601; child page revisions 56604, 63991, 63992, 63993, 63994, 64003, 63995, 64002, 63996, 64001, 63997, 64000, 63998, 63999, 63960",
+    "source_path": "d2-e79eb43a179f3.txt",
+    "source_rows": 308,
+    "translation_rows": 308,
+    "source_nonblank_rows": 308,
+    "translation_nonblank_rows": 308,
+    "source_words_whitespace": 5079,
+    "translation_words_whitespace": 5928,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-557b42cf3c338": {
     "path": "translations/d2-557b42cf3c338.en.txt",
@@ -1288,7 +1784,15 @@
     "source_license": "Author Milutin Bojić died 1917. First publication in Srpski književni glasnik, 1912, documented by the Serbian National Theatre encyclopedia and historical scholarship. Hosted Wikisource transcription CC BY-SA 4.0.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=1435 ; https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=42 ; https://sr.wikisource.org/w/index.php?oldid=72331",
-    "source_revision": "72331"
+    "source_revision": "72331",
+    "source_path": "d2-557b42cf3c338.txt",
+    "source_rows": 1332,
+    "translation_rows": 1332,
+    "source_nonblank_rows": 1332,
+    "translation_nonblank_rows": 1332,
+    "source_words_whitespace": 6748,
+    "translation_words_whitespace": 8043,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-b65d7755dbf8f": {
     "path": "translations/d2-b65d7755dbf8f.en.txt",
@@ -1306,7 +1810,15 @@
     "source_license": "Author Jovan Subotić died 1886. Historical 1870 publication and production documented by Serbian National Theatre encyclopedia and historical edition title page. Hosted Wikisource witness marked public domain; transcription CC BY-SA 4.0.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=6508 ; https://snp.org.rs/enciklopedija/?p=15984 ; https://sr.wikisource.org/w/index.php?oldid=70692 ; https://sr.wikisource.org/w/index.php?oldid=70693",
-    "source_revision": "70693; 70692, 70695, 70696, 70697, 70698, 70699"
+    "source_revision": "70693; 70692, 70695, 70696, 70697, 70698, 70699",
+    "source_path": "d2-b65d7755dbf8f.txt",
+    "source_rows": 1307,
+    "translation_rows": 1307,
+    "source_nonblank_rows": 1307,
+    "translation_nonblank_rows": 1307,
+    "source_words_whitespace": 6870,
+    "translation_words_whitespace": 8355,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-b7f0f19e7fb6c": {
     "path": "translations/d2-b7f0f19e7fb6c.en.txt",
@@ -1324,7 +1836,15 @@
     "source_license": "Author Jovan Sterija Popović died 1856. Historical first printed edition Belgrade 1843 (BMS 2530, printed pp1–80); hosted Wikisource is a separate CC BY-SA 4.0 digital modernized transcription, not a claim of exact edition identity. Only existing hosted author text translated; no institutional scans reproduced.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2530 ; https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=2530&m=2#page/5/mode/2up ; https://snp.org.rs/enciklopedija/?p=17253 ; https://sr.wikisource.org/w/index.php?oldid=71686",
-    "source_revision": "71686; child revisions 45601, 45603, 45607, 45608, 45609, 45610, 45612, 45613, 45614, 45615, 45617, 45619, 45620, 45622, 45625, 45626, 45627, 45629, 45631, 45632, 45633, 45636, 45637, 45638, 45639, 45641, 45642, 45643, 45644, 45645, 45653, 45649, 45650, 45655, 45648, 45651, 45647, 45646"
+    "source_revision": "71686; child revisions 45601, 45603, 45607, 45608, 45609, 45610, 45612, 45613, 45614, 45615, 45617, 45619, 45620, 45622, 45625, 45626, 45627, 45629, 45631, 45632, 45633, 45636, 45637, 45638, 45639, 45641, 45642, 45643, 45644, 45645, 45653, 45649, 45650, 45655, 45648, 45651, 45647, 45646",
+    "source_path": "d2-b7f0f19e7fb6c.txt",
+    "source_rows": 501,
+    "translation_rows": 501,
+    "source_nonblank_rows": 501,
+    "translation_nonblank_rows": 501,
+    "source_words_whitespace": 10225,
+    "translation_words_whitespace": 12086,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-d9a821a0f0064": {
     "path": "translations/d2-d9a821a0f0064.en.txt",
@@ -1342,7 +1862,15 @@
     "source_revision": "57597; pages 57613, 57601, 57600, 57603, 57604, 57605, 57607, 57609, 57610, 57611, 57715, 57612, 57716, 57717, 62427, 62429, 57617, 57616, 57614",
     "source_license": "Historical authorial work first printed 1848, author died 1856; Wikisource pinned digital transcription attributed under CC BY-SA 4.0. Underlying edition of hosted modernized text unidentified.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "rights_evidence": "Historical 1848 first-edition witness (BMS, volume id 2568, scans 7–88 / printed pp1–80): https://digital.bms.rs/ebiblioteka/publications/view/2568 ; independent theatre bibliography https://snp.org.rs/enciklopedija/?p=15281 ; exact digital source https://sr.wikisource.org/w/index.php?oldid=57597 (Wikisource PD authorial-work notice and CC BY-SA). No facsimile images republished. Historical witness cited separately, not claimed as source of hosted modernized witness."
+    "rights_evidence": "Historical 1848 first-edition witness (BMS, volume id 2568, scans 7–88 / printed pp1–80): https://digital.bms.rs/ebiblioteka/publications/view/2568 ; independent theatre bibliography https://snp.org.rs/enciklopedija/?p=15281 ; exact digital source https://sr.wikisource.org/w/index.php?oldid=57597 (Wikisource PD authorial-work notice and CC BY-SA). No facsimile images republished. Historical witness cited separately, not claimed as source of hosted modernized witness.",
+    "source_path": "d2-d9a821a0f0064.txt",
+    "source_rows": 1465,
+    "translation_rows": 1465,
+    "source_nonblank_rows": 1465,
+    "translation_nonblank_rows": 1465,
+    "source_words_whitespace": 8739,
+    "translation_words_whitespace": 10803,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-de40b58bc5fe3": {
     "path": "translations/d2-de40b58bc5fe3.en.txt",
@@ -1360,7 +1888,15 @@
     "source_license": "Jovan Subotić died 1886; author text first published Zagreb 1862 (Antun Jakić; BMS item 2795, 132,[1] pp). Existing hosted Wikisource Cyrillic transcription is licensed CC BY-SA 4.0; historical print in Latin script is a distinct witness. No BMS scan or OCR reproduced.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2795 ; https://snp.org.rs/enciklopedija/?p=17856 ; https://sr.wikisource.org/w/index.php?oldid=70449 ; https://sr.wikisource.org/w/index.php?oldid=53552",
-    "source_revision": "53552; child revisions 70449, 70444, 53577, 53868, 53579, 53869, 53585, 53870, 53588, 53871, 53589, 53600, 53601, 53602, 53603, 53604, 53605, 53606, 53607, 53608, 53684, 53685, 53686, 53693, 53694, 53695, 53701, 53702, 53703, 53704, 53705, 53706, 53707, 53708, 53709, 53710, 53711, 53714, 53715, 53716, 53717, 53718, 53719, 53720, 53721, 53722, 70194, 70195, 70197, 70198, 70199, 70203, 70204, 53739, 53738, 53858, 53853, 53857, 53859, 53860, 53861, 53862, 53863, 53864, 53865, 70316"
+    "source_revision": "53552; child revisions 70449, 70444, 53577, 53868, 53579, 53869, 53585, 53870, 53588, 53871, 53589, 53600, 53601, 53602, 53603, 53604, 53605, 53606, 53607, 53608, 53684, 53685, 53686, 53693, 53694, 53695, 53701, 53702, 53703, 53704, 53705, 53706, 53707, 53708, 53709, 53710, 53711, 53714, 53715, 53716, 53717, 53718, 53719, 53720, 53721, 53722, 70194, 70195, 70197, 70198, 70199, 70203, 70204, 53739, 53738, 53858, 53853, 53857, 53859, 53860, 53861, 53862, 53863, 53864, 53865, 70316",
+    "source_path": "d2-de40b58bc5fe3.txt",
+    "source_rows": 3351,
+    "translation_rows": 3351,
+    "source_nonblank_rows": 3351,
+    "translation_nonblank_rows": 3351,
+    "source_words_whitespace": 15158,
+    "translation_words_whitespace": 19102,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-5992c8a5153dc": {
     "path": "translations/d2-5992c8a5153dc.en.txt",
@@ -1377,7 +1913,14 @@
     "source_revision": "57594",
     "historical_edition_url": "https://digital.bms.rs/ebiblioteka/publications/view/2569",
     "source_note_ref": "decanski-1849-source-note-704",
-    "source_note_required": true
+    "source_note_required": true,
+    "source_rows": 947,
+    "translation_rows": 947,
+    "source_nonblank_rows": 947,
+    "translation_nonblank_rows": 947,
+    "source_words_whitespace": 14809,
+    "translation_words_whitespace": 17318,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-af16c1a0c6a99": {
     "path": "translations/d2-af16c1a0c6a99.en.txt",
@@ -1395,7 +1938,15 @@
     "source_license": "Jovan Subotić died 1886; the drama was published Novi Sad 1863, Episkopska tipografija, Dela vol.4, pp[201]–365, BMS item 2738. Existing hosted Wikisource transcription is licensed CC BY-SA 4.0. No BMS scan or OCR reproduced.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2738 ; https://snp.org.rs/enciklopedija/?p=7888 ; https://sr.wikisource.org/w/index.php?oldid=69874 ; https://sr.wikisource.org/w/index.php?oldid=70063",
-    "source_revision": "70063; child revisions 69874, 65297, 70456, 70311, 70318, 70319, 70314, 70320, 70451, 70452, 70454, 70457, 70458, 70459, 70460, 70461, 70462, 70463, 70465, 70466, 70467, 70468, 70519, 70489, 70490, 70491, 70516, 70517, 70518, 70520, 70521, 70522, 70523, 70524, 70526, 70527, 70528, 70529, 70530, 70531, 70532, 70533, 70534, 70535, 70536, 70537, 70538, 70539, 70540, 70541, 70543, 70544, 70546, 70547, 70548, 70549, 70550, 70551"
+    "source_revision": "70063; child revisions 69874, 65297, 70456, 70311, 70318, 70319, 70314, 70320, 70451, 70452, 70454, 70457, 70458, 70459, 70460, 70461, 70462, 70463, 70465, 70466, 70467, 70468, 70519, 70489, 70490, 70491, 70516, 70517, 70518, 70520, 70521, 70522, 70523, 70524, 70526, 70527, 70528, 70529, 70530, 70531, 70532, 70533, 70534, 70535, 70536, 70537, 70538, 70539, 70540, 70541, 70543, 70544, 70546, 70547, 70548, 70549, 70550, 70551",
+    "source_path": "d2-af16c1a0c6a99.txt",
+    "source_rows": 3545,
+    "translation_rows": 3545,
+    "source_nonblank_rows": 3545,
+    "translation_nonblank_rows": 3545,
+    "source_words_whitespace": 16765,
+    "translation_words_whitespace": 20774,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-5f2795d069b30": {
     "path": "translations/d2-5f2795d069b30.en.txt",
@@ -1422,7 +1973,14 @@
         2403
       ],
       "source_sha256": "b8f7c87236d57dd5b3fe102b24f49ac4e9403c9b062d295a7ed2f3a8d794a0ec"
-    }
+    },
+    "source_rows": 3059,
+    "translation_rows": 3059,
+    "source_nonblank_rows": 3059,
+    "translation_nonblank_rows": 3059,
+    "source_words_whitespace": 15524,
+    "translation_words_whitespace": 19455,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-92a4860007f7d": {
     "path": "translations/d2-92a4860007f7d.en.txt",
@@ -1440,7 +1998,15 @@
     "source_license": "Andra Gavrilović died 1929. Drama first published Novi Sad in Stražilovo in 1888, as confirmed by Serbian Encyclopedia and the historical periodical. Existing hosted Wikisource transcription is CC BY-SA 4.0. No library scan or OCR reproduced.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra ; https://pretraziva.rs/prikaz/strazilovo/1888-11-03/1 ; https://pretraziva.rs/show/strazilovo--1888-12-01.pdf#page=4 ; https://pretraziva.rs/show/%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B8%D0%BB%D0%BE%D0%B2%D0%BE/1888-12-08/5 ; https://pretraziva.rs/show/strazilovo--1888-12-22.pdf#page=6 ; https://sr.wikisource.org/w/index.php?oldid=63882",
-    "source_revision": "63882; child revisions 63914, 63885, 63888, 111839, 63891, 63890, 63892, 63897, 63895, 63898, 63899, 63900, 63901, 63905, 63907, 63908, 63910, 111658, 111660, 70786, 63919, 63920, 63921, 63922, 64752, 70796, 70798, 70799, 70800, 70801, 70802, 70803, 70804, 70805, 70806, 70807, 70808, 70809, 70810, 70811, 70812, 70813, 70814, 70815, 70816, 70817, 70818, 70819, 70820, 70821, 64749, 64748, 64750, 64751, 70822, 70823, 70824, 64747, 64746, 64745, 64744, 64743, 64742, 64739, 64740"
+    "source_revision": "63882; child revisions 63914, 63885, 63888, 111839, 63891, 63890, 63892, 63897, 63895, 63898, 63899, 63900, 63901, 63905, 63907, 63908, 63910, 111658, 111660, 70786, 63919, 63920, 63921, 63922, 64752, 70796, 70798, 70799, 70800, 70801, 70802, 70803, 70804, 70805, 70806, 70807, 70808, 70809, 70810, 70811, 70812, 70813, 70814, 70815, 70816, 70817, 70818, 70819, 70820, 70821, 64749, 64748, 64750, 64751, 70822, 70823, 70824, 64747, 64746, 64745, 64744, 64743, 64742, 64739, 64740",
+    "source_path": "d2-92a4860007f7d.txt",
+    "source_rows": 3182,
+    "translation_rows": 3182,
+    "source_nonblank_rows": 3182,
+    "translation_nonblank_rows": 3182,
+    "source_words_whitespace": 14510,
+    "translation_words_whitespace": 17969,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-03678265e0462": {
     "path": "translations/d2-03678265e0462.en.txt",
@@ -1463,7 +2029,14 @@
       "original_first": 1501,
       "original_last": 1760,
       "source_sha256": "19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f"
-    }
+    },
+    "source_rows": 3554,
+    "translation_rows": 3554,
+    "source_nonblank_rows": 3554,
+    "translation_nonblank_rows": 3554,
+    "source_words_whitespace": 16004,
+    "translation_words_whitespace": 19417,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-949a0f85e1dab": {
     "path": "translations/d2-949a0f85e1dab.en.txt",
@@ -1482,7 +2055,14 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2572 ; https://snp.org.rs/enciklopedija/?p=14458 ; https://sr.wikisource.org/w/index.php?oldid=45705 ; https://sr.wikisource.org/w/index.php?oldid=71685",
     "source_revision": "71685; child revisions 45705, 45715, 45716, 45717, 45718, 45719, 45720, 45721, 45722, 45723, 45724, 45726, 45727, 45728, 45729, 45731, 45732, 45734, 45735, 45736, 57618, 57619, 57620, 57621, 57623, 57624, 57626, 57627, 61683, 61685, 61686, 61688, 61689, 61690, 61691, 61692",
-    "source_path": "d2-949a0f85e1dab.txt"
+    "source_path": "d2-949a0f85e1dab.txt",
+    "source_rows": 795,
+    "translation_rows": 795,
+    "source_nonblank_rows": 795,
+    "translation_nonblank_rows": 795,
+    "source_words_whitespace": 16149,
+    "translation_words_whitespace": 18969,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-5955769e6417a": {
     "path": "translations/d2-5955769e6417a.en.txt",
@@ -1501,7 +2081,14 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://sr.wikisource.org/w/index.php?oldid=80414 ; https://sr.wikisource.org/w/index.php?oldid=80579 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B011 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B012 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B013 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B014 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-08-B015",
     "source_revision": "80579; child revisions 80414, 77814, 77830, 80415, 80541, 80542, 80543, 80544, 80548, 80546, 80547, 80550, 80551, 80552, 80555, 80556, 80558, 80559, 80560, 80561, 80562, 80563, 80566, 80565, 80568, 80570, 80572, 80573, 80574, 80575, 80576, 80577",
-    "source_path": "d2-5955769e6417a.txt"
+    "source_path": "d2-5955769e6417a.txt",
+    "source_rows": 4244,
+    "translation_rows": 4244,
+    "source_nonblank_rows": 4244,
+    "translation_nonblank_rows": 4244,
+    "source_words_whitespace": 17821,
+    "translation_words_whitespace": 21929,
+    "declared_word_count_convention": "whitespace_tokens"
   },
   "d2-4d434e19fa110": {
     "path": "translations/d2-4d434e19fa110.en.txt",
@@ -1520,6 +2107,13 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2570 ; https://plus.cobiss.net/cobiss/sr/sr/bib/bmsns/54341895 ; https://snp.org.rs/enciklopedija/?p=14458 ; https://sr.wikisource.org/w/index.php?oldid=62449",
     "source_revision": "62449; child revisions 62442, 62447, 62446, 62445, 62451, 62452, 62453, 62454, 62455, 62456, 62457, 62458, 62459, 62460, 62461, 62462, 62463, 62464, 62465, 62466, 62467, 62468, 62469, 62470, 62471, 62472, 62473, 62474, 62475, 62476, 62477, 62478, 62479, 62480, 62481, 62482, 62483, 62484",
-    "source_path": "d2-4d434e19fa110.txt"
+    "source_path": "d2-4d434e19fa110.txt",
+    "source_rows": 1134,
+    "translation_rows": 1134,
+    "source_nonblank_rows": 1134,
+    "translation_nonblank_rows": 1134,
+    "source_words_whitespace": 16801,
+    "translation_words_whitespace": 19930,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }

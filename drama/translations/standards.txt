@@ -1,0 +1,19 @@
+DRAMA — Standard evidencije prevoda
+
+1. Izvornik i prevod
+source_path i path navode tačne datoteke unutar odeljka Drama.
+source_sha256 i translation_sha256 identifikuju njihov neizmenjeni sadržaj.
+Ako se izvor zameni novim izdanjem, novi zapis mora imati novi kontrolni zbir; prethodni izvor ostaje zaseban svedok. Prevod ne prelazi automatski na novu verziju.
+
+2. Potpunost
+status=complete znači da prevod obuhvata svaki red tačno navedenog digitalnog prepisa. Ne znači da je prepis potpuno sravnjen sa prvobitnim štampanim izdanjem niti da je prevod prošao nezavisnu ljudsku reviziju.
+source_rows i translation_rows su fizički redovi datoteka. source_nonblank_rows i translation_nonblank_rows broje samo neprazne redove. Pri proveri se zahteva jednak broj redova i poklapanje praznih i nepraznih redova. Starije polje segments može predstavljati drugu vrstu segmentacije i ne koristi se kao imenilac pokrivenosti.
+
+3. Brojanje reči
+source_words i words čuvaju izvorno deklarisane brojeve. Pored njih source_words_whitespace i translation_words_whitespace jednoobrazno broje tokene odvojene razmacima. declared_word_count_convention razlikuje ranije brojanje po slovnim tokenima (unutrašnji apostrofi i spojnice) od brojanja po razmacima. Pri upoređivanju zapisa koristiti iste vrste brojanja.
+
+4. Poreklo prevoda
+method navodi način izrade. review_status opisuje stvarno obavljenu proveru i status nezavisne ljudske revizije. Mašinski prevod nije ljudski revidiran dok revizija nije dokumentovana.
+
+5. Izdanja
+Izvorni zapis, bibliografski podaci i pouzdano utvrđene razlike među izdanjima navode se u tekstološkom kartonu. Poznata izostavljanja, greške i ponavljanja ne smeju se sakriti; postojeće veze i verzije ne menjaju se bez dokumentovanja.
