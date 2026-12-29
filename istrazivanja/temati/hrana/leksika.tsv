@@ -1,0 +1,133 @@
+term_sr	term_latin	meaning_en	category	fabula	vita	drama
+хлеб	hleb	bread	peciva	134	246	114
+погача	pogača	flatbread	peciva	7	22	8
+проја	proja	cornbread	peciva	6	19	1
+сомун	somun	round flatbread	peciva	17	0	5
+лепиња	lepinja	flatbread	peciva	1	8	1
+кифла	kifla	bread roll	peciva	4	4	5
+переца	pereca	pretzel	peciva	0	2	1
+двопек	dvopek	rusk	peciva	0	2	0
+ћевап	ćevap	kebab	jela	3	17	4
+качамак	kačamak	cornmeal porridge	jela	1	1	0
+цицвара	cicvara	cheese and flour porridge	jela	4	0	0
+пилав	pilav	pilaf	jela	3	2	0
+ђувеч	đuveč	vegetable and meat stew	jela	0	1	2
+паприкаш	paprikaš	paprika stew	jela	2	1	0
+гулаш	gulaš	goulash	jela	0	2	0
+мусака	musaka	moussaka	jela	0	6	0
+сарма	sarma	stuffed cabbage	jela	0	2	7
+чорба	čorba	soup	jela	17	14	48
+супа	supa	soup	jela	9	15	4
+каша	kaša	porridge	jela	3	7	3
+вариво	varivo	vegetable stew	jela	1	4	0
+попара	popara	bread mash	jela	1	1	1
+кајгана	kajgana	scrambled eggs	jela	1	5	0
+пита	pita	pie	jela	5	35	11
+бурек	burek	burek pastry	jela	0	2	3
+уштипак	uštipak	fried dough	jela	6	1	1
+гибаница	gibanica	cheese pie	jela	1	1	0
+резанци	rezanci	noodles	jela	0	2	0
+печење	pečenje	roast	meso	14	17	15
+кобасица	kobasica	sausage	meso	2	8	5
+сланина	slanina	bacon	meso	17	44	6
+шунка	šunka	ham	meso	6	2	2
+пршут	pršut	cured ham	meso	5	2	2
+чварци	čvarci	pork cracklings	meso	4	1	0
+месо	meso	meat	meso	50	200	66
+риба	riba	fish	meso	37	564	33
+јагњетина	jagnjetina	lamb	meso	0	1	0
+овчетина	ovčetina	mutton	meso	0	0	1
+свињетина	svinjetina	pork	meso	0	2	0
+говедина	govedina	beef	meso	5	0	0
+телетина	teletina	veal	meso	2	1	0
+сир	sir	cheese	mlecno	39	46	13
+млеко	mleko	milk	mlecno	71	69	59
+кајмак	kajmak	clotted cream	mlecno	11	10	0
+јаје	jaje	egg	mlecno	28	68	25
+јабука	jabuka	apple	biljno	46	41	60
+крушка	kruška	pear	biljno	26	20	9
+шљива	šljiva	plum	biljno	34	28	5
+грожђе	grožđe	grapes	biljno	16	14	9
+лубеница	lubenica	watermelon	biljno	0	20	1
+диња	dinja	melon	biljno	0	9	2
+лимун	limun	lemon	biljno	6	16	7
+наранџа	narandža	orange	biljno	10	62	3
+смоква	smokva	fig	biljno	17	24	11
+орах	orah	walnut	biljno	40	35	19
+лешник	lešnik	hazelnut	biljno	1	9	4
+бадем	badem	almond	biljno	1	11	2
+кестен	kesten	chestnut	biljno	1	6	3
+паприка	paprika	pepper	biljno	7	15	7
+краставац	krastavac	cucumber	biljno	6	7	6
+кромпир	krompir	potato	biljno	11	22	13
+купус	kupus	cabbage	biljno	15	22	17
+пасуљ	pasulj	beans	biljno	16	16	10
+грах	grah	beans	biljno	10	2	8
+грашак	grašak	peas	biljno	11	6	1
+боранија	boranija	green beans	biljno	2	1	0
+пиринач	pirinač	rice	biljno	2	36	0
+пшеница	pšenica	wheat	biljno	33	19	5
+кукуруз	kukuruz	maize	biljno	71	51	10
+брашно	brašno	flour	biljno	17	66	6
+колач	kolač	cake or ceremonial bread	slatko	34	31	46
+торта	torta	cake	slatko	0	3	2
+крофна	krofna	doughnut	slatko	0	0	3
+штрудла	štrudla	strudel	slatko	0	1	1
+баклава	baklava	baklava	slatko	5	6	0
+халва	halva	halva	slatko	4	8	2
+локум	lokum	Turkish delight	slatko	2	7	11
+пекмез	pekmez	fruit preserve	slatko	3	3	2
+компот	kompot	fruit compote	slatko	0	1	1
+бомбона	bombona	candy	slatko	2	7	7
+чоколада	čokolada	chocolate	slatko	0	16	3
+мед	med	honey	slatko	19	56	39
+шећер	šećer	sugar	slatko	14	72	35
+вино	vino	wine	pice	306	240	289
+ракија	rakija	brandy	pice	193	94	78
+пиво	pivo	beer	pice	33	77	25
+кафа	kafa	coffee	pice	117	251	142
+чај	čaj	tea	pice	14	75	50
+боза	boza	boza	pice	2	4	7
+шербет	šerbet	sweet drink	pice	1	15	4
+лимунада	limunada	lemonade	pice	1	5	18
+бибер	biber	pepper	zacin	2	1	4
+уље	ulje	oil	zacin	15	49	13
+сирће	sirće	vinegar	zacin	0	2	3
+масло	maslo	butter or fat	zacin	13	27	17
+маст	mast	fat	zacin	9	133	4
+путер	puter	butter	zacin	0	2	4
+ајвар	ajvar	pepper relish	jela	1	2	3
+ајнгемоцк	ajngemock	fricassee (historical name)	jela	0	0	1
+червиш	červiš	meat and flour dish	jela	6	1	0
+јапрак	japrak	stuffed vine leaves	jela	2	0	0
+зељаница	zeljanica	greens pie	jela	1	0	0
+капама	kapama	meat and greens dish	jela	0	4	0
+паштета	pašteta	pâté	jela	1	2	2
+ноклице	noklice	dumplings	jela	0	1	0
+умокац	umokac	sauce (historical name)	jela	1	2	0
+сос	sos	sauce	jela	2	5	2
+макарони	makaroni	macaroni	jela	0	6	1
+мезе	meze	appetizer	jela	4	12	3
+гурабија	gurabija	shortbread biscuit	slatko	3	3	7
+брдарица	brdarica	historical pastry name	slatko	1	4	0
+пудинг	puding	pudding	slatko	0	2	0
+кадаиф	kadaif	kataifi pastry	slatko	0	1	0
+конфект	konfekt	confectionery	slatko	0	0	1
+харинга	haringa	herring	meso	0	13	2
+шаран	šaran	carp	meso	5	10	62
+сардина	sardina	sardine	meso	0	12	0
+пастрма	pastrma	cured meat (historical name)	meso	0	6	0
+салама	salama	salami	meso	1	5	0
+ементалер	ementaler	Emmental	mlecno	0	1	0
+качкаваљ	kačkavalj	kashkaval	mlecno	1	2	0
+сурутка	surutka	whey	mlecno	0	1	3
+маслина	maslina	olive	biljno	17	37	3
+спанаћ	spanać	spinach	biljno	3	2	1
+туршија	turšija	pickled vegetables	biljno	4	4	8
+банана	banana	banana	biljno	0	58	0
+шљивовица	šljivovica	plum brandy	pice	7	4	3
+токајер	tokajer	Tokaj wine	pice	0	0	1
+зејтин	zejtin	oil	zacin	11	54	13
+симит	simit	simit bread ring	peciva	0	3	0
+ђеврек	đevrek	bread ring	peciva	0	1	0
+пасуљац	pasuljac	beans (diminutive)	biljno	1	0	0

@@ -1,0 +1,491 @@
+section	id	title	sha256	tokens	units	matching_lexemes	matched_tokens
+fabula	wiki-domanovic-b444eae39236	Браћа	50e964e5d1c3d138a71c2139b755255ade07d8bc178e526e33105c085bd28154	8482	202	14	38
+fabula	wiki-glisic-21b7d32ee450	После деведесет година	f605c5c1021df15b9f00ed428ca9e84e3477312e9b1d4cdefb63277f8384f4b9	9319	580	4	18
+fabula	wiki-domanovic-a5e463556258	Мртво море	fb3f08b5a61defe4509e18d1f6ab5f4ee9ccd17013963b8c737a6a58b2b79ed3	7308	322	9	23
+fabula	wiki-cipiko-bd864eaacacb	Прељуб	dbbde15892e98589bedd6b8e8eb5e7533d9a648c46c7279feae209820ad66950	8514	290	11	36
+fabula	wiki-domanovic-9ffa0263a889	Краљевић Марко по други пут међу Србима	08c2ea87f07d60cc978e52a28dddb923f9ada1b7bb5066a6b5e8767d41077ed2	6881	210	5	24
+fabula	wiki-glisic-d3347dbf3856	Свирач	eee79c50d3c17b8990b96d1ce6ba66ad67f5aa89e55c1f637c6b409a4cc1aa46	6724	297	4	7
+fabula	wiki-lazarevic-103bd2c3ce19	Ветар	6650f6dec192ce2815374b12d5f7c9e5dbf7555a100bf5730e5758cebec14f8a	8740	300	13	19
+fabula	wiki-domanovic-3130aa814e8b	Најтежа осуда	a28014797a058a4e4c4c90b4529a80c678b5e773161e6a36aab1999b19231e4d	6673	129	10	14
+fabula	wiki-glisic-9269c03baafa	Рога	635dce917257881bd40cbab1b055c04e16ae6dc4e05ab3be701b2b0539e15836	6405	278	7	34
+fabula	wiki-cipiko-b27bb5108358	На повратку с рада	562ccf62b610ea57e163bbcaf6f4992160fdf01fe437bba10a6d64f59163b92e	6385	279	8	36
+fabula	wiki-stankovic-49b09a1892bd	У ноћи	dd4170700e400bcd89edc3e560695c3ab13023991a998fc83d86859390407fc7	3320	84	1	1
+fabula	wiki-lazarevic-ab7e48138552	Он зна све!	d7f6e144f9814b2d8e3aad63523ce9810ac39c9c40f3e1520fa761b47e36bc48	7430	304	14	27
+fabula	wiki-domanovic-4f0a0157ebdd	Позориште у паланци	86bffe3b4a8cc5bbcf3bc726489c54371eaf18955373670e6a24ef3b7b6755cd	6255	317	9	19
+fabula	wiki-cipiko-d9da78c45f3e	Антица	80cafaa89afdc01d8b7a889649bcf0b68ed74ce853a7f19207f8fa10f7dd8858	11175	244	7	17
+fabula	wiki-glisic-cdaff4cb381c	Распис	c04cedfe465f93217c4ac96bbc4337fb448c91bb14ca525aeb1d6f29e044686c	5028	211	4	4
+fabula	wiki-stankovic-e8b13ecef65c	Прва суза	b958eeb819fed2aba499704e635a36097959a915c1a86f343c54c7435e3a310f	3104	82	1	1
+fabula	wiki-domanovic-914d0eed5a39	Ја сам Србин	b1151662d89a7107a717aef3edf9a5c37a07f846cf4de4868ae7d04b781f39f2	5629	178	8	14
+fabula	wiki-lazarevic-082af1f37de4	Први пут с оцем на jутрење	4a29a611d8e88ec604dbc05d4e0725847c23cc0f71dcca3f3b53f2157d614a67	5119	195	5	13
+fabula	wiki-glisic-b1b6a0b489dd	Злослутни број	267c75f783233d3e28bddc186a2d2dd43de38de474e6cad5d920fafd39af26fa	4716	114	5	5
+fabula	wiki-cipiko-e108a0dcdbbc	Иво Полић	f61c0e3f25ce7b0aa5c6c068204674aa63c270789961618ec1d9ec13c4914ae9	4598	75	11	22
+fabula	wiki-kocic-f1506027a458	Ђурини записи	459584dfea4c9e7497eabfd7ec7dfe4d8f7e43a24acdf155bf19422c561a6b4b	4141	169	14	26
+fabula	wiki-stankovic-58ec1b9f8e1a	Његова Белка	c4f76d412ca9aa2598b9543aff713ffebc51ea53a811f63035de823f6564c7c0	2933	32	8	14
+fabula	wiki-domanovic-2dd0b010adad	Промашена срећа	90d54eb03fe9646fda2eb2bd35fd2e7d5f9f594406c176abf053ea1433d1c307	4722	80	10	21
+fabula	wiki-lazarevic-a88231af6afd	На бунару	216f012d90408d212d7d17cb53b8bfc321cd49b708cfdc99de50f2087073e964	4526	253	9	15
+fabula	wiki-cipiko-93d306b66107	Браћа	e5497ea4177dce84322b1ec744c68e825d5d8fc5e62602aa8ff32ab52a9c61b8	4203	144	4	7
+fabula	wiki-glisic-08e28f5e9ea6	Ни око шта	c795db5a5d2abfce058272747ec82f27ffb0b61a51e3e421a26a07740fea4441	4154	141	12	21
+fabula	wiki-kocic-081cb677000d	Јуре Пилиграп	78d7a0cccd047d682c8c65493aa49232e9b2751ea3c0acde839197f4a212e529	3018	90	10	13
+fabula	wiki-stankovic-32abcbfc432f	Ђурђевдан	6562fba2246985e8bd87ddad33ac540b61b93212c4bce56a8b00854c21094633	2005	72	3	4
+fabula	wiki-domanovic-40cfe4a7884c	Идеалиста	a8ea32301cb043d1abd786b983ce30b625dbd5f66955afe4cfdf8617e59b4419	5121	130	7	11
+fabula	wiki-lazarevic-db6f0ed82bb4	Све ће то народ позлатити	f955f5245387ccfd77a917561fe6801c642a11a71140ed29e7ae5102df96027b	3982	135	7	17
+fabula	wiki-cipiko-6bf180ea90d8	Дангуба	21ee1fac921bc6e2a56fd61a451f658dbd6009dde5d19825daf6ea583b7cf37d	3879	82	6	23
+fabula	wiki-glisic-2782bbd5557d	Редак звер	5cd186d16c5293fc4100f353723a48fc4098701a04fedf0115025803001b026a	3838	167	1	1
+fabula	wiki-stankovic-eb2e61937510	Станоја	33bfd0f64d2ffef25320577ff1b331c3c82cacfefa1d35b5df2e1af33be80ec5	1728	74	4	7
+fabula	wiki-kocic-80323bf0ad0d	Просјаци	e5543fc8a1ff451e3cffb8f022f5f76fea1d0f2957615dbd7e77305531131425	1159	45	1	1
+fabula	wiki-corovic-3af61298b0f4	Ђул-бегова Зејна	4f9a32bb9012dd8109797e9d32731673fe77ab98c590f3ffe02fbd1efccf3a52	6766	215	6	11
+fabula	wiki-domanovic-b9940ad722db	У сеоској ме’ани	be35a73000b9709037c4496f0e498f99dc0e18b4773962be89c3fa929d9564d1	4466	149	8	27
+fabula	wiki-cipiko-3623c9c8a2d4	Дум Кеко	00758b823ff9f8d2486f81fd86c4d1cd5af5bd4d91576998f5ea3b93a34d0d50	3815	169	4	9
+fabula	wiki-glisic-50a19128aabf	Шило за огњило	b02d80f5a35af550b25fb6c233ba4fb6b359fb08f27fa0f28dba1cf5e96a5bba	3587	234	5	15
+fabula	wiki-lazarevic-cb1f59eba808	У добри час хајдуци!	19a8d323504287a0f7a7f2802f18f8d8457f6174657c465f38307094b2a67591	2884	136	11	12
+fabula	wiki-kocic-afff96235d62	Код Марканова точка	91b466a60a8b095dd8f9f4fe5578ac4a480e6331697a37925eb5d5afdefb8fed	1145	41	1	1
+fabula	wiki-domanovic-52d799b31bf9	Наша посла	f611d4e71f4a91da92d5a2282371a4c419874878e2c506b5e53fd69c1515fdca	4242	178	5	13
+fabula	wiki-corovic-a55036ce7f8c	Мајстор-Петрово срце	f3708411104e32524f23c67632cc4cf994a6ffc1b95931b546a72ed5e8d0f571	4122	150	4	9
+fabula	wiki-glisic-6891af866de8	Учитељ	0ee2a373c0474bcad7cfc1fc974721b02c93a2c3b03d77774e87f46c9c7cad45	3425	154	6	15
+fabula	wiki-cipiko-42c90a12caf6	Погибе ко од шале	a2343e16ae4687829a4cc62232e8e218c0e13d4dd96d60d5c60608728d1d17f4	3075	243	6	6
+fabula	wiki-kocic-4b942a59d44e	Јаблан	79fc3e6a07794dc2b4271deff16121697848893ba452a4a601f025ea375ab3b8	1107	49	1	2
+fabula	wiki-domanovic-9d13f41ad9d6	Замена	c7e7df749b6b75c982839327a788548b9630df33533e256d59ca2b79c5ce8885	3984	115	3	6
+fabula	wiki-corovic-0ca80f375132	Хаџи-Пипун	30d2b0f5ec66dfb9a8e7eb95fa5e84211163d33c62ae141db78738877de37cbd	3914	132	13	30
+fabula	wiki-cipiko-a0f40f0781a8	На сами бадњак	522f52b1b7ac75cf94d6cc3050216427ea659d0b74951e8e3393c86f52cfe899	2822	197	4	5
+fabula	wiki-glisic-f8e3d0d36697	Вујина просидба	b61c0833c5e81b2e84de2ffddfb83813e778069d06835a504826d2f158119812	2749	159	4	4
+fabula	wiki-kocic-4214ff7125a8	Папакало	b53aa9989b25e32e8ccf490aab4136572ca844ce7780d0817106e4ac35bfba33	1056	20	2	2
+fabula	wiki-domanovic-77a05cd515c1	Вођа	ed73f47e6e33ec7b5f3a6c5114559b37b0056a8b0069e482900a71ea650a35f4	3787	116	1	4
+fabula	wiki-corovic-7c0f6becb878	Хоџа Салих	48f3dcf8cf613cee658614a165afbaf6e2115d73e5963de9be2949c6019f6020	3709	124	15	21
+fabula	wiki-cipiko-2e549f8545eb	Нови храм	d4672fae90672e4b791fb7343ff5262e209a52ae00b4615f4469fd739992e3bb	2175	80	2	6
+fabula	wiki-glisic-d5af04008083	Прва бразда	9d68756d379837c1bbee25185e66dc71793f4dbc04eb441592d8481e82e474e1	1823	78	7	7
+fabula	wiki-kocic-0b32c0fafe08	Тајна невоља Смаје Субаше	3eb9ffcf709b586d918a222752c66d0fd8b1043b0e9bf3ebb10336a3edb2b3ed	1045	24	4	4
+fabula	wiki-domanovic-bf2da771f44a	Сима пензионaр	029f60b933b9976fda57b9f5d00d3dd3ef8a85db508f87a9a406e196a05cd28f	3708	140	9	31
+fabula	wiki-corovic-6311a7641a38	Поп Тандркало	8d309515a088944673090b3a84740bf19eef21cff51bb4af1bddda403246ffdf	3604	80	4	10
+fabula	wiki-cipiko-e30183913031	У страсну недјељу	c2ada0cb0f09a0a46ff95c99ffffef0d532849509cf1ebaf43bb69c71ce3f768	2134	73	2	2
+fabula	wiki-domanovic-f9b979e3135e	Разорена срећа	08bd2b144bbe0e6a02ba801efdef94e0ab1d96421e222bf143b6cccb081ff648	3565	73	0	0
+fabula	wiki-corovic-98b5b5a78416	Баба Аинђина слава	798ba84a5f99b9cee9f7887948625a2bb6419e6bbf731199762b3a8acd22d5f9	3298	106	2	6
+fabula	wiki-cipiko-c9117d33c06f	Старица	96568be8fbcf3f18c48dfcc79b3dec7bcdbfec752b7c65c462aec6ed0cae2aa7	1226	21	0	0
+fabula	wiki-domanovic-edf18471d7d6	Срећа	2fe0998625c86c48ec0c2c4a40db4b1bd274fb5cd5f61302aba86246f3fc506d	3299	57	6	9
+fabula	wiki-corovic-ea698e5be431	Баба Јованина смрт	9fd6e24c567a2b18f343b0aa0b0ea74fd669f94f65fef22223a6eebf8d692553	2989	118	5	8
+fabula	wiki-domanovic-b9c718998772	Објава	7d322039aa31e9f269ca8130a6fe31caa8ce0f6196faeb44e5a478a572be3199	1007	24	1	1
+fabula	wiki-domanovic-0249f589fcd7	Баба Стана	3dd8baca461ea1ac7ed0c6bef0e8c3f4b165f0e9601c320643c111c4fa7d887c	1541	45	0	0
+fabula	wiki-corovic-60273ff4ded5	Посвадбица	ae37a50e723c2045d977bb9357107e7fd022bd2cb602835bc4de88cf516b19d9	1309	81	6	13
+fabula	wiki-corovic-26d2e99b331c	Шћепан наружник	5a930928d958beaa224ba73156cf02d9b8a07d7649a293280a4223e7aa803b95	1463	25	4	8
+fabula	wiki-corovic-dc7cd07f2e01	Латинка	38da1880286e857329964bded594cda3e434e67b3438a68ea9292c0824707350	1095	85	1	1
+fabula	wiki-corovic-f6641f740dac	Даша	2015b4049b6130c3a607cebb9e239cfa08d2d19454bcd5f897bf3322d1785662	1709	116	0	0
+fabula	wiki-corovic-8ee4498c7c5a	Осман-бегова шаргија	5a4b9d245148338471b39c47b5c92a5514a44469b18e37089032f8d93361d99b	1649	71	1	1
+fabula	wiki-corovic-66f71ccfc1d7	Теферич	c3eb4df260605afd4616bd087db8e7a24bf5b6bc8e1b156832a84ed3725ca0f4	1325	75	6	7
+fabula	wiki-corovic-4e4de2b8c347	На мјесечини	3e630ce2ddff32bd4225f6ff1d36fba48b5b8a1f46ab3b575075dbbc56fbe8d0	1118	56	2	2
+fabula	wiki-corovic-6535e837988b	На води	6258f6fdfdced9e251ec64b7e0aaad47784d0ce6403a06586a8ee718ed0e3b66	2188	100	2	5
+fabula	wiki-corovic-780265eb805b	Пуштеница	127b8e5543ef4ef2ce893ed00c2f412a7c1634f421953bdc8f14fa7cc2da2238	1572	78	3	3
+fabula	wiki-corovic-26553f7ec484	Иза хамама	a6e7cd78b28915f4b1b6f4bb526b1ef1a0c32c5de6b78eeeea581be0400dd15a	1198	58	1	1
+fabula	wiki-corovic-0ba739d29533	Чудо	100773bec9194b143de9dd34ee8c4a302999070ff38cf7afe070bee5ead30759	2921	93	3	3
+fabula	wiki-corovic-be88888d73b0	Авдага	e0b0b188d05106bba9a1c56297052d61dd25b375b1e4d58c638705f4cc4e844d	2366	86	3	19
+fabula	wiki-corovic-510ed94d2335	Махмут-бег	be6a8626d050c4546a572c14150e585c3c0fad3e6214de8a3e48f8fa39c58edb	2034	39	2	3
+fabula	wiki-corovic-0ddc541e8583	Куповина	f2e9aebe87fe11ba37d74416d74d9b0f127a2e874225644290b4a0e98707226d	1835	98	1	4
+fabula	wiki-corovic-4e84c1a592a4	Иза ифтара	421f096277e34c741531bf33da41fdd9a34349f298eb19d575ddc0299bfb2a2d	2778	70	5	8
+fabula	wiki-corovic-a559e4fb4cf0	У механи	3b3387fbf24e4dad9649880518560b76aa93c1a45df1f11089cd05209b27dd6b	1468	80	2	5
+fabula	wiki-corovic-79cfd0763ebe	Другови	ef144f5fe75357634d95f7eb920363c0a2f97364a9dc98633e6bf3c4b5e10472	1645	59	6	6
+fabula	wiki-corovic-3e392b1a66d4	Маркова оставка	30dca5c73d20e85957df03a2b5bc6bc995d134986bca749be19d96692643b455	2788	116	1	1
+fabula	wiki-corovic-d3683b1e3b8a	У затвору	697f21fee09eea529af31dee154c4ed2e49edecbbebcf4657c0a8724731edc8b	1318	84	0	0
+fabula	wiki-corovic-ae834b8b53f1	На бијеломе хљебу	6148d723ad2c7c912e780d811c873cac221f2ad47e49e075e8a6041b2d6577c9	1757	45	2	2
+fabula	wiki-corovic-f5754b541842	На сусрет	ef7c1d985839c47fa5f2603ba4919157b830880328b5e0d17cad123dae397cd5	1131	61	2	3
+fabula	wiki-cipiko-2586ed57664f	Чежња	74f1d63a88f61ba2e217ff860eb7c14920eb36eb48f5884f7345d76954f2773f	1217	39	2	4
+fabula	wiki-exp-49b21bbb236afc99	Љубав сиротице	daa33f7338a8b3f6f7e117a6da8010795864771abad77061988403900efd60d8	1839	65	3	4
+fabula	wiki-exp-dfbb66cc0502ba0f	Амазонка	a04952fbd1fb02e3e2b0d7a488b32304ec2e937b842e5f228f5b1715717e4b2b	1334	40	8	15
+fabula	wiki-exp-af23b3dd087cf789	Друг	35fbf3a4703300554a41f4441ca86280ac6cd28402feb82a940e804e6f84475a	3682	94	5	8
+fabula	wiki-exp-270745881d9e8462	Крадљивци	09e3f09e36a04bc28fc055a1866bfef1f6bcea4e7c20d3799dad1388fd854a9a	1136	15	0	0
+fabula	wiki-exp-50d090bb0dd8b38a	Мајчина суза	4097116f44b0ff9b62de50fb26ab138b1dd7d1637abb5d578506c120451715cd	3576	176	2	2
+fabula	wiki-exp-5f200d3689f49e87	На гробу љубави	ee0a92ea858b951937afe919643de4c01bc5a034d1994725c78cb188c40f0b25	2638	66	1	1
+fabula	wiki-exp-99d377a89880defe	Оче благослови	3a81f51239d453aec31fe01067b8f37d027430e6e03203809fe9e0a7b27e6441	3114	72	2	2
+fabula	wiki-exp-63671c9047b77c14	Пошљедњи пољубац	a0a962832fcc016da89170c345b4b6ea56757d127ac53da18b9c4702b0733b13	2358	111	2	4
+fabula	wiki-exp-66a9a5290cdf9915	Неверна Тијана	56fc1603ed727feab26419efe992e23ae86ab774c73dec14f170df65d09b42f4	4005	189	2	5
+fabula	wiki-exp-8109bbf6f6274513	Катанска буна	fe0ec58549f988913c7d528918ffb72b9f43e7e02712b5b9e73f079254364143	11314	253	9	14
+fabula	wiki-exp-f171276b1b37d36d	Пут у просидбу	e05a95717346db82b73728c4daf00dec3414235c54947821a1710eb0f9350c42	3984	163	2	2
+fabula	wiki-exp-9005ccc05c39ce02	Рањеник	da739f7c8507d0ab77c64a259daa7342cba7f77db1ad58a6f546c3c2182ba455	5473	299	1	1
+fabula	wiki-exp-a7b93e221d387d7f	Сат	0c5d9a5bd3537dfa71bc948374645b110e15843cf32a6e96ff3fce8aefd8862c	3252	74	2	3
+fabula	wiki-exp-c33f5e03ec2baff2	Свирачица	c9726942cffc603da93da531fdc9e16125cd5c277957ec511d915f7d496dca0e	3909	141	4	7
+fabula	wiki-exp-804ee8ad6bb830fe	Туђа крв	47f99ac900710182ca6dba1397029c47dfe62caaf5c266f2bafe59eb351f1893	3820	136	6	6
+fabula	wiki-exp-74b2c8a9afa17cff	Ђавоља посла	1b5e71055003cdd826d96bf96442756daf6bfe37e4238599836cd074085f8ecc	3374	39	7	11
+fabula	wiki-exp-743ba1abc6b557aa	Јесење слике	ce131cfaf3023a4f52556da5b5d7b6cfd6057a9da2d2a4a6ae1126ae1d24a195	10700	402	25	76
+fabula	wiki-exp-0092ee913df7a9ee	Људска несталност	11320e0a959ea71fb1bfefabe2c009cfbd58349d9b2d952caa59c0ff6b9da49d	2466	105	1	1
+fabula	wiki-exp-c6a117087060392a	Богомољац	709845defcc6917d0c39b8d07c51d778068c6ac4092fbf76d95ab35862a82391	3658	82	6	19
+fabula	wiki-exp-47852a4206deb3a8	Живот и смрт	58dfbdc1338cf62f617595dde8b1716ebc3a7dc8dba8d425b5716fb95cf2a4ab	1489	42	2	5
+fabula	wiki-exp-dadc8405f04b110d	Званична исправка	36eca099d5e6a37e2b7ac9938e5606818a935ce4d1a20e82bd7609e6a992f009	4253	131	7	8
+fabula	wiki-exp-625dba0cca23d72a	Звонар	6a3e4f5a49cd5f78900d5bf6df7df1256de4a75321529e3a6176ca27fa9d9547	2241	54	7	7
+fabula	wiki-exp-f486095c3bc7e736	Капетаница	ab46820ee2411f013657fab03cb3cf037f0a21e446f49df0c55a31b5eb4e635a	4331	51	0	0
+fabula	wiki-exp-d02e63529f3fbf42	Потера	bc103e0d56a58d943955f91531283b4ca1ac92a571663d20aac3b24b239bcf12	4705	139	4	5
+fabula	wiki-exp-59f1ccf9c40017c3	Прва туга	b7c5b66232d34f6e7ae9bdfd41082f1333239da865e19974af55afb6ad49408e	1513	46	2	2
+fabula	wiki-exp-3f9c6c61f22961c3	Пријатељи	e3034e3a994587fc71e3b60888314a15afd31a1d6ed8f29f36963762f808d1e1	1749	27	8	11
+fabula	wiki-exp-3621d1f63c8e0519	Сеоски добротвор	9dd64617a6ea3754fba0578ca58b06fc71a42e5d28dab72d2d0782cf94762a2b	1575	58	1	1
+fabula	wiki-exp-6732a2db64d10488	Стари врускавац	ed2a2f1514b53e780455277e898dc5a49cfc96af9cd0635a25bf7f3bf569906a	7277	208	6	8
+fabula	wiki-exp-313867db6850ae22	Страх	f6ba2b870a839b275701a166159502cf48530d9e2d80e260a7d40eda095435ee	1092	59	0	0
+fabula	wiki-exp-51c8502680094eb0	Страшна ноћ	b5f6cb618c5429f8cd1bbbb6cf1e9f0ea8057620d582b255bde9225ecbbfb938	3910	74	5	5
+fabula	wiki-exp-fb74c2cf4b2a5726	Учитељева прича	cf9824302f80773716f7a3fc233f74e0e15feb02a7b611105f24905f67014139	1417	43	3	3
+fabula	wiki-exp-c3a2f0e10b8340a8	Комшије	419430444ffa221652f99d98ae3fa5941fad986b73b57f8bbf38470c90c94f1e	5397	275	4	4
+fabula	wiki-exp-2317e1e4eac0a822	Све сам знаш!	719e4afad9ae19d70de6ad5ec8eb729dedb0fa1eacfe2c52fadd50368f53b54d	5019	238	5	7
+fabula	wiki-exp-6dd9e01f755f1050	Је ли жив?	b0a08bc0c34b06823c5828841694adceaaef5e5c4fd227b5dab6b3dd8dced5b0	5138	266	6	9
+fabula	wiki-exp-1140f4086f76a9ec	Проклета лепота	a1317bb8cc22c3d3af95dfeff553a2a33feadac82dd2f3f2930b2023bcdac199	1439	39	0	0
+fabula	wiki-exp-3e3329f6e9a9498a	Цар Горан	344385b183e5376b8445388ea67065dcb2d65a03a571f2c9b0b5a01c68c8d9f6	2574	114	3	8
+fabula	SRP18752	Без оца и мајке	79c53e1d094cd96e7b381b382260355f7f6ae3489e9d038dc35e768e5cf91413	29055	558	6	14
+fabula	SRP18942	Синовац	24cd43c5319b9dd67af69851e66114335278e4263b21a9b8f0ca315d06df9695	37813	1196	12	32
+fabula	SRP18921	Србин и Хрватица или љубав и народност	4e61b975a9e7bef635fcce60ebcce340abb94a6f97d4d250e44bb265baa2c6d4	10249	583	2	3
+fabula	SRP18961	Неједнака браћа	1f9ac2fb3e01668c99c5cbbcd6381f2baddf13eaa8ca8af3ccd3494f2668bd24	20491	902	25	77
+fabula	SRP18970	Грофица Агнеша Јанковић	befc2f2e180af31cceb48444884389113df0fb939b4d530954cae10d782411d1	71363	2785	21	49
+fabula	SRP18992	Лутајуће душе	ad0c917877d6ebf64e9e2228045facba1ddf7a6453b0b27a9506d983b27f3de8	31079	783	28	164
+fabula	SRP19024	Харамбаша Мицко	8d3cdaee7e5e1f0b03505f1f43298a14900867a345dcde88014fe5eb9f34a3e6	59684	2091	21	72
+fabula	SRP19200	Један од многих	8c60073e0bc40a5442841e141312b65e27d2d701e7e71f2cd1e9e592f8dede4d	17854	654	4	7
+fabula	SRP18962	Конац дело краси	1d0b9c642b7f78682a2402e8f31ccae6b5e074476805efa09a30c4516f58f082	11324	328	9	21
+fabula	SRP18840	Из учитељичког живота	1702cfb72d0bc712757f930972783628b08e9cb99fc978e3846a104e89afff47	18648	590	7	11
+fabula	wiki-ignjatovic-veciti-mladozenja-1878	Вечити младожења	39e14afaadc2e3df5bad2569be3c9d770525ed8057dad4afb0414e61588eb895	45258	1869	30	135
+vita	zivot	Живот и прикљученија	4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1	60053	427	27	111
+vita	autobiografija	Аутобиографија	d1467c62492c62497efd03cca373b0e652a41ca2a6ecd4a3a0eee4c1fbd86ca0	63574	1461	48	121
+vita	1915	Деветсто петнаеста	7b040eb9ab83179d4f994b6f515507cf2a7d86fd519d5b43f22fd5927b66e649	154842	3535	35	194
+vita	uspomene	Успомене из детињства	f961bc60f4990b058ed8db356a39558ea0409840cefbc328f4399fe3a298893f	1707	35	5	6
+vita	memoari	Мемоари	fda6222f739704e99d90bf161d4db100bc748f23663d0e81fe8fcbdaa6f28ca1	64021	304	25	85
+vita	dnevnik	Дневник Матије Ненадовића	b41c77f155173242b348ba2261d6f41073dbaaa9deac7c07e4002d602171ff88	10808	155	1	1
+vita	rim	Писмо из Рима	e0c22427f8662e7108404e26cebb044ebff1e8ae36871d6c269d5bc935e44641	5137	28	4	4
+vita	egipat	Писмо из Египта	f70dce92d9dd8ad80f4567e151da3ee94638edaed0c1e03e22deef3211908e9f	5915	52	2	2
+vita	palestina	Писмо из Палестине	8c214906a983ccbe61654cb5530c2121674438020a73060aac90545a7a805467	9260	61	4	12
+vita	bg-1	Теразије	8ccdfd12155b121aed036e2aba2f54c6dcab0191f66289c0bc8e4dffdfc54b25	1338	22	1	2
+vita	bg-2	Трговачка чаршија	bdc46b3f1acebba9d6decf00e174dedca76ff89098733b3a43a48457e662bcd0	1011	16	0	0
+vita	bg-3	Зерек	97400e55f42a3cf506b0ef4e669c9faaa20f5f82c21d7dcf5e374cfd70316279	1336	18	1	1
+vita	bg-4	Савска алеја	dfefd46fb314837b488f13146457a77ad007972592e7dd8eff54ab4c3d632137	996	13	10	10
+vita	bg-5	Шести април	7feaab4021a1b9f64945571b4cbd1f0f18ef72aaa1481d92a851ed6c2599fd44	1499	37	0	0
+vita	bg-6	Београдски ханови	4febf3e135a1a6876723239b06989b1670785e2ffee88fde8013df544cd9fd64	3030	40	3	7
+vita	bg-7	Прве телеграфске везе	0eeb3fc1f3b70b43a71a031a0a26dc7f52a4932b90541b9b840779a05ce0142e	631	17	0	0
+vita	bg-8	Српско бродарство	aa0517cf4fd5266258e05b4a5394814f5ec6117263305a659dbf5eb19315a7a1	690	12	0	0
+vita	bg-9	Београд-Земун	5d058bedeccdecad72c23b17590408a5ce104daa1bd7f89924aafd928c5ba18b	813	15	0	0
+vita	bg-10	Французи на Дунаву	d7911dc57db5e17db7af20896e05c479494fc57a4f7c769282b49ff3ec81604e	1079	19	0	0
+vita	bg-11	Прва берза	768cf59e33813720e4a9266144dd5c67deb42d0180350dbd83495d81c851201b	504	7	0	0
+vita	bg-12	Београдске кафане	735922b9dd4f3c2b00c25e3766f52fd0e514517e8ba2825c9bceacdf9f8eda53	12193	163	19	59
+vita	bg-13	Први адвокатски испит	519a83818607f7c9c8739668a57df396487fc96cc897c518d7a1d1b665ab1d9a	642	18	0	0
+vita	bg-14	Грађанска касина	95ca6ce1e0cabb452323cb967b94d582844d83f1120759e71f78c0c81f0a60d3	509	9	0	0
+vita	bg-15	Коларац	03aed36c107f7b2e9df39cd603b0b49d4e7f1fabbfc5fab24f1cfd1cbffca9f9	1560	20	8	17
+vita	bg-16	Дарданели	68c45f398ff3337ef6a8f66f15fd9ceafadc3a5423a328296936fa3794a26ec9	4672	84	7	21
+vita	bg-17	Позоришна кафана	7b5b4dbfa0d067ed92df7d4a74bf76a72bf9f519fd3b426f21718c80a085a0e4	2232	25	6	9
+vita	bg-18	Гушанац	6ffa83e07bcd2ffb3e2bff3465ff6d75fbcefcdca47f760f1fa4cd9fded8b5e3	2260	37	3	6
+vita	bg-19	Балови наших предака	cc111ddda0830735a313589501357d47d4e6d796b909ac077a4e47cd4299423f	1061	21	0	0
+vita	bg-20	Наш Ромео и Јулија	df52d968f7a66c68676e753da4b9d26a45a5dcae143f2d6a352b14bb4d902f29	678	21	3	5
+vita	bg-21	Претерана услуга	171cad46c7abf649e75e46f6ffae4c7a6c62221714441045a11258fc03e9f67e	1156	29	1	6
+vita	exp-8cb7744d92b3	Прво писмо из Швајцарске	f8278e23223855fd001b8abcf022cda6a141139c1fb3e42133a9483132fc43b2	6364	38	2	2
+vita	exp-7ce2df10c36c	Писмо с Јонског Мора	3f15b6d4a79ee5a4680fae49debd06dafc79a129510b6b2d1d21ee04dbd1f58a	10717	58	14	21
+vita	exp-07810fc4cbd6	Прво писмо из Грчке	bf169c5e8a011198dd6db773f6930a6c259ff0f4e245b6e7d1fc2875a6299252	11015	62	3	6
+vita	v2-3bf411d3fec55	Властимир (850.–862)	2a23bd3fd55cd6c42a5883768e3e5197308933da7404b46d1733f486b643b7ee	505	10	0	0
+vita	v2-60a21bc75252e	Мутимир (862.–891)	8091bcb6cf754ce6fc25432a3886044bcf4ab49af73a22eceb87674fda8b12d9	398	9	0	0
+vita	v2-8d0d19ba09e52	Петар (891.–917)	3cffd3f80ac2cc25dc7b9dfec7806d48dcb0a2f3df9294a6114553861c877372	420	7	0	0
+vita	v2-6a5abdb9f9c6d	Захарија (923.–924)	a24437afc969456a370c606af8cf131d2238ab7934ee35d3e5a59404088cac16	758	13	0	0
+vita	v2-41e9c5d63d988	Часлав (931.–960)	d21159ed30cfabb84cc6443633e098aa369689f2967f1006d15461a1c9bd574f	915	13	0	0
+vita	v2-b65e61afee152	Војислав (1040.–1050)	2dfb2a972cdd1c0fe05fb92b8c8bc0aed577f8d8e4a1b527b98c8bab9c4894a6	418	10	0	0
+vita	v2-b13eabe7be4e6	Михаило (1050.–1080)	a297c907cd2f2ffb0865a7e4ae315aba82f3fa5ae1bc7742a6fc915acbf8fdba	555	13	0	0
+vita	v2-642627200496f	Бодин (1081.–1101)	07cc4dd306ebc97938ca6ed1696d2e6b1ef70a135c13aefaf613f9bfcff4bda2	515	8	0	0
+vita	v2-775603ea23c9d	Немања (1168.–1196)	ae981b98fa1a689d05b0937ebf928d5d1c576cc06a0f2ae09bda63206046d924	1609	19	0	0
+vita	v2-428a80b4ad63d	Стеван Првовенчани (1196.–1223)	9c2eb8aeafee591de6550d2aaf4812553443cf83bb4f63a60e4ad936b9c0502a	630	10	0	0
+vita	v2-06e88062be1ec	Радослав (1223.–1233)	52cef162f36a0ec18fd483101092c98de0cc5da978f1e65f710ee5461c0517d0	266	7	0	0
+vita	v2-f5c8f8a8cb3b0	Владислав (1233.–1242)	8f72d40146d8c09595a327f82b5b4004064c8f739a0aab25f7a52991ff8e997b	472	8	0	0
+vita	v2-ccf414b559c11	Урош I (1242.–1276)	fe354fd5fb40772eda3c8e9b0eb745765fbdc3d31b29142521a127d2384022e1	609	11	0	0
+vita	v2-501cb8171c8b3	Драгутин	82aee8d7994d59292cfa603002e1358720c36c8acad7353dbfd08533671af048	381	6	0	0
+vita	v2-eba52134cefa3	Милутин (1281.–1321)	56c2ac9e008776dc8d12f808a9777a07345d31ff515b635328aed57a3181803c	504	9	0	0
+vita	v2-a514a38703bcd	Стеван Дечански (1321.–1331)	f8ec015cd2e00ed2ff8acfa43db06d7bab9ee5b62fa1a09e053b6cc90d77a10e	475	6	0	0
+vita	v2-1f5e5af6d3b80	Душан (1331.–1354)	5342c856b797618666b5d67a1889ee59573292d355054cad5ecd270120cdc55a	2327	28	0	0
+vita	v2-07c5249e37d09	Цар Урош (1355.–1371)	13b3fcd722ba9121b6a634c287148b9c5e8fb4e49fcf941d67c8ba9a33e70c55	446	6	0	0
+vita	v2-fb201e1b98266	Вукашин (1366.–1371)	ea4c4b22502e5cace4ee6eb3f7219b2616220c532ec9b0ca4582cd359afacc2b	365	6	0	0
+vita	v2-d08aa20bc476a	Марко (1371.–1394)	f9452c37bc8d98ab7969176938af46685fb501882e6ba4e0f2a3bcbbca168c6d	300	6	0	0
+vita	v2-e88fee6532d1c	Кнез Лазар (1372.–1389)	3b42abf1f84723c663b8ba494a1d3c63a755c2ea8665d49daf40c2fe2db5faaa	612	8	0	0
+vita	v2-aa317d722cf87	Деспот Стеван (1389.–1427)	a395e3d4fb654298817bc976088f87a64b5d51aa2d31feca6f078a5d4e1b8d2e	747	8	0	0
+vita	v2-93e68ae483d04	Ђурађ (1427.–1456)	f84ce11d718f868de19f365e30756f7e3116fbc7e46c8ffc5e22d697707f0a71	724	10	0	0
+vita	v2-328a3c0b28874	Лазар (1456.–1458)	a59275683108266f4d6d2b99471aa333d4190d959c60abfb4e5d5126d7461eef	258	6	0	0
+vita	v2-65cb6319eab44	Кулин	e8c631d005d5a93b625c5b261570b9549830246da19082088da5dbb62353429e	385	8	0	0
+vita	v2-43ae8900fee41	Матија Нинослав (1232.–1250)	85ddb79310a82190332eaa3a8e52000296c20c6a4c6734da4a6293b47a93cb79	416	8	0	0
+vita	v2-f214a84cdbe21	Стеван Котроманић (1322.–1353)	cf7c5b5357cd86348d472ba0bb897027fc18a9b2289ef9c88aecc284b4fe0699	380	6	0	0
+vita	v2-5c65b2140e5ce	Твртко (1353.–1391)	273415daa060bb57296c8ea93600cddddcfbd38bc74784fc70d9ed067d1b068c	1255	16	0	0
+vita	v2-533a5fe067085	Дабиша (1391.–1395)	d59a6e2bcb309d2b2df65167c12c5523177609b5c7642a3125c569f8610bf14c	392	6	0	0
+vita	v2-4f1b90dc27499	Јелена Груба (1395.–1398)	c06b68f4aa551206be0f25d3294281d1772d193723af27da8669e5bb2e67af0e	112	4	0	0
+vita	v2-1871767ef6823	Остоја	26ab7f3e43ef1d9fa3feef6ab07cbd8287064c01325b8847d2314534be04267b	401	6	0	0
+vita	v2-28a1dbd466f15	Твртко	4fec69d567ce29275839422e6fb5b866f882ccb4dba0bbd3de642fa4712c155f	444	8	0	0
+vita	v2-ec424de59f25b	Стеван Остојић (1419.–1421)	8ebbe132ab86a0b5f418f163c8beac3a5cda3a7b715314c03927dda4367824d3	84	3	0	0
+vita	v2-1b49122795ef3	Стеван Томаш (1444.–1461)	a76b6565c31a62febd9e00b3e6f7aeb24838fc95300471854ddd75961bac6e22	602	8	0	0
+vita	v2-111b44cab2f73	Стеван Томашевић (1461.–1463)	6b636d547cdcf7f1b50b65d276b0ac1dde7acd33203aaf94bf58a08606fc64f8	335	8	0	0
+vita	v2-2682fef33fcc6	Ђурађ Баошић (1371.–1379)	ef6d75f06f39ffa1dfa886717b30dac923debd288951b22a1545f71b2d037ca1	380	8	0	0
+vita	v2-0f4a7504e7307	Баоша (1379.–1385)	6dda71c2d1c0d341bdddd7a20616f3da2876e2774b68ce1177642705e44008a9	225	5	0	0
+vita	v2-ccc742004e720	Ђурађ Страцимировић (1385.–1403)	82c0e88bb039b1a0bc9b58b2bd445dacf4a2dc26db3f20b8c56c8fbaca003328	595	10	0	0
+vita	v2-36c15eae9bb8f	Баоша Баошић (1403.–1421)	eb7ba8df6177acf79aa2177507cd07e1c63f8dd09324a0ad95e943721098783d	413	8	0	0
+vita	v2-3bf0837fc045e	Сандаљ Храњић (1392.–1435)	56f09f4e44be2cb635afef865283e1e32266c051170e7b7d8712991e42bfafed	393	6	0	0
+vita	v2-cdbd95e9d5332	Херцег Стеван (1435.–1466)	b6384e0e7e0e97f0428ce914efbb06a66f790a37b333e44211468bb3bd2960f8	711	11	1	1
+vita	v2-6095929eb5109	Иван Црнојевић (1465.–1490)	502ab44cc3eed32d79876bee8147b844d89b24ab0b68d03d6a48ba8261ec8807	550	11	0	0
+vita	v2-60d313cff128c	Владика Данило (1697.–1735)	992d51585afba6f89407a5dd7ee2ba958fbe3f1583359709db885e568e0efa8b	405	5	0	0
+vita	v2-b8b23a98c37ff	Владика Сава (1735.–1781)	05fa9bda843ab29b650428552872aa0c9bd2a3ffd79be4fa18683605e989fae9	284	5	0	0
+vita	v2-c69acbb38cfa0	Владика Василије (1750.–1766)	22e5b7f437696ccf0454a6f3f590eb849320fd38f8367b7e7299315474a32474	383	8	0	0
+vita	v2-23bb826b06772	Владика Петар i (1784.–1830)	3cdc8b006824085b8109c1b2684db1ade3548f360e0baa90f5c44b8746597f9d	402	9	0	0
+vita	v2-3ad9a2aac8b75	Владика Петар ii (1830.–1851)	409e1d64e80d7edb9f2fbcb44af6b6bba1852570ad3859474b161622013ef9de	610	10	0	0
+vita	v2-881008a5d5372	Кнез Данило (1851.–1860)	ef380f9d83656c2ffb4014444249b20db10990cad262e751209f42d996d870b1	401	7	0	0
+vita	v2-52eb788d85f1f	Никола I	9869c17ba5215473f9a661fb7f47ff42b5f77ae2cd803703e9def4fc5e46c551	717	12	0	0
+vita	v2-63d3cf3493cdd	Карађорђе	b55bd9cc0f854dee74a748336d857958d9f035613d103d9158815f94792ef90b	1054	15	0	0
+vita	v2-44379fbcda97c	Милош	f29c9edc473e70fa6d413503f8fad493d4090c2a0d1248d44b14373296fa20b6	990	14	0	0
+vita	v2-edc85edb945d5	Александар	a98cc82bcd8acf802cb02ceaa3dd6ee713b2450a94e34799c96d2bad2a968209	266	5	0	0
+vita	v2-31ca115adfc8d	Михаило	8ab371c509d62902d947d5017c6bad18d438e0813ce8463c1e91f2515cccbb14	869	10	0	0
+vita	v2-53c1818523523	Милан	09b780b1fefe13f4ef8b315ed4b581bd1fa98a0fe271e7d78a7cf0726dab624f	1062	19	0	0
+vita	v2-926ebfb14ad54	Александар (1889.–1903)	41c009932718d8d5e5e4d709d1293b50da9b7b5f2c991be0c00605c275e6eec9	584	10	1	1
+vita	v2-7d58f1f2b964b	Петар (1903.–1921)	851e34d2b77faa1bf7a2759b6e6c2ad7ff495595f0da4a5b4567f52bf34ecef6	564	10	0	0
+vita	v2-2e0d6bd021bd3	Александар I	58537dd6e926eca3426fdcfcd5e07a6c864fc8cfea42c5e60e1b8dae0b9a2781	302	9	0	0
+vita	v2-8eb5885c6a92f	Житије Ајдук-Вељка Петровића	73a5b86c37025383c2783c21b489e9e4f6b004197d867ed033377a9543df0cf0	4860	18	0	0
+vita	v2-2ecd6d192ec6f	Карађорђе Петровић	1f750c9c1116e3cacc1ae1f3fdf3786f7d6d8f420f99982969b5ec5e3ddccc2d	1264	15	3	3
+vita	v2-77a7493eaf12c	Успомене	97a457190d4b1b5fda80ae432a8614348b8b921243615cbb1155a589b16720e4	3999	122	2	3
+vita	v2-f06864e53da8f	Љубомир П. Ненадовић у причама	778d9d8bfdd127bbfe0f02e7825aaca842a31d04409173e6fe3304a6ba70bbb2	2620	146	0	0
+vita	v2-e88a0781db073	Сава Дангубић и Карађорђе	3a32380de739ee73b845dc0599831105703849473ac7e548e4e33b2d84fe6a1a	657	33	2	2
+vita	v2-4de09667bd035	Светислав Симић	8fcbab810396cebc42e9325728a6b9c545faf1450e38f0faa64fe58c0685832e	1637	10	0	0
+vita	v2-012162f37117e	Одломци из дневника једног добровољца	096e2132645c1206c012b0c43ca5311ccc07386bac069881bf8b74fce5fdd40d	43370	702	23	59
+vita	vita-T202	Споменик Војиславу	bfa792eeab503fde790555ff347b03c3eb3bfa94a2e27879fcdc4e7b6b40649f	2292	13	0	0
+vita	vita-T128	Л. К. Лазаревић	165dd29c97c52f123fc11a5269408f7a623b43f1ec2c6c9722f12e9bf8413e0e	2128	35	0	0
+vita	vita-T409	Елеонора Дузе	f7193a75f093d2796686f64ae4a329103a43538dd8f78618c1a72029d47bb4ba	2781	37	1	1
+vita	vita-T410	Јосиф Фалта	180083c627f2a47250847a66e8480e0bc42a849ba02bf0522f54866cd085fbb7	796	10	0	0
+vita	vita-T449	Руђер Јосиф Бошковић	a475f9fc0733f7fe366a239f9b6cad6b71f8c5f609400917088e730fe1201fdd	3641	52	0	0
+vita	vita-T455	Фридрих Ниче и Лу-Саломе	b434268bf2f4bcaf67a066cf4b7ccfe8f0d8cf8b3fa7b87d76a20046342800db	1060	8	0	0
+vita	vita-T474	Краљица Викторија	ce7c19ba415e2e36ed7bb6aa4e670ca321e097976f3fdd93244334656432df5b	818	7	0	0
+vita	vita-T475	Њ. В. Краљ Милан I	a82d980464de03b6e28c82340fd0cd31be86d2615a2946f8b7ec5497bcb5d8e0	785	11	0	0
+vita	vita-T476	Др. Светозар Милетић	5a6f11de810572d66720da9607dd73febae653a38e8d76c1358e414e4a3395bf	493	3	0	0
+vita	vita-nenadovic-italija	Писма из Италије	1f8cb013bcd4353021c272bc44eb03c5291384df92b7d654c6e95f711bf24f98	37151	769	19	50
+vita	vita-nenadovic-nemacka	Писма из Немачке	7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949	55263	247	34	135
+vita	vita-jovanovic-morski-istok	Тамо амо по Истоку	d5ab5712a0b852a595b579ef555fbca22b9abd65951b867bd6e726fcbe8eb959	99872	2141	29	181
+vita	vita-jovanovic-morski-napulj	Горе доле по Напуљу	67b9160dbe289f1e2bd591a8726747c8b1aff2dccb53ceb49e3c76bc8cf8dd2a	41198	1329	15	38
+vita	vita-vujic-putesestvije	Путешествије по Сербији	966578bf18e2c6b233ee61470f04fd97fa51a99e0bf572d0313e6796adb5fb70	105588	3911	22	95
+vita	vita-milicevic-pomenik	Поменик знаменитих људи у српскога народа новијега доба	4c919da906dc6904724d264a355b7723ed5cd1b0b0a53a2712ba2e6779d6fe3a	267868	11833	33	165
+vita	vita-dimitrijevic-pisma-indija	Писма из Индије	4cc6ff72a1a763b43ce4356b1679e2260e3b44604f547c5d6ca717c6ee3c0d9c	7418	91	4	5
+vita	vita-matavulj-boka-i-bokelji	Бока и Бокељи	736396983e4b94f0c555e3aa2bb9904d66a028e230c605e35cef60d42a5b49a5	8180	158	7	11
+vita	vita-miljanov-primjeri-cojstva-i-junastva	Примјери чојства и јунаштва	56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c	21179	754	9	22
+vita	vita-T310	Два Рибникара	ebef94e0cc4acb0c1bfed30499b9a93940f4fec8ad0b46e19b01d85c727d3625	2069	9	0	0
+vita	vita-T323	Стеван Сремац	d88d621674777c1c3791899be3eff02e73529a77e1f8c5a1c8aa6c751bb182da	673	8	2	2
+vita	vita-T324	Милован Ђ. Глишић	e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df	969	14	1	1
+vita	vita-T326	Васо Кондић	fd00acd94fa0990048d365ba2b67ec1b277f07013990f0261f1bd0a384d48c49	1337	14	0	0
+vita	vita-T331	Осман Ђикић	260017b84b1adf457fa69955e071653a763d63212e66c06730375fc0c38e3179	511	4	0	0
+vita	vita-T342	Стојан Новаковић	6e18809c7ad8114635587998318f649fe77213bf065925e0dfa31705a54c8097	582	8	0	0
+vita	vita-T361	Сава Бјелановић: један поглед на писца	055106477ade85a15c5b14794673970c935596911e7968b424a98182e9e44eb5	13749	172	3	3
+vita	vita-T458	Излет на Јакупицу	21897ce9b88f779c72d89632bb0b23561a188ea5c7411906cb15427c4647e94a	2402	14	3	4
+vita	vita-gavrilovic-znameniti-iii-29	Ђорђе Рајковић	c37034ae1a5ea0a7e3e2e90425496a936e09d7eab303c7f39d5a90f23a3371c8	811	12	1	1
+vita	vita-gavrilovic-znameniti-iii-60	Димитрије Голубовић	26720c4095aaf252af6dec7e5814453c764c446634be81c85fa00db0f5697e74	455	11	1	2
+vita	vita-gavrilovic-znameniti-iii-08	Аврам Максимовић	620a97f9e6316ae7bffd21b6660025a16c7842e6f256028c14fc87ef39a1b8ff	688	8	0	0
+vita	vita-gavrilovic-znameniti-iii-55	Адам Драгосављевић	3fc83a28075c84cc3ed042f4cd745fbedfc8d5f63146516d1822a1e6345fbbfe	957	13	0	0
+vita	vita-gavrilovic-znameniti-iii-32	Барон Јован Живковић	f10a19ef03fb1d3de4027015037f0e9f796156e576ee497b86faa4706f1a48c5	1026	11	0	0
+vita	vita-gavrilovic-znameniti-iii-53	Војислав Ј. Илић	e8ba232d2830168786d5a163f36b93a1297c48e623cb8d5b929520fcb19edd48	1229	21	0	0
+vita	vita-gavrilovic-znameniti-iii-05	Јевта М. Павловић	37ac223c80ae268f820ec1470f1b94ac8436f0aa3d70b50bf30b6d78fe6403e1	810	7	0	0
+vita	vita-gavrilovic-znameniti-iii-50	Димитрије Исаиловић	2b4802d4fd176d2f8ee27d6a156ad9fc7f2616f0de0bbd850ed6500dfcb7bf47	833	13	0	0
+vita	vita-gavrilovic-znameniti-iii-02	Др. Милан М. Радовановић	0b4d9aa3d167b68c5bb77d882e347f0deb2ce74580c13e1a1fbe32b55ab34a6d	443	10	0	0
+vita	vita-gavrilovic-znameniti-i-12	Сима Игуманов	1137668f1a50d34b093e7691bf1e05c35835e10a4e95128be98d10a583513f5b	428	6	0	0
+vita	vita-gavrilovic-znameniti-iii-44	Коста С. Таушановић	773899cc33cff4e8282d7a06f91abdae3acfc454b857433339a260dd0e8b13c5	1011	11	0	0
+vita	vita-gavrilovic-znameniti-iii-36	Јован Грчић — Миленко	58ffe42d04baa0af94b27eb3e3243edbaac2dc1b428607aa0ea2a6a9da7e10e3	1028	63	0	0
+vita	vita-gavrilovic-znameniti-iii-01	Кнез Александар Карађорђевић	31c53a6087a1540a8515cff136d36d61ea848a8d4fbda937ccda1bc753a7564d	1084	11	0	0
+vita	vita-gavrilovic-znameniti-iii-56	Христифор Шифман	a0d309ba420efd7d9a2aeea7c0c8d0d9826946387c1ae0df649530110b2b1729	577	11	0	0
+vita	vita-gavrilovic-znameniti-i-05	Сава Текелија	7fdcb2a5cda5e977786c362d04211178bdba6ba6d0bbd812e6a5d100b2ec0754	757	6	0	0
+vita	vita-gavrilovic-znameniti-i-22	Хајдук-Вељко Петровић	96d94ab3c47744e68f534277e158a0fabcd01d1eb51c5b9ba2ce163ac1ba008d	1126	16	0	0
+vita	vita-gavrilovic-znameniti-iii-48	Др. Јован Пачу	38ac7710a10fb8c245ce4d3bf12a48df27133fc8f2bec45fcde7bf60fd4a9b0e	753	11	0	0
+vita	vita-gavrilovic-znameniti-i-44	Јован Ковач	9f75092f85e5e53cd98a1b7d2ef71931f30f0637e2d8bf48cd09270e2a02738d	649	11	0	0
+vita	vita-gavrilovic-znameniti-i-37	Прота Матија Ненадовић	6dee3b531ae5cf51cd1e836b3dc30bc42986cbcb4e6b1bf88dbd7d0dad638ff2	1466	16	1	2
+vita	vita-gavrilovic-znameniti-i-70	Јован Суботић	c3b7ce7f0f6273b41c3734dbb037e72eff04e8a31134dae1b49820e3c78c9b44	1082	20	0	0
+vita	vita-gavrilovic-znameniti-i-39	Васа Чарапић	d4a33bb72a69d1d853870e18e08fd487884708124004af3d977d6f361a05f5f7	597	22	0	0
+vita	vita-gavrilovic-znameniti-iii-59	Илија И. Вукићевић	7b42e3c12252dbbfbb3c30984f7d7a3a92f583df06470c28b45eeaaff1296eb7	1044	14	0	0
+vita	vita-gavrilovic-znameniti-iii-68	Митрополит Теодосије	22ad7ab5a0c3fbadb65a639678a5a5298df08537e5b2991e0dbfe21c33ff1c13	837	14	0	0
+vita	vita-gavrilovic-znameniti-iii-64	Сердар Блажо Радовић	116f17619caa606e01251e76c022939270ae9dfa93f78e008204cb88e17a72c9	1466	37	0	0
+vita	vita-gavrilovic-znameniti-iii-70	Др. Никола Крстић	878997897064062bba2c468194672f7e070f2985e7dabe8351963411432f9c88	330	6	0	0
+vita	vita-gavrilovic-znameniti-i-53	Владика Платон Атанацковић	f0cfa72bd6026b8a2326e2dde28aebae6e851d3d7df9558da8fe826ffaa97e2e	1065	16	0	0
+vita	vita-gavrilovic-znameniti-i-64	Вук Врчевић	45304b651b563a1ebfa49b172f6405620b889ba606bab4019551fff29cf0bf1a	671	12	0	0
+vita	vita-gavrilovic-znameniti-iii-47	Новак Радоњић	2f197cc9433a40dac3a03fa6ebd662123745b31143aff0e85c23c0a10071a8b9	565	13	0	0
+vita	vita-gavrilovic-znameniti-iii-15	Митрополит Михаило	20ed90328625822acaea2064aefc3909ad77d849d42a7c348dc9320a786ded80	1535	19	0	0
+vita	vita-gavrilovic-znameniti-i-20	Владика Лукијан Мушицки	38c507ab3661902bef5d9f213e54ac8e943131877a4ada097857c3bdd009e180	1211	19	0	0
+vita	vita-gavrilovic-znameniti-iii-38	Павао Симић	7406dccd1c82a310a1777dbfdeb2da1196f4c3b23a22711f852438a82b96d298	460	9	0	0
+vita	vita-gavrilovic-znameniti-i-19	Кнегиња Љубица Обреновићка	a8a2b309f531249acd5a4d84ca209998433a459c0fb0d13f174ba0c822a0e66f	570	12	0	0
+vita	vita-gavrilovic-znameniti-iii-31	Митрополит Иларион	5cc622e44c37c9eef1efa0926df2e2a1b4f56a153b062dfcbaf72ed7c143c5db	426	12	0	0
+vita	vita-gavrilovic-znameniti-iii-37	Милица Стојадиновићева Српкиња	e73b49159f7745be3e0a48782d220c56bc36723f77242ae1c522d14b1a89421a	773	12	0	0
+vita	vita-gavrilovic-znameniti-i-21	Лука Лазаревић	cb8e00f725424273cc7d683f2ff31b0fbd3ef8a038c6e1fe0d33870d42ebb456	588	16	0	0
+vita	vita-gavrilovic-znameniti-iii-46	Др. Илија Огњановић	72fad1e54fe67c993d6505dee4fd6f97857f2b508f876a08f5f1212bb01b3ac3	938	8	1	1
+vita	vita-gavrilovic-znameniti-iii-20	Војвода Петар Вукотић	7b6947e1ead228ea6ebd0d72dcf2d50cd9b71cc39b1b3154074b6b7331a720c2	639	10	0	0
+vita	vita-gavrilovic-znameniti-i-66	Никола Чупић	0baf351b0eb5809aab63202b89bf9bd48c8130fc80480eb78e7667501f3d05f5	717	10	1	1
+vita	vita-gavrilovic-znameniti-i-56	Сима Марковић	a4dd7ff1988e39b364994a208774db5ee50573cd15b17d793e5b25e596c036be	684	11	0	0
+vita	vita-gavrilovic-znameniti-i-43	Јаков Ненадовић	a0ab60e628a353b9dea9772a61d4b5666a8ad42c337da8c5ef2b4d239a8a126f	688	7	1	1
+vita	vita-gavrilovic-znameniti-iii-34	Пуковник Груја Мишковић	bfdc968bf38a706bbc51e05ff069f50a6312df8951da9a323cd8a4807a21daa4	507	8	0	0
+vita	vita-gavrilovic-znameniti-i-48	Иван Југовић	27b238b4716407fa067fb5be2d7592216d799967a438258c0f9f79a715cc9855	1534	30	0	0
+vita	vita-gavrilovic-znameniti-i-25	Патријарх Јосиф Рајачић	454e24a178bc9d431f593bc2500b29933f0eeb351e346f7fb85a5f5ca4813206	1562	26	1	1
+vita	vita-gavrilovic-znameniti-i-72	Прота Васа Живковић	855b788268cdd8ccc9287fcb67bc6178eb7c05164cb539913782f6dc00620aa4	650	10	0	0
+vita	vita-gavrilovic-znameniti-iii-13	Митрополит Петар Јовановић	e4cebdff408d04c4b573646cc35d725ada8163d1bae6a991f557a432057820c0	572	9	0	0
+vita	vita-gavrilovic-znameniti-iii-18	Милорад П. Шапчанин	725495c08f7e96b1cf8c23b5f0cf65dc562d83bc6edc841b4f67101703efcb51	1086	11	0	0
+vita	vita-gavrilovic-znameniti-i-50	Арсеније Лома	16b3b28402babff3f1aad75a74979df0c78a88fb3d7ad64f4a81d71690d9d1db	831	10	1	1
+vita	vita-gavrilovic-znameniti-i-16	Сима Ненадовић	7dac0afcf0aabc03e209bd08ada5eb0c015b9f9a23aef40c4de55e4bd9223fcc	448	39	1	1
+vita	vita-gavrilovic-znameniti-iii-41	Константин Вучковић	caaf02ca590b7d5bc50788f9846795edf93cc480d65468d20d29f87b9899cda3	636	11	0	0
+vita	vita-gavrilovic-znameniti-i-13	Јеврем Обреновић	64be2a8aac65d1db1dda629777e37db03b57af3e816f19287b265af7808e930c	549	8	0	0
+vita	vita-gavrilovic-znameniti-i-31	Јован Обреновић	7e003ee75e8d9de31f8b1feeef5485be3864d1c31f1b5d805508815e1de7508e	660	9	0	0
+vita	vita-gavrilovic-znameniti-iii-07	Дум Иван Стојановић	0b736af4c1492100371e378e578645c02375cfb861c654aff319ce9769bd1832	950	10	0	0
+vita	vita-gavrilovic-znameniti-iii-27	Војвода Петар Вујовић	a61022c13ad4e8200437170b4660b096211e46ec125829fc07cf60f83a47fc92	434	9	0	0
+vita	vita-gavrilovic-znameniti-i-47	Илија Коларац	b3b4e94748944400f6fbe0ae6baab4d47c20b5b71aa68fa5f80101c07c9b2b79	467	5	0	0
+vita	vita-gavrilovic-znameniti-iii-35	Милош Зечевић	f39da35ecabb2d641162a353fed025b574eee7a4dae2806299d07d850c5444c6	701	8	0	0
+vita	vita-gavrilovic-znameniti-iii-58	Владимир Карић	6bc7a13bf6964b2249f0a41f41b0f943d003a6b610f2929bed8177dc188d65d9	822	12	0	0
+vita	vita-gavrilovic-znameniti-iii-71	Змај Јован Јовановић	ad90d853ce29814296331a41a82b212d174a65ed072bf05ba96c68959a5b8d44	1283	17	0	0
+vita	vita-gavrilovic-znameniti-iii-03	Владика Јован Јовановић	165e4af16caf8857987e56fa81d25385a7ac62db5f18f6e365ee904b95668795	743	11	0	0
+vita	vita-gavrilovic-znameniti-iii-23	Лаза К. Лазаревић	d6835fab3d308b58301e66a36e925fb92d44e0304e5f2987bbbffde55aec616a	1987	15	0	0
+vita	vita-gavrilovic-znameniti-i-41	Јован Ст. Поповић	d83f54fdf94b65eafd9d87e1f7548094eb4ea51916ced40c1544f9c508748998	1064	22	0	0
+vita	vita-gavrilovic-znameniti-iii-17	Др. Лазар Докић	ea0a7726ac9991141b2fdfbdb7d62a55ec25c8a7e73a6fe32ff7a5f07ed5cb0c	779	9	0	0
+vita	vita-gavrilovic-znameniti-iii-21	Владика Стефан Кнежевић	956c53b20bcb77840538979e831e6654e078f30b0b63e00d3eef5522a0283f32	862	19	0	0
+vita	vita-gavrilovic-znameniti-i-65	Корнелије Станковић	ed25eb95468b56bddbc3ec7bda8100f7e73d2d0097884903a44605aadd4d17cc	953	24	0	0
+vita	vita-gavrilovic-znameniti-iii-67	Краљ Милан Први	7a83bf521231caf58fd08369e5fb8d6ed793552766541ef49a6b8b8698c1e8a9	443	6	1	1
+vita	vita-gavrilovic-znameniti-i-46	Данило Медаковић	1a850c953cb3344f88df22f170f39abe03e9de8abac7de1da828575dbed6197f	742	9	0	0
+vita	vita-gavrilovic-znameniti-i-27	Војвода Милан Обреновић	5ac79b01503133188768f2a49cdaaf0307077f4264a5317a25b8a32fd4c75617	406	7	0	0
+vita	vita-gavrilovic-znameniti-i-38	Станоје Главаш	0009a8b4f701b9b471755790e747b050af82886892b03ee9a8a0200227853185	822	20	0	0
+vita	vita-gavrilovic-znameniti-i-14	Алекса Ненадовић	d17ee3bd5bc5122816fb4b4fd5dedee482d1199abab5c83f9ca2f17bcda5daf8	1080	53	1	1
+vita	vita-gavrilovic-znameniti-iii-04	Ђуро Матановић	ec002778d8b4a9165e2f3d419b1d2a8c6d3170dc47b50ee4abd30e210f968edc	660	10	0	0
+vita	vita-gavrilovic-znameniti-i-23	Архимандрит Герасим Зелић	ea4c31809265304fc8372215dfd77e15817962762a8dfb88f77dee8be007cb25	676	9	0	0
+vita	vita-gavrilovic-znameniti-i-01	Доситије Обрадовић	8fbda9833794bf0c4bb0c519616f8539db83e96ec9a1516dd5195f2c36a05bf7	2814	31	0	0
+vita	vita-gavrilovic-znameniti-iii-33	Јован Ристић	e6cb3e43dc485d4418dd0075092d6add58db066173e3cdfa6370b4519b1c3331	654	10	0	0
+vita	vita-gavrilovic-znameniti-iii-62	Илија Деде гроф Јанковић	72709114582dde2ab1a1d4b40594050e3a94245325064cf0539cfba8f742c6de	528	8	0	0
+vita	vita-rastko-petrovic-afrika	Африка	0ef911fefc310d6da52f4353464b9ad7292c2bfeefa2269ff97ea130ab204dfc	65737	771	33	165
+vita	vita-nusic-s-obala-ohridskoga-jezera	С обала Охридскога језера	127c33dc447af6a27e5779387a3812310a59d6716262410b063ac4e94cf1b664	16053	244	11	33
+vita	vita-mihailo-petrovic-kroz-polarnu-oblast	Кроз поларну област	cdf64348b723bd412c2a82fb7308f293a658d19d7750c8a69c3f3b6563acd695	53734	479	15	134
+vita	vita-mihailo-petrovic-u-carstvu-gusara	У царству гусара	413d84bd6c5397ea51e0546f2b051c13f72a98ee41ac71b0222e75d1a95123be	61342	603	24	153
+vita	vita-mihailo-petrovic-sa-okeanskim-ribarima	Са океанским рибарима	bb6118e200432c3fe8f4a986b587119cbab2f17dc4e1d05c7ec51d62fb502ae3	49317	558	17	341
+vita	vita-mihailo-petrovic-po-zabacenim-ostrvima	По забаченим острвима	9ae41f0f35f785bcd286e50bf97c297df21eb57d8b806ec6813b69bb38bcd4f6	50975	638	22	187
+vita	vita-jovan-ducic-drugo-pismo-iz-svajcarske	Друго писмо из Швајцарске	67251beace71b2430edd354bbbf54e2ba4edfdd47ef0e462ea6eae10c5093135	9769	46	3	3
+vita	vita-jovan-ducic-pismo-iz-spanije	Писмо из Шпаније	efbec241b0a1a7f67c69ced6994016e8b6d195b6a11cd37c12847fc5905b0ee7	7749	40	1	1
+vita	vita-jovan-ducic-drugo-pismo-iz-grcke	Друго писмо из Грчке	6fab7139a4ffc3a1fc9d253da70623c967b486e4c35dabf2897c35aaa0008e08	10805	61	3	5
+vita	vita-acta-godisnjica-1893-13-309-stankovic	Како се године 1871 у Призрену основао турско-српски лист „Призрен“	89d023b4c314632f091a8fb416f54dd6c866d0b1a73768a131e2fa0c06ce885e	1911	17	0	0
+vita	vita-jelena-dimitrijevic-sedam-mora-i-tri-okeana-knjiga-1	Седам мора и три океана — књига I	dfba431c17a2a14eb7493549205f45092a3046f42d9db9d5eb4ee16de3849ddd	95964	1854	29	133
+vita	vita-zivojin-misic-moje-uspomene	Моје успомене	f307ffe8905619e4a7b85d46b742b5740886252b9b8d4f60af57b0eb2cc27738	66225	1187	30	76
+vita	vita-jelena-dimitrijevic-novi-svet	Нови свет или У Америци годину дана	188c22a1ea88e59a1a1b3504176e2d9ceaf5e2844f9779fe22c147c00a1796be	104575	2096	45	132
+vita	vita-jovan-ducic-grof-sava-vladislavic	Гроф Сава Владиславић	42b2ce51cdba72e11be10b74653e3c8d937fe73b71d4da6dbeb77ea60bc027e6	86200	1295	8	23
+vita	vita-ljubomir-nenadovic-o-crnogorcima	О Црногорцима	4d07729d1df0b31554e7b44b8309790e57ee9a852d0dac30d662c23d06aeec24	74495	744	36	172
+vita	vita-kosta-hristic-zapisi-starog-beogradjanina	Записи старог Београђанина	cb9bd9295747009d660cace44470216359d8dd43106a653e97e181d85f8f50e8	141848	2151	47	151
+vita	vita-simo-matavulj-biljeske-jednoga-pisca	Биљешке једнога писца	919ac6fa77623868ee6909ef816bf1eb38bd5d071fcf02a2d00d4ef47d30b236	73054	1018	20	47
+vita	vita-jelena-dimitrijevic-pisma-iz-nisa-o-haremima	Писма из Ниша о харемима	ed65bccaadcd40d3159afcfbf7d3ffb0cedc992c1cc75d2418d0f138b70bd072	46525	2131	38	145
+vita	vita-jelena-dimitrijevic-pisma-iz-soluna	Писма из Солуна	0dd4f3bcbcec47d3b559bc3f215e83ef0565ed1a93eee2f6954b3e59a8c9f66b	22589	226	29	55
+drama	sumnjivo-lice	Сумњиво лице	f9a153539d0a527071204bd09be703c31e9e5305cf1bdf163e402c4c4cd34e94	15963	985	15	37
+drama	tudjince	Туђинче	77c509a2fd3904db74c64998bb38edd7628279453f9bee4fc367a0fe7e2132bd	3478	289	1	3
+drama	hadzi-loja	Хаџи-Лоја	8a532de1f2feb4ba49d63bb38a9f8fa2faefd64b2e79ee76d927a65ca3e3c0f4	5232	160	1	1
+drama	tikva	Покондирена тиква	4444a737beac45c787f13bc56cd635717d6961d59875b557567fc834e5515a5c	13431	1037	17	39
+drama	exp-50d5735197d2	Госпођа министарка	9bc6a79c7ff95f8c95ff15e5d3b1f052df6fdb14a4b1dadc2062f91759b85def	28475	2087	10	20
+drama	exp-7b466a813ae1	Покојник	a10be96d8b57c0ab5fbffd95f6d571d0a5a1b1a00b31048f5a356ee49a885863	24961	1705	2	5
+drama	exp-e9fe56c227ac	Кирија	c5d86208a4647b96e1d584fe19eabd41082e11d351050e54a022e893d96621c6	3267	172	6	8
+drama	exp-6cd32af39d7c	Код адвоката	36bdf10a7065d5ff18977e4ebe9cb6947ab2034a11914df4039bc4fab7c31555	1458	36	0	0
+drama	exp-0655a71785e1	Данак у крви	15aacc7fd5b060c8d3361a8002c28e10c01439e46eb34e74c4d80f5328dc0165	4272	186	1	1
+drama	exp-81ed34552feb	Грех за грех	f11d345e63938b40cd185f4b25c12fc8a6826165ad5b779040932f74399a5c97	2569	194	0	0
+drama	exp-95c0cda91530	Тако је морало бити	7cd16ca3da01818af4dfcad0f412911460f363ed497925bc2a88913ce32fbc56	19837	1222	7	14
+drama	exp-10f54beb8828	Светски рат	ef0fecb30d962e250eeff6a7346d70b380c261dc629e6939a9606d34bc1ea95b	4589	240	6	20
+drama	exp-3e26c5c207df	Лажа и Паралажа	d6ec54be8a9efe71f9a33ce7c95c417e01ca7a2162d59fae162a4a0e1858b5db	11437	811	10	16
+drama	exp-fcc2bc90463a	Тврдица (Кир Јања)	1625c48587be2b7e36ce16d335cd9b57ebbaca0906618bf2c1ec33fb35d97462	11125	815	14	22
+drama	exp-70a596bb7694	Родољупци	332a26275cc603712e6d7fd7aff36b01eeb7fa380cc4b8d06d3084243ffad019	13183	1213	4	8
+drama	exp-58fd80fab6b2	Помиреније	82b6da3e20c87b4ad68239511932e48e3d3cba49664a869675c8157aed1fd1c8	1972	131	1	1
+drama	exp-10d29f437d21	Превара за превару	ba7955356a41c5581f2f30cb78c5e339984e934dc134854557130ca7b4c48a0b	2293	85	1	1
+drama	exp-05fd01ce5e60	Волшебни магарац	4bdd8db0508b62dbfd6a397868a4932768df4bbd16be829e7fc56b3131e5d5b4	2534	154	6	7
+drama	exp-4f51265e93d1	Симпатија и антипатија	6f0c3ac9b4ac52773d40f1ee8c39c9ee59f8535d868216bc2d8bfed1d18b8982	6207	444	0	0
+drama	exp-f1ddc997364c	Џандрљив муж	0538413bca9330461307d6143c69b0b61e6d2213c21118d4ce4b7801d294b561	12099	983	13	23
+drama	exp-c2ddadd8e893	Судбина једног разума	ea1e1fdca497abd88ca30a73f86ae13b93548b3143b9bf63dfe6722af5882d52	10692	828	7	7
+drama	exp-4c53604431ea	Ташана	1592637382697791c8c7c8a6fca21812bfaf5fac1ad3bc447269631fc3ed0f2a	24367	1645	12	51
+drama	exp-d7ad1c6bb8aa	Јовча	2b06ceb759e54e51fc6675b5f8f678cecf82cb326dcbaf48a11882f3416606df	7149	756	6	14
+drama	exp-548526e58939	Горски вијенац	698990839e44afb94257c173c754cc39d0eebc6c464e181c8d373848ea168b1c	16919	3370	16	52
+drama	exp-637d036a443a	Лажни цар Шћепан Мали	f5b6afb2a8f3b84f11e9cf1402c121fd98cd77aae2c03891fa516ba174db6969	25584	4924	15	48
+drama	d2-d036841c0c072	Под маглом	82c600613f88bb4164f795b76575c369a59a7c9c0395a9413fd505ddad3d74cb	3430	597	4	11
+drama	d2-800f5577cd729	Хасанагиница	4df70eb1cfcc45d338e4688c4568e90dd21c8337cdb43c5cfbe19fbf6893bd93	4883	1092	6	9
+drama	d2-d96cfa82de8fd	Анђелија	5e00cc8eeb813cc50b594b3a234e887e58015f97ffcd8388d23b1107767a9115	5119	1312	3	3
+drama	d2-ba71c459a0ce1	Немања	df3db339dac80742def6e22f3a01170a038c541085a76c9e20fc05b357f77e0f	3025	507	0	0
+drama	d2-121de91dc805b	Пред капијама Св. Петра	1149d9d0f0c62d352cd414adb497d20ad9a9dd07a628583806a4bedb21d78a27	763	106	6	8
+drama	d2-8972d2614ccf2	Свијетли дан	60081eaab1cb6a1780db4dc5979962a813252e1a2667fcc93512d9cc7b66145e	673	149	1	1
+drama	d2-5f2795d069b30	Сеоба Србаља	dbd40ffedf1fa4dee42c6db0c8dbbaa52a43a50536613ac0171d07b09b458268	15265	3059	7	18
+drama	d2-c1c24cacf64d6	Јелисавета	5c2205ff7b7e46f935faff370231014fcfd4376b2a590deda6417c3ff08a2fe6	16274	3059	9	16
+drama	d2-3e03ecb0a334e	Пакао	aa56da3c42a924a133c3b76b6e313cd3f6b79ce47f2ba98cca99ae732e883dd0	4540	742	1	1
+drama	d2-bfb4e5c9e1d37	Слепи деспот	a0332b1d046fd631e29246c80080a8276297d38326df0b33409f9db3464269de	8559	1845	3	3
+drama	d2-094e6c4c38c9a	Дванаести час	dd1b756be9d01cc9534c21a5da1f951aaebfa920b26cba26fb70196d7cc4a71c	10095	2139	5	7
+drama	d2-557b42cf3c338	Краљева јесен	55944463cea6b863e7864fa61a6c32b61fec558f6e939cdf0786feb6aa817819	6586	1332	6	10
+drama	d2-4761e09f45116	Урошева женидба	c28a6b945d494e211ac5b7c79df9bfcb374531a034c71d328e5d4f9974c196d1	13240	2946	15	27
+drama	d2-470d5f0a653eb	Коштана	6d9bd46cd7959705cb659baeab10fd0872e9d7f1f0713844b4ba4d74743f1f08	10777	626	14	35
+drama	d2-aaed87e61267f	Пучина	c6757e4819b3bf5e005c9303792250af381fdbb78844f0be70bc1fe55f1bcdf2	17942	1115	4	10
+drama	d2-79fcc7384fe36	Жена без срца	e2d6ed138fa7ff78da7f348ff92b4337cdb83c621205e2e47922d9119b27a1eb	17175	1030	3	7
+drama	d2-96f33911aafa6	Велика недеља	8d9e2459630a1cac9718c72d9cf4ddb79a1ab328e47273362c86838562b7f6cc	17392	1230	4	10
+drama	d2-d955fc6f81067	Томаида	6479337d08f9434ef4ccf7b78e94db0691b8861eb713416a7f5907b61140e669	16499	936	11	18
+drama	d2-96538a79584d0	Протекција	15246abc098bfbe51503ee4ecbb9c6230c3d6983f8642e93199a69b3f387d5ea	23411	1453	8	18
+drama	d2-f14b058c4b843	Свет	12317b1e73b47eb7ae8a472918a49b1b93c497e80ec1b2adb8d1c9337664157c	19264	1348	7	19
+drama	d2-886349829c832	Народни посланик	096fe89f06cb0ece881dadc256fd9e314b796445dd6a965e6d6d184aa7b6105f	25012	1797	19	41
+drama	d2-c61a8eba664c6	Мистер Долар	d2f47f85aa1a589be0f5cec160edd1bd97c19518454397fe9e4a4cfd14f5a03c	22726	1517	8	26
+drama	d2-67401857cdd33	Ожалошћена породица	d82f7a1ea0fba7420971f2d8d7dc83884bf43efa4eaeb0024a5bf335ba64581a	21997	1557	1	11
+drama	d2-0185bbe43bb59	Обичан човек	1139d79dc69bcf44ab63ba5eb9c58d9212e4de6a67e1b1e95171a2127c28a1bc	14173	894	5	11
+drama	d2-b908bcb93791b	Херцег Владислав	5defa783bb7962c30f1d6ad68b14688f4cb4a14dddd8411d2ff7d831b6ab9ff3	21930	4342	6	7
+drama	d2-af16c1a0c6a99	Немања	f0279a095699cb62caf47ad5397daab9d8127df45c60511dfe20c21a4e6a8fe0	16691	3522	2	5
+drama	d2-cba698c2a0df3	Краљица Јакинта	c5e1596ab0806d5f8e9fd7f5aaf1585e3b43987860a66e3b3977b51d17612dc9	23500	5013	4	16
+drama	d2-b114682cf03fb	Прехвала	bc26db8873640f8e92a0c31a4c0b608ffd7b5d9c073159f990cf627cb64a3717	19270	4077	2	2
+drama	d2-de40b58bc5fe3	Звонимир	92dca42172fbd34d0bdfc85ca1aec7916a9ba7b1dca139693b06e0d7767f4168	15054	3316	2	2
+drama	d2-f1f24b6ddcc88	Сан на јави	0f07e0a5c47ee043d4765cebaa23b874ba2a8328b3330933d24b769bdbb1fbbf	3477	581	0	0
+drama	d2-90fc8299bfe73	Бодин	07cb4900e11759c22ccd1108aea14119c41d3bc191977aa040c25d475e03f0eb	17741	3558	5	16
+drama	d2-14e7724bcae77	Милош Обилић	00589c1c56e6d2cce3fd5cba88793f44808fab7c47a367580d7523321adb3993	19205	4008	4	4
+drama	d2-b65d7755dbf8f	Крст и круна	17de6067d6de94a26bd14138659028654ab62500a7a7057199e42c6b65bc5a19	6762	1278	0	0
+drama	d2-cf06393a56f52	Домовина у сабору	402ed69b83650e5bf126911920f0777b60a371674aa2eca9e963780e31b16a2b	1547	304	0	0
+drama	d2-3ee4b5e5d2271	Пролог у сликама	30d58689badca91acaac8ab158875b98d34428bdf4034ad17ae91c5f9ba2d5c9	1702	308	0	0
+drama	d2-6ffabe1558248	Апотеоза Јелачића Бана	24ea61b5ad816ba0d0039300c36dbc00b439045e073df2ed4db7c2e26fdebeee	3446	610	0	0
+drama	d2-0a28d9b837503	Шаран	6cadeb78f6df2ec2a1d48e0cbfe270f26242d2b9815ecb6a28e61c22220b380e	4895	189	6	67
+drama	d2-92a4860007f7d	Андрија Хумски	3788fb3fa60d5e91f6ccb49c923aec1dbc49a93fc07784fbf456e271ea70a18e	14504	3157	3	11
+drama	d2-37446e4bb1cac	Женидба и удадба	9452159b04b61d90bbe98b8c870df303171a2687e59a64f8c5c3232e98bc33c5	9097	815	3	7
+drama	d2-860f61d582ef2	Београд некад и сад	c5ccc1f6d494d7a929a5444a8c0f9cd321c093db064662974229fb619dcd6957	10233	1041	5	21
+drama	d2-defdd6eb747c9	Светислав и Милева	a46a960aa9180a9416e742190ffce786b6cf18d5c718a34c13e975e5cbcdb695	9636	488	2	2
+drama	d2-949a0f85e1dab	Наход Симеон	4d32945bcb16cd7f8b36fc5c0bcd84965f37ac61fa175e2c9e3b1670e8d1b31f	15966	783	2	8
+drama	d2-b7f0f19e7fb6c	Владислав	a4b7a3bf77f847efb26a95a65eed4299121a91d24fa8bbe845d96d20dd11cb37	10158	487	0	0
+drama	d2-5992c8a5153dc	Смрт Стефана Дечанског	dea5804b7bcf91d3e5fa063787c86ec05cb884de0f36aa7fb26c110f99820ac0	14466	927	3	4
+drama	d2-4d434e19fa110	Хајдуци	349d5e038cb359feed289d019714f11e62c6b01e595a2b731dfbdc271a15b88d	16694	1112	10	27
+drama	d2-463c227f1c914	Лахан	53219980bd9a25d5225c7ad8fc83fd1d770f6f57c017e824f12261e2340f06e8	20092	1097	4	5
+drama	d2-685cad9e41732	Скендербег	3a43fae0c6b7ba874947a208e922f9e51dd147472f396e57b0b48f70af343cba	16229	912	4	7
+drama	d2-e79eb43a179f3	Лепа була	de0243e079aa8f5d55f416e0280e1c972d15924d69525d5228a3c4eae6a962dc	5036	298	1	1
+drama	d2-9b4544189bce4	Љубомора	99f2507926d58db5e5e8e02f528ebf83acc270eade631db2f7bdbffd74f61721	2399	179	2	10
+drama	d2-821258478ff27	Крвни мир	ddbe243443e63217887722889a3c47272c289e319651bfe73fe4ddc68763054f	7541	641	3	17
+drama	d2-6cb616062e5c1	Владика у Пољицама	bab6035c5456155a333ad99b7d89a73117ec2c6663f3262b71020f42a06b2ec5	3848	205	4	4
+drama	d2-00294c3529a39	Он	83af27ce2b275a9fc4397075579032b0a2b4a4252a4af78ef53c39d1263b881d	3481	219	6	17
+drama	d2-b136831f12ae1	Адем-бег	c619378e6c05b941e5db7784da9b67936ed0f66c8ce9ab5ba968a40a591cfe57	3673	201	2	8
+drama	d2-a6ad75af78293	Птице у кафезу	f8f18cd130fef7e6a9c33c6dd48a181f86edb5a741f63a4b1af897fb05e544ed	3442	171	6	9
+drama	d2-198af31331f58	Ајиша	d3e4f253ec72c2a41770935283f45fac4f0aae5d23a0634009897e38fc52e4b1	8092	692	7	7
+drama	d2-31b72a0ca0aa8	Зулумћар	bb8f86959fa30cf5369d104c988356df287cab5143a6cec34c09d89f47667b05	11140	803	9	29
+drama	d2-8a3506bd80565	Као вихор	d9e8daf5d85efb49c791874b247340f785c8a76cb14cf468e3a2039df5cb234f	13555	972	14	43
+drama	d2-d2c1d15eaa372	Поремећен план	550e9ba1984ed97f2b24ce903454960ee9f6cdfe523737519f462bfaca524ee9	2952	277	0	0
+drama	d2-d9684a5702bce	Наше позориште	b776b7c79d3848127ce9669936683fa65946773665917f337ac5ca6cfa245244	1860	173	2	5
+drama	d2-49c7376d5d973	Тутор	d68f0765e580edf36a509829c95f268ed434c72f7363434a597d9749abd24856	878	30	0	0
+drama	d2-b88f01458215c	У мраку	014258006a83da63477de1a2f49caf92c9256e30755e3bf706efd6083fff1576	11840	1808	3	21
+drama	d2-20132cb2364f2	Газда Јаков	1ee34fdc783fe1728be54440464759383d776dd7ac2a5ab3f46c62edaebd4190	6984	402	4	4
+drama	d2-6051c3aa4e6d8	Француско-Пруски рат	7b9806b9cab4a8088afd523b7ffc0d5b5d5415706fc453efc5070af4b859cf12	3522	610	2	7
+drama	d2-2a27997063daa	Честитам	f12952e67f98e82ec5dc6935e409460c2a0ef0e911513b056a18d8e212017ba5	3558	416	0	0
+drama	d2-deb65523766bd	На бадњи дан	8e7716508b221106213994c9af856c8564be188a34392c8dcc144e108ae40811	4275	651	8	13
+drama	d2-b2cb32a7a34de	Школски надзорник	50607e7d55895330525efa8717edfc9b07ed22b7e5fec02d0d2b31a08fbbcca9	4832	391	3	5
+drama	d2-7ed3ffe55f009	Избирачица	493be70cbff5802a88e9da9cf15ea939904ccf21691ba514e0ef5df3b1968b4a	9543	851	5	7
+drama	d2-a5ce34f699875	Љубавно писмо	1cd2d50ea0ed60edb7bd663b2e3f63af37b1606f63671423a0741d37eca6ea73	6404	479	2	7
+drama	d2-658a0b9aa6c46	Пола вина, пола воде	b6ab78645d5746a192ab96944237e666d1d67c2f7bc617359aeec7ac9b5a6ad5	3764	404	1	11
+drama	d2-51821751bc00f	Мила	7c66e3ea34fc4f8ec20af7aeb6cc808ae02450161cc2fad728ab8bd4d00054fe	2030	296	4	5
+drama	d2-fa397a722d2d6	Младост Доситија Обрадовића	80c82050b0dc516609ec4f48cf99724055c2c7c8ea9ff53b3ee0d5afd3548578	22570	1978	13	30
+drama	d2-7a56ba53d9350	Поштопото посланик	1fcd5173aa6a4779f541505f042134eb77b19411cb1d8c220437d438ba8437e8	9779	1372	1	9
+drama	d2-692f360213fdc	Крвави престо	70ebc82809173858c64c39bc578a308324d6c47520a93be8bce56dab717f158e	12758	2544	5	5
+drama	d2-f76ddae02088f	Цар Јован	7c56e8a215843cd6c8ab4e20ce04d187890d3f417b8c2795773aabad98bcf7f9	16563	3744	5	7
+drama	d2-f5e16eba9f9f8	Краљ Вукашин	de21a0bef19808807655f95cf4088b2808afaf114caa157160cb118ff27a6e36	21362	4612	6	7
+drama	d2-bfeede6fbae3e	Јаквинта	c42d6519c5ceca4856691cff36b04fe7c76f27d6b676c579319fb09f10f78738	13911	3185	3	6
+drama	d2-23890b6a77e7a	Отмица	041ce06a1d439ec6e10bc394c405f9562ff1317e1c6f856bc59b9b2b05c09aa1	5853	651	3	16
+drama	d2-924a18e747caa	Лихварка	ed40938f0cb5fbca8e9b8ece445f77243c044d3113599cdf0c8bab0844b6b5a4	12034	744	6	21
+drama	d2-9c1cd98205c9d	Женидба Милоша Обилића	576f5e11e02d4f0e7dd1f666b43c77fdf9f332d9c5765e1f5d2b240b955c7a60	7637	1894	2	14
+drama	d2-685f8768223f6	Мејрима	9a0181887b5526315b9e5d25243e5427d0cef381a9315125824e3edd1386e344	20269	4398	4	5
+drama	d2-03678265e0462	Смрт кнеза Доброслава	19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f	16217	3532	2	3
+drama	d2-ee5976db8c106	Смрт Уроша Петога	e9cef3488992af54c8248df925231da416138854436af9fab2d2f23d5bbb4017	17733	4074	1	1
+drama	d2-d03441a2540ad	Краљ Вукашин	67c9e2e48bdbe77be30f9f74e2e0b405a8c4847322c222ed7b80da10ebab5ef4	16699	3728	2	2
+drama	d2-5955769e6417a	Кобна тајна	2658bc655ca5534086017e1ae401b9a3214265ce6f71c89e1d90afdc4437c049	17972	4228	1	1
+drama	d2-763ef2f1097d6	Ново доба	50e2fa1ba3c1f49dd87a3848d3ebd91aad64f0c8bc32b70b7295ed3af7d41e92	14950	790	3	5
+drama	d2-680f6c96f228a	Два весеља	8b0df1e423363107ec79cd0ca84d2234d2f37b706e8c47eca0bb2a565004b77d	7924	386	6	14
+drama	d2-44528214bdd3a	После милијон година	3fd3bdabc439b765c7389c2e248f5248de16162e836d6253fb8b40850e755e36	11264	668	1	2
+drama	d2-4dff4fb6d3d25	Женик слободе	f87c1bef16daf23905d142aadc60bc033682420a7d026ef96460d45628277b6f	10036	2181	4	4
+drama	d2-b8faf0ff25924	Кнез од Семберије	c5b019f297fb9e1a7f474771b42cfe9ff86e7c8fa947d266e7f3180a14f77977	3378	146	3	3
+drama	d2-98dfaf32eb0ba	Зла жена	47d606b1af0d72b3c123b0f67a65f01c86ebd6609ad81745436fc727fa048165	8037	610	13	33
+drama	d2-83580d49ed87f	Кнегиња од Трибала	2d26a6916bc73db51e12016b5d5d21547a67a6a65fef912554e8349177390285	20066	1085	2	3
+drama	d2-d9a821a0f0064	Сан Краљевића Марка	23db29e86149cac23e39ae19977e4f3d8fe87ef76a76919de6fb8a9477cc2932	8662	1431	2	2
+drama	bib-302656afb2c4e	Наход	eb749694162afbeab4bd618b7fb4a4351edb06e8dea21e93e277c5ffbfe35133	34422	6255	7	19
+drama	bib-12900c2cfcda4	Опасна игра	f57205d7d37b020782b03a1601f64d2891fa786510f9606b3ab3d4ff784fa283	18009	3253	10	17
+drama	bib-f60d6744c1e7e	Пут око света	62fedc4f2551bf6ff08faa8e88ec13a0d8382dfc7ad3014906ee6923d2c6fd03	35278	6947	24	57
+drama	bib-cd5d63890097d	Ујеж	78a032586001c9ea5b818d128468076de22d0cab42a19b9b8ae2e5b6ee524a49	22010	3676	6	14
+drama	bib-0644c11e0eda8	Свиња	8f8cfb3bc2fe2d4232e7391ad9d767ef9929e5bc6386752d82dd2b991f509b0d	10668	2003	5	6
+drama	bib-a969cb2f213cf	Београд некад и сад	2be7335ddfc22f1f270c8c7fdfb3a261208ffba2d2c596b06386c1f489774dd5	12110	2403	5	5
+drama	bib-dab7e1f8283c0	Наша деца I	aca4c07d91753fc502d94cc253916d0d402447ba5207169bdd7da908c0e476a7	2033	243	0	0
+drama	bib-f98aa72e784d0	Наша деца II	1f8d5fb72353b4ed55f5eff8ab9ba0aa4c85de3c2c3ea995c13726a690fc8519	3295	614	2	3
+drama	bib-090c61497fa9c	Наша деца III	a9fea62cdb611eb6edadfbbd28e3467bbc81d6a5d22c0c9c94acc40fa15e8ad8	4044	610	8	13
+drama	bib-6f70c87dba026	Аналфабета	3d4d5d9ebf40b446d117460278f6550eac292ef27c72b3662643f8cebb5ed2ea	3052	590	0	0
+drama	bib-0c44ac5186b1d	Кијавица	8c862d5e5045e56802eae573f4777d4ad87ffbcf305422d54dc286c6f5366535	2447	542	1	6
+drama	bib-d9e1aa303a46a	Шопенхауер	650fca40cde419243ebd87e5228b92c6dd1b0ab37b563853d6bf439ac9ac3ecf	4155	222	1	2
+drama	bib-8f50ce8359f9e	Мува	fad4c556412d3780bb579b2ec4ac92f0bbe83f11b1f9678c14e3c93e8b99fc25	2389	348	4	4
+drama	bib-e754cecf00129	Detto	95197e481893ccd9ef4d3ee6b3af030fe767856f5fc13bb019ac59b9c3c68e84	4023	132	2	2
+drama	bib-3589c6b7f03c6	Два лопова	b3fea22143138aedd0bed450c29dd16fe75d2db519f6860f9f78b6f75473c623	2871	449	1	9
+drama	bib-a17f325575aff	Дугме	50f2dbbf52a4120bf7a791c6dc8c10419bdc0d173862a14888dfb578228a990c	1878	355	0	0
+drama	bib-f4ee0f120f4df	Миш	59c2c89cd7f7546260410a73b7061a5188fcc83319a0d9b3c91f25f27fd0187d	2481	488	3	4
+drama	bib-8490ce98d0fa0	Под старост	968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9	2914	479	1	1
+drama	bib-610509949a182	Један слободан школски час	b7ef08a571b4640951323b4e24828e9813f7168383d200561c6a5877f0793f95	2531	467	7	8
+drama	bib-7f89a9c340a45	Цицин рођендан	0dec5fc0148dbceacb825ec572136e8383245b6bebe6bc63b2478145743d7f97	2003	378	11	15
+drama	bib-fdc897557916f	Вечност	03928ad99149dd5bdb9d1892e689c48af20be947d2bc14c568b5d1d13290a4ee	12126	2185	2	4
+drama	kostic-maksim-crnojevic-1872	Максим Црнојевић	1fcbf2d19086910c5c427b1a96cfbc8fc39a555ccfe95cbcf266d5319c866ae8	13681	2503	3	12
+drama	kocic-jazavac-pred-sudom	Јазавац пред судом	0a3113809aff63a7704542ad8ac1295d7ba03ddf3865c18800ef2b4c69004add	7722	264	2	2
+drama	kostic-pera-segedinac-1922	Пера Сегединац	43d30262d97e3d3e09d4a002626838dcb41afffb9b713b7fc87e74cf1ffe682b	14370	2577	3	35
