@@ -3,9 +3,9 @@
 const sections=[['opste','Опште','Overview'],['katalog','Каталог','Catalogue'],['o-prevodjenju','О превођењу','Translation'],['fusnote','О фуснотама','Notes'],['greske','Пријаве грешака','Corrections'],['licence','Лиценце','Licences'],['slikarstvo','Сликарство','Paintings'],['tipografija','Типографија','Typography']];
 const groups=[
  [['metrum','poesia','gens'],'Поезија','Poetry','Poesia и Gens окупљају ауторске и народне песме, док Metrum врши анализу стихова.','Poesia and Gens bring together authored and folk poems, while Metrum analyses verse.'],
- [['stilus','metrum'],'Анализа корпуса','Corpus analysis','Stilus пореди језичке и стилске особине текстова са познатим ауторима, а Metrum грађу по стиховима.','Stilus compares language and style in attributed texts; Metrum examines verse.'],
  [['fabula','vita','theoria'],'Проза','Prose','Приповедна, мемоарска, путописна, теоријска и критичка проза имају различите читалачке збирке.','Narrative, memoir, travel, theoretical and critical prose have distinct reading collections.'],
- [['vita','epistulae','acta'],'Животи и књижевна историја','Lives and literary history','Биографска грађа, преписка и периодика повезују дела са писцима, местима и историјским контекстом.','Biography, correspondence and periodicals connect works with their authors, places and historical context.']
+ [['vita','epistulae','acta'],'Животи и књижевна историја','Lives and literary history','Биографска грађа, преписка и периодика повезују дела са писцима, местима и историјским контекстом.','Biography, correspondence and periodicals connect works with their authors, places and historical context.'],
+ [['stilus','metrum'],'Анализа корпуса','Corpus analysis','Stilus пореди језичке и стилске особине текстова са познатим ауторима, а Metrum грађу по стиховима.','Stilus compares language and style in attributed texts; Metrum examines verse.']
 ];
 const group=$('#corpus-story'),about=$('#project-page'),nav=$('#project-tabs');
 // The illuminated initials remain real links; touch activation opens a short purpose card.

@@ -87,7 +87,7 @@ drawing.addEventListener('pointermove',e=>{const r=drawing.getBoundingClientRect
 drawing.addEventListener('pointerleave',()=>{drawing.style.removeProperty('--mx');drawing.style.removeProperty('--my')});
 
 /* Траке: portal.js поново исцртава групе при промени језика */
-const bands=['kosovka','beograd','begunci','car-dusan'],groupsBox=$('.corpus-groups');
+const bands=['kosovka','begunci','car-dusan','beograd'],groupsBox=$('.corpus-groups');
 const seen=!mouse.matches&&'IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('whole',x.isIntersecting)),{rootMargin:'-28% 0px -28% 0px'}):null;
 function cutBands(){
  $$('.corpus-group',groupsBox).forEach((g,i)=>{const id=bands[i],box=$('.moving-letters',g);if(!box||g.dataset.cut)return;g.dataset.cut=1;
