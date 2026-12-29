@@ -302,6 +302,21 @@
           "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#14",
           "edition": "Petar Kočić, “When Roses Bloom”, Otadžbina, year I, no. 27; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        },
+        {
+          "id": "T115",
+          "section": "theoria",
+          "title": "Нечиста крв, од Борисава Станковића",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "а на помолу је и велики београдски роман Милутина Ускоковића „Дошљаци“.",
+          "paragraph": "p-609699f01a9475ef-1",
+          "sha256": "d6021956702769c1df86a1244881a4bb2cfce14a47b342c26e63f36f904e1cb5",
+          "source_path": "corpus/sr/T115.txt",
+          "href": "/theoria/#delo/T115/sr/p-609699f01a9475ef-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D1%87%D0%B8%D1%81%D1%82%D0%B0_%D0%BA%D1%80%D0%B2%2C_%D0%BE%D0%B4_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2%D0%B0_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_%28%D0%88._%D0%A1%D0%BA%D0%B5%D1%80%D0%BB%D0%B8%D1%9B%29",
+          "edition": "Српски књижевни гласник, 16. април 1910. Књига XXIV, Број 8. Стр. 629-631.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
         }
       ],
       "wiki-glisic-d5af04008083": [
@@ -336,6 +351,261 @@
           "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
           "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "SRP18980": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Оставимо на страну Швабицу, (несвршену приповетку коју није требало ни објављивати)",
+          "paragraph": "p-be50b58d5ed66cd8-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-be50b58d5ed66cd8-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "wiki-lazarevic-103bd2c3ce19": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "у Ветру јунак приповетке због мајке одустаје од женидбе",
+          "paragraph": "p-4a1f8830f7f8ae3f-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-4a1f8830f7f8ae3f-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP18801": [
+        {
+          "id": "T128",
+          "section": "theoria",
+          "title": "Л. К. Лазаревић",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Како је на пр. мила она слика села у Школској Икони оних добрих и честитих сељана и њиховог старог попа",
+          "paragraph": "p-3424cb20fee0fb82-1",
+          "sha256": "50be8ddbd1430a6ea21dd9be10ef5950701bab5576fbad60b56a0bf997c60e53",
+          "source_path": "corpus/sr_reading/T128.txt",
+          "href": "/theoria/#delo/T128/sr/p-3424cb20fee0fb82-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B._%D0%9A._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B",
+          "edition": "Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 36-40. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 41–42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42. | Српски књижевни гласник, Књига тринаеста; Број 1; 1. 9. 1904. Стр. 42–44.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "SRP18520": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Два Идола Богобоја Атанацковића, где је Буна послужила само као оквир за једну баналну и књишку љубавну историју",
+          "paragraph": "p-192a1c0cb34eeb8b-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-192a1c0cb34eeb8b-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+        }
+      ],
+      "SRP18740": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Ништа у том погледу није карактеристичније но његова „приповетка из сеоског живота из године 1857“, Сељаци. Драматична, или, боље рећи мелодраматична, радња дешава се у Црној Реци",
+          "paragraph": "p-136ea0642ccff9e4-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-136ea0642ccff9e4-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+        }
+      ],
+      "SRP18760": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Јакшић је ту са безобзирним, каткада свирепим реализмом нацртао Пожаревац где је био некада учитељ, и пожаревачке учитеље и чиновнике. И то није дело посматрања и друштвене сатире но личне освете.",
+          "paragraph": "p-634ce302fbf76e06-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-634ce302fbf76e06-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+        }
+      ],
+      "SRP18741": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "У Попи Тихомиру, а нарочито у Сиротој Банаћанки, нису више само напади на спахије и њихове фервалтере",
+          "paragraph": "p-c391d0509633c9d2-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-c391d0509633c9d2-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+        }
+      ],
+      "SRP18751": [
+        {
+          "id": "T324",
+          "section": "theoria",
+          "title": "Милован Ђ. Глишић",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Зато се очајно и са резигнацијом и јада капетан (код нас котарски предстојник) Максим Сармашевић у \"Глави шећера\" на оне \"лицејце и правнике\" што хоће \"республику\" и \"комуну\"",
+          "paragraph": "p-6b32671062ff395b-1",
+          "sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+          "source_path": "corpus/sr/T324.txt",
+          "href": "/theoria/#delo/T324/sr/p-6b32671062ff395b-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
+          "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "matavulj-528226258": [
+        {
+          "id": "T535",
+          "section": "theoria",
+          "title": "С мора и с планине од Сима Матавуља (приказ)",
+          "author": "Милорад Ј. Митровић",
+          "kind": "criticism",
+          "excerpt": "Боље рећи, у овој су збирци свега две приповетке: „Поварета“ и „Пилипенда.“ Чак и за ову последњу може бити спора.",
+          "paragraph": "p-ecdcc84b49ad93c4-1",
+          "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+          "source_path": "corpus/sr/T535.txt",
+          "href": "/theoria/#delo/T535/sr/p-ecdcc84b49ad93c4-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+          "edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+          "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction."
+        }
+      ],
+      "matavulj-528226259": [
+        {
+          "id": "T535",
+          "section": "theoria",
+          "title": "С мора и с планине од Сима Матавуља (приказ)",
+          "author": "Милорад Ј. Митровић",
+          "kind": "criticism",
+          "excerpt": "Боље рећи, у овој су збирци свега две приповетке: „Поварета“ и „Пилипенда.“ Чак и за ову последњу може бити спора.",
+          "paragraph": "p-ecdcc84b49ad93c4-1",
+          "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+          "source_path": "corpus/sr/T535.txt",
+          "href": "/theoria/#delo/T535/sr/p-ecdcc84b49ad93c4-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+          "edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+          "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction."
+        }
+      ],
+      "matavulj-528226253": [
+        {
+          "id": "T535",
+          "section": "theoria",
+          "title": "С мора и с планине од Сима Матавуља (приказ)",
+          "author": "Милорад Ј. Митровић",
+          "kind": "criticism",
+          "excerpt": "зар се нисте и ви заједно с писцем п[е]ли ка мистериозному Ловрићу у „Воденим силама,“",
+          "paragraph": "p-e4d07fafe2ade859-1",
+          "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+          "source_path": "corpus/sr/T535.txt",
+          "href": "/theoria/#delo/T535/sr/p-e4d07fafe2ade859-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+          "edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+          "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction."
+        }
+      ],
+      "matavulj-528226257": [
+        {
+          "id": "T535",
+          "section": "theoria",
+          "title": "С мора и с планине од Сима Матавуља (приказ)",
+          "author": "Милорад Ј. Митровић",
+          "kind": "criticism",
+          "excerpt": "а у „Амину“ је у приповедачкој форми изнет народни обичај бацања проклетства на крадљивца.",
+          "paragraph": "p-ecdcc84b49ad93c4-1",
+          "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+          "source_path": "corpus/sr/T535.txt",
+          "href": "/theoria/#delo/T535/sr/p-ecdcc84b49ad93c4-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+          "edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+          "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction."
+        }
+      ],
+      "SRP18960": [
+        {
+          "id": "T546",
+          "section": "theoria",
+          "title": "Чикино дете Тадије П. Костића (приказ)",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Пре неколико година изишла су његова Господа сељаци, о чијој чисто књижевној вредности може бити речи, али која су дала слику данашњег нашег села.",
+          "paragraph": "p-b196a978724212f7-1",
+          "sha256": "fb28bc8ccbafbc2f292e6aa824945b5a0c96861219eed602979212be70a12743",
+          "source_path": "corpus/sr/T546.txt",
+          "href": "/theoria/#delo/T546/sr/p-b196a978724212f7-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/146/mode/1up",
+          "edition": "Српски књижевни гласник, књ. V, св. II (1902), стр. 146–148, Оцене и прикази; потпис С. Пуно име у садржају.",
+          "rights": "Authorial review first published 1902, public domain (reviewer died 1914); independently transcribed and translated, no scan image reproduction. Quoted excerpts from the 1901 story by Tadija Kostić (1863–1927) are also public domain."
+        }
+      ],
+      "wiki-exp-6dd9e01f755f1050": [
+        {
+          "id": "T556",
+          "section": "theoria",
+          "title": "Људско срце. Приповетке и слике Илије Вукићевића (приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "У приповетци Је ли жив? газда Алекса добио је у почетку неку надувену и пакосну фигуру сеоског зеленаша",
+          "paragraph": "p-4fa472e20bfb6deb-1",
+          "sha256": "c973fa942cbd9c17507bcc5c0e5298f4da3466de4a8e7c5e6cbf89f4ced69697",
+          "source_path": "corpus/sr/T556.txt",
+          "href": "/theoria/#delo/T556/sr/p-4fa472e20bfb6deb-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1270/mode/1up",
+          "edition": "Милан Грол, Људско срце. Приповетке и слике Илије Вукићевића (приказ), Српски књижевни гласник, књ. VI, св. 8 (1902), стр. 1270–1273.",
+          "rights": "Public-domain original signed 1902 review by Milan Grol (1876–1952); independent full transcription, no scan reproduction. Quoted preface author Ljubomir Jovanović died in 1928; reviewed collection author Ilija Vukićević died in 1899."
+        }
+      ],
+      "wiki-exp-1140f4086f76a9ec": [
+        {
+          "id": "T556",
+          "section": "theoria",
+          "title": "Људско срце. Приповетке и слике Илије Вукићевића (приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "Лепше су писане и особенитије обележене две бајке Страшан сан и Проклета лепота: прва са једним лаким, наивним и ведрим хумором као из народних Насрадинових прича; друга са прилично нежне емоције.",
+          "paragraph": "p-f8e99b4e9cf939cc-1",
+          "sha256": "c973fa942cbd9c17507bcc5c0e5298f4da3466de4a8e7c5e6cbf89f4ced69697",
+          "source_path": "corpus/sr/T556.txt",
+          "href": "/theoria/#delo/T556/sr/p-f8e99b4e9cf939cc-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig06beoguoft/page/1270/mode/1up",
+          "edition": "Милан Грол, Људско срце. Приповетке и слике Илије Вукићевића (приказ), Српски књижевни гласник, књ. VI, св. 8 (1902), стр. 1270–1273.",
+          "rights": "Public-domain original signed 1902 review by Milan Grol (1876–1952); independent full transcription, no scan reproduction. Quoted preface author Ljubomir Jovanović died in 1928; reviewed collection author Ilija Vukićević died in 1899."
         }
       ]
     },
@@ -423,6 +693,91 @@
           "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
           "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
+      ],
+      "d2-470d5f0a653eb": [
+        {
+          "id": "T535",
+          "section": "theoria",
+          "title": "С мора и с планине од Сима Матавуља (приказ)",
+          "author": "Милорад Ј. Митровић",
+          "kind": "criticism",
+          "excerpt": "За мене је Станковићева „Коштана“ драматизована приповетка, а не драмско дело, а ја ипак тврдим да је она од велике вредности.",
+          "paragraph": "p-0901e71bcbee62bb-1",
+          "sha256": "bf4f0b77c8e16801488b47f58dfdab3d611c22aff2630401dcd58afa3c9b1f57",
+          "source_path": "corpus/sr/T535.txt",
+          "href": "/theoria/#delo/T535/sr/p-0901e71bcbee62bb-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig05beoguoft/page/221/mode/1up",
+          "edition": "Милорад Ј. Митровић, „С мора и с планине“ Сима Матавуља (приказ), Српски књижевни гласник, књ. V, св. 3 (1902), стр. 221–223.",
+          "rights": "Original 1902 independently signed review, author died 1907 (NBS and Serbian Legacy authority). Public-domain original edition, independently transcribed; no scan reproduction."
+        }
+      ],
+      "d2-0a28d9b837503": [
+        {
+          "id": "T416",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај — водећи српски песник",
+          "author": "Никола Тесла",
+          "kind": "performance",
+          "excerpt": "Године 1866. његова комедија „Шаран“ изведена је с великим успехом.",
+          "paragraph": "p-cfe3db5eaa8b2126-1",
+          "sha256": "fb798ae72a67383f94a30ffcd345e24b9d1176c33e72f9e2043c124506f691e0",
+          "source_path": "corpus/sr/T416.txt",
+          "href": "/theoria/#delo/T416/sr/p-cfe3db5eaa8b2126-1",
+          "source_url": "https://en.wikisource.org/w/index.php?oldid=15304920",
+          "edition": "First published Century Magazine, vol. 48, no. 1, May 1894, pp. 130–133 (article and paraphrases); reprinted in Songs of Liberty (1897) and Robert Underwood Johnson, Poems, New York, The Century Co., 1902, pp. 131–140 (authorial introduction, excluding poems).",
+          "rights": "Original historical English text published in 1894, Tesla died 1943; historical edition in public domain US and Serbia; Wikisource attribution CC BY-SA 4.0."
+        }
+      ],
+      "d2-b2cb32a7a34de": [
+        {
+          "id": "T572",
+          "section": "theoria",
+          "title": "Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша",
+          "author": "Драгомир М. Јанковић",
+          "kind": "mention",
+          "excerpt": "али констатујем да ми се није дало да видим „Ђакона Авакума“ као ни раније Стеријину „Злу Жену“ и Трифковићевог „Школског Надзорника“ (опет представа за ђаке), премда бих о њему најрадије говорио.",
+          "paragraph": "p-52dff21260d9f44b-1",
+          "sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+          "source_path": "corpus/sr/T572.txt",
+          "href": "/theoria/#delo/T572/sr/p-52dff21260d9f44b-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+          "edition": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
+          "rights": "Public-domain 1901 original by Dragomir M. Janković (1867–1942; some institutional sources record 1944). Both life+70 terms expired. Textual review only; no scan, melodies, score or lyrics are reproduced."
+        }
+      ],
+      "d2-98dfaf32eb0ba": [
+        {
+          "id": "T572",
+          "section": "theoria",
+          "title": "Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша",
+          "author": "Драгомир М. Јанковић",
+          "kind": "mention",
+          "excerpt": "али констатујем да ми се није дало да видим „Ђакона Авакума“ као ни раније Стеријину „Злу Жену“ и Трифковићевог „Школског Надзорника“ (опет представа за ђаке), премда бих о њему најрадије говорио.",
+          "paragraph": "p-52dff21260d9f44b-1",
+          "sha256": "7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+          "source_path": "corpus/sr/T572.txt",
+          "href": "/theoria/#delo/T572/sr/p-52dff21260d9f44b-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
+          "edition": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
+          "rights": "Public-domain 1901 original by Dragomir M. Janković (1867–1942; some institutional sources record 1944). Both life+70 terms expired. Textual review only; no scan, melodies, score or lyrics are reproduced."
+        }
+      ],
+      "d2-96538a79584d0": [
+        {
+          "id": "T571",
+          "section": "theoria",
+          "title": "Под старост Бранислава Нушића (позоришни приказ)",
+          "author": "Милан Грол",
+          "kind": "criticism",
+          "excerpt": "старац се довија и извлачи у комичним реченицама једне водвиљске личности из „Протекције“ или „Дупле Пунице.“",
+          "paragraph": "p-df433be551c7124d-1",
+          "sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+          "source_path": "corpus/sr/T571.txt",
+          "href": "/theoria/#delo/T571/sr/p-df433be551c7124d-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
+          "edition": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
+          "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play."
         }
       ]
     },
@@ -1524,6 +1879,23 @@
           "edition": "Petar Kočić, “Writers and Books, V”, Otadžbina, year I, no. 20; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
         }
+      ],
+      "T357": [
+        {
+          "id": "T338",
+          "section": "theoria",
+          "title": "Историја Срба Константина Јирачека",
+          "author": "Петар Кочић",
+          "kind": "criticism",
+          "excerpt": "Свако ново историјско дјело доносило је собом и једно ново разочарење. Историја српског народа од дра Ст. Станојевића, за коју је толико лијепих ријечи унапријед казано, типичан је примјер за ову нашу тврдњу.",
+          "paragraph": "p-3a09edd92f464969-1",
+          "sha256": "0d0cac6ec4197df55d0101414b72408099380ed4e09518a270cb9385d9215c46",
+          "source_path": "corpus/sr/T338.txt",
+          "href": "/theoria/#delo/T338/sr/p-3a09edd92f464969-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#29",
+          "edition": "Petar Kočić, “Konstantin Jireček’s History of the Serbs”, Bosanska vila, year XXVI, 1911. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+        }
       ]
     },
     "vita": {
@@ -1559,6 +1931,23 @@
           "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5",
           "edition": "Антологија српске књижевности [1]",
           "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "vita-nenadovic-italija": [
+        {
+          "id": "T500",
+          "section": "theoria",
+          "title": "Једно изгубљено дело Његошево",
+          "author": "Павле Поповић",
+          "kind": "mention",
+          "excerpt": "Љ. Ненадовић у својим „Писмима из Италије“ (писмо III, март 1851) прича ово:",
+          "paragraph": "p-558facc823700988-1",
+          "sha256": "e88487c771b10746f6cf83ad69dd2f92d4e2b0f091d463b0f09c85d3951e6027",
+          "source_path": "corpus/sr/T500.txt",
+          "href": "/theoria/#delo/T500/sr/p-558facc823700988-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
+          "edition": "Српски књижевни гласник, књ. IV, св. 4 (1901-11-16), стр. 317–320.",
+          "rights": "Original publication 1901; author died 1939. Historical transcription; author’s source citations and quoted Nenadović letter retained."
         }
       ]
     }

@@ -257,7 +257,7 @@ function annotate(rows,host){
   for(const x of group){const unique=x.id+'|'+a.lines.join('|');if([...nodes[0].querySelectorAll('.sl-critical-marker')].some(n=>n.dataset.criticalGroup===unique))continue;const aa=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));aa.dataset.criticalGroup=unique;if(x.anchor.citation_href){const u=href({...x,href:x.anchor.citation_href});if(u)aa.dataset.criticalCitation=u}const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);aa.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);aa.append(tip);nodes[0].append(aa)}
  }
 }
-function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-2').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
+function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-3').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
  const rows=(data[id]||[]).filter(x=>href(x));if(!rows.length)return;const host=main.querySelector(sec==='theoria'?'.reader':sec==='poesia'?'.reader':'#reader');if(!main.querySelector('h1'))return;css();annotate(rows,host);
  if(main.querySelector('.sl-critical-notes[data-work="'+CSS.escape(id)+'"]'))return;
  const old=main.querySelector('.sl-critical-notes');if(old)old.remove();
@@ -285,7 +285,7 @@ const style=make('style');style.textContent=
 document.head.append(style);
 let dialog,body,returnFocus;
 function ensure(){if(dialog)return;dialog=make('dialog','sl-critical-dialog');dialog.setAttribute('aria-labelledby','sl-critical-dialog-title');const head=make('div','sl-critical-dialog-head'),title=make('h2');title.id='sl-critical-dialog-title';const close=make('button','sl-critical-dialog-close','×');close.type='button';close.setAttribute('aria-label',label('Zatvori','Затвори','Close'));close.addEventListener('click',()=>dialog.close());head.append(title,close);body=make('div','sl-critical-dialog-body');dialog.append(head,body);document.body.append(dialog);dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()});dialog.addEventListener('close',()=>{returnFocus?.setAttribute('aria-expanded','false');if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});returnFocus=null});}
-function open(trigger){const wrap=trigger.closest('.critical-note-wrap'),existing=wrap?.querySelector('.critical-note-popup'),tip=trigger.querySelector('.sl-critical-tip');ensure();body.replaceChildren();dialog.querySelector('h2').textContent=label('Kritička napomena','Критичка напомена','Critical note');
+function open(trigger){window.slCriticalHoverClose?.();const wrap=trigger.closest('.critical-note-wrap'),existing=wrap?.querySelector('.critical-note-popup'),tip=trigger.querySelector('.sl-critical-tip');ensure();body.replaceChildren();dialog.querySelector('h2').textContent=label('Kritička napomena','Критичка напомена','Critical note');
  if(existing){for(const n of existing.childNodes)body.append(n.cloneNode(true))}
  else if(tip){body.append(make('p','',tip.textContent))}
  let link=trigger.closest('a')||wrap?.querySelector('a.critical-verse-ref');
@@ -296,4 +296,32 @@ function open(trigger){const wrap=trigger.closest('.critical-note-wrap'),existin
 }
 document.addEventListener('click',e=>{const trigger=e.target.closest?.(sel);if(!trigger||trigger.closest('.sl-critical-dialog'))return;if(!trigger.closest('.critical-note-wrap')&&!trigger.matches('.sl-critical-marker'))return;e.preventDefault();e.stopImmediatePropagation();open(trigger)},true);
 addEventListener('hashchange',()=>{if(dialog?.open)dialog.close()});
+})();
+
+/* Critical-note hover preview is positioned outside the text flow; tap/click opens full dialog. */
+(function(){
+'use strict';
+if(window.slCriticalHoverReady)return;window.slCriticalHoverReady=true;
+const selector='.critical-verse-ref,.critical-note-toggle,.sl-critical-marker';
+const fine=()=>matchMedia('(hover:hover) and (pointer:fine)').matches;
+let active=null,panel=null;
+const style=document.createElement('style');style.textContent=
+'.critical-note-wrap .critical-note-popup,.sl-critical-marker .sl-critical-tip{display:none!important}.critical-note-wrap,.critical-notes-card{--critical-ink:#000!important}.critical-verse-ref{color:#000!important;text-decoration:underline dotted!important;text-decoration-thickness:1.5px!important;text-underline-offset:.18em!important;opacity:1!important;visibility:visible!important}.critical-note-toggle{color:#000!important;display:inline-block!important;vertical-align:super;opacity:1!important;min-width:1.25rem;min-height:1.25rem;font-size:.75rem;cursor:pointer}.sl-critical-marker{color:#000!important;border-color:#000!important;opacity:1!important;visibility:visible!important}.sl-critical-group{border-inline-start-color:#000!important}.sl-critical-dialog{border-color:#000!important}.sl-critical-dialog-body .critical-popup-note strong,.sl-critical-dialog-body .critical-popup-note a{color:#000!important}.sl-reader-dark .sl-critical-dialog-body .critical-popup-note strong,.sl-reader-dark .sl-critical-dialog-body .critical-popup-note a{color:#eeeeee!important}.sl-reader-dark .critical-note-wrap,.sl-reader-dark .critical-notes-card{--critical-ink:#eee!important}.sl-reader-dark .critical-verse-ref,.sl-reader-dark .sl-critical-marker,.sl-reader-dark .critical-note-toggle{color:#eeeeee!important}.sl-critical-hover{position:fixed;z-index:2147482000;box-sizing:border-box;max-width:min(23rem,calc(100vw - 2rem));width:max-content;max-height:min(46vh,360px);overflow:auto;padding:.8rem 1rem;background:#fffdf8;color:#262125;border:1px solid #000;border-radius:6px;box-shadow:0 5px 22px #0003;line-height:1.45;font-size:.86rem;text-align:start;white-space:normal;pointer-events:none;overflow-wrap:anywhere}.sl-critical-hover .critical-popup-note{display:flex;flex-direction:column;gap:.4rem}.sl-critical-hover .critical-popup-note+.critical-popup-note{border-top:1px solid #ccc;padding-top:.5rem;margin-top:.5rem}.sl-critical-hover q{display:block;font-size:.88rem}.sl-critical-hover a{font-weight:600;color:#000}.sl-critical-hover[hidden]{display:none!important}@media(hover:none),(pointer:coarse){.critical-note-toggle{min-width:32px;min-height:32px}.sl-critical-hover{display:none!important}}';
+document.head.append(style);
+function close(){if(panel)panel.hidden=true;active=null}
+window.slCriticalHoverClose=close;
+function reveal(n){if(!fine()||document.querySelector('dialog.sl-critical-dialog[open]')||active===n)return;const existing=n.closest('.critical-note-wrap')?.querySelector('.critical-note-popup'),tip=n.querySelector('.sl-critical-tip');if(!existing&&!tip)return;
+ if(!panel){panel=document.createElement('aside');panel.className='sl-critical-hover';panel.setAttribute('role','tooltip');document.body.append(panel)}
+ panel.replaceChildren();if(existing)for(const child of existing.childNodes)panel.append(child.cloneNode(true));else panel.textContent=tip.textContent;
+ if(!panel.textContent.trim())return;active=n;panel.hidden=false;const r=n.getBoundingClientRect(),w=panel.offsetWidth,h=panel.offsetHeight;
+ // Prefer the side of a verse (never displace its text); use an above/below position only on narrower screens.
+ let left=r.right+16,top=r.top;if(left+w>innerWidth-12){left=r.left-w-16;if(left<12){left=Math.max(12,Math.min(r.left,innerWidth-w-12));top=r.bottom+12;if(top+h>innerHeight-12)top=r.top-h-12}}
+ panel.style.left=Math.max(12,Math.min(left,innerWidth-w-12))+'px';panel.style.top=Math.max(12,Math.min(top,innerHeight-h-12))+'px';
+}
+const hoverEvent=e=>{const n=e.target.closest?.(selector);if(n)reveal(n)};document.addEventListener('pointerover',hoverEvent);document.addEventListener('pointermove',hoverEvent,{passive:true});
+document.addEventListener('pointerout',e=>{if(active&&!active.contains(e.relatedTarget))close()});
+document.addEventListener('focusin',e=>{const n=e.target.closest?.(selector);if(n)reveal(n)});
+document.addEventListener('focusout',e=>{if(active&&!active.contains(e.relatedTarget))close()});
+document.addEventListener('click',e=>{if(e.target.closest?.(selector))close()},true);
+let hoverFrame=0;document.addEventListener('scroll',()=>{if(!active||hoverFrame)return;hoverFrame=requestAnimationFrame(()=>{hoverFrame=0;const n=active;if(!n)return;const r=n.getBoundingClientRect();if(!n.isConnected||r.bottom<0||r.top>innerHeight){close();return}active=null;reveal(n)})},true);addEventListener('resize',close);addEventListener('hashchange',close);
 })();
