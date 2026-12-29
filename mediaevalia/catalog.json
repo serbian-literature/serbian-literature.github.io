@@ -961,7 +961,37 @@
     "notes_sr": "Целовит историјски штампани сведок, стр. 159–164, према издању Стојана Новаковића. Ручно прочитан текст са приближним Unicode преносом графема; могућа појединачна несигурна читања, независна филолошка колација потребна. Изостављене издавачке фусноте, не текст дела.",
     "bcp47": "cu",
     "transcription_status": "working_transcription",
-    "words": 1084
+    "words": 1084,
+    "translations": [
+      {
+        "id": "m041-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "9099a222f718760548bd0429fd0b6c57666929b1dbe81baf8fcc73b1e47c730a",
+        "text_sha256": "9eeae1b2278cf9876743ffd109ace7cabf4aa6bcbd93ba6460a55de51d5d85a4",
+        "text_file": "translations/m041-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног издања из 1867.",
+        "source_url": "https://archive.org/details/glasniks21srpsuoft/page/n166/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену.",
+        "review_status": "Потребна независна филолошка провера; историјски етноними и верски називи пренети према извору."
+      },
+      {
+        "id": "m041-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "9099a222f718760548bd0429fd0b6c57666929b1dbe81baf8fcc73b1e47c730a",
+        "text_sha256": "9541a9b21c1a4d2fe899623fae0642abfe0ed77a349f607c99b117f3dcc4cf47",
+        "text_file": "translations/m041-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног издања из 1867.",
+        "source_url": "https://archive.org/details/glasniks21srpsuoft/page/n166/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену.",
+        "review_status": "Потребна независна филолошка провера; историјски етноними и верски називи пренети према извору."
+      }
+    ]
   },
   {
     "number": 42,
@@ -5431,6 +5461,28 @@
     "source_pdf_sha256": "ec195f3d441e3685ddcb5516fa91d8a74d4132e0731be5fd616153d4efc2719d"
   },
   {
+    "number": 166,
+    "id": "m166",
+    "title_sr": "Слово о светом кнезу Лазару (непознати Раваничанин)",
+    "author_sr": "Непознати раванички монах",
+    "date": "крај XIV века (издање према рукопису XVII века)",
+    "original_language": "српскословенски",
+    "category": "Похвале и слова",
+    "source_edition": "Алекса Вукомановић, „О кнезу Лазару. Из рукописа XVII века кои е у подписанога“, Гласник Друштва србске словесности XI, Београд 1859, стр. 108–118",
+    "source_url": "https://archive.org/details/glasniks11srpsuoft",
+    "source_page": "https://archive.org/details/glasniks11srpsuoft/page/108/mode/2up",
+    "rights": "Јавни домен: историјски текст и издање 1859. (приређивач †1859); без факсимила.",
+    "status": "hosted",
+    "text_file": "texts/m166.txt",
+    "text_sha256": "1b2202dc791bd206d7db93d51fbbf1b694d28fab05fdf6a21a89aeaa31b5f019",
+    "notes_sr": "Цео текст од литургијског заглавља 15. јуна до завршног амин, ручно пренет према свих 11 штампаних страница. Ово дело непознатог Раваничанина није Данилово Слово о кнезу Лазару. Задржано издавачко означавање нејасних места и бројеви; типографски знаци приближно пренети Unicode графемама. Историјске и бројчане тврдње су сведочанство текста, не потврђени историјски подаци. Потребна независна филолошка колација.",
+    "source_sha256": "16efcdbe8f8d5f5955edf8dfbfcc6cf9c2afabaed9cc82ff46e8be2b12d73f47",
+    "transcription_status": "working_transcription",
+    "bcp47": "cu",
+    "words": 2394,
+    "source_pdf_sha256": "16efcdbe8f8d5f5955edf8dfbfcc6cf9c2afabaed9cc82ff46e8be2b12d73f47"
+  },
+  {
     "id": "m205",
     "number": 205,
     "title_sr": "Повеља краља Милутина Дубровнику о међусобним односима (Врхлаб, 14. септембар 1302)",
@@ -5586,7 +5638,7 @@
       "from-iso": "1314-02",
       "to-iso": "1318-02"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. Ово је текст преузет из наведеног издања, не нови критички препис. Извор MeSeCA наводи тешко оштећење рукописа: изгубљен горњи леви део, веће рупе и избледео средишњи текст. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
@@ -5649,7 +5701,9 @@
         "sr": "Посебне обавезе у натури; прецизно значење треба проверити.",
         "en": "Specific obligations in kind; the precise meanings require review."
       }
-    ]
+    ],
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m211",
@@ -5676,12 +5730,102 @@
       "from-iso": "1308",
       "to-iso": "1314-02"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Извор MeSeCA наводи тешко оштећење рукописа и готово нечитљиве делове. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 700
+    "words": 700,
+    "completeness": "extant_witness",
+    "full_document": false,
+    "translations": [
+      {
+        "id": "m211-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "b7ca613d09cefd99d04a67846d632cd12e9aa3c9ea554b014b0bbab33a82d4b9",
+        "text_sha256": "bb62f0daebef01a5338ef4448af7a99880cb8300c180c641c6a558facbea62df",
+        "text_file": "translations/m211-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.11. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.11",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            12
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            32,
+            38
+          ],
+          [
+            39,
+            52
+          ]
+        ]
+      },
+      {
+        "id": "m211-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "b7ca613d09cefd99d04a67846d632cd12e9aa3c9ea554b014b0bbab33a82d4b9",
+        "text_sha256": "aef80d4e27aacaae1f9dc1de0d29be71dad11ca702abd028f337122fe916a772",
+        "text_file": "translations/m211-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.11. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.11",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            12
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            32,
+            38
+          ],
+          [
+            39,
+            52
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "лакуне",
+        "sr": "Овај рукопис је оштећен; научне реконструкције означене у извору угластим заградама сачуване су у преводу по смислу, а непрочитани фрагменти остају са тачкама.",
+        "en": "This manuscript is damaged; scholarly restorations in brackets are signalled by sense in the translation and unread fragments remain ellipses."
+      }
+    ]
   },
   {
     "id": "m212",
@@ -5708,12 +5852,92 @@
       "from-iso": "1317-05",
       "to-iso": "1321-10"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Крај исправе, са завршним формулама, није сачуван. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 650
+    "words": 650,
+    "completeness": "extant_witness",
+    "full_document": false,
+    "translations": [
+      {
+        "id": "m212-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "87563f64b2777a5996cbfa747cd162c6d70ecb9d798bdef9f7b6c9e874d862da",
+        "text_sha256": "a87a76b3477b1454324c89c3f345093ff439e6d7fef03c0bebfb13e1d1def6e3",
+        "text_file": "translations/m212-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.12. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.12",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            29
+          ],
+          [
+            30,
+            50
+          ],
+          [
+            51,
+            64
+          ]
+        ]
+      },
+      {
+        "id": "m212-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "87563f64b2777a5996cbfa747cd162c6d70ecb9d798bdef9f7b6c9e874d862da",
+        "text_sha256": "3d1a66f343137fb1d39e344a88919679385e07f7205d1690510b2a93bad7fe87",
+        "text_file": "translations/m212-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.12. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.12",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            29
+          ],
+          [
+            30,
+            50
+          ],
+          [
+            51,
+            64
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 51,
+        "term": "врховина; бир",
+        "sr": "Епископске дажбине и приходи; тачну локалну употребу треба проверити.",
+        "en": "Episcopal dues and revenues; the precise local usage requires review."
+      },
+      {
+        "source_index": 64,
+        "term": "Стефана Уроша трећега",
+        "sr": "Завршна напомена сведока именује Уроша Трећег, за разлику од самопредстављања Урош Други у телу текста; следити текст, не уједначавати.",
+        "en": "The closing witness note names Uroš the Third, whereas the body identifies Uroš the Second; the translation preserves this discrepancy."
+      }
+    ]
   },
   {
     "id": "m216",
@@ -5744,7 +5968,71 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 1049
+    "words": 1049,
+    "translations": [
+      {
+        "id": "m216-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "27e44581df39d9f761a638e24db074fb58a159335e3b4591eba59e7d0e6b65d4",
+        "text_sha256": "49600c552627a255740bccfc608fdb1acde0fc5f26613fde57ee748214d8d28b",
+        "text_file": "translations/m216-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.16. Transcription from original manuscript: Pavle Nikolić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.16",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      },
+      {
+        "id": "m216-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "27e44581df39d9f761a638e24db074fb58a159335e3b4591eba59e7d0e6b65d4",
+        "text_sha256": "41d6d93e3b8d015c6e0ea24a605abef4f4a3bdfb016af8718bd19acc60f658d9",
+        "text_file": "translations/m216-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.16. Transcription from original manuscript: Pavle Nikolić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.16",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "нејасна читања",
+        "sr": "На неколико места синтакса молитвеног увода је нејасна. Недостаци нису допуњени претпостављеним читањем.",
+        "en": "Several syntactic points of the devotional proem are unclear. No conjectural reading is supplied."
+      },
+      {
+        "source_index": 1,
+        "term": "уљаник",
+        "sr": "Пчелињак са људима задуженим за пчеларство.",
+        "en": "An apiary with persons charged with beekeeping."
+      },
+      {
+        "source_index": 1,
+        "term": "Власи; парици",
+        "sr": "Правне и друштвене категорије у средњовековној исправи; не треба их без провере изједначити са савременим етничким појмовима.",
+        "en": "Legal and social categories in the medieval charter; not automatically equivalent to modern ethnic labels."
+      },
+      {
+        "source_index": 3,
+        "term": "година",
+        "sr": "Цифре сведока нису поуздано разјашњене у читљивом преносу; каталошко датовање око 1298. не мења изворни запис.",
+        "en": "The numerals in the witness are not reliably resolved in the readable transcription; catalogue dating circa 1298 does not replace the source reading."
+      }
+    ]
   },
   {
     "id": "m217",
@@ -5775,7 +6063,65 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 740
+    "words": 740,
+    "translations": [
+      {
+        "id": "m217-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "31134660eed235afcb41aa817041afa2264a7238708e96d556bf10fe75fe3d28",
+        "text_sha256": "4d12885afe1a7701325c5862109760d47c55b9f18abaf23cc3022eb343ba6e1c",
+        "text_file": "translations/m217-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.17. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.17",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      },
+      {
+        "id": "m217-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "31134660eed235afcb41aa817041afa2264a7238708e96d556bf10fe75fe3d28",
+        "text_sha256": "2c771d946f8d284d142a3095b331e2261f9f5d9426842e22300230c1743cda77",
+        "text_file": "translations/m217-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.17. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.17",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "послух",
+        "sr": "Сведочење, сведок или накнада везана за сведочење у средњовековном праву; контекст указује на новчани износ.",
+        "en": "Testimony, a witness, or an associated fee in medieval law; the context specifies a monetary amount."
+      },
+      {
+        "source_index": 1,
+        "term": "подвода",
+        "sr": "Обично обавеза превоза; овај одломак није сасвим јасан.",
+        "en": "Usually a transport obligation; the passage is not fully clear."
+      },
+      {
+        "source_index": 1,
+        "term": "Шт ... неска глава",
+        "sr": "Непрочитани део топонима остављен је без допуне.",
+        "en": "The unread portion of the place name is left unreconstructed."
+      }
+    ]
   },
   {
     "id": "m218",
@@ -5802,12 +6148,14 @@
       "from-iso": "1299/09/01",
       "to-iso": "1300/08/31"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: аутентичан препис. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: аутентичан препис. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. Ово је текст преузет из наведеног издања, не нови критички препис. Сведочанство је сачувано у три фрагмента; објављена транскрипција обухвата расположиве делове. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 6305
+    "words": 6305,
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m219",
@@ -5838,7 +6186,65 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 712
+    "words": 712,
+    "translations": [
+      {
+        "id": "m219-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "e0d7cd1179aa00cd73ba54ac68b15f6f089f01137677c3a4d30fb2523592ea46",
+        "text_sha256": "6228483c99482ae014d54b26888e42348906ba35a65724a032cd09f36b598d06",
+        "text_file": "translations/m219-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.19. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.19",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      },
+      {
+        "id": "m219-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "e0d7cd1179aa00cd73ba54ac68b15f6f089f01137677c3a4d30fb2523592ea46",
+        "text_sha256": "aac141526000e75f850f679a95a3e42ee223d4151fa1af71dd0a9b8f9c9a5082",
+        "text_file": "translations/m219-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.19. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.19",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "line",
+        "source_ranges": []
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "протосеваст",
+        "sr": "Високо византијско дворско достојанство.",
+        "en": "A high Byzantine court dignity."
+      },
+      {
+        "source_index": 0,
+        "term": "кабал; зевгарија",
+        "sr": "Историјске мере за земљу или њен принос, без претварања у савремене јединице.",
+        "en": "Historical units of land or its yield; not converted to modern units."
+      },
+      {
+        "source_index": 0,
+        "term": "отроци; парици",
+        "sr": "Две категорије зависног становништва у средњовековним поседима; њихов правни положај није изједначен.",
+        "en": "Two categories of dependent inhabitants on medieval estates, with distinct legal statuses."
+      }
+    ]
   },
   {
     "id": "m220",
@@ -6111,7 +6517,95 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 461
+    "words": 461,
+    "translations": [
+      {
+        "id": "m228-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "71f499c6b232641984b950deda16c63c902a2834636645021a080c2d307672af",
+        "text_sha256": "091e4e7a9ccee8db4344ed7452713d978e3dd33038fb95eea4f3594de04d093f",
+        "text_file": "translations/m228-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.28. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.28",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            43,
+            45
+          ]
+        ]
+      },
+      {
+        "id": "m228-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "71f499c6b232641984b950deda16c63c902a2834636645021a080c2d307672af",
+        "text_sha256": "6d38c1780577397b04f4458e1c3c8f8a8c521da35d20099d418c30f57ae9e05c",
+        "text_file": "translations/m228-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.28. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.28",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            6
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            43,
+            45
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 19,
+        "term": "међе",
+        "sr": "Топоними су пренети по извору, не претпоставља се њихова савремена идентификација.",
+        "en": "Toponyms follow the source without conjectural modern identification."
+      }
+    ]
   },
   {
     "id": "m230",
@@ -6228,12 +6722,86 @@
     "source_date_iso": {
       "when-iso": "1326-03-25"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. У извору су описани недостајући делови на ивицама и прегибима пергамента. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 366
+    "words": 366,
+    "completeness": "extant_witness",
+    "full_document": false,
+    "translations": [
+      {
+        "id": "m237-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "311b8a28cd38c17494b1ea7032f38d74d29fc6bef7ed5d1e1b0541f5933ee026",
+        "text_sha256": "e3a482b56b6f05ad7f150c08f7eb1b61704038d47a30c0b45e71f69ec0bb2750",
+        "text_file": "translations/m237-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.37. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.37",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            14
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            27,
+            30
+          ]
+        ]
+      },
+      {
+        "id": "m237-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "311b8a28cd38c17494b1ea7032f38d74d29fc6bef7ed5d1e1b0541f5933ee026",
+        "text_sha256": "3dddb00c654eae8a2f478ec77baf9b99c5f49e50f3d4cd1c30451f5fee3fb5d4",
+        "text_file": "translations/m237-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.37. TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.37",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            14
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            27,
+            30
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "[...]",
+        "sr": "Изворне лакуне нису реконструисане.",
+        "en": "Source lacunae have not been reconstructed."
+      }
+    ]
   },
   {
     "id": "m238",
@@ -6442,12 +7010,14 @@
     "source_date_iso": {
       "notAfter-iso": "1331-08"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. Извор наводи да је рукопис изгубљен; овде се објављује доступно научно издање текста. Засебна хрисовуља у групи Дечанских хрисовуља; не представља све дечанске хрисовуље. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. Извор наводи да је рукопис изгубљен; овде се објављује доступно научно издање текста. Засебна хрисовуља у групи Дечанских хрисовуља; не представља све дечанске хрисовуље. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. У рукопису недостају листови 2, 3, 6 и 7. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": "m066",
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 19582
+    "words": 19582,
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m250",
@@ -6510,7 +7080,87 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 173
+    "words": 173,
+    "translations": [
+      {
+        "id": "m251-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "2b337c731ab560fc613042fdc701bdc3985067f3a85491e2d36fefd69dfa1d84",
+        "text_sha256": "9483cd2c8872810c92200883f348786ed9c0e7a5bc8001b8385c94e6a8dd65c2",
+        "text_file": "translations/m251-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.51. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.51",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            19,
+            23
+          ]
+        ]
+      },
+      {
+        "id": "m251-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "2b337c731ab560fc613042fdc701bdc3985067f3a85491e2d36fefd69dfa1d84",
+        "text_sha256": "a722ce08b597d6bb74f7380aa1e1ce41fd62dfa1772cc62a0502f0cfaed0b1b2",
+        "text_file": "translations/m251-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.51. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.51",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            19,
+            23
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 2,
+        "term": "Маланин Каљ",
+        "sr": "Топоним пренет по облику у извору, без неосноване савремене идентификације.",
+        "en": "The place name follows the source form without unverified modern identification."
+      }
+    ]
   },
   {
     "id": "m252",
@@ -6574,7 +7224,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 508
+    "words": 508,
+    "translations": [
+      {
+        "id": "m253-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "b9691511c160f982b7ba6880220353a29ef3364c453dca7c0f2fbacfb90d8da5",
+        "text_sha256": "f090d3df4adbcf5d3771eebf9d98a3f69616871278378c20fbc7a5b57c315cef",
+        "text_file": "translations/m253-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.53. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.53",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m253-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "b9691511c160f982b7ba6880220353a29ef3364c453dca7c0f2fbacfb90d8da5",
+        "text_sha256": "a5b78a8f59eb4ca722d5d39eea9cc241868c9dbb4e2553d145bb76439b92fd6f",
+        "text_file": "translations/m253-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.53. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.53",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "гуменштина; митат; понос; стас",
+        "sr": "Историјски називи дажбина и поседа пренети су без неоснованог прерачунавања или уједначавања.",
+        "en": "Historical names of obligations and landholdings, retained without conjectural conversion or standardisation."
+      }
+    ]
   },
   {
     "id": "m254",
@@ -6600,12 +7322,14 @@
     "source_date_iso": {
       "when-iso": "1343-10-25"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: аутентичан препис. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: аутентичан препис. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Крај исправе није сачуван, текст се прекида у санкцији. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 791
+    "words": 791,
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m255",
@@ -7173,12 +7897,14 @@
       "from-iso": "1343",
       "to-iso": "1345"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. У TEI заглављу није посебно именован транскриптор; наведени су одговорни за кодирање и издавач. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Почетак и крај су оштећени, у тексту има више лакуна. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 1830
+    "words": 1830,
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m284",
@@ -7240,7 +7966,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 303
+    "words": 303,
+    "translations": [
+      {
+        "id": "m289-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "f5e8458f3ea563f3ab4cd7c81df41bfc202d1addec79e73aa334e895da4d9377",
+        "text_sha256": "236ce718d960617714c6d706a6bc37bd2ab4f1354965879ed6e5b7ea86b9ce6f",
+        "text_file": "translations/m289-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.89. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.89",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "m289-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "f5e8458f3ea563f3ab4cd7c81df41bfc202d1addec79e73aa334e895da4d9377",
+        "text_sha256": "2e315f375c6e6c9a918b40957475bb9c87abec586c04bb7b81e48baf1bbea8e5",
+        "text_file": "translations/m289-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.89. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.89",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 2,
+        "term": "VIM VIIIC LIIIIO",
+        "sr": "Запис бројева на полеђини је нејасан у преносу; није претворен у датумацију.",
+        "en": "The numerals in the endorsement are unclear in the transcription and have not been converted to a date."
+      }
+    ]
   },
   {
     "id": "m295",
@@ -7299,12 +8097,14 @@
     "source_date_iso": {
       "when-iso": "1347-01-18"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Доњи крај исправе и поједини делови редова недостају. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 562
+    "words": 562,
+    "completeness": "extant_witness",
+    "full_document": false
   },
   {
     "id": "m307",
@@ -7718,7 +8518,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 400
+    "words": 400,
+    "translations": [
+      {
+        "id": "m341-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "eef9bbcb211da89a7e072036e6bbbe7400977b5c8ffcda2539222bf819e1b8aa",
+        "text_sha256": "3ec56b818f2e1f1f49cecb0bc3b0fa9c440691098ccfce40bf21d43ad11262ec",
+        "text_file": "translations/m341-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.141. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.141",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m341-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "eef9bbcb211da89a7e072036e6bbbe7400977b5c8ffcda2539222bf819e1b8aa",
+        "text_sha256": "e240c3bb7032db5933bbdab64f62596d8f8de6e21ad9150cef1e07dbb1b820fa",
+        "text_file": "translations/m341-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.141. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.141",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "сок; копрена; чабар; седица",
+        "sr": "Историјске дажбине и работе чији се тачан облик не претпоставља.",
+        "en": "Historical dues and services whose exact forms are not conjectured."
+      }
+    ]
   },
   {
     "id": "m343",
@@ -7909,7 +8781,87 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 428
+    "words": 428,
+    "translations": [
+      {
+        "id": "m352-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "169b72e19baeae5c0a7bd4df8566fef3b9eee179c98d4e7512457eda29972ef8",
+        "text_sha256": "4fc09ad244ff32575d39d3a7bada10af1bf9cff14b93904df6894e24d1af049b",
+        "text_file": "translations/m352-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.152. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.152",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "m352-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "169b72e19baeae5c0a7bd4df8566fef3b9eee179c98d4e7512457eda29972ef8",
+        "text_sha256": "1f271e862e44c3a032bffb89e0299b539b2de04c252642598e328238955c58d4",
+        "text_file": "translations/m352-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.152. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.152",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "самоседмо",
+        "sr": "Накнада у седмострукој вредности.",
+        "en": "Compensation at seven times the value."
+      }
+    ]
   },
   {
     "id": "m353",
@@ -7940,7 +8892,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 237
+    "words": 237,
+    "translations": [
+      {
+        "id": "m353-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "fb19bb2a7c340d8642bd12e37e8dc70a5215754be69c76d62dd9bab94d74bc1b",
+        "text_sha256": "31859ca79554fdf0641e75c024ca464f239d05e08b2288dabe4af1ebdebc73e3",
+        "text_file": "translations/m353-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.153. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.153",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m353-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "fb19bb2a7c340d8642bd12e37e8dc70a5215754be69c76d62dd9bab94d74bc1b",
+        "text_sha256": "ec91b75e071d9d987cd150634ac243d450f0ffd50b65fb798f9b711bf8dfafba",
+        "text_file": "translations/m353-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.153. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.153",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Басета и Трипета",
+        "sr": "Лична имена из исправе; статус израза „укюкнию“ захтева филолошку проверу.",
+        "en": "Names from the charter; the exact interpretation of the term ukjukniju requires philological review."
+      }
+    ]
   },
   {
     "id": "m354",
@@ -7971,7 +8995,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 415
+    "words": 415,
+    "translations": [
+      {
+        "id": "m354-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "3cabe7d346244552eda7700bc10693c4be250041a9d260017d6153a2aaf7ca50",
+        "text_sha256": "d1d7b11ceb79ad78f79d53c7cf0a5bdb081d2c675252eb70c2e62e509576c92f",
+        "text_file": "translations/m354-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.154. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.154",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m354-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "3cabe7d346244552eda7700bc10693c4be250041a9d260017d6153a2aaf7ca50",
+        "text_sha256": "dfccc9e4bb188823ed972b7578c9d361fdd950958a4c42228529a2d0bb05b954",
+        "text_file": "translations/m354-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.154. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.154",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Велики дан",
+        "sr": "У овом контексту Васкрс.",
+        "en": "Easter in this context."
+      }
+    ]
   },
   {
     "id": "m355",
@@ -8033,7 +9129,87 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 434
+    "words": 434,
+    "translations": [
+      {
+        "id": "m356-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "956d177462cde771549b0601a607d5ffe3f28ed0ccf58155056c350d18d89764",
+        "text_sha256": "aa9f30fcea0f929bf53a1db35a1b6db28eadbe2c613e05f4cff3ceceabac8042",
+        "text_file": "translations/m356-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.156. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.156",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "m356-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "956d177462cde771549b0601a607d5ffe3f28ed0ccf58155056c350d18d89764",
+        "text_sha256": "ae73d22b856ddac57fd1f6e05b089fe0b7c6dd4fdfe16c3a4698fd498d264980",
+        "text_file": "translations/m356-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.156. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.156",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 3,
+        "term": "1337",
+        "sr": "Каснији италијански запис наводи 1337, а сама повеља 6865 (1357); оба податка су сачувана.",
+        "en": "The later Italian endorsement gives 1337, while the charter itself gives year 6865 (1357); both readings are retained."
+      }
+    ]
   },
   {
     "id": "m358",
@@ -8096,7 +9272,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 374
+    "words": 374,
+    "translations": [
+      {
+        "id": "m359-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "19291eb6fb08134eae4701dc06568abac88b220aed65a291fe3b26050dd2c14d",
+        "text_sha256": "555684c59cc10c1d8095d0d5303beb4e7612527d9d80040d927d7efe06a90b8f",
+        "text_file": "translations/m359-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.159. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.159",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m359-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "19291eb6fb08134eae4701dc06568abac88b220aed65a291fe3b26050dd2c14d",
+        "text_sha256": "c8314ed034d11bbfb3831d1b5c26145723243394b53da25981f66aa1f01fed2b",
+        "text_file": "translations/m359-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.159. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.159",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "кивернија",
+        "sr": "Издржавање, обезбеђивање животних потреба монаха.",
+        "en": "Maintenance or provision for a monk’s needs."
+      }
+    ]
   },
   {
     "id": "m362",
@@ -8158,7 +9406,79 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 372
+    "words": 372,
+    "translations": [
+      {
+        "id": "m363-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "6599eb55f5bd40fe5846da2e26967973f05bcb62819eebd733e926b5002b78ae",
+        "text_sha256": "3cd077c3905035326d0b0798c68b92ab57a9b4ff2cd539e30255e4b704cec60e",
+        "text_file": "translations/m363-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.163. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.163",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "m363-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "6599eb55f5bd40fe5846da2e26967973f05bcb62819eebd733e926b5002b78ae",
+        "text_sha256": "05a60d281ac46bfc8f032caf5949aa3b832e30a5c00ab4f12014b1db463cfaf5",
+        "text_file": "translations/m363-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.163. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.163",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "топоними",
+        "sr": "Имена села и службена звања пренета су по извору; не уједначавају се без проверене идентификације.",
+        "en": "Village names and offices follow the source; no uncertain modern identifications are imposed."
+      }
+    ]
   },
   {
     "id": "m364",
@@ -8189,7 +9509,87 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 454
+    "words": 454,
+    "translations": [
+      {
+        "id": "m364-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "028063f93e03514e8f17cf5a377a1f3d1d5fe9a288a444d380906fc35ed6f136",
+        "text_sha256": "faf0a6104dd1af874b812e022bdb22ddb3112c9c030e2c99243f36352428fca3",
+        "text_file": "translations/m364-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.164. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.164",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "m364-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "028063f93e03514e8f17cf5a377a1f3d1d5fe9a288a444d380906fc35ed6f136",
+        "text_sha256": "82043e9d3393793f1add85c03daa9ac7ed1e222d32617c722b5984a64ca240a1",
+        "text_file": "translations/m364-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.164. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.164",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "Худини / Житије",
+        "sr": "Нејасни део читања; имена нису исправљана нагађањем.",
+        "en": "An unclear passage; the names are not emended conjecturally."
+      }
+    ]
   },
   {
     "id": "m365",
@@ -8277,12 +9677,78 @@
     "source_date_iso": {
       "when-iso": "1349-09-20"
     },
-    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис.",
+    "notes_sr": "Цео текст објављене научне транскрипције MeSeCA, без сажимања. Уклоњене су XML ознаке и нетекстуални описи слика; редови и ознаке оштећења из извора сачувани су у тексту. Сведок: оригинал. На местима оштећења задржане су празнине и уреднички знаци извора. Ово је текст преузет из наведеног издања, не нови критички препис. Велики део текста на левој страни је откинут. Обухваћен је цео објављени сачувани сведок, не изгубљени изворни текст.",
     "related_url": null,
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 144
+    "words": 144,
+    "completeness": "extant_witness",
+    "full_document": false,
+    "translations": [
+      {
+        "id": "m369-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "ef387300fc1125b7249ce022d1ca148a5b114f8f6020334b96008f04d75bf947",
+        "text_sha256": "f96d4c81adc1366e202eb70f16d9d65dafea09a3412d960db4cf0657f84eb543",
+        "text_file": "translations/m369-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.169. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.169",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "m369-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "ef387300fc1125b7249ce022d1ca148a5b114f8f6020334b96008f04d75bf947",
+        "text_sha256": "f009dabf66e03c665501e19abde15c98e0aabc081cf6a3741f039bc34482654f",
+        "text_file": "translations/m369-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.169. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.169",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "[...]",
+        "sr": "Лакуне сведока задржане су; не допуњава се изгубљени текст.",
+        "en": "The witness’s lacunae are retained without reconstruction."
+      }
+    ]
   },
   {
     "id": "m371",
@@ -8314,6 +9780,76 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 200
+    "words": 200,
+    "translations": [
+      {
+        "id": "m371-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "ab23d73361d51d0531c01db00c62839406614ec1b4c379cc90a4544dfd68bc50",
+        "text_sha256": "52333134747e56a0c9c0870d12273b040f881e586de5b1de9bfe3af4ea2fc396",
+        "text_file": "translations/m371-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.171. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.171",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "m371-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "ab23d73361d51d0531c01db00c62839406614ec1b4c379cc90a4544dfd68bc50",
+        "text_sha256": "001cf268e916d22a88b060df557c35fc821c04d27c904e3f9f9396b9ab08f55e",
+        "text_file": "translations/m371-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.171. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.171",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; direct bilingual translations of the MeSeCA transcription; noncommercial use with attribution.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "review_status": "Потребна независна филолошка провера. Преведен је сав сачувани текст, без реконструкције изгубљених делова.",
+        "alignment": "proportional",
+        "source_ranges": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "иномистро",
+        "sr": "Нејасан историјски назив дажбине или права; остављен у изворном облику.",
+        "en": "An unclear historical term for a due or right, retained in the source form."
+      },
+      {
+        "source_index": 0,
+        "term": "стариник",
+        "sr": "Месни човек који познаје међе и учествује у њиховом утврђивању.",
+        "en": "A local elder familiar with boundaries, taking part in establishing them."
+      }
+    ]
   }
 ]
