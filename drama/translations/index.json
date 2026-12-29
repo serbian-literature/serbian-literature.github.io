@@ -1307,5 +1307,23 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=6508 ; https://snp.org.rs/enciklopedija/?p=15984 ; https://sr.wikisource.org/w/index.php?oldid=70692 ; https://sr.wikisource.org/w/index.php?oldid=70693",
     "source_revision": "70693; 70692, 70695, 70696, 70697, 70698, 70699"
+  },
+  "d2-b7f0f19e7fb6c": {
+    "path": "translations/d2-b7f0f19e7fb6c.en.txt",
+    "source_sha256": "a4b7a3bf77f847efb26a95a65eed4299121a91d24fa8bbe845d96d20dd11cb37",
+    "translation_sha256": "69c22e278ee4f834ef84d115269af426461797e4977b0c39632b147809238348",
+    "lines": 501,
+    "segments": 501,
+    "words": 12086,
+    "source_words": 10225,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation of all lines of the pinned hosted Wikisource transcription, including title, cast, all five acts, dialogue and stage directions. No external translation provider.",
+    "review_status": "AI revised against exact hosted modernized Wikisource witness. Historical 1843 BMS scan title, cast, all five act boundaries and final dialogue verified directly; no claim of full printed-edition collation or independent human review. The hosted original omits Act II heading (printed p19) but its first scene and opening dialogue are present. Stage-direction placement and modernized orthography differ from print; no missing heading or inferred wording has been added to the translation. Historical original left unchanged.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=71686",
+    "source_witness_id": "d2-b7f0f19e7fb6c",
+    "source_license": "Author Jovan Sterija Popović died 1856. Historical first printed edition Belgrade 1843 (BMS 2530, printed pp1–80); hosted Wikisource is a separate CC BY-SA 4.0 digital modernized transcription, not a claim of exact edition identity. Only existing hosted author text translated; no institutional scans reproduced.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2530 ; https://digital.bms.rs/ebiblioteka/pageFlip/reader/index.php?type=publications&id=2530&m=2#page/5/mode/2up ; https://snp.org.rs/enciklopedija/?p=17253 ; https://sr.wikisource.org/w/index.php?oldid=71686",
+    "source_revision": "71686; child revisions 45601, 45603, 45607, 45608, 45609, 45610, 45612, 45613, 45614, 45615, 45617, 45619, 45620, 45622, 45625, 45626, 45627, 45629, 45631, 45632, 45633, 45636, 45637, 45638, 45639, 45641, 45642, 45643, 45644, 45645, 45653, 45649, 45650, 45655, 45648, 45651, 45647, 45646"
   }
 }
