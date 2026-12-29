@@ -1271,5 +1271,23 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=18995 ; https://sr.wikisource.org/w/index.php?oldid=56601",
     "source_revision": "56601; child page revisions 56604, 63991, 63992, 63993, 63994, 64003, 63995, 64002, 63996, 64001, 63997, 64000, 63998, 63999, 63960"
+  },
+  "d2-557b42cf3c338": {
+    "path": "translations/d2-557b42cf3c338.en.txt",
+    "source_sha256": "55944463cea6b863e7864fa61a6c32b61fec558f6e939cdf0786feb6aa817819",
+    "translation_sha256": "6adbd248f97cf7a44e4246fafa30af4eabf53b4165588b1eae33f8331727e6b8",
+    "lines": 1332,
+    "segments": 1332,
+    "words": 8043,
+    "source_words": 6748,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic verse meaning translation, exact line alignment of the complete prologue, cast, dramatic dialogue and stage directions; no external translation provider. Not a rhyme-and-metre prepev.",
+    "review_status": "AI revised against exact hosted Wikisource transcription; no independent human philological review or full printed-witness collation. Source OCR ambiguities interpreted only when recoverable from context; ambiguous question-mark lines retained. Original witness unchanged.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=72331",
+    "source_witness_id": "d2-557b42cf3c338",
+    "source_license": "Author Milutin Bojić died 1917. First publication in Srpski književni glasnik, 1912, documented by the Serbian National Theatre encyclopedia and historical scholarship. Hosted Wikisource transcription CC BY-SA 4.0.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://snp.org.rs/enciklopedija/?p=1435 ; https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=42 ; https://sr.wikisource.org/w/index.php?oldid=72331",
+    "source_revision": "72331"
   }
 }
