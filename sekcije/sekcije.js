@@ -60,7 +60,7 @@ const act={
  drama(k,t){cx.fillStyle='#0d0a0b';cx.fillRect(0,0,W,H);bit(0,0,W,H);cx.save();cx.globalCompositeOperation='screen';const x=m.on>.02?m.ax:W*(.42+.1*Math.sin(t/3100)),y=m.on>.02?m.ay:H*.42;mask(rad(x,y,H*.62,.95),()=>bit(0,0,W,H));cx.restore();
   const n=small.matches?9:16,half=W/2*k*1.06;if(half>1)for(const s of [0,1])for(let i=0;i<n;i++){const w0=half/n,xx=s?W-half+i*w0:i*w0;const g=cx.createLinearGradient(xx,0,xx+w0,0);g.addColorStop(0,'#2b0912');g.addColorStop(.45+.1*Math.sin(t/900+i),'#8d2b44');g.addColorStop(1,'#2b0912');cx.fillStyle=g;cx.fillRect(xx-.5,0,w0+1,H)}},
  // писмо се отвара
- epistulae(k){const a=k*1.52,y1=H*.31,y2=H*.68,c=Math.cos(a),s=Math.sin(a);bit(0,y1,W,y2-y1);fold(0,y1,y1,-1,c,s);fold(y2,H,y2,1,c,s);if(k<.96&&k>.004){cx.fillStyle='rgba(35,29,23,.16)';cx.fillRect(0,y1-.5,W,1);cx.fillRect(0,y2-.5,W,1)}},
+ epistulae(k){const a=k*1.28,y1=H*.31,y2=H*.68,c=Math.cos(a),s=Math.sin(a);bit(0,y1,W,y2-y1);fold(0,y1,y1,-1,c,s);fold(y2,H,y2,1,c,s);if(k<.96&&k>.004){cx.fillStyle='rgba(35,29,23,.16)';cx.fillRect(0,y1-.5,W,1);cx.fillRect(0,y2-.5,W,1)}},
  // полица: листови постају књиге
  fabula(k){const n=small.matches?13:30;let sum=0;const w=[];for(let i=0;i<n;i++){const b=mix(1,.45+1.5*rnd(i*3.3),k)*(1+2.2*near((i+.5)/n*W,W*.055)*(1-k*.4));w.push(b);sum+=b}let x=0;for(let i=0;i<n;i++){const ww=w[i]/sum*W,up=mix(L,L*(.42+.55*rnd(i*7.7)),k),dn=mix(H-L,(H-L)*(.16+.1*rnd(i)),k),g=mix(0,3,k)+near(x+ww/2,W*.06)*1.5,cs=(i+.5)/n*W;bit(cs-ww/2,L-up,ww,up+dn,x+g/2,L-up,ww-g,up+dn);if(k<.98){const gr=cx.createLinearGradient(x,0,x+ww,0);gr.addColorStop(0,`rgba(20,12,6,${.3*k+.16*near(x+ww/2,W*.09)})`);gr.addColorStop(.3,'rgba(20,12,6,0)');cx.fillStyle=gr;cx.fillRect(x+g/2,L-up,ww-g,up+dn)}x+=ww}},
  // глас путује кроз слику као кроз струну
@@ -81,7 +81,7 @@ const act={
 };
 function rad(x,y,r,a=1,c='255,255,255'){const g=cx.createRadialGradient(x,y,0,x,y,Math.max(1,r));g.addColorStop(0,`rgba(${c},${a})`);g.addColorStop(.45,`rgba(${c},${a*.55})`);g.addColorStop(1,`rgba(${c},0)`);return g}
 let off=null,G=cx;function mask(g,draw){if(!off)off=document.createElement('canvas');if(off.width!==cv.width||off.height!==cv.height){off.width=cv.width;off.height=cv.height}const o=off.getContext('2d');o.setTransform(1,0,0,1,0,0);o.clearRect(0,0,off.width,off.height);o.setTransform(D,0,0,D,0,0);G=o;draw();G=cx;o.globalCompositeOperation='destination-in';o.fillStyle=g;o.fillRect(0,0,W,H);o.globalCompositeOperation='source-over';cx.save();cx.setTransform(1,0,0,1,0,0);cx.drawImage(off,0,0);cx.restore()}
-function fold(a,b,y,s,c,sn){const n=14,h=(b-a)/n;for(let i=0;i<n;i++){const u0=i/n,u1=(i+1)/n,f=u=>1-sn*.16*u,yy0=y+s*(b-a)*u0*c,yy1=y+s*(b-a)*u1*c,srcY=s<0?b-(i+1)*h:a+i*h,w=W*mix(1,f(u1),1);bit(0,srcY,W,h,(W-w)/2,Math.min(yy0,yy1),w,Math.abs(yy1-yy0)+.7)}if(sn>.01){cx.fillStyle=`rgba(35,20,10,${.42*sn})`;const e=y+s*(b-a)*c,w=W*(1-sn*.16);cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.lineTo((W+w)/2,e);cx.lineTo((W-w)/2,e);cx.fill()}}
+function fold(a,b,y,s,c,sn){const n=14,h=(b-a)/n;for(let i=0;i<n;i++){const u0=i/n,u1=(i+1)/n,f=u=>1-sn*.16*u,yy0=y+s*(b-a)*u0*c,yy1=y+s*(b-a)*u1*c,srcY=s<0?b-(i+1)*h:a+i*h,w=W*mix(1,f(u1),1);bit(0,srcY,W,h,(W-w)/2,Math.min(yy0,yy1),w,Math.abs(yy1-yy0)+.7)}if(sn>.01){cx.fillStyle=`rgba(35,20,10,${.2*sn})`;const e=y+s*(b-a)*c,w=W*(1-sn*.16);cx.beginPath();cx.moveTo(0,y);cx.lineTo(W,y);cx.lineTo((W+w)/2,e);cx.lineTo((W-w)/2,e);cx.fill()}}
 
 // кадар: нагиње се док одлази, а исечци иду својом брзином
 function draw(now){
@@ -93,7 +93,7 @@ function draw(now){
  const mx=m.on*(m.ax/W-.5),a=[[pad*tl*(1.15+mx*.6),H*.035*tl],[W-pad*tl*(1.15-mx*.6),H*.028*tl],[W-pad*tl*(.25+mx*.4),H],[pad*tl*(.25-mx*.4),H]];
  cx.save();if(tl>0){cx.beginPath();a.forEach((c,i)=>i?cx.lineTo(...c):cx.moveTo(...c));cx.closePath();cx.clip()}
  act[K](k,now);cx.restore();
- if(tl>0){cx.strokeStyle=`rgba(35,29,23,${tl})`;cx.lineWidth=1.6;cx.beginPath();cx.moveTo(...a[3]);cx.lineTo(...a[0]);cx.lineTo(...a[1]);cx.lineTo(...a[2]);cx.stroke()}
+ const fr=['acta','drama','mediaevalia','stilus'].includes(K)?tl:tl*Math.max(0,1-k*2.2);if(fr>.01){cx.strokeStyle=`rgba(35,29,23,${fr})`;cx.lineWidth=1.6;cx.beginPath();cx.moveTo(...a[3]);cx.lineTo(...a[0]);cx.lineTo(...a[1]);cx.lineTo(...a[2]);cx.stroke()}
  const lp=calm.matches?1:out(clamp((now-t0)/1300));cx.fillStyle='#c4401f';cx.fillRect(0,Math.round((L-.75)*D)/D,W*lp,1.5);
  if(home&&!calm.matches&&!small.matches&&tl>.02)A.d.forEach((d,i)=>{const e=out(clamp(p*2.6-.18-i*.22)),w=W*.17,h=w*.62,x=i?W-w*.78-W*.012*0-w*.02:w*-.0+W*.018,y=mix(H*1.05,(i?H*.12:H*.3)-p*H*(i?.32:.12),e)+m.on*(m.ay/H-.5)*(i?-14:18),dx=m.on*(m.ax/W-.5)*(i?-26:22);if(e<=0)return;const sw=d[2]*img.width,sh=sw*.62,s=.022*(i?-1:1)*W*.17;cx.save();cx.beginPath();const q4=[[x+dx+s,y],[x+dx+w-s*.3,y+h*.02],[x+dx+w,y+h],[x+dx,y+h*.97]];q4.forEach((c,j)=>j?cx.lineTo(...c):cx.moveTo(...c));cx.closePath();cx.lineWidth=9;cx.strokeStyle='#f4ecda';cx.stroke();cx.save();cx.clip();cx.drawImage(img,clamp(d[0]*img.width-sw/2,0,img.width-sw),clamp(d[1]*img.height-sh/2,0,img.height-sh),sw,sh,x+dx-4,y-4,w+8,h+8);cx.restore();cx.lineWidth=1.6;cx.strokeStyle='#231d17';cx.stroke();cx.restore()});
 }
@@ -122,6 +122,7 @@ function where(){const main=$('main');if(!main)return;
  const hash=decodeURIComponent(location.hash.slice(1)).split('?')[0],text=!h&&(hash.includes('/')&&!/^(o|about|o-projektu)\b/.test(hash)||!!$('.sl-reader-content,.reader,#reader',main));
  root.classList.toggle('sk-home',!!h);root.classList.toggle('sk-list',!h&&!text);root.classList.toggle('sk-text',!h&&text);
  const nk=hash.split('/').slice(0,2).join('/');if(key!==nk&&key!==''){main.classList.remove('sk-turn');void main.offsetWidth;main.classList.add('sk-turn')}key=nk||'.';
+ const hd=$('h1',main);if(hd){const x=hd.getBoundingClientRect().left;if(x>0&&x<innerWidth/2)stage.style.setProperty('--sk-left',Math.round(x+(h?parseFloat(getComputedStyle(hd).fontSize)*.045:0))+'px')}
  windows(main);main.classList.toggle('sk-many',main.getElementsByClassName('sk-card').length>150);wake()}
 const CARDS='.sl-card-frame,.card.available,.card.unavailable,.home-genre,a.card,a.author,a.research-card,.study-card,a.pcard';
 function windows(main){for(const c of $$(CARDS,main))if(!c.querySelector(':scope>.sk-win')){const w=document.createElement('i');w.className='sk-win';w.setAttribute('aria-hidden','true');
