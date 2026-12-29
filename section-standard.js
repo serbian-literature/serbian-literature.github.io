@@ -24,15 +24,37 @@ const saveName=/^(?:сачувано|sačuvano|sacuvano|saved)(?:\s*\(\d+\))?$/i
 const resetName=/^(?:поништи|poništi|ponisti|reset|reset filters|clear filters|clear all|очисти филтере|očisti filtere)$/i;
 const listRoutes=new Set(['dela','pisci','pesme','pesnici','zbirke','letters','authors','mentions','people','pretraga','search','prilozi','periodika','brojevi','saradnici','izdavaci','kratke-forme','pripovetke','pojmovnik','pojmovi','kategorije','corpus','home','pocetna','polemike','registri','stihovi','ranking','rankings','works','statistics','dela-v2']);
 function standardStats(main){
- for(const g of $$('.stats,.corpus-stat-grid,.stats-grid,.statistics-grid',main)){
+ for(const g of $$('.stats,.corpus-stat-grid,.stats-grid,.statistics-grid,.vita-stat-grid',main)){
   const cards=[...g.children].filter(e=>e.matches('.stat,.corpus-stat-card,.stat-card,.statistics-card,.poesia-stat-card')||e.querySelector(':scope > strong,:scope > .stat-content > strong'));
   if(!cards.length||cards.length<2||cards.length!==g.children.length)continue;
   g.classList.add('sl-standard-stats');g.style.setProperty('--sl-stat-count',String(cards.length));for(const c of cards){c.classList.add('sl-standard-stat');for(const n of $$('span,small',c)){const v=text(n),next=v.replace(/^(?:Локални|локални) текстови$/,'Текстови на сајту').replace(/^Lokalni tekstovi$/i,'Tekstovi na sajtu').replace(/^Local texts$/i,'Texts on the site').replace(/^Локални енглески преводи$/i,'Енглески преводи на сајту').replace(/^Lokalni engleski prevodi$/i,'Engleski prevodi na sajtu').replace(/^Local English translations$/i,'English translations on the site');if(next!==v&&n.childElementCount===0)n.textContent=next}}
   if(about()){g.classList.add('sl-about-stats-hidden');g.hidden=true}else if(g.classList.contains('sl-about-stats-hidden')){g.classList.remove('sl-about-stats-hidden');g.hidden=false}
  }
 }
+// Keep the original grid/card markup and event handlers: just toggle visibility.
+const collapsibleState=new WeakMap();let collapsibleId=0;
+function setCollapsible(target,kind){
+ if(target.closest('details')||target.closest('.sl-about-stats-hidden')||collapsibleState.has(target))return;
+ if(kind==='critical'&&target.querySelector(':scope > summary,:scope > .sl-collapse-control'))return;
+ const h=kind==='critical'?target.querySelector(':scope > h2,:scope > h3,:scope > h4'):null;
+ // For critical sections, require a real heading and content, not an inline note or a nested citation.
+ if(kind==='critical'&&(!h||target.children.length<2||target.parentElement.closest('.sl-critical-notes,.critical-notes-card')))return;
+ const b=document.createElement('button');b.type='button';b.className='sl-collapse-control';
+ if(!target.id)target.id='sl-collapse-'+(++collapsibleId);
+ b.setAttribute('aria-controls',target.id);b.setAttribute('aria-expanded','true');
+ const label=()=>kind==='stats'?tr('статистику','statistiku','statistics'):tr('критичке напомене','kritičke napomene','critical notes');
+ const update=()=>{const open=target.dataset.slCollapsed!=='true';b.setAttribute('aria-expanded',String(open));b.textContent=(open?tr('Сакриј','Sakrij','Hide'):tr('Прикажи','Prikaži','Show'))+' '+label()+' '+(open?'−':'+')};
+ b.onclick=()=>{target.dataset.slCollapsed=String(target.dataset.slCollapsed!=='true');update()};
+ target.classList.add(kind==='stats'?'sl-collapsible-stats':'sl-collapsible-critical');
+ if(kind==='stats'){target.insertAdjacentElement('beforebegin',b)}else{h.insertAdjacentElement('afterend',b)}
+ collapsibleState.set(target,b);update()
+}
+function collapsibles(main){
+ if(!about())for(const g of $$('.sl-standard-stats',main))setCollapsible(g,'stats');
+ for(const g of $$('.sl-critical-notes,.critical-notes-card:not(.recording-reader-card)',main))setCollapsible(g,'critical');
+}
 function standardCards(main){
- const groups=$$('.grid,.cards,.edition-grid,.writer-grid,.people-grid,.person-grid,.author-grid,.poem-grid,.work-grid,.catalog-grid,.record-grid,#work-list',main);
+ const groups=$$('.grid,.cards,.vcards,.edition-grid,.writer-grid,.people-grid,.person-grid,.author-grid,.poem-grid,.work-grid,.catalog-grid,.record-grid,#work-list',main);
  for(const g of groups){
   if(g.matches('.sl-standard-stats,.stats,.corpus-stat-grid,.map-grid,.graph-grid')||g.closest('.reader,.reader-card,#reader,.philology-card'))continue;
   const children=[...g.children].filter(e=>e.matches('.sl-card-frame,.edition-card,.pcard,.vcard,.writer-card,.author-card,.person-card,.work-card-shell,.card.link,.category-group,.concept-card'));
@@ -147,7 +169,7 @@ function backTop(){if(!topButton){topButton=document.createElement('button');top
  topButton.hidden=window.scrollY<600||document.documentElement.scrollHeight<1800||!!$('.split-panel:focus-within,.side-panel:focus-within');
 }
 function refresh(){
- const main=$('main');if(!main)return;root.dataset.slRoute=route();removeDev(main);standardStats(main);standardCards(main);languageHeader();saveControls(main);resetSearch(main);sortRight(main);searchLayout(main);typography(main);margins(main);backTop();
+ const main=$('main');if(!main)return;root.dataset.slRoute=route();removeDev(main);standardStats(main);collapsibles(main);standardCards(main);languageHeader();saveControls(main);resetSearch(main);sortRight(main);searchLayout(main);typography(main);margins(main);backTop();
 }
 let frame=0;function queue(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;refresh()})}
 new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});

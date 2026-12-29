@@ -78,3 +78,10 @@ html.sl-section-standard .sl-painterly-margin.left{left:0}html.sl-section-standa
 }
 @media(max-width:370px){html.sl-section-standard .sl-standard-grid:not(.sl-standard-people){grid-template-columns:minmax(0,1fr)!important}}
 @media(prefers-reduced-motion:reduce){html.sl-section-standard *,html.sl-section-standard *::before,html.sl-section-standard *::after{scroll-behavior:auto!important}}
+
+/* Accessible disclosure controls without reconstructing the section. */
+html.sl-section-standard .sl-collapse-control{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;min-height:40px;border:1px solid var(--sl-line,#c7c3b7);background:var(--sl-sheet,#fffdf8);border-radius:5px;color:var(--sl-accent,#42644b);font:600 .85rem/1.25 Arial,sans-serif;cursor:pointer;margin:9px 0 5px}
+html.sl-section-standard .sl-collapsible-stats[data-sl-collapsed=true]{display:none!important}
+html.sl-section-standard .sl-collapsible-critical[data-sl-collapsed=true] > :not(h2):not(h3):not(h4):not(.sl-collapse-control){display:none!important}
+@media(max-width:760px){html[data-sl-section=stilus] #v2-inspector.v2-inspector-open,html[data-sl-section=vita] #panel.vita-place-open{position:fixed!important;inset:auto 0 0!important;z-index:200!important;width:100%!important;max-width:100%!important;max-height:75dvh!important;overflow-y:auto!important;overscroll-behavior:contain;box-sizing:border-box!important;background:var(--sl-sheet,#fffdf8)!important;border:1px solid var(--sl-line,#c7c3b7)!important;border-radius:12px 12px 0 0!important;box-shadow:0 -8px 32px #241e2533!important;padding:18px!important}
+html[data-sl-section=stilus] #v2-inspector:not(.v2-inspector-open),html[data-sl-section=vita] #panel:not(.vita-place-open){display:none!important}}
