@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-29",
+  "scope": "Independent technical check of published 28 Dec v1.0 and 29 Dec supplements; not independent philological review of all editions or copyright status. New supplements encode only already published bibliography. Catalogue snapshots are pinned and not necessarily the live corpus after future expansion.",
+  "schema": {
+    "name": "TEI P5 4.12.0 Relax NG",
+    "sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48"
+  },
+  "archives": {
+    "public.zip": {
+      "sha256": "efaf27d7f552df46f269752a4dbf0302c2740e88111efd0ac6956fee89d63766",
+      "bytes": 88871502
+    },
+    "supplement.zip": {
+      "sha256": "40a0736e8e18284982554a618a84f1e2d27cd9d30a2c07cfd58f58fc9dafa3b8",
+      "bytes": 1257056
+    },
+    "Serbian_Literature_TEI_Acta_Metadata_Supplement_2026-12-29.zip": {
+      "sha256": "776aa30b8c5534fd3bfebdc24cb304740e5f8076cf88e25537ef9277875a5702",
+      "bytes": 608301
+    },
+    "Serbian_Literature_TEI_Drama_Epistulae_Metadata_Supplement_2026-12-29.zip": {
+      "sha256": "ff0cbe2c195bfa43ccfa053cd27ef975b568e52888e74b79a6591861ecbb0e1a",
+      "bytes": 127137
+    }
+  },
+  "merged": {
+    "catalogue_identities": 14924,
+    "tei_xml_documents": 26331,
+    "documents_with_text": 15928,
+    "metadata_only": 10403,
+    "rights_tracks": {
+      "open": 9460,
+      "metadata": 10403,
+      "noncommercial": 6468
+    },
+    "sections": {
+      "acta": {
+        "catalogue_identities": 594,
+        "xml_documents": 654,
+        "documents_with_text": 0,
+        "metadata_only": 654,
+        "originals_with_text": 0,
+        "translations_with_text": 0
+      },
+      "drama": {
+        "catalogue_identities": 161,
+        "xml_documents": 221,
+        "documents_with_text": 20,
+        "metadata_only": 201,
+        "originals_with_text": 10,
+        "translations_with_text": 10
+      },
+      "epistulae": {
+        "catalogue_identities": 3591,
+        "xml_documents": 5191,
+        "documents_with_text": 109,
+        "metadata_only": 5082,
+        "originals_with_text": 51,
+        "translations_with_text": 58
+      },
+      "fabula": {
+        "catalogue_identities": 383,
+        "xml_documents": 426,
+        "documents_with_text": 267,
+        "metadata_only": 159,
+        "originals_with_text": 224,
+        "translations_with_text": 43
+      },
+      "gens": {
+        "catalogue_identities": 7889,
+        "xml_documents": 14678,
+        "documents_with_text": 12541,
+        "metadata_only": 2137,
+        "originals_with_text": 6269,
+        "translations_with_text": 6272
+      },
+      "poesia": {
+        "catalogue_identities": 1602,
+        "xml_documents": 3862,
+        "documents_with_text": 2791,
+        "metadata_only": 1071,
+        "originals_with_text": 1226,
+        "translations_with_text": 1565
+      },
+      "theoria": {
+        "catalogue_identities": 485,
+        "xml_documents": 1020,
+        "documents_with_text": 188,
+        "metadata_only": 832,
+        "originals_with_text": 103,
+        "translations_with_text": 85
+      },
+      "vita": {
+        "catalogue_identities": 219,
+        "xml_documents": 279,
+        "documents_with_text": 12,
+        "metadata_only": 267,
+        "originals_with_text": 12,
+        "translations_with_text": 0
+      }
+    }
+  },
+  "validation": {
+    "all_xml_passed_relaxng": 26331,
+    "all_xml_sha256_manifest_matches": 26331,
+    "text_payloads_roundtrip_sha256": 15928,
+    "metadata_only_text_bodies_empty": 10403,
+    "duplicate_xml_ids": 0,
+    "unresolved_internal_links": 0,
+    "internal_links_checked_base_and_gens": 71649,
+    "upstream_pinned_text_payload_comparisons_passed": 15504,
+    "upstream_pinned_text_payload_comparisons_total": 15828,
+    "eltec_original_files_payload_sha256_verified_inside_archive": 100,
+    "remaining_independent_upstream_payload_comparisons": 324,
+    "note": "All archive-internal body and manifest hashes are verified; 324 separate upstream file comparisons remained in progress as of this audit. Source edition rights and independent human review are not inferred from valid XML."
+  },
+  "erratum": {
+    "affected_crosswalks": 20,
+    "issue": "Missing availability element in 20 ELTeC crosswalk XML headers; manifests already listed CC BY 4.0.",
+    "verified_licence_source": "https://jerteh.github.io/srpELTeC/",
+    "correction_script": "correct-release.py",
+    "correction_verified": "Corrected 20 headers validated under the same P5 schema; source/body hashes and XML IDs unchanged. The original immutable release remains available; apply the script to a downloaded base ZIP."
+  }
+}
