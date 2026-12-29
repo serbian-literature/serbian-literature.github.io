@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s),h=s=>String(s??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
 const alph='абвгдђежзијклљмнњопрстћуфхцчџш',latn='a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' '),latin=s=>String(s??'').replace(/[А-Яа-яЂђЉљЊњЋћЏџЈј]/gu,c=>{let a=latn[alph.indexOf(c.toLowerCase())]||c;return c===c.toUpperCase()?a[0].toUpperCase()+a.slice(1):a}),norm=s=>latin(s).toLowerCase().replaceAll('đ','dj').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const colors={acta:'#494a45',drama:'#77253b',epistulae:'#5d405f',fabula:'#206865',gens:'#8b3228',poesia:'#345979',theoria:'#365741',vita:'#52508c'},sections=Object.keys(colors),params=new URLSearchParams(location.search);
+const colors={acta:'#494a45',drama:'#77253b',epistulae:'#5d405f',fabula:'#206865',gens:'#8b3228',mediaevalia:'#795331',poesia:'#345979',theoria:'#365741',vita:'#52508c'},sections=Object.keys(colors),params=new URLSearchParams(location.search);
 let lang=params.get('lang')||localStorage.getItem('serbian-literature-lang')||'sr-Cyrl',rows=[],active=new Set(params.getAll('section').filter(s=>sections.includes(s))),limit=48,rev=false,failed=[],loaded=0,started=false,nativeCounts=new Map();
 const tr=(s,e)=>lang==='en'?e:lang==='sr-Latn'?latin(s):s,fmt=n=>n.toLocaleString(lang==='en'?'en':'sr-RS'),cap=s=>s[0].toUpperCase()+s.slice(1);
 window.SLCatalog={latin,norm};

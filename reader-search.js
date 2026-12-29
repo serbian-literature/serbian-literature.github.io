@@ -11,6 +11,7 @@ const configs={
  drama:{routes:['delo'],panes:'#reader article',rows:':scope > p[id^="p"],:scope > .drama-pair[id^="p"]',native:true},
  fabula:{routes:['delo'],panes:'#reader article',rows:':scope > p[id^="p"],:scope > .drama-pair[id^="p"]',native:true},
  vita:{routes:['delo'],panes:'#reader article',rows:':scope > p[id^="p"],:scope > .drama-pair[id^="p"]',native:true},
+ mediaevalia:{routes:['delo'],panes:'#reader article.read-text[data-source-sha256]',rows:':scope > p.passage[id^="p"]'},
  poesia:{routes:['pesma'],panes:'.verse-column[data-col]',rows:'.verse[data-line]'},
  gens:{routes:['delo','pripovetka','kratka-forma'],panes:'.reader .pane,.tale-reader .tale-prose',rows:'.vline[id],p[id],:scope > p:not(.small),:scope > details.riddle-answer > p:first-of-type'},
  stilus:{routes:['tekst'],panes:'#text-body,#v2-text-body',rows:'[data-ph-paragraph]'},
@@ -99,7 +100,7 @@ function getURL(row){
  }else if(section==='epistulae'){
   const v=route(),mode=v[2]||row.lang,tail=v.slice(3).filter((x,i)=>i<2&&['v','pair'].includes(v[3]));
   u.hash=base+'/'+mode+(tail.length?'/'+tail.map(encoded).join('/'):'')+'/'+row.id;
- }else if(section==='stilus'){u.hash=base+(route()[2]==='v2'?'/v2':'')+'/'+encoded(row.id)}else if(config.native){u.hash=base+'/'+row.id;if(section!=='vita')u.searchParams.set('view',row.lang)}
+ }else if(section==='mediaevalia'){const n=row.id.match(/^p(\d+)$/)?.[1];if(!n)return null;const q=new URLSearchParams(location.hash.split('?')[1]||'');q.set('p',n);u.hash=base+'?'+q;}else if(section==='stilus'){u.hash=base+(route()[2]==='v2'?'/v2':'')+'/'+encoded(row.id)}else if(config.native){u.hash=base+'/'+row.id;if(section!=='vita')u.searchParams.set('view',row.lang)}
  else if(periodical)return null;
  return u.href;
 }

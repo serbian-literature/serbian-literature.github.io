@@ -4,7 +4,7 @@
  if(window.SLFacsimileStatus)return;
  window.SLFacsimileStatus=true;
  const section=location.pathname.split('/').filter(Boolean)[0], supported={
- theoria:['delo'],gens:['delo','pripovetka','kratka-forma'],epistulae:['letter'],poesia:['pesma','periodical'],acta:['prilog'],drama:['delo'],vita:['delo'],fabula:['delo']
+ theoria:['delo'],gens:['delo','pripovetka','kratka-forma'],epistulae:['letter'],poesia:['pesma','periodical'],acta:['prilog'],drama:['delo'],vita:['delo'],fabula:['delo'],mediaevalia:['delo']
  };
  if(!supported[section])return;
  const root=document.documentElement,lang=()=>root.lang||'sr-Latn';

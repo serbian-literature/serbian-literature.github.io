@@ -6,7 +6,7 @@
 'use strict';
 if(window.SLPassageCitation)return;
 const section=location.pathname.split('/')[1],periodical=/\/periodika\.html$/.test(location.pathname);
-if(!periodical&&(section==='theoria'||!['poesia','gens','acta','epistulae','drama','fabula','vita','stilus'].includes(section)))return;
+if(!periodical&&(section==='theoria'||!['poesia','gens','acta','epistulae','drama','fabula','vita','stilus','mediaevalia'].includes(section)))return;
 const Q=(s,r=document)=>r.querySelector(s), QA=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const labels=()=>{const l=(document.documentElement.lang||'sr-Latn').toLowerCase(),en=l.startsWith('en'),cy=l.includes('cyrl');return (a,b,c)=>en?c:cy?a:b};
 const route=()=>location.hash.slice(1).split('?')[0].split('/').map(x=>{try{return decodeURIComponent(x)}catch{return x}});
@@ -92,6 +92,7 @@ async function metadata(row){
   if(section==='poesia')return fromPoesia(row,r);
   if(section==='gens')return fromGens(row,r);
   if(section==='acta')return fromActa(row,r)||authority(d?.record);
+  if(section==='mediaevalia'){const w=typeof data!=='undefined'&&Array.isArray(data)?data.find(x=>x.id===r[1]):null,p=row.el.closest('article.read-text');if(!w||w.status!=='hosted'||!p||p.dataset.sourceSha256!==w.text_sha256||!/^[a-f0-9]{64}$/i.test(w.text_sha256||''))return null;return {title:known(w.title_sr),author:known(w.author_sr),edition:objString([w.source_edition,w.source_page].filter(Boolean).join(', ')),source:cleanURL(w.source_url),version:w.text_sha256,isTranslation:false};}
   if(['drama','fabula','vita'].includes(section))return await fromProse(row,r)||authority(d?.record);
   return authority(d?.record);
  }catch{return authority(d?.record)}

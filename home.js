@@ -4,6 +4,7 @@
 const base='art/home/',C='https://commons.wikimedia.org/wiki/File:';
 // id: [сликар, наслов, година, artist, title, запис на Commons, положај исечка]
 const art={
+'miroslav':['САНУ','Мирослављево јеванђеље (снимак, CC BY-SA 4.0)','крај XII века','Serbian Academy of Sciences and Arts','Miroslav Gospel (photograph, CC BY-SA 4.0)','Page_of_Miroslav_Gospel_01.jpg','50% 48%'],
 'anastas-guslar':['Анастас Јовановић','Срби око гуслара','1848','Anastas Jovanović','Serbs around the Guslar','Anastas_Jovanovi%C4%87_Srbi_oko_guslara.jpg','50% 66%'],
 'zetva':['Надежда Петровић','Жетва у Србији','1904','Nadežda Petrović','Harvest in Serbia','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji%2C_1904.jpg','50% 58%'],
 'hilandar':['Милан Миловановић','На обали код Хиландара','1907','Milan Milovanović','On the Coast near Hilandar','Milan_Milovanovi%C4%87_-_On_the_Coast_of_Hilandar_%281907%29.jpg','50% 45%'],
@@ -32,7 +33,7 @@ Object.assign(art,window.SL_ART||{});
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
 const L=()=>document.documentElement.lang,cyr=s=>L()==='sr-Latn'?lat(s):s;
 const still=matchMedia('(prefers-reduced-motion:reduce)'),mouse=matchMedia('(hover:hover) and (pointer:fine)');
-const src=id=>base+id+'.webp',en=()=>L()==='en';
+const src=id=>id==='miroslav'?'/mediaevalia/assets/miroslav-page.webp':base+id+'.webp',en=()=>L()==='en';
 const caption=id=>{const a=art[id];return en()?`${a[3]} · ${a[4]}, ${a[2].replace('XIX век','19th century')}`:cyr(`${a[0]} · ${a[1]}, ${a[2]}${/\d$/.test(a[2])?'.':''}`)};
 function credit(el,id){if(!el)return;el.dataset.art=id;el.textContent=caption(id);const f=art[id][5];if(f)el.href=C+f;else el.href='#o-projektu/slikarstvo';if(f){el.target='_blank';el.rel='noopener'}else{el.removeAttribute('target');el.removeAttribute('rel')}}
 
@@ -102,7 +103,7 @@ addEventListener('resize',sizeBands);
 new MutationObserver(cutBands).observe(groupsBox,{childList:true});
 
 /* Збирке */
-const rooms={acta:'boj-kosovo',drama:'jug-bogdan',letters:'dositej',fabula:'put',gens:'kosovka',rhythmus:'anastas-guslar',poesia:'autoportret',stilus:'hilandar',theoria:'zica',vita:'zetva'};
+const rooms={acta:'boj-kosovo',drama:'jug-bogdan',letters:'dositej',fabula:'put',gens:'kosovka',mediaevalia:'miroslav',rhythmus:'anastas-guslar',poesia:'autoportret',stilus:'hilandar',theoria:'zica',vita:'zetva'};
 const view=$('.gallery .view'),viewCredit=$('.gallery .credit');
 const cards=$$('.projects .card');
 function enter(card,i){const id=rooms[Object.keys(rooms).find(k=>card.classList.contains(k))];if(!id||view.dataset.art===id)return;

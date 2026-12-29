@@ -5,7 +5,7 @@
 'use strict';
 if(window.SLReaderStudy)return;
 const sec=location.pathname.split('/').filter(Boolean)[0];
-if(!['theoria','gens','epistulae','poesia','acta','drama','vita','fabula','stilus'].includes(sec))return;
+if(!['theoria','gens','epistulae','poesia','acta','drama','vita','fabula','stilus','mediaevalia'].includes(sec))return;
 const root=document.documentElement, $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
 const K='sl.reader.v1.study',MARKS='sl.reader.v1.bookmarks',LAST='sl.reader.v1.positions',ANNO='sl.reader.v1.annotations';
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};

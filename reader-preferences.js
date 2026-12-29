@@ -54,6 +54,7 @@ const periodicalPage=/\/periodika\.html$/.test(location.pathname),config=periodi
  drama:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
  vita:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
  fabula:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
+ mediaevalia:{routes:['delo'],host:'#reader',panes:'#reader article.read-text[data-source-sha256]',toolbar:'#reader'},
  stilus:{routes:['tekst'],host:'#text-body,#v2-text-body',panes:'#text-body,#v2-text-body',toolbar:'#text-body,#v2-text-body'}
 }[section];
 if(!config)return;
@@ -110,6 +111,10 @@ async function exportsFor(r){
   const pair=letterMode==='both'?EpPhilology.pair(l,lang,pairID):null, chosen=EpPhilology.selected(l,letterMode,requested,lang), versions=pair?[pair.left,pair.right]:[chosen];
   for(const v of versions){if(!v?.text||rightsBlocked(v)||(!pair&&requested&&requested!==v.versionId))continue;const source=v.source_url||sourceMeta(l),rights=v.rights||l.rights||l.license||l.rights_status||(/archive\.org/.test(source)&&/^vuk-prepiska-v[1-7]-/.test(l.id)?'Public domain historical edition (1907–1913), source attribution retained.':'');
    const tr=v.record?.translations?.find(t=>t.recordId===v.translationId);if(tr&&(tr.completeness!=='full'&&tr.completeness!=='complete'||tr.needsRecheck))continue;if(!source||!permitted({rights}))continue;opts.push(option(v.label||tr?.language||v.mode||'Original',async()=>descriptor({id,title:title(l),author:title(l),language:tr?.language||v.record?.language||v.language||(v.mode==='en'||v.mode==='sr'?v.mode:null)||(letterMode==='en'?'en':l.language||'sr'),version:v.versionId,source,edition:l.source_edition||l.date,rights,url:page,note:[tr?.translator,tr?.translationStatus,tr?.sourceVersionId].filter(Boolean).join(' · ')},v.text)))}
+ }else if(section==='mediaevalia'){
+  const data=JSON.parse(await exactText('catalog.json')), w=data.find(x=>x.id===id);
+  if(w?.status!=='hosted'||!w.text_file||!/^[a-f0-9]{64}$/i.test(w.text_sha256||'')||!w.source_url||!(permitted({rights:w.rights})||(!rightsBlocked(w)&&/^јавно добро:/i.test(w.rights||'')))||$('#reader article.read-text')?.dataset.sourceSha256!==w.text_sha256)return [];
+  opts.push(option(tx('Izvornik','Original','Изворник'),async()=>descriptor({id,title:w.title_sr,author:w.author_sr,source:w.source_url,edition:w.source_edition,rights:w.rights,url:page,language:w.bcp47||'cu',version:w.text_sha256,note:w.notes_sr},await exactText(w.text_file,w.text_sha256))));
  }else{
   const all=JSON.parse(await exactText('catalog.json')),w=all.find(x=>x.id===id);if(!w||rightsBlocked(w))return [];
   const revisionURL=v=>/^\d+$/.test(String(v))?'https://sr.wikisource.org/w/index.php?oldid='+encodeURIComponent(v):/^https?:\/\//.test(String(v))?String(v):'';
@@ -164,6 +169,7 @@ function showMessage(s){const el=$('.sl-reader-status');if(el)el.textContent=s}
 function updateStyle(){root.style.setProperty('--sl-reader-scale',Math.max(85,Math.min(170,Number(cfg.size)||100))/100);root.classList.toggle('sl-reader-dark',!!cfg.dark&&!!ctx);for(const p of ctx?.panes||[]){if(!p.classList.contains('sl-reader-content')){p.style.setProperty('--sl-reader-base',getComputedStyle(p).fontSize);p.classList.add('sl-reader-content')}}const b=$('#sl-dark');if(b)b.setAttribute('aria-pressed',String(!!cfg.dark));const size=$('#sl-size');if(size){const value=Math.max(85,Math.min(170,Number(cfg.size)||100))+'%';if(size.textContent!==value)size.textContent=value}}
 function setCfg(changes){cfg={...cfg,...changes};putStore(settingsKey,cfg);updateStyle()}
 function setScript(which){
+ if(section==='mediaevalia')return showMessage(tx('Ovo izdanje zadržava izvorno pismo.','This edition retains the original script.','Ово издање задржава изворно писмо.'));
  const isCy=which==='cy', sel=$('#reader-script');if(periodicalPage&&window.SLPeriodical?.setScript){window.SLPeriodical.setScript(which);return}
  if(section==='gens'&&route().name!=='kratka-forma'&&typeof state!=='undefined'){const r=route(),p=byId.get(duplicateById.get(r.id)?.variant_id||r.id);if(p&&sourceCollection(p)==='sanu'&&p.language_code!=='SH')return showMessage(tx('Ovo izdanje zadržava izvorno pismo.','This edition retains the original script.','Ово издање задржава изворно писмо.'));state.gpTranslit=!isCy;if(r.name==='delo')showReader(r.id,r.parts[2]);else showTale(r.id,r.parts[2]);return}
  if(sel){const val=isCy?'cy':'lat';if(Array.from(sel.options).some(o=>o.value===val)){sel.value=val;sel.dispatchEvent(new Event('change',{bubbles:true}));return}}
@@ -201,7 +207,7 @@ function scan(){
  const r=route(),host=config.routes.includes(r.name)&&r.id?$(config.host):null,panes=host?$$(config.panes).filter(visible):[];
  // Shared, optional word-origin reading mode. Only fetch its lightweight
  // control on reader routes; the dictionary remains click-to-load.
- if(section!=='stilus'&&r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
+ if(!['stilus','mediaevalia'].includes(section)&&r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
   const el=document.createElement('script');el.id='sl-origin-loader';el.src='/word-origin-loader.js?v=20261229morph2';el.onerror=()=>el.remove();document.head.append(el)
  }
  const valid=panes.length&&panes.some(p=>anchorNodes(p).length>0)&&!panes.some(x=>x.getAttribute('aria-busy')==='true');
@@ -361,7 +367,7 @@ let hoverFrame=0;document.addEventListener('scroll',()=>{if(!active||hoverFrame)
  function load(){
   if(loaded||!document.querySelector('.sl-reader-tools,.sl-reader-controls,#reader #inside,.letter-body,.verse-column[data-col],.reader .pane,.tale-reader .tale-prose,.reading-text[data-pane],.reading[data-para],#text-body [data-ph-paragraph],#v2-text-body [data-ph-paragraph]'))return;
   loaded=true;
-  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status']){const s=document.createElement('script');s.src='/'+name+'.js?v=20261229-reader-final3';s.async=true;document.head.append(s)}
+  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status']){const s=document.createElement('script');s.src='/'+name+'.js?v='+ (location.pathname.split('/')[1]==='mediaevalia'?'20261229-mediaevalia1':'20261229-reader-final3');s.async=true;document.head.append(s)}
  }
  function schedule(){if(!loaded&&!frame)frame=requestAnimationFrame(()=>{frame=0;load()})}
  const observer=new MutationObserver(()=>{if(loaded){observer.disconnect();return}schedule()});

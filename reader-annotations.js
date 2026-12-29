@@ -14,6 +14,7 @@ const config={
  drama:{route:['delo'],panes:'#reader article',blocks:'p[id],.drama-pair[id] > div > p'},
  vita:{route:['delo'],panes:'#reader article',blocks:'p[id]'},
  fabula:{route:['delo'],panes:'#reader article',blocks:'p[id],.drama-pair[id] > div > p'},
+ mediaevalia:{route:['delo'],panes:'#reader article.read-text[data-source-sha256]',blocks:':scope > p.passage[id^="p"]'},
  stilus:{route:['tekst'],panes:'#text-body,#v2-text-body',blocks:'[data-ph-paragraph]'},
  acta:{route:['prilog','periodical'],panes:'.reader-card .reading,#reader article',blocks:'p[id],.paragraph[id],.passage[id],p[data-source-line]'}
 };
@@ -47,6 +48,7 @@ function versionMeta(r,pane,block,lang){
  try{
  if(section==='theoria'){let w=typeof works!=='undefined'?works.find(x=>x.id===r.id):null;const raw=r.params.get('edition')==='raw';witness=lang+':'+(raw?'raw':'reading');if(w){sourceRevision=lang==='en'?(w.translation_sha256||w.en_sha256||''):(raw?w.sha256||w.source_sha256:w.reading_sha256||w.sha256)||'';edition=w.edition_reference_sr||w.source_edition||''}}
  if(section==='poesia'){witness=pane.dataset.col||lang;if(typeof data!=='undefined'&&Array.isArray(data.poems)){let w=data.poems.find(x=>x.id===r.id);let v=w&&(w.versions||[]).find(x=>x.id===witness);if(v){sourceRevision=v.sha256||v.source_sha256||v.text_sha256||'';edition=v.edition||v.edition_id||''}}edition=edition||$('.verse-title strong',pane)?.textContent||''}
+ if(section==='mediaevalia'){sourceRevision=pane.dataset.sourceSha256||'';witness=sourceRevision;edition=pane.dataset.sourceEdition||'';}
  if(section==='stilus'){witness='source:'+(r.parts[2]==='v2'?'v2':'archive');}
  if(section==='gens'){witness=($('#poem-variant,#tale-variant')?.value||r.id)+':'+lang+(lang==='en'?':'+($('#translation-choice,#tale-translation-choice')?.value||r.parts[4]||'default'):'');const sel=$('#poem-variant,#tale-variant');edition=sel?.selectedOptions?.[0]?.textContent||'';if(typeof byId!=='undefined'){const p=byId.get(sel?.value||r.id);sourceRevision=p?.sha256||p?.source_sha256||p?.text_sha256||''}}
  if(section==='epistulae'){let v=r.parts[3]==='v'?r.parts[4]:'';witness=(v||lang)+':'+lang;if(typeof letters!=='undefined'){let w=letters.find(x=>x.id===r.id);edition=w?.source_title||'';sourceRevision=lang==='en'?w?.translation_sha256||w?.text_en_sha256||'':w?.source_sha256||w?.text_sha256||''}}
@@ -67,6 +69,7 @@ function safeUrl(u){try{const v=new URL(u,location.origin);const s=v.pathname.sp
 function makeLink(r,pane,b,meta){const id=blockId(b),u=r.url, base=u.pathname+u.search, rootHash='#'+r.name+'/'+encodeURIComponent(r.id);let hash=rootHash;
  if(section==='theoria'){hash+='/'+encodeURIComponent(meta.language)+'/'+encodeURIComponent(id);if(r.params.get('edition')==='raw')hash+='?edition=raw'}
  else if(section==='poesia'){const p=new URLSearchParams(r.params);p.set('line',id);if(meta.language==='en')p.set('en',pane.dataset.col);else p.set('source',pane.dataset.col);hash+='?'+p}
+ else if(section==='mediaevalia'){const n=id.match(/^p(\d+)$/)?.[1];if(!n)return safeUrl(location.href);const q=new URLSearchParams(r.params);q.set('p',n);hash+='?'+q;}
  else if(section==='stilus'){hash+=(r.parts[2]==='v2'?'/v2':'')+'/'+encodeURIComponent(id)}
  else if(section==='gens'&&r.name==='kratka-forma'){hash+=(meta.language==='en'?'/en':'')}
  else if(section==='gens'){const i=id.match(/(?:line-|p)(\d+)$/)?.[1];hash='#'+r.name+'/'+encodeURIComponent($('#poem-variant,#tale-variant')?.value||r.id)+(i?'/'+i:'');if(meta.language==='en')hash+=(i?'':'/1')+'/en/'+encodeURIComponent($('#translation-choice')?.value||r.parts[4]||'0');return safeUrl(base+hash)||safeUrl(location.href)}
