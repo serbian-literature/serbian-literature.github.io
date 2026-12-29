@@ -28,7 +28,7 @@ def person(s,key,name,route=None,b=None,d=None,bio=None,bioen=None,authority=Non
  if keytuple in aliases:
   ident=aliases[keytuple]
  else:
-  n=norm(name); candidates=buckets[n]; compatible=[i for i in candidates if (not b or not profiles[i]['birth'] or yr(b)==yr(profiles[i]['birth'])) and (not d or not profiles[i]['death'] or yr(d)==yr(profiles[i]['death']))]
+  n=norm(name); n='eustahijaarsic' if n in ('evstahijaarsic','jevstahijaarsic','eustahijaarsic') else n; candidates=buckets[n]; compatible=[i for i in candidates if (not b or not profiles[i]['birth'] or yr(b)==yr(profiles[i]['birth'])) and (not d or not profiles[i]['death'] or yr(d)==yr(profiles[i]['death']))]
   # Dositej's two dates are explicitly recorded as alternative birth years in Theoria.
   if n == 'dositejobradovic' and candidates and all(yr(profiles[i]['death']) in (None,1811) for i in candidates) and yr(d) in (None,1811):compatible=candidates[:1]
   # Exact normalized full spelling only, except single names/initials without authority stay section-local.
@@ -136,6 +136,8 @@ for x in g:
  i=person('gens',a,a);record(i,'gens',x['id'],x.get('title_sr'),'pripovetka' if x.get('category')=='tale' else 'delo','hosted' if x.get('text') and x.get('source_status')!='linked_original' else 'external' if x.get('source_url') else 'bibliographic',ev.get('source_url') or x.get('source_url'),x.get('edition_year'))
 # Only authors with actual authored or translation contributions. Keep author authority records without hosted works if archive profile exists.
 for i,p in profiles.items():
+ if i=='a-414b5e63758eb42f':
+  p.update(name='Евстахија Арсић',latin='Evstahija Arsić',aliases=['Еустахија Арсић','Јевстахија Арсић'])
  p['works'].sort(key=lambda x:(x['section'],x.get('year',''),x['title']))
  p['count']=len(p['works'])
  # Show the archival evidence of attribution when an independent biography has not yet been catalogued.
