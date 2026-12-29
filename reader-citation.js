@@ -76,7 +76,7 @@ function fromGens(row,r){
 }
 function fromActa(row,r){
  const w=periodical?window.SLPeriodical?.record:db?.rows?.find(x=>x.id===r[1]),i=periodical?window.SLPeriodical?.issue:(typeof issue==='function'?issue(w?.issue_id):db?.issues?.find(x=>x.id===w?.issue_id));if(!w)return null;
- return {title:known(w.title),author:known(w.original_author||w.author||w.printed_attribution),edition:[(i&&typeof journalCitation==='function'?journalCitation(i):i?.journal),i?.volume,i?.date||i?.year].map(objString).filter(Boolean).join(', '),source:cleanURL(w.source_url),version:known(row.lang==='en'?w.translation_sha256:w.sr_sha256),isTranslation:row.lang==='en',translation:known(row.lang==='en'?w.translator:'')};
+ return {title:known(w.title),author:known(w.original_author||w.author||w.printed_attribution),edition:[(i&&typeof journalCitation==='function'?journalCitation(i):({skg:'Српски књижевни гласник',delo:'Дело',godisnjica:'Годишњица Николе Чупића', 'bosanska-vila':'Босанска вила'}[i?.journal]||i?.journal)),i?.volume,i?.date||i?.year].map(objString).filter(Boolean).join(', '),source:cleanURL(w.source_url),version:known(row.lang==='en'?w.translation_sha256:w.sr_sha256),isTranslation:row.lang==='en',translation:known(row.lang==='en'?w.translator:'')};
 }
 async function fromProse(row,r){
  catalogue??=fetch('catalog.json',{cache:'no-cache'}).then(x=>x.ok?x.json():[]).catch(()=>[]);

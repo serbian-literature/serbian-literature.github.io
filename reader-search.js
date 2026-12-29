@@ -17,7 +17,7 @@ const configs={
  epistulae:{routes:['letter'],panes:'.letter-body',rows:'p[id^="p-"]'},
  acta:{routes:['prilog'],panes:'.reading',rows:'[data-para]'},
 };
-const config=periodical?{routes:['periodical'],panes:'#reader article',rows:'p[id],p[data-para]'}:configs[section];
+const config=periodical?{routes:['periodical'],panes:'#reader article',rows:'p[data-source-line],p[id],p[data-para]'}:configs[section];
 if(!config)return;
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const route=()=>{const p=location.hash.slice(1).split('?')[0].split('/');return periodical?['periodical',new URLSearchParams(location.search).get('id')]:p.map(x=>{try{return decodeURIComponent(x)}catch{return x}})};
@@ -77,6 +77,7 @@ const encoded=s=>encodeURIComponent(String(s));
 function getURL(row){
  if(row.href)return row.href;
  let u=new URL(location.href),[r,id]=route(),base='#'+r+'/'+encoded(id);
+ if(periodical){u.searchParams.set('line',row.id);u.searchParams.set('view',row.lang);u.hash='';return u.href}
  if(section==='theoria'){
   let p=new URLSearchParams(location.hash.split('?')[1]||'');p.delete('chapter');
   const mode=$('.reader [data-mode="split"].active,.reader [data-mode="split"][aria-pressed="true"]')?'split':row.lang;
@@ -91,14 +92,14 @@ function getURL(row){
   u.hash=base+'?'+p;
  }else if(section==='gens'){
   if(route()[0]==='kratka-forma')return null;
-  const mode=row.lang==='en'?'en':(route()[3]||'sr'),chosen=$('#translation-choice,#tale-translation-choice')?.value||route()[4];
+  const mode=row.lang==='en'?'en':'sr',chosen=$('#translation-choice,#tale-translation-choice')?.value||route()[4];
   u.hash=base+'/'+row.id+(mode!=='sr'?'/'+mode+(chosen?'/'+encoded(chosen):''):'');
  }else if(section==='acta'&&!periodical){
   const mode=route()[2]||row.lang;u.hash=base+'/'+mode+'/p-'+row.id;
  }else if(section==='epistulae'){
   const v=route(),mode=v[2]||row.lang,tail=v.slice(3).filter((x,i)=>i<2&&['v','pair'].includes(v[3]));
   u.hash=base+'/'+mode+(tail.length?'/'+tail.map(encoded).join('/'):'')+'/'+row.id;
- }else if(section==='stilus'){u.hash=base+(route()[2]==='v2'?'/v2':'')+'/'+encoded(row.id)}else if(config.native){u.hash=base+'/'+row.id}
+ }else if(section==='stilus'){u.hash=base+(route()[2]==='v2'?'/v2':'')+'/'+encoded(row.id)}else if(config.native){u.hash=base+'/'+row.id;if(section!=='vita')u.searchParams.set('view',row.lang)}
  else if(periodical)return null;
  return u.href;
 }
@@ -110,7 +111,7 @@ function domRecords(){
    const nodes=el.matches('.drama-pair')?$$(':scope > div > p',el):[section==='poesia'?$('.verse-text',el):el];
    for(const node of nodes.filter(Boolean)){
     const language=paneLanguage(pane,node);
-    let id=el.dataset.passageId||el.dataset.line||el.dataset.para||el.dataset.phParagraph||el.id||'',version=el.dataset.version||pane.dataset.col||pane.dataset.pane||language;
+    let id=el.dataset.passageId||el.dataset.line||el.dataset.para||el.dataset.sourceLine||el.dataset.phParagraph||el.id||'',version=el.dataset.version||pane.dataset.col||pane.dataset.pane||language;
     if(section==='gens'){if(route()[0]==='kratka-forma'){id=node.closest('details')?'answer':'body';version=language}else{id=id.match(/(?:line-|p)(\d+)$/)?.[1];if(!id)continue;version=language}}
     const content=textSegments(node).text;
     if(!id||!content.trim())continue;
@@ -126,7 +127,20 @@ async function allRecords(){
  if(native){
   try{const records=native.records();if(Array.isArray(records)&&records.length)return {records,full:true}}catch{}
  }
- if(section==='theoria'&&typeof readChapterManifest==='function'&&typeof readChapterFile==='function'&&typeof paragraphPassages==='function'&&typeof works!=='undefined'){
+ if(!periodical&&section==='poesia'&&$('.wordpairs')&&typeof data!=='undefined'&&typeof versionStanzas==='function'){
+  const poem=data.poems?.find(x=>x.id===route()[1]);
+  if(poem)try{
+   for(const id of new Set(dom.map(r=>r.version))){
+    const v=poem.versions.find(x=>x.id===id);if(!v)continue;
+    const lines=(await versionStanzas(v)).flatMap(st=>st.lines||[]);
+    const byId=new Map(lines.map(line=>[line.id,line.text]));
+    const requested=new URLSearchParams(location.hash.split('?')[1]||'').get('script')||(lang()==='sr-Latn'?'lat':lang()==='sr-Cyrl'?'cy':'original');
+    const script=typeof sourceS==='function'?sourceS(v,requested):requested;
+    for(const row of dom.filter(x=>x.version===id))if(byId.has(row.id)){const raw=String(byId.get(row.id));row.text=script==='lat'&&typeof toLatin==='function'?toLatin(raw):script==='cy'&&typeof toCyr==='function'?toCyr(raw):raw;}
+   }
+  }catch{}
+ }
+ if(!periodical&&section==='theoria'&&typeof readChapterManifest==='function'&&typeof readChapterFile==='function'&&typeof paragraphPassages==='function'&&typeof works!=='undefined'){
   let w=works.find(x=>x.id===route()[1]);const params=new URLSearchParams(location.hash.split('?')[1]||'');
   if(w&&params.get('edition')==='raw'&&typeof hasReadingEdition==='function'&&hasReadingEdition(w)&&typeof philRawWork==='function')w=philRawWork(w);
   if(w?.chapter_manifest){
@@ -152,11 +166,11 @@ async function allRecords(){
    }catch(e){console.warn('Reader search chapter index:',e);return {records:dom,full:false}}
   }
  }
- return {records:dom,full:!config.native&&!periodical&&!$('.direct-load-status')};
+ return {records:dom,full:!config.native&&!$('.direct-load-status')};
 }
 let currentKey='',ui=null,panel=null,query='',all=[],hits=[],cursor=-1,limit=30,request=0,back=null,pending=null,frame=0,booted=false,open=false,focusMethod=null,scopeFull=true,indexKey='',indexPromise=null,markTarget=null,progress=null,navigator=null;
 function B(text,fn,cls){const b=document.createElement('button');b.type='button';b.textContent=text;b.className=cls||'';b.onclick=fn;return b}
-function activeModeKey(){return key()+'|'+lang()+'|'+$$(config.panes).map(p=>p.dataset.col||p.dataset.pane||p.getAttribute('lang')||'').join(',')+'|'+($('.drama-translation [aria-pressed="true"]')?.dataset.mode||'')+'|'+(new URLSearchParams(location.hash.split('?')[1]||'').get('edition')||'')+'|'+($('#speaker')?.value||'')+'|'+($('#alphabet')?.textContent||'')}
+function activeModeKey(){return key()+'|'+lang()+'|'+(section==='stilus'&&route()[2]==='v2'?'v2':'')+'|'+$$(config.panes).map(p=>p.dataset.col||p.dataset.pane||p.getAttribute('lang')||p.querySelector('[lang]')?.getAttribute('lang')||'').join(',')+'|'+($('.drama-translation [aria-pressed="true"]')?.dataset.mode||'')+'|'+(new URLSearchParams(location.hash.split('?')[1]||'').get('edition')||'')+'|'+($('#speaker')?.value||'')+'|'+($('#alphabet')?.textContent||'')+'|'+($('#reader-script')?.value||'')+'|'+($('#translation-choice,#tale-translation-choice')?.value||'')+'|'+(new URLSearchParams(location.hash.split('?')[1]||'').get('script')||'')+'|'+(new URLSearchParams(location.hash.split('?')[1]||'').get('gloss')||'')}
 function capture(){
  let rows=domRecords();const row=rows.find(x=>{let r=x.el.getBoundingClientRect();return r.bottom>100&&r.top<innerHeight})||rows[0];
  return {url:location.href,y:scrollY,row:row?{id:row.id,version:row.version,lang:row.lang}:null,scrolls:$$(config.panes).map(p=>p.scrollTop)};
@@ -188,7 +202,7 @@ function choose(i){
  const h=hits[cursor];if(!back)back=capture();
  if(jumpDOM(h.rec,h.occurrence)){
   // Same currently displayed witness: navigate in place, avoiding a mode/edition re-render.
-  const url=getURL(h.rec);if(url&&section!=='gens'&&section!=='poesia'&&section!=='theoria'&&section!=='epistulae')history.replaceState(history.state,'',url);
+  const url=getURL(h.rec);if(url&&!periodical&&section!=='gens'&&section!=='poesia'&&section!=='theoria'&&section!=='epistulae')history.replaceState(history.state,'',url);
  }else{
   // Native work route opens the correct chapter and preserves the native anchor convention.
   const url=getURL(h.rec);
@@ -228,7 +242,7 @@ function renderControls(){
   const h=hits[i],b=document.createElement('a'),url=getURL(h.rec);
   if(url)b.href=url;else{b.role='button';b.tabIndex=0}
   b.className='sl-search-result';b.setAttribute('aria-current',i===cursor?'true':'false');b.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();choose(i)};b.onkeydown=e=>{if(e.key===' '){e.preventDefault();choose(i)}};
-  const name=document.createElement('small');name.textContent=(h.rec.lang==='en'?l.en:l.src)+' · '+(h.rec.chapter? h.rec.chapter+' · ':'')+(h.ordinal+1);
+  const name=document.createElement('small');name.textContent=(h.rec.lang==='en'?l.en:periodical&&h.rec.el?.closest('[data-sl-origin-source=translation]')?t('Српски превод','Srpski prevod','Serbian translation'):l.src)+' · '+(h.rec.chapter? h.rec.chapter+' · ':'')+(h.ordinal+1);
   b.append(name);addSnippet(b,h);list.append(b);
  }
  if(hits.length>limit)list.append(B(l.more,()=>{limit+=30;renderControls()}));
@@ -242,6 +256,7 @@ function renderControls(){
 }
 function updateFloater(){if(!navigator||!panel)return;const rect=panel.getBoundingClientRect();navigator.hidden=!open||!hits.length||rect.bottom>70&&rect.top<innerHeight-75;}
 async function run(q){
+ if(!panel?.isConnected){mount();if(!panel?.isConnected)return}
  q=String(q||'').trim();query=q;open=true;panel.hidden=false;limit=30;cursor=-1;hits=[];resetMark();
  const call=++request,l=labels();if(fold(q).length<2){renderControls();$('.sl-search-count',panel).textContent=l.empty;return}
  $('.sl-search-count',panel).textContent=l.loading;$('.sl-search-results',panel).replaceChildren();$('.sl-search-ruler',panel).hidden=true;
@@ -261,7 +276,7 @@ async function run(q){
  });
  renderControls();
 }
-function show(){open=true;panel.hidden=false;ui?.setAttribute('aria-expanded','true');const input=inputNode();input?.focus({preventScroll:true})}
+function show(){if(!open&&!back)back=capture();open=true;panel.hidden=false;ui?.setAttribute('aria-expanded','true');const input=inputNode();input?.focus({preventScroll:true})}
 function hide(){
  open=false;panel.hidden=true;ui?.setAttribute('aria-expanded','false');resetMark();navigator.hidden=true;focusMethod?.focus({preventScroll:true});
 }
@@ -311,7 +326,8 @@ function mount(){
  }
  panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();hide()}});
  if(open){panel.hidden=false;renderControls()}
- finishPending(k)
+ finishPending(k);
+ if(open&&query&&!pending&&activeModeKey()!==indexKey&&fold(query).length>=2)run(query)
 }
 function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;mount()})}
 window.SLReaderSearch={refresh:schedule,find:run,go:choose,passages:domRecords,passageURL:getURL};

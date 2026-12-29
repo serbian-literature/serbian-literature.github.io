@@ -122,7 +122,8 @@ function currentMap(p){
  const a=descriptor(p),ratio=a.total?100*a.pos/a.total:100;
  if(document.activeElement!==parts.range)parts.range.value=String(Math.round(ratio));
  parts.progress.value=Math.round(ratio)+'%';
- parts.progressLabel.textContent=t('Položaj u prikazanom tekstu','Положај у приказаном тексту','Position in the displayed text')+(panes().length>1?' · '+(witness(p)||t('aktivni panel','активни панел','active pane')):'');
+ const ps=panes(),pi=ps.indexOf(p),paneCode=p.dataset.pane||'',stacked=innerWidth<=650,paneCaption=paneCode==='en'?t('Prevod','Превод','Translation'):paneCode==='sr'?t('Izvornik','Изворник','Original'):pi===0?(stacked?t('Prvi tekst','Први текст','First text'):t('Levi tekst','Леви текст','Left text')):pi===1?(stacked?t('Drugi tekst','Други текст','Second text'):t('Desni tekst','Десни текст','Right text')):t('Tekst ','Текст ','Text ')+(pi+1);
+ parts.progressLabel.textContent=t('Položaj u prikazanom tekstu','Положај у приказаном тексту','Position in the displayed text')+(ps.length>1?' · '+paneCaption:'');
  parts.range.setAttribute('aria-label',parts.progressLabel.textContent);
  parts.range.setAttribute('aria-valuetext',Math.round(ratio)+'%');
 }

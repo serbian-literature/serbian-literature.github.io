@@ -356,12 +356,12 @@ let hoverFrame=0;document.addEventListener('scroll',()=>{if(!active||hoverFrame)
 
 /* Reader study tools are independent, loaded on demand on full-text routes. */
 (()=>{
- if(window.SLReaderModuleLoader)return;window.SLReaderModuleLoader=true;
+ if(typeof window==='undefined'||typeof document==='undefined'||window.SLReaderModuleLoader)return;window.SLReaderModuleLoader=true;
  let loaded=false,frame=0;
  function load(){
   if(loaded||!document.querySelector('.sl-reader-tools,.sl-reader-controls,#reader #inside,.letter-body,.verse-column[data-col],.reader .pane,.tale-reader .tale-prose,.reading-text[data-pane],.reading[data-para],#text-body [data-ph-paragraph],#v2-text-body [data-ph-paragraph]'))return;
   loaded=true;
-  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status']){const s=document.createElement('script');s.src='/'+name+'.js?v=20261229-1';s.async=true;document.head.append(s)}
+  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status']){const s=document.createElement('script');s.src='/'+name+'.js?v=20261229-reader-final3';s.async=true;document.head.append(s)}
  }
  function schedule(){if(!loaded&&!frame)frame=requestAnimationFrame(()=>{frame=0;load()})}
  const observer=new MutationObserver(()=>{if(loaded){observer.disconnect();return}schedule()});

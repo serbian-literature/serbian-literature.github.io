@@ -4,14 +4,14 @@
  if(window.SLFacsimileStatus)return;
  window.SLFacsimileStatus=true;
  const section=location.pathname.split('/').filter(Boolean)[0], supported={
- theoria:['delo'],gens:['delo','pripovetka','kratka-forma'],epistulae:['letter'],poesia:['pesma'],acta:['prilog'],drama:['delo'],vita:['delo'],fabula:['delo']
+ theoria:['delo'],gens:['delo','pripovetka','kratka-forma'],epistulae:['letter'],poesia:['pesma','periodical'],acta:['prilog'],drama:['delo'],vita:['delo'],fabula:['delo']
  };
  if(!supported[section])return;
  const root=document.documentElement,lang=()=>root.lang||'sr-Latn';
  const L=(l,c,e)=>lang().startsWith('en')?e:lang().includes('Cyrl')?c:l;
  const el=(tag,txt)=>{const x=document.createElement(tag);if(txt)x.textContent=txt;return x};
- const key=()=>location.hash.slice(1).split(/[/?]/).slice(0,2);
- const canon=/^(?:www\.)?(?:archive\.org|digitalna\.nb\.rs|digital\.bms\.rs|pretraziva\.rs|dais\.sanu\.ac\.rs|sr\.wikisource\.org|en\.wikisource\.org|commons\.wikimedia\.org|books\.google\.[a-z.]+|gallica\.bnf\.fr|hathitrust\.org|www\.gutenberg\.org)$/i;
+ const key=()=>/\/periodika\.html$/.test(location.pathname)?['periodical',new URLSearchParams(location.search).get('id')]:location.hash.slice(1).split(/[/?]/).slice(0,2);
+ const canon=/^(?:www\.)?(?:archive\.org|rastko\.rs|rastko\.net|digitalna\.nb\.rs|digital\.bms\.rs|pretraziva\.rs|dais\.sanu\.ac\.rs|sr\.wikisource\.org|en\.wikisource\.org|commons\.wikimedia\.org|books\.google\.[a-z.]+|gallica\.bnf\.fr|hathitrust\.org|www\.gutenberg\.org)$/i;
  const sourceLabel=/izvor|извор|source|facsimile|faksimil|факсимил|scan|sken|скен|digitalno izdanje|дигитално издање|digital edition/i;
  const scanLabel=/facsimile|faksimil|факсимил|scan|sken|скен/i;
  function candidates(main){
