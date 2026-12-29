@@ -1464,5 +1464,24 @@
       "original_last": 1760,
       "source_sha256": "19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f"
     }
+  },
+  "d2-949a0f85e1dab": {
+    "path": "translations/d2-949a0f85e1dab.en.txt",
+    "source_sha256": "4d32945bcb16cd7f8b36fc5c0bcd84965f37ac61fa175e2c9e3b1670e8d1b31f",
+    "translation_sha256": "973ac8a91f728f3ab6b37453033b196f4e1a1ef9874e051d7e9ee5b0dfca221b",
+    "lines": 795,
+    "segments": 795,
+    "words": 18969,
+    "source_words": 16149,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation, one aligned row per exact hosted Serbian source row, including cast, all five acts, 35 scene headings, dialogue and stage directions. No external translator.",
+    "review_status": "AI revised and structurally checked against exact hosted source; no independent human review. The 1830 first print title, cast, opening, all five act boundaries and final dialogue/curtain were verified directly against BMS scans (printed pp.1, 26, 55, 82, 103, 122). The hosted modernized transcription contains all five acts and 35 scenes. Its underlying edition is unspecified and this is not a diplomatic or fully collated transcription of the 1830 edition. The historical title subtitle and genre statement are absent from the hosted dramatic witness. Minor transcription anomalies remain in the unchanged source. Translation is complete against this exact hosted witness.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=71685",
+    "source_witness_id": "d2-949a0f85e1dab",
+    "source_license": "Jovan Sterija Popović died 1856. Drama first published Buda in 1830, confirmed by BMS historical first print and SNP Encyclopedia. Existing hosted Wikisource transcription CC BY-SA. No library scan or OCR reproduced.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2572 ; https://snp.org.rs/enciklopedija/?p=14458 ; https://sr.wikisource.org/w/index.php?oldid=45705 ; https://sr.wikisource.org/w/index.php?oldid=71685",
+    "source_revision": "71685; child revisions 45705, 45715, 45716, 45717, 45718, 45719, 45720, 45721, 45722, 45723, 45724, 45726, 45727, 45728, 45729, 45731, 45732, 45734, 45735, 45736, 57618, 57619, 57620, 57621, 57623, 57624, 57626, 57627, 61683, 61685, 61686, 61688, 61689, 61690, 61691, 61692",
+    "source_path": "d2-949a0f85e1dab.txt"
   }
 }
