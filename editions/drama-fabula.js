@@ -163,6 +163,8 @@ async function work(w,anchor,token){
  function draw(){
  hideSourceNote();
  const start=parts[sel][2],stop=parts[sel+1]?.[2]??a.length;
+ const rawRange=new URLSearchParams(location.search).get('conversation')?.split(':');
+ const evidence=drama&&rawRange?.length===3&&rawRange[0]===w.id&&/^\d+$/.test(rawRange[1])&&/^\d+$/.test(rawRange[2])&&+rawRange[1]<=+rawRange[2]&&+rawRange[2]<a.length?[+rawRange[1],+rawRange[2]]:null;
  const view=s=>e(alphabetMode?lat(s):s);
  let h=w.tei?'':'<h2>'+view(parts[sel][0])+'</h2>';
  for(let i=start;i<stop;i++){
@@ -177,6 +179,7 @@ async function work(w,anchor,token){
   else h+='<p id="p'+i+'"'+((drama||fab)&&en&&readingMode==='en'?' lang="en"':'')+'><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+((drama||fab)&&en&&readingMode==='en'?englishText:text)+'</p>';
  }
  $('article').innerHTML=((drama||fab)&&en&&readingMode==='both'?'<div class="drama-pair drama-pair-head"><div>'+t('Српски изворник','Serbian original')+'</div><div>'+t('Енглески · машински превод','English · machine translation')+'</div></div>':'')+h;
+ if(evidence)for(let i=Math.max(start,evidence[0]);i<=Math.min(stop-1,evidence[1]);i++){const el=document.getElementById('p'+i);if(el){el.style.outline='1px solid currentColor';el.style.outlineOffset='2px';el.style.borderRadius='3px'}}
  $('article').classList.toggle('drama-parallel',!!((drama||fab)&&en&&readingMode==='both'));
  document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===readingMode)));
  $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
