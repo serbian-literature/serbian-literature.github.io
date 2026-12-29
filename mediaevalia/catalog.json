@@ -901,18 +901,22 @@
     "title_sr": "Молитва Богородици",
     "author_sr": "Димитрије Кантакузин",
     "date": "друга половина XV века",
-    "original_language": "српскословенски",
+    "original_language": "црквенословенски (позни препис из 1793; према Мариновљевом издању)",
     "category": "Молитве",
-    "source_edition": "Глас Епархије нишке 185 (2019); прир. Драгиша Бојовић",
-    "source_url": "https://uploads.radioglas.rs/Uploads/RadioGlas/NovostiDownloads/20190820-135534-185_27_128_46-769.pdf#page=7",
-    "source_page": "",
-    "rights": "Изворно дело у јавном домену; право на савремени превод/издање није потврђено.",
-    "status": "catalogue",
-    "text_file": null,
-    "text_sha256": null,
+    "source_edition": "Д. Мариновъ, Димитри Кантакузинъ, Сборникъ за народни умотворения, наука и книжнина XVIII, Софија, 1901",
+    "source_url": "https://macedonia.kroraina.com/sbnu/sbnu_18.pdf#page=92",
+    "source_page": "стр. 77–82 (PDF стр. 92–97); опис рукописа на стр. 76",
+    "rights": "Јавни домен: историјски текст и издање из 1901.",
+    "status": "hosted",
+    "text_file": "texts/m047.txt",
+    "text_sha256": "b09e9f1f6171b792c8cf8ad6b3a9231f8831986f808915aecaba84d1e386dddc",
     "related_url": null,
-    "notes_sr": "77 катрена. Модерно издање само као извор.",
-    "central_author_id": "a-dcebb761d528e96a"
+    "notes_sr": "Целовит штампани текст по издању Д. Маринова (250 редова). Маринов на стр. 76 описује рилски рукопис, преписан 26. августа 1793. у Њамцу; на стр. 82 напомиње да последњих пет редова недостаје у бугарском рукопису. Ово је варијанта молитве, не критичка реконструкција свих познатих преписа. Ручно прочитан текст са шест штампаних страна; акценти и надредни знаци углавном нису пренети, типографске варијанте у Unicode облику. Поновна филолошка колација пожељна.",
+    "central_author_id": "a-dcebb761d528e96a",
+    "source_pdf_sha256": "162f7165b9b18952f84b9704726e0d44bf2fc737ee278bb9d660c943b72ea5c0",
+    "completeness": "historical_recension",
+    "transcription_status": "working_transcription",
+    "bcp47": "cu"
   },
   {
     "number": 48,
@@ -1107,8 +1111,9 @@
       "https://archive.org/download/monumentaserbica00mikluoft/page/n19.jpg"
     ],
     "words": 146,
-    "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "bcp47": "und-Cyrl-x-medieval",
+    "editorial_review": "pending_philological_check",
+    "witness_language": "средњовековни јужнословенски народни језик (ћирилички сведок)"
   },
   {
     "number": 58,
@@ -1138,8 +1143,9 @@
       "56f0b6e0180c53bf2d72cd37c33d785705f0bdc92a1e3e879e456fc37cd62752"
     ],
     "words": 745,
-    "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "bcp47": "sr-Cyrl-x-medieval",
+    "editorial_review": "pending_philological_check",
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
   },
   {
     "number": 59,
@@ -1194,7 +1200,8 @@
     ],
     "completeness": "extant_witness",
     "transcription_status": "working_transcription",
-    "bcp47": "cu"
+    "bcp47": "sr-Cyrl-x-medieval",
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
   },
   {
     "number": 61,
@@ -1222,8 +1229,9 @@
       "fd79b5bb0b97e2b187783f09567d171294fe735b2652ac458aec99e16a33a941"
     ],
     "words": 448,
-    "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "bcp47": "sr-Cyrl-x-medieval",
+    "editorial_review": "pending_philological_check",
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
   },
   {
     "number": 62,
@@ -1245,8 +1253,9 @@
     "source_image_url": "https://archive.org/download/monumentaserbica00mikluoft/page/n42.jpg",
     "source_image_sha256": "9f3cbe5c1dac81d4b2d6a61bf6b16310f34050f76faba501d414412fd886bf4f",
     "words": 130,
-    "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "bcp47": "sr-Cyrl-x-medieval",
+    "editorial_review": "pending_philological_check",
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
   },
   {
     "number": 63,
@@ -1274,8 +1283,9 @@
       "cee3c8c4275724a7ae949651f6f48bf64238933e5e403487464bb0f31ac6ab6b"
     ],
     "words": 301,
-    "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "bcp47": "sr-Cyrl-x-medieval",
+    "editorial_review": "pending_philological_check",
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
   },
   {
     "number": 64,
