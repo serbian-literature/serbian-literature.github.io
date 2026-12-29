@@ -13,9 +13,12 @@ onmessage=async({data})=>{
   const sOrder=['theoria','epistulae','poesia','gens','drama','fabula','vita','acta'],selected=sOrder.filter(s=>data.sections.includes(s)),index=await indexJson('manifest.json'),preparing=new Map();
   for(const s of selected)if(index.sections?.[s])preparing.set(s,prepareIndexed(s,index.sections[s]).then(x=>({value:x}),e=>({error:String(e.message||e)})));
   let rows=[],seen=new Set(),seenPath=new Set(),failed=[],checked=0,dated=0,words=0;
+  let delta=null;if(selected.includes('gens')){try{const r=await fetch("/pretraga/data/gens-overlay-20261229.json",{cache:"no-cache"});if(!r.ok)throw Error("Gens overlay "+r.status);delta=await r.json()}catch(e){failed.push('gens')}}
+  const replacement=new Set(delta?.overrides||[]);
   for(const s of selected){let pending=preparing.get(s);if(!pending){failed.push(s);continue}let p=await pending;if(p.error){failed.push(s);continue}const {records,positions}=p.value;
    let docs=records.filter(d=>d.s==='dated').sort((a,b)=>a.o-b.o),counts=indexedMatches(docs,positions,queries[0]),hits=hitPositions(docs,positions,queries[0]);checked+=records.length;
-   for(let i=0;i<docs.length;i++){let d=docs[i],k=String(d.y)+':'+d.k;if((d.h&&seen.has(d.h))||(d.k&&seenPath.has(k)))continue;if(d.h)seen.add(d.h);if(d.k)seenPath.add(k);dated++;words+=d.n;if(counts[i])rows.push([0,d.t,'',String(d.y),[s],d.u,'local','','',String(counts[i]),[d.k,d.h,hits.get(i)||[]]])}
+   for(let i=0;i<docs.length;i++){let d=docs[i],k=String(d.y)+':'+d.k;if(s==='gens'&&replacement.has(d.k))continue;if((d.h&&seen.has(d.h))||(d.k&&seenPath.has(k)))continue;if(d.h)seen.add(d.h);if(d.k)seenPath.add(k);dated++;words+=d.n;if(counts[i])rows.push([0,d.t,'',String(d.y),[s],d.u,'local','','',String(counts[i]),[d.k,d.h,hits.get(i)||[]]])}
+   if(s==='gens'&&delta){for(const d of delta.docs){if(!replacement.has(d.k))checked++;const key=String(d.y)+':'+d.k;if(seen.has(d.h)||seenPath.has(key))continue;seen.add(d.h);seenPath.add(key);dated++;words+=d.n;let n=0,pos=[],lines=[];const q=queries[0];for(let j=0;j+q.length<=d.w.length;j++)if(q.every((w,i)=>d.w[j+i]===w)){n++;if(pos.length<100){pos.push(j);let l=0;while(l+1<d.l.length&&d.l[l+1]<=j)l++;lines.push(l+1)}}if(n)rows.push([0,d.t,'',String(d.y),[s],d.u,'local','','',String(n),[d.k,d.h,pos,lines]])}}
    postMessage({kind:'progress',section:s,checked})
   }
   rows.sort((a,b)=>Number(b[9])-Number(a[9])||a[1].localeCompare(b[1],'sr'));
