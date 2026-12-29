@@ -53,7 +53,8 @@ const periodicalPage=/\/periodika\.html$/.test(location.pathname),config=periodi
  acta:{routes:['prilog'],host:'.reader-card',panes:'.reading',toolbar:'.single-reader,.split'},
  drama:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
  vita:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
- fabula:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'}
+ fabula:{routes:['delo'],host:'#reader',panes:'#reader article',toolbar:'#reader'},
+ stilus:{routes:['tekst'],host:'#text-body,#v2-text-body',panes:'#text-body,#v2-text-body',toolbar:'#text-body,#v2-text-body'}
 }[section];
 if(!config)return;
 const uiLang=()=>document.documentElement.lang||'sr-Latn';
@@ -128,7 +129,7 @@ async function exportsFor(r){
  }
  return opts;
 }
-const textSelectors='.passage, .vline, [data-line], .paragraph, .verse-line, p';
+const textSelectors='.passage, .vline, [data-line], .paragraph, .verse-line, p, [data-ph-paragraph]';
 const visible=e=>!!e&&e.getClientRects().length&&!e.closest('[hidden]');
 const rid=()=>{const r=route();return section+':'+r.name+'/'+r.id};
 function routeURL(){return location.pathname+location.search+location.hash}
@@ -189,7 +190,7 @@ function toolbar(){
  let epub=button('↓ EPUB',tx('Preuzmi celovit tekst, bez interneta','Download complete text for offline reading','Преузми целовит текст, без интернета'),async()=>{if(epubPanel.hidden===false){epubPanel.hidden=true;return}epubPanel.replaceChildren();epubPanel.hidden=false;epubPanel.textContent=tx('Provera izdanja i prava…','Checking editions and rights…','Провера издања и права…');try{const list=await exportsFor(route());epubPanel.replaceChildren();if(!list.length){epubPanel.textContent=tx('EPUB je dostupan samo za celovite tekstove sa potvrđenim pravima.','EPUB is available only for complete texts with verified rights.','EPUB је доступан само за целовите текстове са потврђеним правима.');return}for(const o of list){const b=button(o.label,tx('Preuzmi ovu verziju','Download this version','Преузми ову верзију'),()=>downloadChoice(o,b));epubPanel.append(b)}}catch(e){console.warn('Reader EPUB adapter:',e.message);epubPanel.textContent=tx('Nije moguće potvrditi dostupnu verziju.','Unable to verify the available version.','Није могуће потврдити доступну верзију.')}});
  const smaller=button('A−',tx('Smanji slova','Decrease text size','Смањи слова'),()=>setCfg({size:Math.max(85,cfg.size-10)}));
  const larger=button('A+',tx('Povećaj slova','Increase text size','Повећај слова'),()=>setCfg({size:Math.min(170,cfg.size+10)}));
- controls.append(smaller,size,larger,dark,button('Ћир',tx('Ćirilica','Cyrillic','Ћирилица'),()=>setScript('cy')),button('Lat',tx('Latinica','Latin','Латиница'),()=>setScript('lat')),resume,mark,epub);
+ controls.append(smaller,size,larger,dark,button('Ћир',tx('Ćirilica','Cyrillic','Ћирилица'),()=>setScript('cy')),button('Lat',tx('Latinica','Latin','Латиница'),()=>setScript('lat')),resume,mark);if(section!=='stilus')controls.append(epub);
  const details=document.createElement('details');details.className='sl-bookmarks';const summary=document.createElement('summary');summary.textContent=tx('Obeleživači (samo na ovom uređaju)','Bookmarks (this device only)','Обележивачи (само на овом уређају)');const bookmarkList=document.createElement('div');details.append(summary,bookmarkList);details.addEventListener('toggle',()=>{if(details.open)bookmarksUI(bookmarkList)});
  const epubPanel=document.createElement('div');epubPanel.className='sl-epub-choices';epubPanel.hidden=true;
  const status=document.createElement('div');status.className='sl-reader-status';status.setAttribute('role','status');
@@ -200,7 +201,7 @@ function scan(){
  const r=route(),host=config.routes.includes(r.name)&&r.id?$(config.host):null,panes=host?$$(config.panes).filter(visible):[];
  // Shared, optional word-origin reading mode. Only fetch its lightweight
  // control on reader routes; the dictionary remains click-to-load.
- if(r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
+ if(section!=='stilus'&&r.id&&(config.routes.includes(r.name)||section==='gens'&&r.name==='kratka-forma')&&!window.SLWordOriginLoader&&!$('#sl-origin-loader')){
   const el=document.createElement('script');el.id='sl-origin-loader';el.src='/word-origin-loader.js?v=20261229morph2';el.onerror=()=>el.remove();document.head.append(el)
  }
  const valid=panes.length&&panes.some(p=>anchorNodes(p).length>0)&&!panes.some(x=>x.getAttribute('aria-busy')==='true');
