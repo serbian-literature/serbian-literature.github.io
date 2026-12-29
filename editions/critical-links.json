@@ -607,6 +607,33 @@
           "edition": "Милан Грол, Људско срце. Приповетке и слике Илије Вукићевића (приказ), Српски књижевни гласник, књ. VI, св. 8 (1902), стр. 1270–1273.",
           "rights": "Public-domain original signed 1902 review by Milan Grol (1876–1952); independent full transcription, no scan reproduction. Quoted preface author Ljubomir Jovanović died in 1928; reviewed collection author Ilija Vukićević died in 1899."
         }
+      ],
+      "wiki-corovic-f6641f740dac": [
+        {
+          "id": "T577",
+          "section": "theoria",
+          "title": "Свет. Ћоровић: У часовима одмора (приказ)",
+          "author": "Урош Петровић",
+          "kind": "quotation",
+          "excerpt": "око усана јој је увијек треперио ђаволаст осмијех, дајући јој необичну драж, а и говор јој некако сладак, па ти пријатно кад га слушаш, као да слушаш жуберкање поточића",
+          "paragraph": "p-dae98fb7622ed8b2-1",
+          "sha256": "71b21791638d5c1c47d4f898395580ed3fec94e9a20d89b292a1a92325cdc68d",
+          "source_path": "corpus/sr/T577.txt",
+          "href": "/theoria/#delo/T577/sr/p-dae98fb7622ed8b2-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/393/mode/1up",
+          "edition": "Урош Петровић, Свет. Ћоровић: У часовима одмора (приказ), Српски књижевни гласник, књ. IX, св. 5 (1903), стр. 393–397.",
+          "rights": "Public-domain original signed 1903 review by Uroš Petrović (1880–1915), including a short attributed quotation from Svetozar Ćorović (1875–1919), not the reviewed collection.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p0",
+              "target_excerpt": "Око усана јој је увијек треперио ђаволаст осмијех, дајући јој необичну драж, а и говор јој некако сладак, па ти пријатно кад га слушаш, као да слушаш жуберкање поточића",
+              "target_sha256": "2015b4049b6130c3a607cebb9e239cfa08d2d19454bcd5f897bf3322d1785662",
+              "citation_paragraph": "p-dae98fb7622ed8b2-1",
+              "citation_href": "/theoria/#delo/T577/sr/p-dae98fb7622ed8b2-1",
+              "citation_excerpt": "око усана јој је увијек треперио ђаволаст осмијех, дајући јој необичну драж, а и говор јој некако сладак, па ти пријатно кад га слушаш, као да слушаш жуберкање поточића"
+            }
+          ]
+        }
       ]
     },
     "drama": {
@@ -761,6 +788,31 @@
           "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n478/mode/1up",
           "edition": "Драгомир М. Јанковић, Позоришни преглед: Представе за ђаке. — Репертоар и гости. — Гејша, Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 467–472.",
           "rights": "Public-domain 1901 original by Dragomir M. Janković (1867–1942; some institutional sources record 1944). Both life+70 terms expired. Textual review only; no scan, melodies, score or lyrics are reproduced."
+        },
+        {
+          "id": "T271",
+          "section": "theoria",
+          "title": "Три комедије Ј. С. Поповића",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "нема осим прве једнаке идеје, коју смо обојица, Вајсе за волшебну оперу",
+          "paragraph": "p-238ca21f48a6e086-1",
+          "sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+          "source_path": "corpus/sr_reading/T271.txt",
+          "href": "/theoria/#delo/T271/sr/p-238ca21f48a6e086-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1938; PDF pages 83–108",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p11",
+              "target_excerpt": "нема, осим прве једнаке идеје, коју смо обојица — Вајсе за волшебну оперу",
+              "target_sha256": "47d606b1af0d72b3c123b0f67a65f01c86ebd6609ad81745436fc727fa048165",
+              "citation_paragraph": "p-238ca21f48a6e086-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-238ca21f48a6e086-1",
+              "citation_excerpt": "нема осим прве једнаке идеје, коју смо обојица, Вајсе за волшебну оперу"
+            }
+          ]
         }
       ],
       "d2-96538a79584d0": [
@@ -778,6 +830,103 @@
           "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
           "edition": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
           "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play."
+        }
+      ],
+      "exp-fcc2bc90463a": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "при писању Тврдице било, узимајући навластито на расужденије мало, боље рећи никакво число комедија на нашем језику, таково",
+          "paragraph": "p-c4d15a9e99943d59-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-c4d15a9e99943d59-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p32",
+              "target_excerpt": "при писању Тврдице било, узимајући навластито на расужденије мало, боље рећи никакво число комедија на нашем језику, таково",
+              "target_sha256": "1625c48587be2b7e36ce16d335cd9b57ebbaca0906618bf2c1ec33fb35d97462",
+              "citation_paragraph": "p-c4d15a9e99943d59-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-c4d15a9e99943d59-1",
+              "citation_excerpt": "при писању Тврдице било, узимајући навластито на расужденије мало, боље рећи никакво число комедија на нашем језику, таково"
+            }
+          ]
+        }
+      ],
+      "exp-10d29f437d21": [
+        {
+          "id": "T271",
+          "section": "theoria",
+          "title": "Три комедије Ј. С. Поповића",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Човек је као кртица; док је год жив, све једнако рије и копа",
+          "paragraph": "p-c2df4cbacad78583-1",
+          "sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+          "source_path": "corpus/sr_reading/T271.txt",
+          "href": "/theoria/#delo/T271/sr/p-c2df4cbacad78583-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1938; PDF pages 83–108",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p11",
+              "target_excerpt": "Човек је као кртица. Док је год жив, све једнако рије и копа",
+              "target_sha256": "ba7955356a41c5581f2f30cb78c5e339984e934dc134854557130ca7b4c48a0b",
+              "citation_paragraph": "p-c2df4cbacad78583-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-c2df4cbacad78583-1",
+              "citation_excerpt": "Човек је као кртица; док је год жив, све једнако рије и копа"
+            },
+            {
+              "target_paragraph": "p45",
+              "target_excerpt": "Све је на свету превара и опсена. Жена се споља кити, да",
+              "target_sha256": "ba7955356a41c5581f2f30cb78c5e339984e934dc134854557130ca7b4c48a0b",
+              "citation_paragraph": "p-c2df4cbacad78583-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-c2df4cbacad78583-1",
+              "citation_excerpt": "Све је на свету превара и опсена, жена се споља кити да"
+            }
+          ]
+        }
+      ],
+      "exp-05fd01ce5e60": [
+        {
+          "id": "T271",
+          "section": "theoria",
+          "title": "Три комедије Ј. С. Поповића",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Ја сам идеалиста”. „Шта је то?” „То је то: што год видиш по свету, тога нема у ствари него се теби само чини”. „Дакле",
+          "paragraph": "p-74ec412865266f84-1",
+          "sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+          "source_path": "corpus/sr_reading/T271.txt",
+          "href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1938; PDF pages 83–108",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p14",
+              "target_excerpt": "Ја сам идеалиста. Шта је то? То је то: што год видиш по свету, тога нема у ствари, него се теби само чини. Дакле",
+              "target_sha256": "4bdd8db0508b62dbfd6a397868a4932768df4bbd16be829e7fc56b3131e5d5b4",
+              "citation_paragraph": "p-74ec412865266f84-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1",
+              "citation_excerpt": "Ја сам идеалиста”. „Шта је то?” „То је то: што год видиш по свету, тога нема у ствари него се теби само чини”. „Дакле"
+            },
+            {
+              "target_paragraph": "p15",
+              "target_excerpt": "Чувствујем да ме пустиш. Јер ако те ја заопуцам, биће ти сувише",
+              "target_sha256": "4bdd8db0508b62dbfd6a397868a4932768df4bbd16be829e7fc56b3131e5d5b4",
+              "citation_paragraph": "p-74ec412865266f84-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1",
+              "citation_excerpt": "Чувствујем да ме пустиш, јер ако те ја заопуцам, биће ти сувише"
+            }
+          ]
         }
       ]
     },
@@ -1775,6 +1924,2901 @@
           "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
           "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
         }
+      ],
+      "PW-ws-17380": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Само, само неправо ти кад пробудим сина",
+          "paragraph": "p-e477e3111f7a86ae-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-e477e3111f7a86ae-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17380-56b3b9145dfe362d",
+              "lines": [
+                "PV-17380-56b3b9145dfe362d-l016",
+                "PV-17380-56b3b9145dfe362d-l017"
+              ],
+              "texts": [
+                "Само, само, неправо ти",
+                "Кад пробудим сина."
+              ],
+              "source_sha256": "c30f6aaca98b5bacf8ad2e4546afb8247eb94b205ba6bba35c71168576f66e31",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e477e3111f7a86ae-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-e477e3111f7a86ae-1",
+              "citation_excerpt": "Само, само неправо ти кад пробудим сина"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17313": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Знаш ли ону песму:\nОј пелен пеленче",
+          "paragraph": "p-4698630ad1c724ef-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-4698630ad1c724ef-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17313-45679dc700c445c5",
+              "lines": [
+                "PV-17313-45679dc700c445c5-l023",
+                "PV-17313-45679dc700c445c5-l024"
+              ],
+              "texts": [
+                "Знаш ли ону песму:",
+                "„Ој, пелен-пеленче!“"
+              ],
+              "source_sha256": "6eb53b7056831b5bdfae364d32c5215dcf5718b552884bfbc599f9da46af1b68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4698630ad1c724ef-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-4698630ad1c724ef-1",
+              "citation_excerpt": "Знаш ли ону песму:\nОј пелен пеленче"
+            },
+            {
+              "version": "PV-17313-45679dc700c445c5",
+              "lines": [
+                "PV-17313-45679dc700c445c5-l031",
+                "PV-17313-45679dc700c445c5-l032"
+              ],
+              "texts": [
+                "Не знам ни сам шта је,",
+                "Што ми душу мути."
+              ],
+              "source_sha256": "6eb53b7056831b5bdfae364d32c5215dcf5718b552884bfbc599f9da46af1b68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e22b612ceb44c94e-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-e22b612ceb44c94e-1",
+              "citation_excerpt": "Не знам ни сам шта је\nШто ми душу мути"
+            },
+            {
+              "version": "PV-17313-45679dc700c445c5",
+              "lines": [
+                "PV-17313-45679dc700c445c5-l035",
+                "PV-17313-45679dc700c445c5-l036"
+              ],
+              "texts": [
+                "Ја знам ону песму:",
+                "„Ој, пелен-пеленче!“"
+              ],
+              "source_sha256": "6eb53b7056831b5bdfae364d32c5215dcf5718b552884bfbc599f9da46af1b68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e22b612ceb44c94e-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-e22b612ceb44c94e-1",
+              "citation_excerpt": "Ја знам ону песму:\nОј пелен пеленче"
+            },
+            {
+              "version": "PV-17313-45679dc700c445c5",
+              "lines": [
+                "PV-17313-45679dc700c445c5-l039",
+                "PV-17313-45679dc700c445c5-l040",
+                "PV-17313-45679dc700c445c5-l041"
+              ],
+              "texts": [
+                "Ој, загрли, сестро,",
+                "Своју верну другу,",
+                "Па јој реци, реци..."
+              ],
+              "source_sha256": "6eb53b7056831b5bdfae364d32c5215dcf5718b552884bfbc599f9da46af1b68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e22b612ceb44c94e-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-e22b612ceb44c94e-1",
+              "citation_excerpt": "Ој, загрли, сестро,\nСвоју верну другу\nПа јој реци, реци"
+            },
+            {
+              "version": "PV-17313-45679dc700c445c5",
+              "lines": [
+                "PV-17313-45679dc700c445c5-l045",
+                "PV-17313-45679dc700c445c5-l046",
+                "PV-17313-45679dc700c445c5-l047",
+                "PV-17313-45679dc700c445c5-l048"
+              ],
+              "texts": [
+                "Што да чује јаде,",
+                "Кад разумет’ неће —",
+                "Тужна је то песма:",
+                "„Ој, пелен-пеленче!“"
+              ],
+              "source_sha256": "6eb53b7056831b5bdfae364d32c5215dcf5718b552884bfbc599f9da46af1b68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-992e8e8b435bea95-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-992e8e8b435bea95-1",
+              "citation_excerpt": "Што да чује јаде\nКад разумет неће? —\nТужна је то песма:\n„Ој пелен пеленче"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17314": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "А ти беж’ ил’ лети, ако имаш крила,\nЗаборави да си икад овде била",
+          "paragraph": "p-4d391c1d00f8d8ff-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-4d391c1d00f8d8ff-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17314-11eede42b5434258",
+              "lines": [
+                "PV-17314-11eede42b5434258-l017",
+                "PV-17314-11eede42b5434258-l018"
+              ],
+              "texts": [
+                "А ти беж’, ил’ лети, ако имаш крила,",
+                "Заборави да си икад овде била."
+              ],
+              "source_sha256": "1335802b6c2f0d06ce9a09a16a8509a8e3d9c1efbc84f900ee2ad2393da48a1f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4d391c1d00f8d8ff-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-4d391c1d00f8d8ff-1",
+              "citation_excerpt": "А ти беж’ ил’ лети, ако имаш крила,\nЗаборави да си икад овде била"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17315": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "И ти си храбра била.\nОх, довео те Бог",
+          "paragraph": "p-4d391c1d00f8d8ff-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-4d391c1d00f8d8ff-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17315-b4a6429d5f30be70",
+              "lines": [
+                "PV-17315-b4a6429d5f30be70-l001",
+                "PV-17315-b4a6429d5f30be70-l002"
+              ],
+              "texts": [
+                "И ти си храбра била",
+                "— Ох довео те Бог —"
+              ],
+              "source_sha256": "80a93a1d3ab70e60ef21d4f0114857d565ff245215655171452e9cf179632a27",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4d391c1d00f8d8ff-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-4d391c1d00f8d8ff-1",
+              "citation_excerpt": "И ти си храбра била.\nОх, довео те Бог"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17317": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "а\nзлатне су: ти их златиш; теби лете: ти их вратиш",
+          "paragraph": "p-95b33b767251b1b2-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-95b33b767251b1b2-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17317-fcc29d0f84d42e39",
+              "lines": [
+                "PV-17317-fcc29d0f84d42e39-l025",
+                "PV-17317-fcc29d0f84d42e39-l026"
+              ],
+              "texts": [
+                "А златне су — ти их златиш,",
+                "Теби лете — ти их вратиш,"
+              ],
+              "source_sha256": "c1dc851787134c4f9e9bd6afd6115e39fed09c9f2fb15b8a4a8b7031d7cacd46",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-95b33b767251b1b2-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-95b33b767251b1b2-1",
+              "citation_excerpt": "а\nзлатне су: ти их златиш; теби лете: ти их вратиш"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17333": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Окрени се, стегни срце,\nЗаборав' ме, ја те молим",
+          "paragraph": "p-95b33b767251b1b2-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-95b33b767251b1b2-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17333-52f1618d8a6662fe",
+              "lines": [
+                "PV-17333-f10f58deb7dc6d36-l007",
+                "PV-17333-f10f58deb7dc6d36-l008"
+              ],
+              "texts": [
+                "Окрени се, стегни срце,",
+                "Заборав’ ме, ја те молим."
+              ],
+              "source_sha256": "ce512b0297b7389b1bdce17a798880b18333d1ec5f7842543a1c1e1ff501ace6",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-95b33b767251b1b2-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-95b33b767251b1b2-1",
+              "citation_excerpt": "Окрени се, стегни срце,\nЗаборав' ме, ја те молим"
+            },
+            {
+              "version": "PV-17333-52f1618d8a6662fe",
+              "lines": [
+                "PV-17333-f10f58deb7dc6d36-l027",
+                "PV-17333-f10f58deb7dc6d36-l028"
+              ],
+              "texts": [
+                "А ти, душо, безазленко...",
+                "Ох, сачувај, благи Боже!"
+              ],
+              "source_sha256": "ce512b0297b7389b1bdce17a798880b18333d1ec5f7842543a1c1e1ff501ace6",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-95b33b767251b1b2-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-95b33b767251b1b2-1",
+              "citation_excerpt": "А ти, душо, безазленко —\nОх, сачувај, благи Боже"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17334": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Та не бој се, није тако,\nОблачак је само био",
+          "paragraph": "p-ee91e115e0a719d0-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-ee91e115e0a719d0-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17334-e63ffe8656300838",
+              "lines": [
+                "PV-17334-86e013e8b9ffe97f-l001",
+                "PV-17334-86e013e8b9ffe97f-l002"
+              ],
+              "texts": [
+                "Tа не бој се, није тако,",
+                "Облачак је само био;"
+              ],
+              "source_sha256": "babfa631dbde46917589dabd6a8aa17133c184d5578bfef03eb05a90e31893c1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ee91e115e0a719d0-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-ee91e115e0a719d0-1",
+              "citation_excerpt": "Та не бој се, није тако,\nОблачак је само био"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17347": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "то су моји стари\nболи, јадовања стара",
+          "paragraph": "p-ee91e115e0a719d0-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-ee91e115e0a719d0-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17347-ccd018bc24a75c16",
+              "lines": [
+                "PV-17347-ccd018bc24a75c16-l011",
+                "PV-17347-ccd018bc24a75c16-l012"
+              ],
+              "texts": [
+                "То су моји стари боли,",
+                "Јадовања стара."
+              ],
+              "source_sha256": "88a59682d404a622cb4356e5394c8e0ca4e73605dc49cbd66e3c870d5213365a",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ee91e115e0a719d0-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-ee91e115e0a719d0-1",
+              "citation_excerpt": "то су моји стари\nболи, јадовања стара"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17352": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "А нашто моје песме?\nЗар оне требају\nКад око мене сами\nПољупци певају",
+          "paragraph": "p-1917f9f13bd9e6f0-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-1917f9f13bd9e6f0-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17352-3d97dcbbcfa9996c",
+              "lines": [
+                "PV-17352-8e6e3002c73cda46-l001",
+                "PV-17352-8e6e3002c73cda46-l002",
+                "PV-17352-8e6e3002c73cda46-l003",
+                "PV-17352-8e6e3002c73cda46-l004"
+              ],
+              "texts": [
+                "A нашто моје песме,",
+                "Зар оне требају,",
+                "Кад око мене сами",
+                "Пољупци певају!"
+              ],
+              "source_sha256": "578acfcb9674e8bab7c7b1f27870bd33878a52e019d6bf877b3685a350068261",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1917f9f13bd9e6f0-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1917f9f13bd9e6f0-1",
+              "citation_excerpt": "А нашто моје песме?\nЗар оне требају\nКад око мене сами\nПољупци певају"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17358": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Поздрави ми славље и голубе, и\nсва срца што се силно љубе",
+          "paragraph": "p-1917f9f13bd9e6f0-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-1917f9f13bd9e6f0-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17358-ffa9200a79731d24",
+              "lines": [
+                "PV-17358-39e8fe88c6284420-l011",
+                "PV-17358-39e8fe88c6284420-l012"
+              ],
+              "texts": [
+                "Поздрави ми славље и голубе,",
+                "И сва срца, што се силно љубе."
+              ],
+              "source_sha256": "f0c5a0bc8bba01531b94ad31dd715630f42d64850bd05bf1a471fc66fd626616",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1917f9f13bd9e6f0-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1917f9f13bd9e6f0-1",
+              "citation_excerpt": "Поздрави ми славље и голубе, и\nсва срца што се силно љубе"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17365": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Знаш ли, драги, онај данак\nШто је дивно мирисао",
+          "paragraph": "p-b1652cffe976f10d-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-b1652cffe976f10d-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17365-590b188882078d0a",
+              "lines": [
+                "PV-17365-590f7ceee943fc27-l003",
+                "PV-17365-590f7ceee943fc27-l004"
+              ],
+              "texts": [
+                "Знаш ли, драги, онај данак,",
+                "Што је дивно мирисао?“"
+              ],
+              "source_sha256": "1a776123bb0844dc061661e11aa1aad19a24926d18d442e779549a06ba8a9e35",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-b1652cffe976f10d-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-b1652cffe976f10d-1",
+              "citation_excerpt": "Знаш ли, драги, онај данак\nШто је дивно мирисао"
+            },
+            {
+              "version": "PV-17365-590b188882078d0a",
+              "lines": [
+                "PV-17365-590f7ceee943fc27-l005",
+                "PV-17365-590f7ceee943fc27-l006"
+              ],
+              "texts": [
+                "Не знам, драга, онај санак,",
+                "Сећати се немам кад,"
+              ],
+              "source_sha256": "1a776123bb0844dc061661e11aa1aad19a24926d18d442e779549a06ba8a9e35",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-b1652cffe976f10d-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-b1652cffe976f10d-1",
+              "citation_excerpt": "Не знам, драга, онај санак,\nСећати се немам кад"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17368": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Јесен била жалостива —\nСачувај те Бог! —\nСеди ближе, љубо моја,\nБлизу срца мог",
+          "paragraph": "p-1739b843681a70e6-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-1739b843681a70e6-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17368-df1b152f59555dca",
+              "lines": [
+                "PV-17368-df1b152f59555dca-l001",
+                "PV-17368-df1b152f59555dca-l002",
+                "PV-17368-df1b152f59555dca-l003",
+                "PV-17368-df1b152f59555dca-l004"
+              ],
+              "texts": [
+                "Jесен била жалостива, —",
+                "Сачувај те Бог!",
+                "— Седи ближе, љубо моја,",
+                "Близу срца мог!"
+              ],
+              "source_sha256": "ad7f794273fe8a83e9e4085ca8c02e49c47c66b39dad96bc1cfb6d2afdebf977",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1739b843681a70e6-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1739b843681a70e6-1",
+              "citation_excerpt": "Јесен била жалостива —\nСачувај те Бог! —\nСеди ближе, љубо моја,\nБлизу срца мог"
+            },
+            {
+              "version": "PV-17368-df1b152f59555dca",
+              "lines": [
+                "PV-17368-df1b152f59555dca-l005",
+                "PV-17368-df1b152f59555dca-l006",
+                "PV-17368-df1b152f59555dca-l007",
+                "PV-17368-df1b152f59555dca-l008"
+              ],
+              "texts": [
+                "Мала соба, кâ сред гроба,",
+                "Ја у соби сам,",
+                "А како је самовати",
+                "То још добро знам."
+              ],
+              "source_sha256": "ad7f794273fe8a83e9e4085ca8c02e49c47c66b39dad96bc1cfb6d2afdebf977",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1739b843681a70e6-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1739b843681a70e6-1",
+              "citation_excerpt": "Мала соба ка сред гроба,\nЈа у соби сам,\nА како је самовати\nТо још добро знам"
+            },
+            {
+              "version": "PV-17368-df1b152f59555dca",
+              "lines": [
+                "PV-17368-df1b152f59555dca-l026",
+                "PV-17368-df1b152f59555dca-l027"
+              ],
+              "texts": [
+                "Што је писах тад,",
+                "Па да с’ слатко насмејемо"
+              ],
+              "source_sha256": "ad7f794273fe8a83e9e4085ca8c02e49c47c66b39dad96bc1cfb6d2afdebf977",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1739b843681a70e6-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1739b843681a70e6-1",
+              "citation_excerpt": "Што је писах тад,\nПа да с' слатко насмејемо"
+            },
+            {
+              "version": "PV-17368-df1b152f59555dca",
+              "lines": [
+                "PV-17368-df1b152f59555dca-l033",
+                "PV-17368-df1b152f59555dca-l034"
+              ],
+              "texts": [
+                "Има л’ слађе што на свету",
+                "Од осмеха тог!"
+              ],
+              "source_sha256": "ad7f794273fe8a83e9e4085ca8c02e49c47c66b39dad96bc1cfb6d2afdebf977",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-257db94e1fd93ed0-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-257db94e1fd93ed0-1",
+              "citation_excerpt": "Има л' слађе што на свету\nОд осмеха тог"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19605": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Ја у мраку Смиљку држим,\nона расплакана",
+          "paragraph": "p-c70e7f52e5f29124-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-c70e7f52e5f29124-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-19605-e287b8ad00fee8b0",
+              "lines": [
+                "PV-19605-dc01c30a51e48bd0-l003",
+                "PV-19605-dc01c30a51e48bd0-l004"
+              ],
+              "texts": [
+                "Ја у мраку Смиљку држим,",
+                "Она расплакана."
+              ],
+              "source_sha256": "b8b9af2678eb759ca0bd45b8bd0a6dd67257b72403a3e922f8ffc7ca9d75c669",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-c70e7f52e5f29124-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-c70e7f52e5f29124-1",
+              "citation_excerpt": "Ја у мраку Смиљку држим,\nона расплакана"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19634": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Моје цвеће где год које —\nЈер је тако невесело",
+          "paragraph": "p-3e63a0ce3c2bddf6-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-3e63a0ce3c2bddf6-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-19634-868831cb7855d59f",
+              "lines": [
+                "PV-19634-868831cb7855d59f-l003",
+                "PV-19634-868831cb7855d59f-l004"
+              ],
+              "texts": [
+                "Моје цвеће, где год које, —",
+                "Јер је тако невесело."
+              ],
+              "source_sha256": "70e9703dbd252733ff6581c251c76c496d9ac1e5252edb1fe2c4dee7ed3f9225",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-3e63a0ce3c2bddf6-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-3e63a0ce3c2bddf6-1",
+              "citation_excerpt": "Моје цвеће где год које —\nЈер је тако невесело"
+            },
+            {
+              "version": "PV-19634-868831cb7855d59f",
+              "lines": [
+                "PV-19634-868831cb7855d59f-l005",
+                "PV-19634-868831cb7855d59f-l006",
+                "PV-19634-868831cb7855d59f-l007",
+                "PV-19634-868831cb7855d59f-l008",
+                "PV-19634-868831cb7855d59f-l009",
+                "PV-19634-868831cb7855d59f-l010",
+                "PV-19634-868831cb7855d59f-l011",
+                "PV-19634-868831cb7855d59f-l012"
+              ],
+              "texts": [
+                "Моји врти, моја поља, —",
+                "Јер је тако сузна трава;",
+                "Моје звезде, — јер се крију;",
+                "Моје доба, јер свет спава.",
+                "Моје стазе, — јер су пусте, —",
+                "Кад су моје, идем њима;",
+                "Моја гора, — јер се сада",
+                "Нико о њу не отима."
+              ],
+              "source_sha256": "70e9703dbd252733ff6581c251c76c496d9ac1e5252edb1fe2c4dee7ed3f9225",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-3e63a0ce3c2bddf6-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-3e63a0ce3c2bddf6-1",
+              "citation_excerpt": "Моји врти, моја поља —\nЈер је тако сузна трава;\nМоје звезде — јер се крију;\nМоје доба — јер свет спава;\nМоје стазе — јер су пусте\n(Кад су моје идем њима);\nМоја гора — јер се сада\nНико о њу не отима"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17422": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Тако виче из мог мозга лудило очаја",
+          "paragraph": "p-258a4128f967adf7-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17422-75cfbde05aa9ce58",
+              "lines": [
+                "PV-17422-9f3fd98b105a0f71-l011",
+                "PV-17422-9f3fd98b105a0f71-l012"
+              ],
+              "texts": [
+                "Тако виче из мог мозга",
+                "Лудило очаја."
+              ],
+              "source_sha256": "10e7317f29f8f8c814ddf002ea8f48bcbe9e9e4925234bd048421e6748678225",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-258a4128f967adf7-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+              "citation_excerpt": "Тако виче из мог мозга лудило очаја"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19606": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Сиђох\nс ума — смилујте се — реците ми да је тако",
+          "paragraph": "p-258a4128f967adf7-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-19606-4309500428d7a867",
+              "lines": [
+                "PV-19606-4309500428d7a867-l031",
+                "PV-19606-4309500428d7a867-l032"
+              ],
+              "texts": [
+                "— Сиђох с ума, — смилујте се —",
+                "Реците ми да је тако!"
+              ],
+              "source_sha256": "b2059725297fdfd0680f7428a95c4dde2113e388f72c4f27983551d07d578f68",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-258a4128f967adf7-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+              "citation_excerpt": "Сиђох\nс ума — смилујте се — реците ми да је тако"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19609": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Што срца имате,\nНасмејте се на ту љубав\nКоју не схватате",
+          "paragraph": "p-258a4128f967adf7-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-19609-fcffdc101d498cc4",
+              "lines": [
+                "PV-19609-fcffdc101d498cc4-l038",
+                "PV-19609-fcffdc101d498cc4-l039",
+                "PV-19609-fcffdc101d498cc4-l040"
+              ],
+              "texts": [
+                "Што срца имате,",
+                "Насмејте се на ту љубав,",
+                "Коју не схватате!"
+              ],
+              "source_sha256": "6c16d81d36ba139a79d908e2877ee0233e5bffa5a17709508ea13a82ac707ac1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-258a4128f967adf7-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-258a4128f967adf7-1",
+              "citation_excerpt": "Што срца имате,\nНасмејте се на ту љубав\nКоју не схватате"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17385": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "А венац се шире сплео, —\nСве вас може загрлити",
+          "paragraph": "p-1fc51b3fc4407037-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-1fc51b3fc4407037-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17385-f8b47be93e8ebbbb",
+              "lines": [
+                "PV-17385-6fbb903233c43964-l036",
+                "PV-17385-6fbb903233c43964-l037"
+              ],
+              "texts": [
+                "А венац се шире сплео",
+                "Све вас може загрлити!"
+              ],
+              "source_sha256": "42dbd8d6ef34e6ba7b1b2e3c2f05ee49b26ef3278cf1fbb232193fa4baf11298",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1fc51b3fc4407037-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1fc51b3fc4407037-1",
+              "citation_excerpt": "А венац се шире сплео, —\nСве вас може загрлити"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19626": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Не вара ли све на\nсвету?.. али вара кад је моје",
+          "paragraph": "p-1b062254a86ef0ab-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-1b062254a86ef0ab-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-19626-93f9d17ea1c6a982",
+              "lines": [
+                "PV-19626-d3a6e01a940b3b8e-l009",
+                "PV-19626-d3a6e01a940b3b8e-l010"
+              ],
+              "texts": [
+                "Не вара ли све на свету —“",
+                "— Али вара кад је моје..."
+              ],
+              "source_sha256": "33b5a9b02bf2fca0db9ab746fd01fcc6cce92696b047791b4b0668b53115756b",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1b062254a86ef0ab-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-1b062254a86ef0ab-1",
+              "citation_excerpt": "Не вара ли све на\nсвету?.. али вара кад је моје"
+            }
+          ]
+        }
+      ],
+      "PW-exp-a1f92aace84e": [
+        {
+          "id": "T268",
+          "section": "theoria",
+          "title": "Љубомир Ненадовић као путописац",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "али\nвечна пропаст Пољске не може се прегорети",
+          "paragraph": "p-6dbbe495a0d5242a-1",
+          "sha256": "1accacaa8205980abeb6bebf8f98a85e00e2f8487eaf870fbaa2a9399efc42b5",
+          "source_path": "corpus/sr/T268.txt",
+          "href": "/theoria/#delo/T268/sr/p-6dbbe495a0d5242a-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1926; PDF pages 109–157",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-exp-fecb35546f37",
+              "lines": [
+                "PV-exp-fecb35546f37-l055",
+                "PV-exp-fecb35546f37-l056"
+              ],
+              "texts": [
+                "Али вечна пропаст Пољске",
+                "Не може се прегорети."
+              ],
+              "source_sha256": "ed72da4764c2078bf4273ab6b74b59a185661f58c8311ee3d2ff9e5d838dfcde",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-6dbbe495a0d5242a-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-6dbbe495a0d5242a-1",
+              "citation_excerpt": "али\nвечна пропаст Пољске не може се прегорети"
+            }
+          ]
+        }
+      ],
+      "PW-exp-2972181752df": [
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Боље чедо и пређаволасто\nНег’ богаљче и слепо и кљасто",
+          "paragraph": "p-4d4c0b4b0454c5b4-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-4d4c0b4b0454c5b4-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-exp-9d050018536e",
+              "lines": [
+                "PV-exp-9d050018536e-l013",
+                "PV-exp-9d050018536e-l014"
+              ],
+              "texts": [
+                "Боље чедо и пређаволасто,",
+                "Нег богаљче и слепо и кљасто,"
+              ],
+              "source_sha256": "35d2055000843ae873d37fd0a992fe6a4ff8b505c1dc3bc17de6d534e54e9333",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4d4c0b4b0454c5b4-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-4d4c0b4b0454c5b4-1",
+              "citation_excerpt": "Боље чедо и пређаволасто\nНег’ богаљче и слепо и кљасто"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17329": [
+        {
+          "id": "T275",
+          "section": "theoria",
+          "title": "Стојан Новаковић и његов рад на лепој књижевности",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "И молио сам\nочи да сузе не лију",
+          "paragraph": "p-0ebfbbc5ce440d45-1",
+          "sha256": "a0045fc6b2bf024ebb47d7f8ddd4c9789d517bf5d62db34e2c73e29fe2759ee3",
+          "source_path": "corpus/sr/T275.txt",
+          "href": "/theoria/#delo/T275/sr/p-0ebfbbc5ce440d45-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+          "edition": "Из књижевности, 1926; PDF pages 158–206",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "anchors": [
+            {
+              "version": "PV-17329-2c92309b14d8dbcf",
+              "lines": [
+                "PV-17329-f1f4c77ac92a292f-l001",
+                "PV-17329-f1f4c77ac92a292f-l002"
+              ],
+              "texts": [
+                "И молио сам очи",
+                "Да сузе не лију,"
+              ],
+              "source_sha256": "2eadf9b2d8db68a03ba5c38e2ba6faa077627cc73f4a15ad9879441df9a24809",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0ebfbbc5ce440d45-1",
+              "citation_href": "/theoria/#delo/T275/sr/p-0ebfbbc5ce440d45-1",
+              "citation_excerpt": "И молио сам\nочи да сузе не лију"
+            }
+          ]
+        }
+      ],
+      "PW-roster-15e715c93063": [
+        {
+          "id": "T213",
+          "section": "theoria",
+          "title": "Васа Живковић",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ти плавиш зоро златна\nТвој сјајни блиста зрак;\nСви срећни тебе славе,\nЈа љубим гроба мрак",
+          "paragraph": "p-c6f585389804692a-1",
+          "sha256": "af5be16efa3fbe6798098400b5c40362f8f6f66a646ab24759d4eea057128346",
+          "source_path": "corpus/sr_reading/T213.txt",
+          "href": "/theoria/#delo/T213/sr/p-c6f585389804692a-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige V (1911), printed pp. 35–48; aggregate Pretraživa scan physical pp. 207–220. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-1bbf9c46b658d5e4",
+              "lines": [
+                "PV-roster-1bbf9c46b658d5e4-l001",
+                "PV-roster-1bbf9c46b658d5e4-l002",
+                "PV-roster-1bbf9c46b658d5e4-l003",
+                "PV-roster-1bbf9c46b658d5e4-l004"
+              ],
+              "texts": [
+                "Ти плавиш, зоро златна,",
+                "Твој сјајни блиста зрак,",
+                "Сви срећни тебе славе, —",
+                "Ја љубим гроба мрак."
+              ],
+              "source_sha256": "1bbf9c46b658d5e4ee2b12d1831eeac5651e274889ffbdf794fcc12922dbe804",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-c6f585389804692a-1",
+              "citation_href": "/theoria/#delo/T213/sr/p-c6f585389804692a-1",
+              "citation_excerpt": "Ти плавиш зоро златна\nТвој сјајни блиста зрак;\nСви срећни тебе славе,\nЈа љубим гроба мрак"
+            },
+            {
+              "version": "PV-roster-1bbf9c46b658d5e4",
+              "lines": [
+                "PV-roster-1bbf9c46b658d5e4-l006",
+                "PV-roster-1bbf9c46b658d5e4-l007",
+                "PV-roster-1bbf9c46b658d5e4-l008",
+                "PV-roster-1bbf9c46b658d5e4-l009",
+                "PV-roster-1bbf9c46b658d5e4-l010",
+                "PV-roster-1bbf9c46b658d5e4-l011"
+              ],
+              "texts": [
+                "Чује се света клик.",
+                "Ја, певац, сузе лијућ,",
+                "Твој рујни кунем лик,",
+                "И бежим — куда? Не знам!",
+                "Усамљен тражим луг,",
+                "Покоја нигде немам,"
+              ],
+              "source_sha256": "1bbf9c46b658d5e4ee2b12d1831eeac5651e274889ffbdf794fcc12922dbe804",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-aba6793c3728ccd1-1",
+              "citation_href": "/theoria/#delo/T213/sr/p-aba6793c3728ccd1-1",
+              "citation_excerpt": "Чује се света клик;\nЈа певац, сузе лијућ,\nТвој рујни кунем лик"
+            }
+          ]
+        }
+      ],
+      "PW-ws-20798": [
+        {
+          "id": "T229",
+          "section": "theoria",
+          "title": "Историјски преглед српске штампе 1791–1911",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Доспео си, ево, у рајске висине.\n„Ево овде има блага свакојака,\nИ учених људи, и добрих јунака\nНек' те, дакле, брига и туга не гуши,\nНо слободно ишти што ти драго души",
+          "paragraph": "p-27f3cf62870322a9-1",
+          "sha256": "6f84e51703695dc06c0cae417c327555409e579729d045f779483a9f1941318b",
+          "source_path": "corpus/sr/T229.txt",
+          "href": "/theoria/#delo/T229/sr/p-27f3cf62870322a9-1",
+          "source_url": "https://pretraziva.rs/browse/istorijski-pregled-srpske-stampe-1791-1911",
+          "edition": "Historical source edition 1911, PDF pages 5–109",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-20798-1b2ef3aa0d186e59",
+              "lines": [
+                "PV-20798-d70a0d2f4ad2b680-l004",
+                "PV-20798-d70a0d2f4ad2b680-l005",
+                "PV-20798-d70a0d2f4ad2b680-l006",
+                "PV-20798-d70a0d2f4ad2b680-l007",
+                "PV-20798-d70a0d2f4ad2b680-l008"
+              ],
+              "texts": [
+                "Доспео си, ево, у рајске висине.",
+                "Ево овде има блага свакојака,",
+                "И учених људи, и добрих јунака.",
+                "Нек те, дакле, брига и туга не гуши,",
+                "Но слободно ишти што ти драго души.“"
+              ],
+              "source_sha256": "eac4e97e1b51e7acbf9a9fca3cf621350a4c3930b212f4555b0e513c1ab29201",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-27f3cf62870322a9-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-27f3cf62870322a9-1",
+              "citation_excerpt": "Доспео си, ево, у рајске висине.\n„Ево овде има блага свакојака,\nИ учених људи, и добрих јунака\nНек' те, дакле, брига и туга не гуши,\nНо слободно ишти што ти драго души"
+            },
+            {
+              "version": "PV-20798-1b2ef3aa0d186e59",
+              "lines": [
+                "PV-20798-d70a0d2f4ad2b680-l010",
+                "PV-20798-d70a0d2f4ad2b680-l011"
+              ],
+              "texts": [
+                "Ја бих жељно искô новина ма каки',",
+                "У којима пише шта ли доле раде,"
+              ],
+              "source_sha256": "eac4e97e1b51e7acbf9a9fca3cf621350a4c3930b212f4555b0e513c1ab29201",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-27f3cf62870322a9-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-27f3cf62870322a9-1",
+              "citation_excerpt": "Ја бих жељно иско новина ма каки“,\nУ којима пише шта ли доле раде"
+            },
+            {
+              "version": "PV-20798-1b2ef3aa0d186e59",
+              "lines": [
+                "PV-20798-d70a0d2f4ad2b680-l013",
+                "PV-20798-d70a0d2f4ad2b680-l014"
+              ],
+              "texts": [
+                "Окрете се Господ анђелима редом,",
+                "И затресе тужно својом главом седом:"
+              ],
+              "source_sha256": "eac4e97e1b51e7acbf9a9fca3cf621350a4c3930b212f4555b0e513c1ab29201",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-27f3cf62870322a9-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-27f3cf62870322a9-1",
+              "citation_excerpt": "Окрете се Господ анђелима редом,\nИ затресе тужно својом главом седом"
+            }
+          ]
+        }
+      ],
+      "PW-roster-cc7341b0086e": [
+        {
+          "id": "T221",
+          "section": "theoria",
+          "title": "Нови песници",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Данас нама кажу, деци овог века,\nДа смо недостојни историје наше,\nДа нас захватила западњачка река,\nИ да нам се душе опасности плаше",
+          "paragraph": "p-56fd203448704c5c-1",
+          "sha256": "57c380b22bb1ff2fe47c9cd1a1daecc4b2b14f574d4449418dd6b5cfc98423f7",
+          "source_path": "corpus/sr_reading/T221.txt",
+          "href": "/theoria/#delo/T221/sr/p-56fd203448704c5c-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige VI (1913), printed pp. 142–158; aggregate Pretraživa scan physical pp. 486–502. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-31de37bbc24883df",
+              "lines": [
+                "PV-roster-31de37bbc24883df-l013",
+                "PV-roster-31de37bbc24883df-l014",
+                "PV-roster-31de37bbc24883df-l015",
+                "PV-roster-31de37bbc24883df-l016"
+              ],
+              "texts": [
+                "Данас нама кажу, деци овог века,",
+                "Да смо недостојни историје наше,",
+                "Да нас захватила западњачка река,",
+                "И да нам се душе опасности плаше."
+              ],
+              "source_sha256": "31de37bbc24883dfc39f31316367810bd2b357f8c8878cc784f71dea145656eb",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-56fd203448704c5c-1",
+              "citation_href": "/theoria/#delo/T221/sr/p-56fd203448704c5c-1",
+              "citation_excerpt": "Данас нама кажу, деци овог века,\nДа смо недостојни историје наше,\nДа нас захватила западњачка река,\nИ да нам се душе опасности плаше"
+            },
+            {
+              "version": "PV-roster-31de37bbc24883df",
+              "lines": [
+                "PV-roster-31de37bbc24883df-l018",
+                "PV-roster-31de37bbc24883df-l019"
+              ],
+              "texts": [
+                "Данас, тај те воли. Јер зна да си мати;",
+                "Јер пре нас ни поља ни кршеви голи"
+              ],
+              "source_sha256": "31de37bbc24883dfc39f31316367810bd2b357f8c8878cc784f71dea145656eb",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-a7d4f5d657492c5c-1",
+              "citation_href": "/theoria/#delo/T221/sr/p-a7d4f5d657492c5c-1",
+              "citation_excerpt": "Данас, тај те воли, јер зна да си мати,\nЈер пре нас ни поља ни кршеви голи"
+            },
+            {
+              "version": "PV-roster-31de37bbc24883df",
+              "lines": [
+                "PV-roster-31de37bbc24883df-l021",
+                "PV-roster-31de37bbc24883df-l022",
+                "PV-roster-31de37bbc24883df-l023",
+                "PV-roster-31de37bbc24883df-l024"
+              ],
+              "texts": [
+                "И данас, кад дође до последњег боја,",
+                "Неозарен старог ореола сјајем,",
+                "Ја ћу дати живот, отаџбино моја,",
+                "Знајући шта дајем и зашто га дајем."
+              ],
+              "source_sha256": "31de37bbc24883dfc39f31316367810bd2b357f8c8878cc784f71dea145656eb",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-11a310826626fcb2-1",
+              "citation_href": "/theoria/#delo/T221/sr/p-11a310826626fcb2-1",
+              "citation_excerpt": "И данас кад дође до последњег боја,\nНеозарен старог ореола сјајем,\nЈа ћу дати живот, отаџбино моја,\nЗнајући шта дајем и зашто га дајем"
+            }
+          ]
+        }
+      ],
+      "PW-roster-430ebf68e698": [
+        {
+          "id": "T221",
+          "section": "theoria",
+          "title": "Нови песници",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Твоје је лице као љупка фреска\nНа чађавоме зиду старог храма.\nДобра си као Дантова Франческа",
+          "paragraph": "p-715c035425fbbdc6-1",
+          "sha256": "57c380b22bb1ff2fe47c9cd1a1daecc4b2b14f574d4449418dd6b5cfc98423f7",
+          "source_path": "corpus/sr_reading/T221.txt",
+          "href": "/theoria/#delo/T221/sr/p-715c035425fbbdc6-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige VI (1913), printed pp. 142–158; aggregate Pretraživa scan physical pp. 486–502. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-19c91fda8cbed69b",
+              "lines": [
+                "PV-roster-19c91fda8cbed69b-l001",
+                "PV-roster-19c91fda8cbed69b-l002",
+                "PV-roster-19c91fda8cbed69b-l003"
+              ],
+              "texts": [
+                "Твоје је лице као љупка фреска",
+                "На чађавоме зиду старог храма.",
+                "Добра си као Дантова Франческа,"
+              ],
+              "source_sha256": "19c91fda8cbed69b60b7f4d0b7a97915dc20e7d4ff2143734ca8fd7a25e9f2e3",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-715c035425fbbdc6-1",
+              "citation_href": "/theoria/#delo/T221/sr/p-715c035425fbbdc6-1",
+              "citation_excerpt": "Твоје је лице као љупка фреска\nНа чађавоме зиду старог храма.\nДобра си као Дантова Франческа"
+            }
+          ]
+        }
+      ],
+      "PW-roster-f5c250e93a1b": [
+        {
+          "id": "T061",
+          "section": "theoria",
+          "title": "Србија, њена култура и њена књижевност",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Востани, Сербије, мати наша мила!\nИ постани опет, што си прије била!\nСербска теби вопију искрена чада,\nКоја храбро војују за тебе сада.\n    Востани, Сербије",
+          "paragraph": "p-29fa23ef1802d01d-1",
+          "sha256": "c7e49817c4e1d57938f301578d7fe5c40932785135f4adedc3f37f145492c034",
+          "source_path": "corpus/sr_reading/T061.txt",
+          "href": "/theoria/#delo/T061/sr/p-29fa23ef1802d01d-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige V (1911), printed pp. 1–18; aggregate Pretraživa scan physical pp. 173–190. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l025",
+                "PV-roster-8197ac46be7f918c-l026",
+                "PV-roster-8197ac46be7f918c-l027",
+                "PV-roster-8197ac46be7f918c-l028",
+                "PV-roster-8197ac46be7f918c-l029"
+              ],
+              "texts": [
+                "Востани, Сербије! Мати наша мила!",
+                "И постани опет што си прије била!",
+                "Сербска теби вопију искрена чада,",
+                "Која храбро војују за тебе сада.",
+                "Востани, Сербије!…"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-29fa23ef1802d01d-1",
+              "citation_href": "/theoria/#delo/T061/sr/p-29fa23ef1802d01d-1",
+              "citation_excerpt": "Востани, Сербије, мати наша мила!\nИ постани опет, што си прије била!\nСербска теби вопију искрена чада,\nКоја храбро војују за тебе сада.\n    Востани, Сербије"
+            }
+          ]
+        }
+      ],
+      "PW-ws-20005": [
+        {
+          "id": "T174",
+          "section": "theoria",
+          "title": "Милан Беговић о Војиславу Илићу",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "То беше узор оних дана,\nКад је у младом срцу мом,\nТрептала бледа Татијана\nИ романтични Ленски с њом.\nКад сам по сву ноћ крај Пушкина\nЛепота женских снев’о чар,\nИ плашио се Ањегина\nИ неговао срца жар",
+          "paragraph": "p-45caac77599864e0-1",
+          "sha256": "6ee11c57bc9d66f37c472bde0042006dab560e9dcc2ac6a441e87d7e7ee559b3",
+          "source_path": "corpus/sr_reading/T174.txt",
+          "href": "/theoria/#delo/T174/sr/p-45caac77599864e0-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 132–139; page boundaries checked against table of contents/headings",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-20005-8b9adb4a6d5cf814",
+              "lines": [
+                "PV-20005-8b9adb4a6d5cf814-l033",
+                "PV-20005-8b9adb4a6d5cf814-l034",
+                "PV-20005-8b9adb4a6d5cf814-l035",
+                "PV-20005-8b9adb4a6d5cf814-l036",
+                "PV-20005-8b9adb4a6d5cf814-l037",
+                "PV-20005-8b9adb4a6d5cf814-l038",
+                "PV-20005-8b9adb4a6d5cf814-l039",
+                "PV-20005-8b9adb4a6d5cf814-l040"
+              ],
+              "texts": [
+                "То беше узор оних дана",
+                "кад је у младом срцу мом",
+                "трептала бледа Татијана",
+                "и романтични Ленски с њом;",
+                "кад сам по сву ноћ крај Пушкина",
+                "лепота женских снев'о чар,",
+                "и плашио се Ањегина",
+                "и неговао срца жар;"
+              ],
+              "source_sha256": "8f60979e07c204ac4d9fcf91d1b4fbf5021e75bfb65ea86c19274b67141e12aa",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-45caac77599864e0-1",
+              "citation_href": "/theoria/#delo/T174/sr/p-45caac77599864e0-1",
+              "citation_excerpt": "То беше узор оних дана,\nКад је у младом срцу мом,\nТрептала бледа Татијана\nИ романтични Ленски с њом.\nКад сам по сву ноћ крај Пушкина\nЛепота женских снев’о чар,\nИ плашио се Ањегина\nИ неговао срца жар"
+            }
+          ]
+        }
+      ],
+      "PW-ws-18411": [
+        {
+          "id": "T217",
+          "section": "theoria",
+          "title": "Милорад П. Шапчанин",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Какве ли су песме моје:\nКаква ли је љубав моја",
+          "paragraph": "p-84e4fedd7c59f33e-1",
+          "sha256": "a9145e8560195b6890ead09c4a884dcc7465637972702f5c7aea38920df1cc63",
+          "source_path": "corpus/sr/T217.txt",
+          "href": "/theoria/#delo/T217/sr/p-84e4fedd7c59f33e-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige VI (1913), printed pp. 1–47; aggregate Pretraživa scan physical pp. 345–391. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-18411-b0988b81c75ecad7",
+              "lines": [
+                "PV-18411-b0988b81c75ecad7-l001",
+                "PV-18411-b0988b81c75ecad7-l002"
+              ],
+              "texts": [
+                "Какве ли су песме моје?",
+                "Каква ли је љубав моја?"
+              ],
+              "source_sha256": "7ddabf5a5ea3c8566907cd1c06e3fba458a4be750a6f1fc1c5e766786e2160e2",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-84e4fedd7c59f33e-1",
+              "citation_href": "/theoria/#delo/T217/sr/p-84e4fedd7c59f33e-1",
+              "citation_excerpt": "Какве ли су песме моје:\nКаква ли је љубав моја"
+            },
+            {
+              "version": "PV-18411-b0988b81c75ecad7",
+              "lines": [
+                "PV-18411-b0988b81c75ecad7-l004",
+                "PV-18411-b0988b81c75ecad7-l005",
+                "PV-18411-b0988b81c75ecad7-l006"
+              ],
+              "texts": [
+                "Има л', грло, речца која?",
+                "Од срца су песме моје,",
+                "Још их уз то младост доји,"
+              ],
+              "source_sha256": "7ddabf5a5ea3c8566907cd1c06e3fba458a4be750a6f1fc1c5e766786e2160e2",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-84e4fedd7c59f33e-1",
+              "citation_href": "/theoria/#delo/T217/sr/p-84e4fedd7c59f33e-1",
+              "citation_excerpt": "Има. л', грло, речца која"
+            },
+            {
+              "version": "PV-18411-b0988b81c75ecad7",
+              "lines": [
+                "PV-18411-b0988b81c75ecad7-l008",
+                "PV-18411-b0988b81c75ecad7-l009",
+                "PV-18411-b0988b81c75ecad7-l010"
+              ],
+              "texts": [
+                "Раздрагана љубав стоји.",
+                "Раздрагана љубав стоји —",
+                "А по њојзи пламен шара,"
+              ],
+              "source_sha256": "7ddabf5a5ea3c8566907cd1c06e3fba458a4be750a6f1fc1c5e766786e2160e2",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-c90877ffcafdcd1d-1",
+              "citation_href": "/theoria/#delo/T217/sr/p-c90877ffcafdcd1d-1",
+              "citation_excerpt": "Раздрагана љубав стоји.\nРаздрагана љубав стоји —\nА по њојзи пламен шара"
+            }
+          ]
+        }
+      ],
+      "PW-ws-22179": [
+        {
+          "id": "T217",
+          "section": "theoria",
+          "title": "Милорад П. Шапчанин",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Што сам им'о пара,\nза\nвино сам дао",
+          "paragraph": "p-0ceb5fea3975504c-1",
+          "sha256": "a9145e8560195b6890ead09c4a884dcc7465637972702f5c7aea38920df1cc63",
+          "source_path": "corpus/sr/T217.txt",
+          "href": "/theoria/#delo/T217/sr/p-0ceb5fea3975504c-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige VI (1913), printed pp. 1–47; aggregate Pretraživa scan physical pp. 345–391. Volume title page verified.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-22179-6a2314bca6534420",
+              "lines": [
+                "PV-22179-6a2314bca6534420-l001",
+                "PV-22179-6a2314bca6534420-l002"
+              ],
+              "texts": [
+                "Што сам им'о пара",
+                "За вино сам дао,"
+              ],
+              "source_sha256": "84cb3b0a444199f6efdc5962d84e0151e9c2c8f81c74bfeda388ab0a2cc7b915",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0ceb5fea3975504c-1",
+              "citation_href": "/theoria/#delo/T217/sr/p-0ceb5fea3975504c-1",
+              "citation_excerpt": "Што сам им'о пара,\nза\nвино сам дао"
+            }
+          ]
+        }
+      ],
+      "PW-exp-fd8da9268430": [
+        {
+          "id": "T265",
+          "section": "theoria",
+          "title": "Бранко Радичевић и његова „Туга и опомена“",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Никад није вито твоје тело\nРука моја млада обавила",
+          "paragraph": "p-18794aa73006226c-1",
+          "sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+          "source_path": "corpus/sr_reading/T265.txt",
+          "href": "/theoria/#delo/T265/sr/p-18794aa73006226c-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
+          "edition": "Pavle Popović, Iz književnosti II (Belgrade, 1919), pp.83–102; earlier publication Hrvatsko-srpski Almanah (Belgrade, 1911).",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-exp-57840d33eb6e",
+              "lines": [
+                "PV-exp-57840d33eb6e-l001",
+                "PV-exp-57840d33eb6e-l002"
+              ],
+              "texts": [
+                "Никад није вито твоје тело",
+                "Рука моја млада обавила,"
+              ],
+              "source_sha256": "12bfd64c9bd369d1f4b8692c781f04c0e043cd80070be9a18664e14b8536260c",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-18794aa73006226c-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-18794aa73006226c-1",
+              "citation_excerpt": "Никад није вито твоје тело\nРука моја млада обавила"
+            }
+          ]
+        },
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Сунце седа",
+          "paragraph": "p-46e37b55055dc8b8-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-46e37b55055dc8b8-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-57840d33eb6e",
+              "lines": [
+                "PV-exp-57840d33eb6e-l332",
+                "PV-exp-57840d33eb6e-l333",
+                "PV-exp-57840d33eb6e-l334",
+                "PV-exp-57840d33eb6e-l335"
+              ],
+              "texts": [
+                "Сунце седа, па се опет диже,",
+                "После ноћи бели данак стиже,",
+                "Шат и мене моје сунце дође,",
+                "Шат и мене данак не мимође,"
+              ],
+              "source_sha256": "12bfd64c9bd369d1f4b8692c781f04c0e043cd80070be9a18664e14b8536260c",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-46e37b55055dc8b8-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-46e37b55055dc8b8-1",
+              "citation_excerpt": "Сунце седа"
+            }
+          ]
+        }
+      ],
+      "PW-exp-58a313cf8bbb": [
+        {
+          "id": "T265",
+          "section": "theoria",
+          "title": "Бранко Радичевић и његова „Туга и опомена“",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Малене тице превесели звек\nУ лиснатоме што се гају крије,\nНемирна врела жуборећи тек\nПо шљунцима шареним што се вије,\nМалене челе зукајући јек\nИз цвећа штоно меда сласти пије",
+          "paragraph": "p-23418e85a5897514-1",
+          "sha256": "30ad22220601a5d3015dccc3af638c65f16bbe370759ba6362d2d3fb79b0cb87",
+          "source_path": "corpus/sr_reading/T265.txt",
+          "href": "/theoria/#delo/T265/sr/p-23418e85a5897514-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1919-Из-књижевности-2.pdf",
+          "edition": "Pavle Popović, Iz književnosti II (Belgrade, 1919), pp.83–102; earlier publication Hrvatsko-srpski Almanah (Belgrade, 1911).",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l009",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l010",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l011",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l012",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l013",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l014"
+              ],
+              "texts": [
+                "Малене тице превесели звек,",
+                "У лиснатоме што се гају крије,",
+                "Немирна врела жуборећи тек,",
+                "По шљунцима шареним што се вије,",
+                "Малене челе зукајући јек,",
+                "Из цвећа штоно меда сласти пије, —"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-23418e85a5897514-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-23418e85a5897514-1",
+              "citation_excerpt": "Малене тице превесели звек\nУ лиснатоме што се гају крије,\nНемирна врела жуборећи тек\nПо шљунцима шареним што се вије,\nМалене челе зукајући јек\nИз цвећа штоно меда сласти пије"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l056",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l057"
+              ],
+              "texts": [
+                "Залуду небо шири звезда сплет,",
+                "Красоте залуд лисна гора своје,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Залуду небо шири звезда сплет,\nКрасоте залуд лисна гора своје"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l147",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l148"
+              ],
+              "texts": [
+                "Ал' наједанпут бурни ветар пуну",
+                "И све ми руже мало не одуну."
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-a01d6c64f1445ba5-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-a01d6c64f1445ba5-1",
+              "citation_excerpt": "Ал’, наједанпут, бурни ветар пуну,\nИ све ми руже мало не одуну"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l205",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l206",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l207"
+              ],
+              "texts": [
+                "И даље њему вода иде туда,",
+                "На путу красни налазе се жбуни,",
+                "И прерадосно чекају га свуда"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-8be0e06a911c9518-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-8be0e06a911c9518-1",
+              "citation_excerpt": "И даље њему вода иде туда,\nНа путу красни налазе се жбуни,\nИ прерадосно чекају га свуда"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l213",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l214",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l215"
+              ],
+              "texts": [
+                "Са свију страна друга врела лете,",
+                "Заједно с њим да стигну реке шир,",
+                "Кристална с' вода једна с другом плете,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e9853a04d5790bd2-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-e9853a04d5790bd2-1",
+              "citation_excerpt": "Са свију страна друга врела лете\nЗаједно с њим да стигну реке шир;\nКристална с’ вода једна с другом плете"
+            },
+            {
+              "version": "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e",
+              "lines": [
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l229",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l230",
+                "PV-PW-exp-58a313cf8bbb-70da2676caa12f6e-l231"
+              ],
+              "texts": [
+                "А траве витке сјајне сузе роне,",
+                "Свечана лежи свуда тад тишина,",
+                "Славујâ само слатки поји звоне,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-a273ce5d35cb5fca-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-a273ce5d35cb5fca-1",
+              "citation_excerpt": "А траве витке сјајне сузе роне,\nСвечана лежи свуда тад тишина,\nСлавуја само слатки поји звоне"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l011",
+                "PV-exp-829973cddff8-l012",
+                "PV-exp-829973cddff8-l013",
+                "PV-exp-829973cddff8-l014",
+                "PV-exp-829973cddff8-l015",
+                "PV-exp-829973cddff8-l016"
+              ],
+              "texts": [
+                "Малене тице превесели звек,",
+                "У лиснатоме што се гају крије,",
+                "Немирна врела жуборећи тек,",
+                "По шљунцима шареним што се вије,",
+                "Малене челе зукајући јек,",
+                "Из цвећа штоно меда сласти пије, —"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-23418e85a5897514-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-23418e85a5897514-1",
+              "citation_excerpt": "Малене тице превесели звек\nУ лиснатоме што се гају крије,\nНемирна врела жуборећи тек\nПо шљунцима шареним што се вије,\nМалене челе зукајући јек\nИз цвећа штоно меда сласти пије"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l067",
+                "PV-exp-829973cddff8-l068"
+              ],
+              "texts": [
+                "Залуду небо шири звезда сплет,",
+                "Красоте залуд лисна гора своје,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-5c8fe7c4cb2142d3-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-5c8fe7c4cb2142d3-1",
+              "citation_excerpt": "Залуду небо шири звезда сплет,\nКрасоте залуд лисна гора своје"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l169",
+                "PV-exp-829973cddff8-l170"
+              ],
+              "texts": [
+                "Ал' наједанпут бурни ветар пуну",
+                "И све ми руже мало не одуну."
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-a01d6c64f1445ba5-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-a01d6c64f1445ba5-1",
+              "citation_excerpt": "Ал’, наједанпут, бурни ветар пуну,\nИ све ми руже мало не одуну"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l235",
+                "PV-exp-829973cddff8-l236",
+                "PV-exp-829973cddff8-l237"
+              ],
+              "texts": [
+                "И даље њему вода иде туда,",
+                "На путу красни налазе се жбуни,",
+                "И прерадосно чекају га свуда"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-8be0e06a911c9518-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-8be0e06a911c9518-1",
+              "citation_excerpt": "И даље њему вода иде туда,\nНа путу красни налазе се жбуни,\nИ прерадосно чекају га свуда"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l244",
+                "PV-exp-829973cddff8-l245",
+                "PV-exp-829973cddff8-l246",
+                "PV-exp-829973cddff8-l247"
+              ],
+              "texts": [
+                "Са свију страна друга врела лете,",
+                "Заједно с њим да стигну реке шир,",
+                "Кристална с' вода једна с другом",
+                "плете"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e9853a04d5790bd2-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-e9853a04d5790bd2-1",
+              "citation_excerpt": "Са свију страна друга врела лете\nЗаједно с њим да стигну реке шир;\nКристална с’ вода једна с другом плете"
+            },
+            {
+              "version": "PV-exp-1690d8782ff0",
+              "lines": [
+                "PV-exp-829973cddff8-l263",
+                "PV-exp-829973cddff8-l264",
+                "PV-exp-829973cddff8-l265"
+              ],
+              "texts": [
+                "А траве витке сјајне сузе роне,",
+                "Свечана лежи свуда тад тишина,",
+                "Славујâ само слатки поји звоне,"
+              ],
+              "source_sha256": "ceb7728044b8bb8355f34f4ecd9872af70756204fca8df7dbcc31dddae9c1475",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-a273ce5d35cb5fca-1",
+              "citation_href": "/theoria/#delo/T265/sr/p-a273ce5d35cb5fca-1",
+              "citation_excerpt": "А траве витке сјајне сузе роне,\nСвечана лежи свуда тад тишина,\nСлавуја само слатки поји звоне"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11494": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Осећам мишцу снажну и јаку,\nУ срцу крви, у крви бој",
+          "paragraph": "p-89bb3a15f3e3b774-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-89bb3a15f3e3b774-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "anchors": [
+            {
+              "version": "PV-11494-615c79594667c95d",
+              "lines": [
+                "PV-11494-615c79594667c95d-l001",
+                "PV-11494-615c79594667c95d-l002"
+              ],
+              "texts": [
+                "Осећам мишцу снажну и јаку,",
+                "У срцу крви, у крви бој —"
+              ],
+              "source_sha256": "c85f7dab67ea6f083eeb8466c4efd0782a0760cc83938ccfced65c658a6e83be",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-89bb3a15f3e3b774-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-89bb3a15f3e3b774-1",
+              "citation_excerpt": "Осећам мишцу снажну и јаку,\nУ срцу крви, у крви бој"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11462": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Покажи ми само оно доба старо:\nЗа час бих се јунак у њему одмар'о\nК'о што ми се деди одмараху седи",
+          "paragraph": "p-7e4f0df7247e3ac0-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-7e4f0df7247e3ac0-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "anchors": [
+            {
+              "version": "PV-11462-4ea4f83b3b49e7bc",
+              "lines": [
+                "PV-11462-4ea4f83b3b49e7bc-l009",
+                "PV-11462-4ea4f83b3b49e7bc-l010",
+                "PV-11462-4ea4f83b3b49e7bc-l011"
+              ],
+              "texts": [
+                "Покажи ми само оно доба старо,",
+                "За час бих се, јунак, у њему одмар'о,",
+                "К'о што ми се деди одмараху седи..."
+              ],
+              "source_sha256": "b8e66b853ce45b3d5c99b7747c2777686ffb750da4d7cf40ad2da6519e7b7855",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-7e4f0df7247e3ac0-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-7e4f0df7247e3ac0-1",
+              "citation_excerpt": "Покажи ми само оно доба старо:\nЗа час бих се јунак у њему одмар'о\nК'о што ми се деди одмараху седи"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11463": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "У пусту земљу, у стене голе\nСрце ме зове",
+          "paragraph": "p-ae23cb4b897f450e-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-ae23cb4b897f450e-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "anchors": [
+            {
+              "version": "PV-11463-cababec753fd8a01",
+              "lines": [
+                "PV-11463-cababec753fd8a01-l003",
+                "PV-11463-cababec753fd8a01-l004"
+              ],
+              "texts": [
+                "У пусту земљу, у стене голе",
+                "Срце ме зове..."
+              ],
+              "source_sha256": "b3cadaec39ded3b2ac40ac39c64cf8fe7376e8598ebfdd643642c6ce92726227",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ae23cb4b897f450e-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-ae23cb4b897f450e-1",
+              "citation_excerpt": "У пусту земљу, у стене голе\nСрце ме зове"
+            }
+          ]
+        }
+      ],
+      "PW-ws-60564": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Шта ће нам овај мир,\nОвај блатомир",
+          "paragraph": "p-566371d12ee57645-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-566371d12ee57645-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "anchors": [
+            {
+              "version": "PV-60564-fb0850d958fd88e4",
+              "lines": [
+                "PV-60564-d68e7b4fcc634c9a-l001",
+                "PV-60564-d68e7b4fcc634c9a-l002"
+              ],
+              "texts": [
+                "Шта ће нам овај мир,",
+                "Овај блатомир?"
+              ],
+              "source_sha256": "7f10c1d711970bb9633476637470aa0d8c5fe5204c7008b46bd8a6a93f327647",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-566371d12ee57645-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-566371d12ee57645-1",
+              "citation_excerpt": "Шта ће нам овај мир,\nОвај блатомир"
+            }
+          ]
+        },
+        {
+          "id": "T060",
+          "section": "theoria",
+          "title": "Обнова наше родољубиве поезије",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "На оружје!\nСрбин је јунак, јунак је гром\nСмрскаће теме душману свом!\nНа оружје, на оружје",
+          "paragraph": "p-6969e039a5cf7a48-1",
+          "sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+          "source_path": "corpus/sr_reading/T060.txt",
+          "href": "/theoria/#delo/T060/sr/p-6969e039a5cf7a48-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige IV (1909), pp. 113–131; aggregate scan physical 117–135.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": []
+        }
+      ],
+      "PW-ws-60883": [
+        {
+          "id": "T060",
+          "section": "theoria",
+          "title": "Обнова наше родољубиве поезије",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Буди одвећ лепа да се свиђаш сваком\nОдвећ горда да би живела за друге",
+          "paragraph": "p-ab7c402cfe2ce8da-1",
+          "sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+          "source_path": "corpus/sr_reading/T060.txt",
+          "href": "/theoria/#delo/T060/sr/p-ab7c402cfe2ce8da-1",
+          "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+          "edition": "Pisci i knjige IV (1909), pp. 113–131; aggregate scan physical 117–135.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-60883-7589f0100b63dae8",
+              "lines": [
+                "PV-60883-7589f0100b63dae8-l007",
+                "PV-60883-7589f0100b63dae8-l008",
+                "PV-60883-7589f0100b63dae8-l009",
+                "PV-60883-7589f0100b63dae8-l010",
+                "PV-60883-7589f0100b63dae8-l011"
+              ],
+              "texts": [
+                "Буди одвећ лепа да се свиђаш сваком,",
+                "Одвећ горда да би живела за друге.",
+                "Буди одвећ тужна са сопствених јада,",
+                "Да би ишла икад да тешиш ко страда,",
+                "А чедна, да водиш гомиле што нагле."
+              ],
+              "source_sha256": "b3e21d5727e587665a10f61313a153d5a79d0ecb5e9ac0dd42f74013c5e9d922",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-ab7c402cfe2ce8da-1",
+              "citation_href": "/theoria/#delo/T060/sr/p-ab7c402cfe2ce8da-1",
+              "citation_excerpt": "Буди одвећ лепа да се свиђаш сваком\nОдвећ горда да би живела за друге"
+            }
+          ]
+        }
+      ],
+      "PW-ws-59672": [
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ви, шарене лутке за слабоумну децу.\nГлупост и себичност, два идола слабости светске\nИ честољубија дим људска покрећу дела",
+          "paragraph": "p-8a373f12557102a2-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-8a373f12557102a2-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-59672-ced9f27edd78ed8b",
+              "lines": [
+                "PV-59672-ced9f27edd78ed8b-l024",
+                "PV-59672-ced9f27edd78ed8b-l025",
+                "PV-59672-ced9f27edd78ed8b-l026"
+              ],
+              "texts": [
+                "Ви, шарене лутке за слабоумну децу;",
+                "Глупост и себичност, два идола слабости светске,",
+                "И честољубија дим људска покрећу дела."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-8a373f12557102a2-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-8a373f12557102a2-1",
+              "citation_excerpt": "Ви, шарене лутке за слабоумну децу.\nГлупост и себичност, два идола слабости светске\nИ честољубија дим људска покрећу дела"
+            },
+            {
+              "version": "PV-59672-ced9f27edd78ed8b",
+              "lines": [
+                "PV-59672-ced9f27edd78ed8b-l064",
+                "PV-59672-ced9f27edd78ed8b-l065",
+                "PV-59672-ced9f27edd78ed8b-l066"
+              ],
+              "texts": [
+                "Ах, због народности гњави се човечество.",
+                "Гледај грозно бојиште, јунаци су покрили поље,",
+                "Мртва, у крви својој, нага телеса леже."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-093772a42203cdfe-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-093772a42203cdfe-1",
+              "citation_excerpt": "Ах, због народности гњави се човечество.\nГледај грозно бојиште, јунаци су покрили поље,\nМртва у крви својој нага телеса леже"
+            },
+            {
+              "version": "PV-59672-e4cf216dbb09f9ec",
+              "lines": [
+                "PV-59672-f5f3fcf78d9342b6-l025",
+                "PV-59672-f5f3fcf78d9342b6-l026",
+                "PV-59672-f5f3fcf78d9342b6-l027"
+              ],
+              "texts": [
+                "Ви, шарене лутке за слабоумну децу;",
+                "Глупост и себичност, два идола слабости светске,",
+                "И честољубија дим људска покрећу дела."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-8a373f12557102a2-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-8a373f12557102a2-1",
+              "citation_excerpt": "Ви, шарене лутке за слабоумну децу.\nГлупост и себичност, два идола слабости светске\nИ честољубија дим људска покрећу дела"
+            },
+            {
+              "version": "PV-59672-e4cf216dbb09f9ec",
+              "lines": [
+                "PV-59672-f5f3fcf78d9342b6-l065",
+                "PV-59672-f5f3fcf78d9342b6-l066",
+                "PV-59672-f5f3fcf78d9342b6-l067"
+              ],
+              "texts": [
+                "Ах, због народности гњави се човечество.",
+                "Гледај грозно бојиште, јунаци су покрили поље,",
+                "Мртва, у крви својој, нага телеса леже."
+              ],
+              "source_sha256": "e823c8b6e018ff62180fcb45f89ed77bd15f70934064caf428fc4cf0279ab7c7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-093772a42203cdfe-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-093772a42203cdfe-1",
+              "citation_excerpt": "Ах, због народности гњави се човечество.\nГледај грозно бојиште, јунаци су покрили поље,\nМртва у крви својој нага телеса леже"
+            }
+          ]
+        }
+      ],
+      "PW-roster-0e533d372db8": [
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Није сада тамо није,\nВећ у души Србадије",
+          "paragraph": "p-16f76b792f61bf00-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-16f76b792f61bf00-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-a7ddf886d9bdc89f",
+              "lines": [
+                "PV-roster-a7ddf886d9bdc89f-l006",
+                "PV-roster-a7ddf886d9bdc89f-l007"
+              ],
+              "texts": [
+                "Није сада тамо, није —",
+                "Већ у души Србадије."
+              ],
+              "source_sha256": "a7ddf886d9bdc89f59e8256ec6393b6ca8e74903d29c984eb9b417176ef8b9ab",
+              "hash_basis": "verified hosted text_sha256",
+              "citation_paragraph": "p-16f76b792f61bf00-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-16f76b792f61bf00-1",
+              "citation_excerpt": "Није сада тамо није,\nВећ у души Србадије"
+            }
+          ]
+        }
+      ],
+      "PW-ws-60621": [
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "И наша нека види земља\nСловенског братства живи знак\nНек разаспу кубета Кремља\nПо западу источни зрак",
+          "paragraph": "p-6df02c7b9c4ceedb-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-6df02c7b9c4ceedb-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-60621-3c437c8f1c09db6e",
+              "lines": [
+                "PV-60621-3c437c8f1c09db6e-l009",
+                "PV-60621-3c437c8f1c09db6e-l010",
+                "PV-60621-3c437c8f1c09db6e-l011",
+                "PV-60621-3c437c8f1c09db6e-l012"
+              ],
+              "texts": [
+                "И наша нека види земља",
+                "Словенског братства живи знак!",
+                "Нек разаспу кубета Кремља",
+                "По западу источни зрак!"
+              ],
+              "source_sha256": "2830909339c0f20f97a92de0ddb48f11268fa850322bae40c2d34ca0e9242617",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-6df02c7b9c4ceedb-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-6df02c7b9c4ceedb-1",
+              "citation_excerpt": "И наша нека види земља\nСловенског братства живи знак\nНек разаспу кубета Кремља\nПо западу источни зрак"
+            }
+          ]
+        }
+      ],
+      "PW-exp-4753d8078240": [
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Ноћ вам дође са Вука једнога.\nДанак бели, браћо, са другога:\nОнај мишку у гвожђе вам скова\nОвај души вериге раскова",
+          "paragraph": "p-e22a70f83538add9-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-e22a70f83538add9-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-PW-exp-4753d8078240-8d1e72e53d5a4828",
+              "lines": [
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l662",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l663",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l664",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l665"
+              ],
+              "texts": [
+                "Ноћ вам дође са Вука једнога,",
+                "Данак бели, браћо, са другога,",
+                "Онај мишку у гвожђе вам скова,",
+                "Овај души вериге раскова,"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e22a70f83538add9-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-e22a70f83538add9-1",
+              "citation_excerpt": "Ноћ вам дође са Вука једнога.\nДанак бели, браћо, са другога:\nОнај мишку у гвожђе вам скова\nОвај души вериге раскова"
+            },
+            {
+              "version": "PV-PW-exp-4753d8078240-8d1e72e53d5a4828",
+              "lines": [
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l804",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l805",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l806"
+              ],
+              "texts": [
+                "Неће Туре више живе пећи,",
+                "Ни са леђа вама кајше сећи,",
+                "Ни на коље јадне вас набијат,"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-eab4c2723c2e95dc-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
+              "citation_excerpt": "Неће Туре више живе пећи,\nНи са леђа вама кајше сећи,\nНи на коље јадне вас набијат"
+            },
+            {
+              "version": "PV-PW-exp-4753d8078240-8d1e72e53d5a4828",
+              "lines": [
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l808",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l809",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l810",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l811"
+              ],
+              "texts": [
+                "Ни бацати о гвоздене куке —",
+                "Друге сада вас чекају муке,",
+                "Друге руке други отров праве",
+                "За вас, браћо, тамо преко Саве, —"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-eab4c2723c2e95dc-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
+              "citation_excerpt": "Ни бацати о гвоздене куке —\nДруге сада вас чекају муке !\nДруге руке други отров праве\nЗа вас, браћо, тамо преко Саве"
+            },
+            {
+              "version": "PV-exp-87d1572d8033",
+              "lines": [
+                "PV-exp-d71eb7f5f1e1-l662",
+                "PV-exp-d71eb7f5f1e1-l663",
+                "PV-exp-d71eb7f5f1e1-l664",
+                "PV-exp-d71eb7f5f1e1-l665"
+              ],
+              "texts": [
+                "Ноћ вам дође са Вука једнога,",
+                "Данак бели, браћо, са другога,",
+                "Онај мишку у гвожђе вам скова,",
+                "Овај души вериге раскова,"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e22a70f83538add9-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-e22a70f83538add9-1",
+              "citation_excerpt": "Ноћ вам дође са Вука једнога.\nДанак бели, браћо, са другога:\nОнај мишку у гвожђе вам скова\nОвај души вериге раскова"
+            },
+            {
+              "version": "PV-exp-87d1572d8033",
+              "lines": [
+                "PV-exp-d71eb7f5f1e1-l804",
+                "PV-exp-d71eb7f5f1e1-l805",
+                "PV-exp-d71eb7f5f1e1-l806"
+              ],
+              "texts": [
+                "Неће Туре више живе пећи,",
+                "Ни са леђа вама кајше сећи,",
+                "Ни на коље јадне вас набијат,"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-eab4c2723c2e95dc-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
+              "citation_excerpt": "Неће Туре више живе пећи,\nНи са леђа вама кајше сећи,\nНи на коље јадне вас набијат"
+            },
+            {
+              "version": "PV-exp-87d1572d8033",
+              "lines": [
+                "PV-exp-d71eb7f5f1e1-l808",
+                "PV-exp-d71eb7f5f1e1-l809",
+                "PV-exp-d71eb7f5f1e1-l810",
+                "PV-exp-d71eb7f5f1e1-l811"
+              ],
+              "texts": [
+                "Ни бацати о гвоздене куке —",
+                "Друге сада вас чекају муке,",
+                "Друге руке други отров праве",
+                "За вас, браћо, тамо преко Саве, —"
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-eab4c2723c2e95dc-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
+              "citation_excerpt": "Ни бацати о гвоздене куке —\nДруге сада вас чекају муке !\nДруге руке други отров праве\nЗа вас, браћо, тамо преко Саве"
+            }
+          ]
+        },
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Очистила с’ она веља брука, што окаља Србина са Вука",
+          "paragraph": "p-fb1f5a7874f911f3-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-fb1f5a7874f911f3-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-PW-exp-4753d8078240-8d1e72e53d5a4828",
+              "lines": [
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l112",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l113"
+              ],
+              "texts": [
+                "Очистила сʼ она веља брука",
+                "Што окаља Србина са Вука."
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-fb1f5a7874f911f3-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-fb1f5a7874f911f3-1",
+              "citation_excerpt": "Очистила с’ она веља брука, што окаља Србина са Вука"
+            },
+            {
+              "version": "PV-exp-87d1572d8033",
+              "lines": [
+                "PV-exp-d71eb7f5f1e1-l112",
+                "PV-exp-d71eb7f5f1e1-l113"
+              ],
+              "texts": [
+                "Очистила сʼ она веља брука",
+                "Што окаља Србина са Вука."
+              ],
+              "source_sha256": "d7d36ecae72addd14d356725a6b7517dd98f7426b8c3afc045d3f5ae0283e600",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-fb1f5a7874f911f3-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-fb1f5a7874f911f3-1",
+              "citation_excerpt": "Очистила с’ она веља брука, што окаља Србина са Вука"
+            }
+          ]
+        }
+      ],
+      "PW-exp-337003237818": [
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Од све вечности један минут мали,\nБогови с неба и нама су дали",
+          "paragraph": "p-dabe5b9017f94492-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-dabe5b9017f94492-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-exp-d694f9c37185",
+              "lines": [
+                "PV-exp-d694f9c37185-l005",
+                "PV-exp-d694f9c37185-l006"
+              ],
+              "texts": [
+                "Од све вечности један минут мали",
+                "Богови с неба и нама су дали;"
+              ],
+              "source_sha256": "5b39715c7d01e2bf18ff8870d8898bd4d7b4d8b8da41077f86ab28d085008094",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-dabe5b9017f94492-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-dabe5b9017f94492-1",
+              "citation_excerpt": "Од све вечности један минут мали,\nБогови с неба и нама су дали"
+            },
+            {
+              "version": "PV-exp-d694f9c37185",
+              "lines": [
+                "PV-exp-d694f9c37185-l008",
+                "PV-exp-d694f9c37185-l009"
+              ],
+              "texts": [
+                "Најлепше ми смо провести га знали: —",
+                "Ми смо певали."
+              ],
+              "source_sha256": "5b39715c7d01e2bf18ff8870d8898bd4d7b4d8b8da41077f86ab28d085008094",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-dabe5b9017f94492-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-dabe5b9017f94492-1",
+              "citation_excerpt": "Најлепше ми смо провести га знали,\nМи смо певали"
+            }
+          ]
+        }
+      ],
+      "PW-ws-23895": [
+        {
+          "id": "T069",
+          "section": "theoria",
+          "title": "Милица Стојадиновић-Србкиња",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "једној лепој сеоској девојци умрлој 2 марта 1855",
+          "paragraph": "p-0203ee9d52c6d4e2-1",
+          "sha256": "6d10a91295cb1074397962b45ef7d4c13d27a25fe201cb035ba30ec57728c997",
+          "source_path": "corpus/sr_reading/T069.txt",
+          "href": "/theoria/#delo/T069/sr/p-0203ee9d52c6d4e2-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Jovan Skerlić, Pisci i knjige I (1907), pp.39–66.",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-23895-946c42227a48a45f",
+              "lines": [
+                "PV-23895-056f189fdbb5a099-l002",
+                "PV-23895-056f189fdbb5a099-l003",
+                "PV-23895-056f189fdbb5a099-l004",
+                "PV-23895-056f189fdbb5a099-l005",
+                "PV-23895-056f189fdbb5a099-l006"
+              ],
+              "texts": [
+                "једној лепој сеоској девојци умрлој 2. марта 1855.",
+                "Твоје се друге купе,",
+                "Ој, лепа дево ти,",
+                "Рузмарин цвеће сваку",
+                "Кити зелени."
+              ],
+              "source_sha256": "e77b4fd7068eee1f25ee06808f1395397bba6a15f5f1edf1b2d83b8bef78d0f1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-0203ee9d52c6d4e2-1",
+              "citation_href": "/theoria/#delo/T069/sr/p-0203ee9d52c6d4e2-1",
+              "citation_excerpt": "једној лепој сеоској девојци умрлој 2 марта 1855"
+            },
+            {
+              "version": "PV-23895-946c42227a48a45f",
+              "lines": [
+                "PV-23895-056f189fdbb5a099-l008",
+                "PV-23895-056f189fdbb5a099-l009",
+                "PV-23895-056f189fdbb5a099-l010",
+                "PV-23895-056f189fdbb5a099-l011",
+                "PV-23895-056f189fdbb5a099-l012",
+                "PV-23895-056f189fdbb5a099-l013",
+                "PV-23895-056f189fdbb5a099-l014",
+                "PV-23895-056f189fdbb5a099-l015",
+                "PV-23895-056f189fdbb5a099-l016"
+              ],
+              "texts": [
+                "Дочека данас све,",
+                "Али не као нева",
+                "Свате кићене.",
+                "А сваки сузе рони.",
+                "На какав идеш пут",
+                "Кад с’ звона гласи роје",
+                "И мајка бије груд?",
+                "Свенуо то је цветак",
+                "У мају века свог,"
+              ],
+              "source_sha256": "e77b4fd7068eee1f25ee06808f1395397bba6a15f5f1edf1b2d83b8bef78d0f1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-34dcda58ae9a4f18-1",
+              "citation_href": "/theoria/#delo/T069/sr/p-34dcda58ae9a4f18-1",
+              "citation_excerpt": "Дочека данас све,\nАли не као нева\n    Свате кићене"
+            },
+            {
+              "version": "PV-23895-946c42227a48a45f",
+              "lines": [
+                "PV-23895-056f189fdbb5a099-l018",
+                "PV-23895-056f189fdbb5a099-l019",
+                "PV-23895-056f189fdbb5a099-l020"
+              ],
+              "texts": [
+                "Са света скиде тог.",
+                "Сузе га свију прате",
+                "Јер лепа душа би,"
+              ],
+              "source_sha256": "e77b4fd7068eee1f25ee06808f1395397bba6a15f5f1edf1b2d83b8bef78d0f1",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-9055ef5eb3fcb3ee-1",
+              "citation_href": "/theoria/#delo/T069/sr/p-9055ef5eb3fcb3ee-1",
+              "citation_excerpt": "Са света скиде тог"
+            }
+          ]
+        }
+      ],
+      "PW-exp-bb2bdd5c0ffe": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Мајка преде танку жицу, а синчић пред њоме, седи мали, држи тицу, па се игра њоме",
+          "paragraph": "p-d10bfa8a47545c7d-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-d10bfa8a47545c7d-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-0f0a54e7f949",
+              "lines": [
+                "PV-exp-ce7d4569317b-l002",
+                "PV-exp-ce7d4569317b-l003",
+                "PV-exp-ce7d4569317b-l004",
+                "PV-exp-ce7d4569317b-l005"
+              ],
+              "texts": [
+                "Mајка преде танку жицу,",
+                "А синчић пред њоме",
+                "Седи мали, држи тицу",
+                "Па се игра њоме."
+              ],
+              "source_sha256": "340f7dea6640cfa2deb09341904ce2e1ab7331116dab3959d2cf4e414c220ed7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-d10bfa8a47545c7d-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-d10bfa8a47545c7d-1",
+              "citation_excerpt": "Мајка преде танку жицу, а синчић пред њоме, седи мали, држи тицу, па се игра њоме"
+            },
+            {
+              "version": "PV-exp-0f0a54e7f949",
+              "lines": [
+                "PV-exp-ce7d4569317b-l003",
+                "PV-exp-ce7d4569317b-l004",
+                "PV-exp-ce7d4569317b-l005"
+              ],
+              "texts": [
+                "А синчић пред њоме",
+                "Седи мали, држи тицу",
+                "Па се игра њоме."
+              ],
+              "source_sha256": "340f7dea6640cfa2deb09341904ce2e1ab7331116dab3959d2cf4e414c220ed7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-089ed8c99d543d46-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-089ed8c99d543d46-1",
+              "citation_excerpt": "а синчић пред њоме седи мали, држи тицу, па се игра њоме"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11611": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Ал’ јунак не зна шта је ни муња нити гром",
+          "paragraph": "p-4cce519be9580cd4-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-4cce519be9580cd4-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-11611-0803b0ac190359d7",
+              "lines": [
+                "PV-11611-fbcbd6ddaef3ef9e-l012",
+                "PV-11611-fbcbd6ddaef3ef9e-l013"
+              ],
+              "texts": [
+                "Ал' јунак не зна шта је",
+                "Ни муња, нити гром."
+              ],
+              "source_sha256": "631701db2a8de0e92bfe0ec20dda49611f2a318698a3d671e0d72e3fdf543141",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4cce519be9580cd4-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-4cce519be9580cd4-1",
+              "citation_excerpt": "Ал’ јунак не зна шта је ни муња нити гром"
+            },
+            {
+              "version": "PV-11611-0803b0ac190359d7",
+              "lines": [
+                "PV-11611-fbcbd6ddaef3ef9e-l016",
+                "PV-11611-fbcbd6ddaef3ef9e-l017"
+              ],
+              "texts": [
+                "А ја за браћу дајем",
+                "И крв и живот свој."
+              ],
+              "source_sha256": "631701db2a8de0e92bfe0ec20dda49611f2a318698a3d671e0d72e3fdf543141",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-e07e9f8abac86069-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-e07e9f8abac86069-1",
+              "citation_excerpt": "А ја за браћу дајем и крв и живот свој"
+            }
+          ]
+        }
+      ],
+      "PW-exp-816c1c746704": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Ао свете, мио и премио, красно ли те вишњи удесио",
+          "paragraph": "p-1d905e60a639c680-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-1d905e60a639c680-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-PW-exp-816c1c746704-0c4121b20850322d",
+              "lines": [
+                "PV-PW-exp-816c1c746704-0c4121b20850322d-l013",
+                "PV-PW-exp-816c1c746704-0c4121b20850322d-l014"
+              ],
+              "texts": [
+                "Ао свете, мио и премио,",
+                "Красно ли те Вишњи удесио,"
+              ],
+              "source_sha256": "994a64dcc142d5565242b8d0e05275afec1a9b3d593c6a58cfa18e79013dd653",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1d905e60a639c680-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-1d905e60a639c680-1",
+              "citation_excerpt": "Ао свете, мио и премио, красно ли те вишњи удесио"
+            },
+            {
+              "version": "PV-PW-exp-816c1c746704-0c4121b20850322d",
+              "lines": [
+                "PV-PW-exp-816c1c746704-0c4121b20850322d-l163",
+                "PV-PW-exp-816c1c746704-0c4121b20850322d-l164"
+              ],
+              "texts": [
+                "Оца свога једва сам познао,",
+                "За детињства мога он је пао,"
+              ],
+              "source_sha256": "994a64dcc142d5565242b8d0e05275afec1a9b3d593c6a58cfa18e79013dd653",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-d12379a3882c3146-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-d12379a3882c3146-1",
+              "citation_excerpt": "Оца свога једва сам познао, за детињства мога он је пао"
+            },
+            {
+              "version": "PV-exp-416cf95c73e0",
+              "lines": [
+                "PV-exp-416cf95c73e0-l013",
+                "PV-exp-416cf95c73e0-l014"
+              ],
+              "texts": [
+                "Ао свете, мио и премио,",
+                "Красно ли те Вишњи удесио,"
+              ],
+              "source_sha256": "994a64dcc142d5565242b8d0e05275afec1a9b3d593c6a58cfa18e79013dd653",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1d905e60a639c680-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-1d905e60a639c680-1",
+              "citation_excerpt": "Ао свете, мио и премио, красно ли те вишњи удесио"
+            },
+            {
+              "version": "PV-exp-416cf95c73e0",
+              "lines": [
+                "PV-exp-416cf95c73e0-l163",
+                "PV-exp-416cf95c73e0-l164"
+              ],
+              "texts": [
+                "Оца свога једва сам познао,",
+                "За детињства мога он је пао,"
+              ],
+              "source_sha256": "994a64dcc142d5565242b8d0e05275afec1a9b3d593c6a58cfa18e79013dd653",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-d12379a3882c3146-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-d12379a3882c3146-1",
+              "citation_excerpt": "Оца свога једва сам познао, за детињства мога он је пао"
+            },
+            {
+              "version": "PV-exp-cb5af9766def",
+              "lines": [
+                "PV-exp-cb5af9766def-l013",
+                "PV-exp-cb5af9766def-l014"
+              ],
+              "texts": [
+                "Ао свете, мио и премио,",
+                "Красно ли те Вишњи удесио,"
+              ],
+              "source_sha256": "4c7ca9eb93072445ee8711c701638f9a1932c7a17a7f83053096274aba0fb45d",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-1d905e60a639c680-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-1d905e60a639c680-1",
+              "citation_excerpt": "Ао свете, мио и премио, красно ли те вишњи удесио"
+            }
+          ]
+        }
+      ],
+      "PW-ws-23898": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Двадесет лета Ђурађ напреже се, гризе и мучи; двадесет лета дугих српском за круном чезне",
+          "paragraph": "p-83fe346de4fd5325-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-83fe346de4fd5325-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-23898-264cbd1d41bf9ac2",
+              "lines": [
+                "PV-23898-ec3be123f8b9ff50-l002",
+                "PV-23898-ec3be123f8b9ff50-l003"
+              ],
+              "texts": [
+                "Двадесет лета Ђурађ напреже се, гризе и мучи,",
+                "Двадесет лета дугих српском за круном чезне."
+              ],
+              "source_sha256": "398f06268a609bf468b361217c7e1193ee9232710c944ce017ac4ca8f886ed3a",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-83fe346de4fd5325-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-83fe346de4fd5325-1",
+              "citation_excerpt": "Двадесет лета Ђурађ напреже се, гризе и мучи; двадесет лета дугих српском за круном чезне"
+            }
+          ]
+        }
+      ],
+      "PW-exp-6376ddf55f45": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Ал’ тек што ти нога крочи, да униђе у пећину",
+          "paragraph": "p-fa4c3cb3c7bc8d49-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-fa4c3cb3c7bc8d49-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-caa2703c7553",
+              "lines": [
+                "PV-exp-caa2703c7553-l031",
+                "PV-exp-caa2703c7553-l032"
+              ],
+              "texts": [
+                "„Ал' тек што ти нога крочи",
+                "Да униђе у пећину,"
+              ],
+              "source_sha256": "656e8b4138b6a248efa4a9e3fb8b84deeddae3dbe32b12d5ca7480ee0686171f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-fa4c3cb3c7bc8d49-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-fa4c3cb3c7bc8d49-1",
+              "citation_excerpt": "Ал’ тек што ти нога крочи, да униђе у пећину"
+            },
+            {
+              "version": "PV-exp-caa2703c7553",
+              "lines": [
+                "PV-exp-caa2703c7553-l067",
+                "PV-exp-caa2703c7553-l068"
+              ],
+              "texts": [
+                "Оде лето и омара,",
+                "Лишће жути, пада магла,"
+              ],
+              "source_sha256": "656e8b4138b6a248efa4a9e3fb8b84deeddae3dbe32b12d5ca7480ee0686171f",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-b161c9481fdfbb0e-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-b161c9481fdfbb0e-1",
+              "citation_excerpt": "Оде лето и омара"
+            }
+          ]
+        }
+      ],
+      "PW-exp-fe77478cc660": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Отац, мајка у гроб паде",
+          "paragraph": "p-365c10d859c8bb64-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-365c10d859c8bb64-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-0e5bdc147d5f",
+              "lines": [
+                "PV-exp-0e5bdc147d5f-l009",
+                "PV-exp-0e5bdc147d5f-l010"
+              ],
+              "texts": [
+                "Отац, мајка у гроб паде,",
+                "Брат и сеја драга,"
+              ],
+              "source_sha256": "253e43bee56eff8ed4e6ece46c6486f12b43d5c55acfb2c218387565a086dff8",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-365c10d859c8bb64-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-365c10d859c8bb64-1",
+              "citation_excerpt": "Отац, мајка у гроб паде"
+            }
+          ]
+        }
+      ],
+      "PW-exp-134670620617": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Ој, ти небо, штоно рониш росне своје сузе на ме",
+          "paragraph": "p-fb1f5a7874f911f3-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-fb1f5a7874f911f3-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-873285206e83",
+              "lines": [
+                "PV-exp-873285206e83-l019",
+                "PV-exp-873285206e83-l020"
+              ],
+              "texts": [
+                "Ој ти небо штоно рониш",
+                "Росне своје сузе на ме,"
+              ],
+              "source_sha256": "43cca1b3223988d8d5acd42b0a5aa4e7798908b7ceab75025c2cc22b2fa645fc",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-fb1f5a7874f911f3-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-fb1f5a7874f911f3-1",
+              "citation_excerpt": "Ој, ти небо, штоно рониш росне своје сузе на ме"
+            }
+          ]
+        }
+      ],
+      "PW-exp-7b0b48b0ebb2": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Пограбисмо пушке, те о рамо, па се вери и тамо и амо",
+          "paragraph": "p-8234c06f3c05b3a6-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-8234c06f3c05b3a6-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-7462aff8cb17",
+              "lines": [
+                "PV-exp-a5d96f3bd42f-l659",
+                "PV-exp-a5d96f3bd42f-l660"
+              ],
+              "texts": [
+                "Пограбисмо пушке, те о рамо,",
+                "Па се вери и тамо и амо;"
+              ],
+              "source_sha256": "c95cbc4c0d8aaba6e6ea079d2e9fac57915cda7f240adeca461a86a4113ab5f7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-8234c06f3c05b3a6-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-8234c06f3c05b3a6-1",
+              "citation_excerpt": "Пограбисмо пушке, те о рамо, па се вери и тамо и амо"
+            },
+            {
+              "version": "PV-exp-7462aff8cb17",
+              "lines": [
+                "PV-exp-a5d96f3bd42f-l679",
+                "PV-exp-a5d96f3bd42f-l680"
+              ],
+              "texts": [
+                "Алʼ ми ћемо као што смо били",
+                "Један другом свагда бити мили."
+              ],
+              "source_sha256": "c95cbc4c0d8aaba6e6ea079d2e9fac57915cda7f240adeca461a86a4113ab5f7",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-526e81cd985112d5-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-526e81cd985112d5-1",
+              "citation_excerpt": "Ал’ ми ћемо, као што смо били, један другом свагда бити мили"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11480": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Србин жели, а ви хоћете ли?.. срећа, нада, будућност у вас",
+          "paragraph": "p-4f93054d90b0036a-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-4f93054d90b0036a-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-11480-c8ef1f93ae9431b2",
+              "lines": [
+                "PV-11480-c8ef1f93ae9431b2-l023",
+                "PV-11480-c8ef1f93ae9431b2-l024"
+              ],
+              "texts": [
+                "Србин жели!... А ви, хоћете ли?",
+                "Срећа, нада, будућност у вас!"
+              ],
+              "source_sha256": "db55a0b0e30008d640e50a21b830e6f1b7827466e8315fd30e8939deef79e1eb",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-4f93054d90b0036a-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-4f93054d90b0036a-1",
+              "citation_excerpt": "Србин жели, а ви хоћете ли?.. срећа, нада, будућност у вас"
+            }
+          ]
+        }
+      ],
+      "PW-exp-2b61496d4d13": [
+        {
+          "id": "T371",
+          "section": "theoria",
+          "title": "Српска граматика",
+          "author": "Стојан Новаковић",
+          "kind": "quotation",
+          "excerpt": "Месец јасни, звезда̑ јато",
+          "paragraph": "p-067e6cecda6f54b6-1",
+          "sha256": "1c63641c1ef4d4a7f8471d7f1a2766cfbceee526ee20471439d2ae5669ee1b51",
+          "source_path": "corpus/sr/T371.txt",
+          "href": "/theoria/#delo/T371/sr/p-067e6cecda6f54b6-1",
+          "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/48929",
+          "edition": "Stojan Novaković, Srpska gramatika, first complete edition 1894; second complete edition, Belgrade, State Printing House, 1902.",
+          "rights": "Historical authorial text. Digital transcription: Wikisource contributors, CC BY-SA 4.0.",
+          "anchors": [
+            {
+              "version": "PV-exp-cbabd3bbee63",
+              "lines": [
+                "PV-exp-cbabd3bbee63-l001",
+                "PV-exp-cbabd3bbee63-l002",
+                "PV-exp-cbabd3bbee63-l003",
+                "PV-exp-cbabd3bbee63-l004",
+                "PV-exp-cbabd3bbee63-l005"
+              ],
+              "texts": [
+                "Mесец јасни, звезда јато,",
+                "И сунашце умиљато,",
+                "Зору што нам небо шара,",
+                "А и муњу што га пара,",
+                "И ту силну грома буку,"
+              ],
+              "source_sha256": "75d4e9b891a1f094ace21f4cfe685875f1f6fedf7d3f2aacb0657cb835894a40",
+              "hash_basis": "source_sha256",
+              "citation_paragraph": "p-067e6cecda6f54b6-1",
+              "citation_href": "/theoria/#delo/T371/sr/p-067e6cecda6f54b6-1",
+              "citation_excerpt": "Месец јасни, звезда̑ јато"
+            }
+          ]
+        }
       ]
     },
     "theoria": {
@@ -1914,6 +4958,31 @@
           "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
           "edition": "Српски књижевни гласник, књ. II, св. 6 (1901-06-16), стр. 454–461.",
           "rights": "Original publication 1901; author died 1937. Historical transcription; no modern editorial additions."
+        },
+        {
+          "id": "T523",
+          "section": "theoria",
+          "title": "Година Његошева рођења",
+          "author": "Андра Гавриловић",
+          "kind": "quotation",
+          "excerpt": "Тачно се не зна година његову рођењу: једни веле да се родио",
+          "paragraph": "p-79c2db278cc27205-1",
+          "sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+          "source_path": "corpus/sr/T523.txt",
+          "href": "/theoria/#delo/T523/sr/p-79c2db278cc27205-1",
+          "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+          "edition": "Андра Гавриловић, Година Његошева рођења, Годишњица Николе Чупића, књ. XXIX, Београд 1910, стр. 171–176.",
+          "rights": "Independent transcription of the 1910 public-domain original printed article; author died 1929; complete six printed pages visually compared. No redistribution of scan images.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p6194",
+              "target_excerpt": "Тачно се не зна година његову рођењу : једни веле да се родио",
+              "target_sha256": "4c919da906dc6904724d264a355b7723ed5cd1b0b0a53a2712ba2e6779d6fe3a",
+              "citation_paragraph": "p-79c2db278cc27205-1",
+              "citation_href": "/theoria/#delo/T523/sr/p-79c2db278cc27205-1",
+              "citation_excerpt": "Тачно се не зна година његову рођењу: једни веле да се родио"
+            }
+          ]
         }
       ],
       "zivot": [
@@ -1931,6 +5000,104 @@
           "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%98%D0%B5",
           "edition": "Антологија српске књижевности [1]",
           "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        },
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Почнем зачињавати и сачињавати моје плане. Гди би се могао један дијакон учити разве у Кијеву или у Москве. У ово време непрестано би се код нас говорило о славној Великога Петра кћери, императрици Јелисавети. Ја, непрестано у уму и у срцу имајући Кијев, Москву и Росију, . владетељницу ти страна непрестано чујући да се помиње, и образ њезин на много места изображен видећи, натурално морао сам кадгод о том и сањати",
+          "paragraph": "p-5df79b24fad0cd2e-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-5df79b24fad0cd2e-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p134",
+              "target_excerpt": "Почнем зачињавати и сачињавати моје плане. Гди би се могао један дијакон учити разве у Кијеву или у Москви? У ово време непрестано би се код нас говорило о славној Великога Петра кћери, императрици Јелисавети. Ја, непрестано у уму и у срцу имајући Кијев, Москву и Росију, владетељницу тих страна непрестано чујући да се помиње, и образ њејзин на много места изображен видећи, натурално морао сам кадгод о том и сањати",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-5df79b24fad0cd2e-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-5df79b24fad0cd2e-1",
+              "citation_excerpt": "Почнем зачињавати и сачињавати моје плане. Гди би се могао један дијакон учити разве у Кијеву или у Москве. У ово време непрестано би се код нас говорило о славној Великога Петра кћери, императрици Јелисавети. Ја, непрестано у уму и у срцу имајући Кијев, Москву и Росију, . владетељницу ти страна непрестано чујући да се помиње, и образ њезин на много места изображен видећи, натурално морао сам кадгод о том и сањати"
+            },
+            {
+              "target_paragraph": "p137",
+              "target_excerpt": "патријарха који би били без науке као ја. Видио си га како је млад и без браде, али кад стане беседити, ми сви с великим брадама гледамо га као да смо из дивијег вилајета дошли",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-c15c99d551881f1b-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-c15c99d551881f1b-1",
+              "citation_excerpt": "патријарха, који би били без науке као ја. Видио си га како је млад и без браде али, кад стане беседити, ми сви с великим брадама гледамо га, као да смо из – дивијег вилајета дошли"
+            },
+            {
+              "target_paragraph": "p139",
+              "target_excerpt": "человекољубне цесаре и цесарице производи чешће на свет, који ће сву Европу, Сербију, Босну и",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-bc3fa490eba1e77d-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-bc3fa490eba1e77d-1",
+              "citation_excerpt": "человекољубне цесаре и цесарице производи. чешће на свет, који ће сву Европу, Сербију, Босну и"
+            },
+            {
+              "target_paragraph": "p157",
+              "target_excerpt": "ничим не дише разве љубовију и отеческоју милостију к поданим својим; ништа не жели нити иште разве опште благополучије народа свога. Под сенију крила његови[х] цвета ученије, правда и општа љубов триумфира и победнују песан поје; разум, словесност и мудрост царствују. Нико се сад не боји да ће му ко у закон дирати. Ником училишта и академије нису затворене. Зраци просвештенија ума и разума на све наше народе изобилно и богато",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-c2c4d222a2fcb548-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-c2c4d222a2fcb548-1",
+              "citation_excerpt": "ничим не дише, разве љубовију и отеческоју милостију к поданим својим, ништа не жели нити иште, разве опште благополучије народа свога. Под сенију крила његова цвета ученије, правда и општа љубав триумфира и победнују пје-сан поје, разум, словесност и мудрост царствују. Нико се сад не боји да ће му ко закон дирати. Ником училишта и академије нису затворене. Зраци просвештенија ума и разума на. све наше народе изобилно и богато"
+            },
+            {
+              "target_paragraph": "p333",
+              "target_excerpt": "људи уче, како непрестано из једнога у други колегиум трче, како се сва прекрасна и благородна душевна",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-28a700cf27cb53a6-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-28a700cf27cb53a6-1",
+              "citation_excerpt": "људи уче, како. непрестано из једнога у други колегиум трче, како се сва прекрасна и благородна душевна"
+            },
+            {
+              "target_paragraph": "p423",
+              "target_excerpt": "један народ на својем матерњем језику књига нејма, принужден је у тамности ума",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-7ca29e4b8db82776-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-7ca29e4b8db82776-1",
+              "citation_excerpt": "један народ на својем матерњем језику књига нејма, принужден је у тамности ума"
+            }
+          ]
+        },
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Народи »који само при старим мњенијам и обикновенијам остају, морају, како год остали азијатически и африкански народи, у вечној",
+          "paragraph": "p-6ff3b05b53fa4590-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-6ff3b05b53fa4590-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p156",
+              "target_excerpt": "народи који само при старим мњенијам и обикновенијам остају, морају, како год остали азијатически и африкански народи, у вечној",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-6ff3b05b53fa4590-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-6ff3b05b53fa4590-1",
+              "citation_excerpt": "Народи »који само при старим мњенијам и обикновенијам остају, морају, како год остали азијатически и африкански народи, у вечној"
+            },
+            {
+              "target_paragraph": "p158",
+              "target_excerpt": "празновати и у лености и нераденију целу трећу част године за толико множество светковина губити",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "citation_paragraph": "p-ac5fedc56195fea6-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-ac5fedc56195fea6-1",
+              "citation_excerpt": "празновати и у лености и нераденију целу трећу част године за толико множество светковина губити"
+            }
+          ]
         }
       ],
       "vita-nenadovic-italija": [
@@ -1947,7 +5114,290 @@
           "href": "/theoria/#delo/T500/sr/p-558facc823700988-1",
           "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
           "edition": "Српски књижевни гласник, књ. IV, св. 4 (1901-11-16), стр. 317–320.",
-          "rights": "Original publication 1901; author died 1939. Historical transcription; author’s source citations and quoted Nenadović letter retained."
+          "rights": "Original publication 1901; author died 1939. Historical transcription; author’s source citations and quoted Nenadović letter retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p79",
+              "target_excerpt": "Каза, Он сваки дан долази, те с владиком по један сат ради. Владика му обично диктира, а он, француски, пише. То је дело већ готово. Сад га само прегледају. Владика ће да га пошље неком француском еписитељу, по имену Беланжеу, с којим се негде познао и о Црној Гори причао му. Беланже био је усхићен његовим прпчањем, и молио је владику, да му тако напише, како му је причао о Црној Гори. Ово је дело, као што",
+              "target_sha256": "1f8cb013bcd4353021c272bc44eb03c5291384df92b7d654c6e95f711bf24f98",
+              "citation_paragraph": "p-9a23864700723b07-1",
+              "citation_href": "/theoria/#delo/T500/sr/p-9a23864700723b07-1",
+              "citation_excerpt": "Каза. Он сваки дан долази те с владиком по један сат ради. Владика му обично диктира а он француски пише. То је дело већ готово. Сад га само прегледају. Владика ће да га пошље неком француском списатељу по имену Беланжеу, с којим се негде познао и о Црној Гори причао му. Беланже је био усхићен његовим причањем[1], и молио је владику да му тако напише како му је причао о Црној Гори. Ово је дело, као што"
+            }
+          ]
+        },
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "се\nСрбија има бојати слободе? Србија, коју је слобода\nродила, која само са слободом може у напријед\nпоћи. Куд гођ",
+          "paragraph": "p-ccb6b7cab01cbf5e-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-ccb6b7cab01cbf5e-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p64",
+              "target_excerpt": "се Србија има бојати слободе? Србија, коју је слобода родила, која само са слободом може у напријед поћи. Куд гођ",
+              "target_sha256": "1f8cb013bcd4353021c272bc44eb03c5291384df92b7d654c6e95f711bf24f98",
+              "citation_paragraph": "p-ccb6b7cab01cbf5e-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-ccb6b7cab01cbf5e-1",
+              "citation_excerpt": "се\nСрбија има бојати слободе? Србија, коју је слобода\nродила, која само са слободом може у напријед\nпоћи. Куд гођ"
+            }
+          ]
+        },
+        {
+          "id": "T229",
+          "section": "theoria",
+          "title": "Историјски преглед српске штампе 1791–1911",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Србија\nима бојати слободе,\nСрбија, коју је слобода родила,\nкоја само са слободом може у напријед поћи. Куд гођ\nмисли да корачи, очекују да им слободу донесе. Су чим\nће поћи браћи која су под Турцима, ако им слободу\nне понесе",
+          "paragraph": "p-a070dea7d71ef919-1",
+          "sha256": "6f84e51703695dc06c0cae417c327555409e579729d045f779483a9f1941318b",
+          "source_path": "corpus/sr/T229.txt",
+          "href": "/theoria/#delo/T229/sr/p-a070dea7d71ef919-1",
+          "source_url": "https://pretraziva.rs/browse/istorijski-pregled-srpske-stampe-1791-1911",
+          "edition": "Historical source edition 1911, PDF pages 5–109",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p64",
+              "target_excerpt": "Србија има бојати слободе? Србија, коју је слобода родила, која само са слободом може у напријед поћи. Куд гођ мисли да корачи, очекују, да им слободу донесе. Су чим ће поћи браћи, која су под Турцима, ако им слободу не понесе",
+              "target_sha256": "1f8cb013bcd4353021c272bc44eb03c5291384df92b7d654c6e95f711bf24f98",
+              "citation_paragraph": "p-a070dea7d71ef919-1",
+              "citation_href": "/theoria/#delo/T229/sr/p-a070dea7d71ef919-1",
+              "citation_excerpt": "Србија\nима бојати слободе,\nСрбија, коју је слобода родила,\nкоја само са слободом може у напријед поћи. Куд гођ\nмисли да корачи, очекују да им слободу донесе. Су чим\nће поћи браћи која су под Турцима, ако им слободу\nне понесе"
+            }
+          ]
+        },
+        {
+          "id": "T268",
+          "section": "theoria",
+          "title": "Љубомир Ненадовић као путописац",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "одвојио",
+          "paragraph": "p-f29c1ee4afc8b269-1",
+          "sha256": "1accacaa8205980abeb6bebf8f98a85e00e2f8487eaf870fbaa2a9399efc42b5",
+          "source_path": "corpus/sr/T268.txt",
+          "href": "/theoria/#delo/T268/sr/p-f29c1ee4afc8b269-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1926; PDF pages 109–157",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p202",
+              "target_excerpt": "одвојио по један део свога живота и здравља, и њему би дао",
+              "target_sha256": "1f8cb013bcd4353021c272bc44eb03c5291384df92b7d654c6e95f711bf24f98",
+              "citation_paragraph": "p-f29c1ee4afc8b269-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-f29c1ee4afc8b269-1",
+              "citation_excerpt": "одвојио"
+            }
+          ]
+        }
+      ],
+      "memoari": [
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Мој драги кнеже, ја се од вас и од тога народа уздам и надам да ћете ви помоћи мојој војсци, мога и вашег непријатеља прогнати. Али то што сте сада чинили и бунили се, да сте тек после, кад би моја војска прешла и вас и ваше фамилије себи за леђима оставила. Ја сам спремио",
+          "paragraph": "p-38c52834bf68b5d5-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-38c52834bf68b5d5-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p14",
+              "target_excerpt": "Мој драги кнеже, ја се од вас и од тога народа уздам и надам да ћете ви помоћи мојој војсци, мога и вашега непријатеља прогнати. Али то што сте сада чинили и бунили се да сте тек после годину дана, кад би моја војска прешла и вас и ваше фамилије себи за леђима оставила! Ја сам спремио",
+              "target_sha256": "fda6222f739704e99d90bf161d4db100bc748f23663d0e81fe8fcbdaa6f28ca1",
+              "citation_paragraph": "p-38c52834bf68b5d5-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-38c52834bf68b5d5-1",
+              "citation_excerpt": "Мој драги кнеже, ја се од вас и од тога народа уздам и надам да ћете ви помоћи мојој војсци, мога и вашег непријатеља прогнати. Али то што сте сада чинили и бунили се, да сте тек после, кад би моја војска прешла и вас и ваше фамилије себи за леђима оставила. Ја сам спремио"
+            }
+          ]
+        }
+      ],
+      "vita-nenadovic-nemacka": [
+        {
+          "id": "T268",
+          "section": "theoria",
+          "title": "Љубомир Ненадовић као путописац",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "тога посла; налазим да није вредно под\nстарост учити оно што сва деца у Лондону",
+          "paragraph": "p-e784481a2b6988b8-1",
+          "sha256": "1accacaa8205980abeb6bebf8f98a85e00e2f8487eaf870fbaa2a9399efc42b5",
+          "source_path": "corpus/sr/T268.txt",
+          "href": "/theoria/#delo/T268/sr/p-e784481a2b6988b8-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1926-Из-књижевности-3.pdf",
+          "edition": "Из књижевности, collected independently published studies, 1926; PDF pages 109–157",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p5",
+              "target_excerpt": "тога посла: налазим да није вредно под старост учити оно што сва деца у Лондону",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-e784481a2b6988b8-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-e784481a2b6988b8-1",
+              "citation_excerpt": "тога посла; налазим да није вредно под\nстарост учити оно што сва деца у Лондону"
+            },
+            {
+              "target_paragraph": "p71",
+              "target_excerpt": "на најнижем степену; а без њих се људи не би могли ни напред ни натраг маћи. Оне су одређене за најнижу службу човека, он о њима најмање бриге води, најгоре их одева, и не гледа где ће њима стати. Турци, кад руке скриве и штогод украду, бију",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-0848f5704fabb543-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-0848f5704fabb543-1",
+              "citation_excerpt": "на најнижем\nстепену, а без њих се људи не би могли ни напред\nни натраг маћи. Оне су одређене за најнижу службу\nчовека; он о њима најмање бригу води; најгоре их\nодева, и не гледа где ће њима стати. Турци, кад\nруке скриве и штогод украду, бију"
+            },
+            {
+              "target_paragraph": "p74",
+              "target_excerpt": "увијају у марвену кожу и газе њима по глибу и по тврдом камену. Кад се срце уплаши морају ноге да беже, да га спасу од опасности; кад се срце",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-0848f5704fabb543-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-0848f5704fabb543-1",
+              "citation_excerpt": "увијају\nу марвену кожу, и газе њима по глибу и по тврдом\nкамену. Кад се срце уплаши, морају ноге да беже\nда га спасу од опасности; кад се срце"
+            },
+            {
+              "target_paragraph": "p74",
+              "target_excerpt": "и раздрага, морају ноге да скачу и да играју; кад се глава опије, морају ноге да посрћу, и опет",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-8a0d8c9c9430d9c3-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-8a0d8c9c9430d9c3-1",
+              "citation_excerpt": "и раздрага, морају ноге да скачу и да играју; кад\nсе глава опије, морају ноге да посрћу. И опет"
+            },
+            {
+              "target_paragraph": "p124",
+              "target_excerpt": "на брегу Пелиону, а катарка одсечена је у шуми што се звала Деодон. Ко није знао у којој је шуми та мотка порасла, није био добар ученик, нити је било изгледа да ће кадгод од њега изаћи ваљан човек. Аргонаута, што се на тој лађи возило, било је преко осамдесет. Неки део њихових имена и данас могу вам побројити: Јазон, син Езонов; Адмет, син Фересов; Девкалион, син Минусов; Херкул, син јупитеров; Алменус, син Марсов; Филамон, син Аполонов",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-d4e97070e0a5ee58-1",
+              "citation_href": "/theoria/#delo/T268/sr/p-d4e97070e0a5ee58-1",
+              "citation_excerpt": "на брегу Пелиону, а катарка одсечена је\nу шуми што се звала Деодон“. Па онда ређа\nимена Аргонаута: „Јазон син Езонов, Адмет син\nФересов, Девкалион син Минусов, Херкул син\nЈупитеров, Алменус син Марсов, Филамон син\nАполонов"
+            }
+          ]
+        },
+        {
+          "id": "T184",
+          "section": "theoria",
+          "title": "Омладина и њена књижевност (1848–1871)",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Најрадије о животу говорим, најрадије о смрти\nпишем. Мој је разговор весео и шаљив, моје је\nписање невесело",
+          "paragraph": "p-8a308d491a4c2c01-1",
+          "sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+          "source_path": "corpus/sr/T184.txt",
+          "href": "/theoria/#delo/T184/sr/p-8a308d491a4c2c01-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Omladina_i_njena_knjizevnost_-_Jovan_Skerlic.pdf",
+          "edition": "Complete historical edition PDF; 580 scan pages, OCR layer",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p112",
+              "target_excerpt": "Најрадије о животу говорим, најрадије о смрти пишем. Мој је разговор весео и шаљив, моје је писање невесело",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-8a308d491a4c2c01-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-8a308d491a4c2c01-1",
+              "citation_excerpt": "Најрадије о животу говорим, најрадије о смрти\nпишем. Мој је разговор весео и шаљив, моје је\nписање невесело"
+            }
+          ]
+        },
+        {
+          "id": "T031",
+          "section": "theoria",
+          "title": "Историја нове српске књижевности",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "митологија беше главни предмет учења. Хришћански катихизис беше три, а многобошка митологија двадесет ситно писаних табака",
+          "paragraph": "p-651e36c3e4ca5311-1",
+          "sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+          "source_path": "corpus/sr_reading/T031.txt",
+          "href": "/theoria/#delo/T031/sr/p-651e36c3e4ca5311-1",
+          "source_url": "https://archive.org/details/skerlic-istorija-nove-srpske-knjizevnosti",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p123",
+              "target_excerpt": "митологија беше главни предмет учења. Хришћански катихизис беше три, а многобошка митологија двадесет ситно писаних табака",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "citation_paragraph": "p-651e36c3e4ca5311-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-651e36c3e4ca5311-1",
+              "citation_excerpt": "митологија беше главни предмет учења. Хришћански катихизис беше три, а многобошка митологија двадесет ситно писаних табака"
+            }
+          ]
+        }
+      ],
+      "vita-vujic-putesestvije": [
+        {
+          "id": "T130",
+          "section": "theoria",
+          "title": "Из књижевности",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "пола, господари Београђани обично на глави носе капу на подобије једне диње",
+          "paragraph": "p-7f48bfed1f2988d5-1",
+          "sha256": "e78386339c3e484fdd277266c408966b3dd107e0931da169ba11e809507f0300",
+          "source_path": "corpus/sr_reading/T130.txt",
+          "href": "/theoria/#delo/T130/sr/p-7f48bfed1f2988d5-1",
+          "source_url": "https://archive.org/details/izknjievnosti00popogoog",
+          "edition": "Internet Archive complete machine OCR of historical scan; scanned front/back matter may remain",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p236",
+              "target_excerpt": "пола, господари Београђани обично на глави носе капу на подобије једне диње",
+              "target_sha256": "966578bf18e2c6b233ee61470f04fd97fa51a99e0bf572d0313e6796adb5fb70",
+              "citation_paragraph": "p-7f48bfed1f2988d5-1",
+              "citation_href": "/theoria/#delo/T130/sr/p-7f48bfed1f2988d5-1",
+              "citation_excerpt": "пола, господари Београђани обично на глави носе капу на подобије једне диње"
+            },
+            {
+              "target_paragraph": "p1571",
+              "target_excerpt": "Обаче ова седла илити рећи капе стоју на женама напротив, јербо што на коњма стоји напред, то на њиовима главама стоји остраг",
+              "target_sha256": "966578bf18e2c6b233ee61470f04fd97fa51a99e0bf572d0313e6796adb5fb70",
+              "citation_paragraph": "p-b654a14f991a3d72-1",
+              "citation_href": "/theoria/#delo/T130/sr/p-b654a14f991a3d72-1",
+              "citation_excerpt": "обаче ова седла илити рећи капе стоју на женама напротив, јербо што на коњма стоји напред, то на њиовима главама стоји остраг"
+            }
+          ]
+        }
+      ],
+      "vita-miljanov-primjeri-cojstva-i-junastva": [
+        {
+          "id": "T173",
+          "section": "theoria",
+          "title": "Марко Миљанов",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Турска је војска дошла у Зету, код кућа Беговића\nВезир скадарски сједио је на прозор од куле",
+          "paragraph": "p-0cc902e3d8f2dd5b-1",
+          "sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+          "source_path": "corpus/sr/T173.txt",
+          "href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 123–131; page boundaries checked against table of contents/headings",
+          "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p55",
+              "target_excerpt": "Турска је војска дошла у Зету, код кућа Беговића. Везир скадарски сједио је на прозор од куле",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "Турска је војска дошла у Зету, код кућа Беговића\nВезир скадарски сједио је на прозор од куле"
+            }
+          ]
         }
       ]
     },
