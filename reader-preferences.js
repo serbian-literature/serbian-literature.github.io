@@ -232,8 +232,8 @@ if(typeof document!=='undefined'&&new URLSearchParams(location.search).has('slpo
 (()=>{
 'use strict';
 const sec=location.pathname.split('/')[1];
-if(!['drama','fabula','vita','poesia','theoria'].includes(sec))return;
-const key=()=>{const m=location.hash.match(/^#(?:delo|pesma)\/([^/?#]+)/);try{return m?decodeURIComponent(m[1]):''}catch{return ''}};
+if(!['drama','fabula','vita','poesia','theoria','acta','epistulae'].includes(sec))return;
+const key=()=>{const m=location.hash.match(/^#(?:delo|pesma|letter|zapis|prilog)\/([^/?#]+)/);try{return m?decodeURIComponent(m[1]):''}catch{return ''}};
 let data,loading=false,raf=0;
 const lang=()=>document.documentElement.lang||'sr-Latn';
 const label=(lat,cy,en)=>lang().startsWith('en')?en:lang().includes('Cyrl')?cy:lat;
@@ -257,8 +257,9 @@ function annotate(rows,host){
   for(const x of group){const unique=x.id+'|'+a.lines.join('|');if([...nodes[0].querySelectorAll('.sl-critical-marker')].some(n=>n.dataset.criticalGroup===unique))continue;const aa=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));aa.dataset.criticalGroup=unique;if(x.anchor.citation_href){const u=href({...x,href:x.anchor.citation_href});if(u)aa.dataset.criticalCitation=u}const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);aa.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);aa.append(tip);nodes[0].append(aa)}
  }
 }
-function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-3').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
- const rows=(data[id]||[]).filter(x=>href(x));if(!rows.length)return;const host=main.querySelector(sec==='theoria'?'.reader':sec==='poesia'?'.reader':'#reader');if(!main.querySelector('h1'))return;css();annotate(rows,host);
+function annotateLetter(rows,host){if(sec!=='epistulae'||!host)return;for(const x of rows){if(!x.target_excerpt)continue;const q=normalizeLine(x.target_excerpt);if(!q)continue;const paras=[...host.querySelectorAll('.letter-body .paragraph')].filter(n=>!n.closest('[lang=en]')&&!n.lang?.startsWith('en')&&normalizeLine(n.textContent).includes(q));if(paras.length!==1)continue;const n=paras[0],unique=x.id+'|'+x.paragraph;if([...n.querySelectorAll('.sl-critical-marker')].some(z=>z.dataset.criticalGroup===unique))continue;n.classList.add('sl-critical-group');const a=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));a.dataset.criticalGroup=unique;const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);a.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);a.append(tip);n.append(a)}}
+function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-4').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
+ const rows=(data[id]|| (sec==='acta'?Object.values(data).flat().filter(x=>x.target_parts?.includes(id)):[])).filter(x=>href(x));if(!rows.length)return;const host=main.querySelector(sec==='theoria'||sec==='poesia'||sec==='epistulae'?'.reader':sec==='acta'?'.reader-card':'#reader');if(!main.querySelector('h1'))return;css();annotate(rows,host);annotateLetter(rows,host);
  if(main.querySelector('.sl-critical-notes[data-work="'+CSS.escape(id)+'"]'))return;
  const old=main.querySelector('.sl-critical-notes');if(old)old.remove();
  // Retain existing section-specific critical links: do not duplicate a source already shown as a linked card.

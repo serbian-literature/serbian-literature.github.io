@@ -1950,6 +1950,83 @@
           "rights": "Original publication 1901; author died 1939. Historical transcription; author’s source citations and quoted Nenadović letter retained."
         }
       ]
+    },
+    "epistulae": {
+      "vuk-prepiska-v7-s318-n051": [
+        {
+          "id": "T362",
+          "section": "theoria",
+          "title": "Босна и Херцеговина",
+          "author": "Владимир Ћоровић",
+          "kind": "criticism",
+          "excerpt": "Оскудица књига била је, међутим, врло велика. Вук Поповић писао је 27. јуна 1853. Вуку Караџићу: „Виђао сам при погребу ђе по три попа из једног требника читају опијело! И без службеника на памет, ђе поп служи летурђију итд.”",
+          "paragraph": "p-449128baeb0702fa-1",
+          "sha256": "34ca1edd024b740c93c16a5c2ccda743825711cbc4d4cd6c3b919ddb8b4a8fd1",
+          "source_path": "corpus/sr/T362.txt",
+          "href": "/theoria/#delo/T362/sr/p-449128baeb0702fa-1",
+          "source_url": "https://rastko.rs/rastko-bl/istorija/corovic/bih/vcorovic-bih-index.html",
+          "edition": "Vladimir Ćorović, Serbian Literary Cooperative, Belgrade, 1925; collected works, 1999.",
+          "rights": "Historical authorial text; modern editorial contributions excluded. Digital source: Project Rastko.",
+          "target_excerpt": "Виђао сам при погребу ђе по три попа",
+          "target_href": "/epistulae/#letter/vuk-prepiska-v7-s318-n051",
+          "target_path": "data/letters-vuk-7.json.gz",
+          "target_sha256": "f4746d1e2fdb6b9ce789e7fb017ef8e613276b59c1f32bcba55b42577ef6d3e7",
+          "target_title": "Вук Поповић → Вук Караџић, 27. јун 1853.",
+          "target_title_en": "Vuk Popović to Vuk Karadžić, 27 June 1853"
+        }
+      ],
+      "nenadovic-ljubomir-popovic-pavle-1893-09-07": [
+        {
+          "id": "T500",
+          "section": "theoria",
+          "title": "Једно изгубљено дело Његошево",
+          "author": "Павле Поповић",
+          "kind": "criticism",
+          "excerpt": "Примивши ово писмо, потписани је послушао дати му савет и обратио се двојици својих другова који су тада били ђаци у Паризу, на име Г. Михаилу Петровићу, проф. В. Школе, и пок. Немањи Стојановићу, б. писару Мин. Привреде, с молбом да они разберу што могу о радовима Беланжеа и евентуално о Његошеву делу; и они су брижљиво и са интересовањем разбирали о томе по библиотекама и код надлежних лица.",
+          "paragraph": "p-90cd594e00400d47-1",
+          "sha256": "e88487c771b10746f6cf83ad69dd2f92d4e2b0f091d463b0f09c85d3951e6027",
+          "source_path": "corpus/sr/T500.txt",
+          "href": "/theoria/#delo/T500/sr/p-90cd594e00400d47-1",
+          "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
+          "edition": "Српски књижевни гласник, књ. IV, св. 4 (1901-11-16), стр. 317–320.",
+          "rights": "Original publication 1901; author died 1939. Historical transcription; author’s source citations and quoted Nenadović letter retained.",
+          "target_excerpt": "Пишете ми и питате ме за рукопис што је владика Његош о Црној Гори написао и послао неком Беланжеу у Париз.",
+          "target_href": "/epistulae/#letter/nenadovic-ljubomir-popovic-pavle-1893-09-07",
+          "target_path": "data/supplement.json",
+          "target_sha256": "40f8904196c4b3a1d36ff523b8315c5abf0ca836573556dc31c2616226425df2",
+          "target_title": "Љубомир Ненадовић → Павле Поповић, 7. септембар 1893.",
+          "target_title_en": "Ljubomir Nenadović to Pavle Popović, 7 September 1893"
+        }
+      ]
+    },
+    "acta": {
+      "skg-1901-03-05-172": [
+        {
+          "id": "T112",
+          "section": "theoria",
+          "title": "„Пјесме” Јована Дучића",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Само има друга једна ствар коју је скоро излишно помињати после магистралне критике Г. Богдана Поповића о Шантићевим песмама, где је изнета „тајна целога света” са толико силине и храбрости, за које нису способни уредници српских књижевних листова.",
+          "paragraph": "p-3bff19e4b0aa884f-1",
+          "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+          "source_path": "corpus/sr/T112.txt",
+          "href": "/theoria/#delo/T112/sr/p-3bff19e4b0aa884f-1",
+          "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+          "edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_scope": "serial-work",
+          "target_group": "pesme-santica",
+          "target_parts": [
+            "skg-1901-03-05-172",
+            "skg-1901-04-01-189",
+            "skg-1901-04-02-200"
+          ],
+          "target_href": "/acta/#zapis/skg-1901-03-05-172",
+          "target_title": "Песме од А. Шантића — Богдан Поповић",
+          "target_title_en": "Poems by A. Šantić — Bogdan Popović"
+        }
+      ]
     }
   }
 }
