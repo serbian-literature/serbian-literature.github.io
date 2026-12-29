@@ -135,15 +135,20 @@
     "date": "1216",
     "original_language": "српскословенски",
     "category": "Житија и биографије",
-    "source_edition": "Стефан Првовенчани, Сабрани списи, прир. Љ. Јухас-Георгиевска, Београд: Просвета и СКЗ, 1988.",
-    "source_url": "https://www.rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03_c.html",
-    "source_page": "",
-    "rights": "Средњовековни изворник у јавном домену, савремени превод и редакција нису проверено под слободном лиценцом; само веза.",
-    "status": "external",
-    "text_file": null,
-    "text_sha256": null,
-    "related_url": null,
-    "notes_sr": "Датовање: https://spc.rs/osam-vekova-od-krunisanja-stefana-prvovencanog/; оригинални текст прир. В. Ћоровић 1938."
+    "source_edition": "П. Ј. Шафарик, Památky dřevního písemnictví Jihoslovanův, Праг 1851, Život sv. Symeona od krále Stepána, стр. 1–29.",
+    "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n69/mode/1up",
+    "source_page": "стр. 1–29; PDF 69–97",
+    "rights": "Јавни домен: средњовековно дело, издање 1851. (П. Ј. Шафарик, 1795–1861).",
+    "status": "hosted",
+    "text_file": "texts/m007.txt",
+    "text_sha256": "7db384c3c5f0038812e4a39e65a6667f530791db70c41e67b5eb46b580d1a043",
+    "related_url": "https://www.rastko.rs/knjizevnost/liturgicka/stefan-sabrana/stefan-sabrana_03_c.html",
+    "notes_sr": "Цело житије у Шафариковом историјском издању (стр. 1–29), ручно транскрибовано директно из штампе. Посебно анонимно синаксарско житије на стр. 30 није део овог текста. Приближан Unicode пренос старих графема, спојени преломи редова, без модерног превода. Допунска независна филолошка колација пожељна.",
+    "source_sha256": "4d6e899d848b489cc1517d1b8b693cf85951c181d05ef4d302aa1dbfb3a70e6b",
+    "source_version": "SAFARIK-1851-SYMEON-1-29",
+    "transcription_status": "working_transcription",
+    "bcp47": "cu",
+    "words": 10929
   },
   {
     "number": 8,
@@ -1245,17 +1250,22 @@
     "title_sr": "Душанов законик",
     "author_sr": "Стефан Урош IV Душан",
     "date": "1349, 1354",
-    "original_language": "српскословенски",
-    "category": "Закони и правни зборници",
-    "source_edition": "Стојан Новаковић, Законик Стефана Душана цара српског, Београд, 1898",
-    "source_url": "https://pretraziva.rs/browse/zakonik-stefana-dusana-cara-srpskog",
-    "source_page": "",
-    "rights": "Историјски текст и наведено старо издање у јавном домену; OCR није колациониран.",
-    "status": "external",
-    "text_file": null,
-    "text_sha256": null,
-    "related_url": null,
-    "notes_sr": "Историјско издање доступно за преглед; не мешати савремене преводе с изворником."
+    "original_language": "старосрпски са српскословенским елементима",
+    "category": "Законици и правни списи",
+    "source_edition": "П. Ј. Шафарик, Památky dřevního písemnictví Jihoslovanův, Праг 1851, Zákonník cáře Štěpána Dušana, стр. 29–50.",
+    "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n155/mode/1up",
+    "source_page": "стр. 29–50; PDF 155–176",
+    "rights": "Јавни домен: средњовековни правни зборник, издање 1851. (П. Ј. Шафарик, 1795–1861).",
+    "status": "hosted",
+    "text_file": "texts/m053.txt",
+    "text_sha256": "6029e005a05356ac3cdf1e836e29bc0553f3b6c5e5be851bb0a92a65fd9d9dcd",
+    "related_url": "https://pretraziva.rs/browse/zakonik-stefana-dusana-cara-srpskog",
+    "notes_sr": "Целовито издање Шафарика (1851), са заглављем, 205 нумерисаних чланова и издавачевом поделом на основни текст, уметке и додатке из Раковачког рукописа. Издање се разликује од каснијег Новаковићевог (1898, 201 члан). Ручно транскрибован цео штампани историјски текст са приближним Unicode преносом старих графема. Издвојен уреднички паратекст; није савремени превод. Допунска независна филолошка колација пожељна.",
+    "source_sha256": "4d6e899d848b489cc1517d1b8b693cf85951c181d05ef4d302aa1dbfb3a70e6b",
+    "source_version": "SAFARIK-1851-DUSAN-29-50",
+    "transcription_status": "working_transcription",
+    "bcp47": "sr-Cyrl-x-medieval",
+    "words": 7496
   },
   {
     "number": 54,
@@ -1533,7 +1543,45 @@
     "words": 130,
     "bcp47": "sr-Cyrl-x-medieval",
     "editorial_review": "pending_philological_check",
-    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)",
+    "translations": [
+      {
+        "id": "m062-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "edcd55919d4c5e9fab21cd66052d8fd67aff3cc4d15b8cae143030e8f23f90b7",
+        "text_sha256": "b16c2e149bb5a00775de71f69685f3782a33105de4e9259284778d66de4f5992",
+        "text_file": "translations/m062-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n42/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m062-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "edcd55919d4c5e9fab21cd66052d8fd67aff3cc4d15b8cae143030e8f23f90b7",
+        "text_sha256": "fe35014f357b9b9d520bc03b28e7e670ddf8c557e79cf1ca68534101d5123f83",
+        "text_file": "translations/m062-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n42/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "гостемь; тьрехь сꙋдь",
+        "sr": "Гости су трговачко-правни партнери под владарском заштитом; израз о суду је нејасан и преведен по контексту.",
+        "en": "Guests are trading and legal partners under royal protection; the phrase concerning judgment is uncertain and translated contextually."
+      }
+    ]
   },
   {
     "number": 63,
@@ -1563,7 +1611,51 @@
     "words": 301,
     "bcp47": "sr-Cyrl-x-medieval",
     "editorial_review": "pending_philological_check",
-    "witness_language": "старосрпски (народни језик са српскословенским елементима)"
+    "witness_language": "старосрпски (народни језик са српскословенским елементима)",
+    "translations": [
+      {
+        "id": "m063-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "b1c739e0ca5cdb0d3793f2c79cdfb72a30d9a19b9b9721eec54e6077b1965e5a",
+        "text_sha256": "3d97e78c61504bc1becc189a5c9fbbbc94dbc77e87f5ee2f595e018814939cea",
+        "text_file": "translations/m063-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n57/mode/2up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m063-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "b1c739e0ca5cdb0d3793f2c79cdfb72a30d9a19b9b9721eec54e6077b1965e5a",
+        "text_sha256": "88c03658c155b28c5bdcf9ed7526e02dda69cfd130fec47fd9e1c3be3bdf4423",
+        "text_file": "translations/m063-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n57/mode/2up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 1,
+        "term": "близа ради",
+        "sr": "Топоним/место није поуздано идентификовано у овоме сведоку.",
+        "en": "The place-name is not securely identified in this witness."
+      },
+      {
+        "source_index": 2,
+        "term": "ꙋрокь",
+        "sr": "Задати рок или одређени услов.",
+        "en": "A prescribed term or condition."
+      }
+    ]
   },
   {
     "number": 64,
@@ -1922,7 +2014,57 @@
     "source_version": "SAFARIK-1851-PAMATKY-51-54",
     "words": 1374,
     "bcp47": "cu",
-    "editorial_review": "pending_philological_check"
+    "editorial_review": "pending_philological_check",
+    "translations": [
+      {
+        "id": "m076-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "317f5f870a21d81669b1dd719e60545dea1ad25bc61f38c5a7db4e1c66be27fc",
+        "text_sha256": "251e6bff178d37d2bf2cd2b60a0de6da857c09e27fe77fa61bd762059f1f3dcd",
+        "text_file": "translations/m076-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n177/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m076-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "317f5f870a21d81669b1dd719e60545dea1ad25bc61f38c5a7db4e1c66be27fc",
+        "text_sha256": "2339f76dd4f59c1fc36f461472688af98c6f79c62a4f8f81ab9ee00c856d7a49",
+        "text_file": "translations/m076-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n177/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 4,
+        "term": "хрїсовоуль",
+        "sr": "Хрисовуља, свечана царска исправа са златним печатом.",
+        "en": "Chrysobull, a solemn imperial charter with a gold seal."
+      },
+      {
+        "source_index": 4,
+        "term": "словне године",
+        "sr": "Датуми и бројевни еквиваленти у заградама пренети су према посведоченом тексту, чак и када се разликују од данашње историјске хронологије.",
+        "en": "Dates and numerical equivalents in parentheses follow the witness, even where they differ from modern historical chronology."
+      },
+      {
+        "source_index": 4,
+        "term": "хамавыи / храмавыи",
+        "sr": "Краљев надимак преведен „Храпави“ по контексту; читање захтева преглед штампаног сведока.",
+        "en": "The king’s epithet is rendered “Rough” contextually; the reading requires review against the printed witness."
+      }
+    ]
   },
   {
     "number": 77,
@@ -2946,7 +3088,37 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 98
+    "words": 98,
+    "translations": [
+      {
+        "id": "m105-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "12472a5c8e2c14e3c82f4195574d6e7139bc4a9bf8d4ffefa8da7879719e52f6",
+        "text_sha256": "56da6ec117b68bddf13cb5dd3cadcdd2d6b4a94122df43c5c14ba48cd0987b80",
+        "text_file": "translations/m105-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n38/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „свѣт“ је овде савет или одлука, а не свет у просторном значењу."
+      },
+      {
+        "id": "m105-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "12472a5c8e2c14e3c82f4195574d6e7139bc4a9bf8d4ffefa8da7879719e52f6",
+        "text_sha256": "41f9eed8dae34e9717b27e834faea6f9c16b5cb05dd7ada8885871a2d24cd93b",
+        "text_file": "translations/m105-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n38/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „свѣт“ је овде савет или одлука, а не свет у просторном значењу."
+      }
+    ]
   },
   {
     "number": 106,
@@ -2968,7 +3140,37 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 160
+    "words": 160,
+    "translations": [
+      {
+        "id": "m106-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "2addfb6b30e67c1c541fbf9be9fd1e1743c3427d274b78f809a5106fa92f31b1",
+        "text_sha256": "1776a117188e1485733438f9ebb7b38b69287919717a73a27b0b1803daaec7a7",
+        "text_file": "translations/m106-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n41/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „правина“ означава право и његово испуњење, а тачна процесна нијанса зависи од околности; не уводи се савремени правни институт. Број .тиі. пренет је као 318 (никејски оци)."
+      },
+      {
+        "id": "m106-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "2addfb6b30e67c1c541fbf9be9fd1e1743c3427d274b78f809a5106fa92f31b1",
+        "text_sha256": "426d3073ac322a9bf6ade6ad6390040f8017e86a70b904a7fe5bb568a3f68471",
+        "text_file": "translations/m106-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n41/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „правина“ означава право и његово испуњење, а тачна процесна нијанса зависи од околности; не уводи се савремени правни институт. Број .тиі. пренет је као 318 (никејски оци)."
+      }
+    ]
   },
   {
     "number": 108,
@@ -3042,7 +3244,37 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 117
+    "words": 117,
+    "translations": [
+      {
+        "id": "m109-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "3b5b0d9c8ec4bfadb6c1930b9d42c34ce3534a137b25fff31bef263de73972d4",
+        "text_sha256": "1b4a03bef736ded4b9439a10bc068ca3f8b8996284fad1954e7fd13fe0f4ba5b",
+        "text_file": "translations/m109-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n47/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „книга“ значи писмо; „слѣ“ се чита у контексту посланика/гласника."
+      },
+      {
+        "id": "m109-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "3b5b0d9c8ec4bfadb6c1930b9d42c34ce3534a137b25fff31bef263de73972d4",
+        "text_sha256": "8e58be697d7b2a2783dbb1f2388476962e8a7ad082322450d9d23e7881f6bd4f",
+        "text_file": "translations/m109-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n47/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „книга“ значи писмо; „слѣ“ се чита у контексту посланика/гласника."
+      }
+    ]
   },
   {
     "number": 110,
@@ -3064,7 +3296,51 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 270
+    "words": 270,
+    "translations": [
+      {
+        "id": "m110-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "31d9aa0e6e0b31d087186dc3e0e1ba2856c361ee753d2c7f2f7b5448fa806440",
+        "text_sha256": "05ae0c59eb73536e3ba0e541325237c6acf77c9e585a1546c93390b586c609b7",
+        "text_file": "translations/m110-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n51/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m110-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "31d9aa0e6e0b31d087186dc3e0e1ba2856c361ee753d2c7f2f7b5448fa806440",
+        "text_sha256": "173a6b8095b6da321efcad3506147f34dc6752b66eee0054e2e536c4d020ba7e",
+        "text_file": "translations/m110-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n51/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "·тиі·",
+        "sr": "Словни број 318; уобичајени број отаца Првог васељенског сабора у Никеји.",
+        "en": "Alphabetic numeral 318, the traditional number of fathers of the First Ecumenical Council at Nicaea."
+      },
+      {
+        "source_index": 0,
+        "term": "правина",
+        "sr": "Правно задовољење или измирење потраживања.",
+        "en": "Legal satisfaction or settlement of a claim."
+      }
+    ]
   },
   {
     "number": 111,
@@ -3239,7 +3515,37 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 139,
-    "edition_attribution": "Стефан Урош I; 1240–1272 (датовање издања)"
+    "edition_attribution": "Стефан Урош I; 1240–1272 (датовање издања)",
+    "translations": [
+      {
+        "id": "m118-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "7514dc541ddb3899d3e9b57741cf9b45d85dde63b07a4e2ea7f1a6f7855096dd",
+        "text_sha256": "6efe1d7f33c249c9c6db2436eeab2e8cd1f6d52e1323693ae1cdfc8c555cbb50",
+        "text_file": "translations/m118-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n67/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Перпер је историјска новчана јединица; Митровдан је празник Светог Димитрија. Нови научни запис идентификује издаваоца као Милутина; стари препис није мењан."
+      },
+      {
+        "id": "m118-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "7514dc541ddb3899d3e9b57741cf9b45d85dde63b07a4e2ea7f1a6f7855096dd",
+        "text_sha256": "2046976372fba6541916eb6c9341ed404889851f528b59e9ac41f7468df4d62f",
+        "text_file": "translations/m118-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n67/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Перпер је историјска новчана јединица; Митровдан је празник Светог Димитрија. Нови научни запис идентификује издаваоца као Милутина; стари препис није мењан."
+      }
+    ]
   },
   {
     "number": 119,
@@ -3262,7 +3568,37 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 134,
-    "edition_attribution": "Стефан Урош I; 1240–1272 (датовање издања)"
+    "edition_attribution": "Стефан Урош I; 1240–1272 (датовање издања)",
+    "translations": [
+      {
+        "id": "m119-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "f0f5f4644fb1543f746c19a73aacea2855d71b87686a557bb8818114911bb8a5",
+        "text_sha256": "4ec4251fdd8d5feacb6f9f041734fe2b5f846b0dad64b51dd9d6ebd20dc5ef3d",
+        "text_file": "translations/m119-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n68/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „удаве“ се овде односи на задржавање због дуга, не на дословно дављење; „Сас“ је припадник историјске заједнице Саса. Нови научни запис датира исправу 27. децембра 1321. Број .е. = 5, дакле пет стотина (500), према изворном писму."
+      },
+      {
+        "id": "m119-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "f0f5f4644fb1543f746c19a73aacea2855d71b87686a557bb8818114911bb8a5",
+        "text_sha256": "7f1c2e9f5fabb59714612f27fd33b4bcc6d327f0995aaad6da2d474b3f362962",
+        "text_file": "translations/m119-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n68/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „удаве“ се овде односи на задржавање због дуга, не на дословно дављење; „Сас“ је припадник историјске заједнице Саса. Нови научни запис датира исправу 27. децембра 1321. Број .е. = 5, дакле пет стотина (500), према изворном писму."
+      }
+    ]
   },
   {
     "number": 120,
@@ -3351,7 +3687,37 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 159
+    "words": 159,
+    "translations": [
+      {
+        "id": "m121-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "92c5ecfec8258c5b83a2fdfb980088d9a22e61f4af1db8308de269516f0f5e3e",
+        "text_sha256": "68e7e0320f9a1f7d1641cf50465ccf5d64608110262a5776b98e6dba8678ea1f",
+        "text_file": "translations/m121-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n71/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Име „Зрьзь“ остављено је као несигурно читање штампаног сведока; перпер је новчана јединица."
+      },
+      {
+        "id": "m121-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "92c5ecfec8258c5b83a2fdfb980088d9a22e61f4af1db8308de269516f0f5e3e",
+        "text_sha256": "4b36a27bad95f5639f452d025d75514c40cb35af9515f86d21eb9dcd9fc3d796",
+        "text_file": "translations/m121-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n71/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Име „Зрьзь“ остављено је као несигурно читање штампаног сведока; перпер је новчана јединица."
+      }
+    ]
   },
   {
     "number": 122,
@@ -3374,7 +3740,37 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 119,
-    "edition_attribution": "Стефан Урош II Милутин; 1289 (датовање издања)"
+    "edition_attribution": "Стефан Урош II Милутин; 1289 (датовање издања)",
+    "translations": [
+      {
+        "id": "m122-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "23063d558fe8a19caf4c17feaecbcd1679d90afdf37889d35c95d2590b20c52d",
+        "text_sha256": "81373700aa44d14f997b124a74f2628e98de203b9b8a4b26b792e0bc17d363a9",
+        "text_file": "translations/m122-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n72/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Лична имена су пренета према штампаном сведоку; „слуга“ је задржано без непотврђеног изједначавања са одређеном дворском титулом."
+      },
+      {
+        "id": "m122-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "23063d558fe8a19caf4c17feaecbcd1679d90afdf37889d35c95d2590b20c52d",
+        "text_sha256": "d0d8df71687479b63bb94d9c0535216d8c99a5c4f2cc821fff36e8052e957d02",
+        "text_file": "translations/m122-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n72/mode/1up",
+        "review_status": "Потребна независна филолошка провера. Лична имена су пренета према штампаном сведоку; „слуга“ је задржано без непотврђеног изједначавања са одређеном дворском титулом."
+      }
+    ]
   },
   {
     "number": 123,
@@ -3396,7 +3792,37 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 100
+    "words": 100,
+    "translations": [
+      {
+        "id": "m123-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "b3db5921e157e071c420ceba335bb5421bd8bbc0ecc3053ad73ae5dca36a7505",
+        "text_sha256": "4eeb047da33b0afdf821ff104213ce739ab4ec45fb3071bfe20ac2ca7ee4b61f",
+        "text_file": "translations/m123-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n73/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „кралевьство ми“ је владарска формула и код краљице; на енглеском је пренета као my queenship. „казнац“ је задржана историјска титула."
+      },
+      {
+        "id": "m123-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "b3db5921e157e071c420ceba335bb5421bd8bbc0ecc3053ad73ae5dca36a7505",
+        "text_sha256": "0ee31997b03042a999793869aaf5c5c88f370985af429e59cec680574583b161",
+        "text_file": "translations/m123-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n73/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „кралевьство ми“ је владарска формула и код краљице; на енглеском је пренета као my queenship. „казнац“ је задржана историјска титула."
+      }
+    ]
   },
   {
     "number": 124,
@@ -3485,7 +3911,37 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 112,
-    "edition_attribution": "Стефан Урош II Милутин; 1275–1321 (датовање издања)"
+    "edition_attribution": "Стефан Урош II Милутин; 1275–1321 (датовање издања)",
+    "translations": [
+      {
+        "id": "m125-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "977ebdc868c1281d324a3ac31831873b6e241b3da736312822487880cf8b91ed",
+        "text_sha256": "6e595c5162a418c1d2b75dcdcca2031cf0ffa82ddef3323749f31398b5a4509b",
+        "text_file": "translations/m125-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n88/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „соупьрница“ има правно-религијско значење противнице на Суду, пренето као adversary."
+      },
+      {
+        "id": "m125-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "977ebdc868c1281d324a3ac31831873b6e241b3da736312822487880cf8b91ed",
+        "text_sha256": "ed79a0d755f3c44379b6cc8a1c82ce41488984c222a6ef63af879baf2b279e75",
+        "text_file": "translations/m125-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n88/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „соупьрница“ има правно-религијско значење противнице на Суду, пренето као adversary."
+      }
+    ]
   },
   {
     "number": 126,
@@ -3508,7 +3964,37 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 228,
-    "edition_attribution": "Стефан Урош III Дечански; 1326-03-26 (датовање издања)"
+    "edition_attribution": "Стефан Урош III Дечански; 1326-03-26 (датовање издања)",
+    "translations": [
+      {
+        "id": "m126-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "aa5f293e813f47fd54b7d534d8ee5b4839e5cc96a43b35126f5b20054b818b6b",
+        "text_sha256": "54dbf63673dc4db907dc0a61e3eecf7297874b610e0c4f8a7e70df4f27d70b4c",
+        "text_file": "translations/m126-sr.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n102/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „дрѣво“ означава лађу, а не само материјал; војвода, тепчи и челник су историјске титуле. Извор даје 26. март, док MeSeCA научно датира 25. март; у преводу је задржан број из овог штампаног сведока. Број .е. = 5, дакле пет стотина (500), према изворном писму."
+      },
+      {
+        "id": "m126-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "aa5f293e813f47fd54b7d534d8ee5b4839e5cc96a43b35126f5b20054b818b6b",
+        "text_sha256": "7fbde408d023ad57350eaed15e1e0c66030aedef81baa786239af462ad56fab3",
+        "text_file": "translations/m126-en.txt",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; изворно издање 1858.",
+        "translator": "ChatGPT",
+        "edition": "Радни превод одређеног издања из 1858.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n102/mode/1up",
+        "review_status": "Потребна независна филолошка провера. „дрѣво“ означава лађу, а не само материјал; војвода, тепчи и челник су историјске титуле. Извор даје 26. март, док MeSeCA научно датира 25. март; у преводу је задржан број из овог штампаног сведока. Број .е. = 5, дакле пет стотина (500), према изворном писму."
+      }
+    ]
   },
   {
     "number": 131,
@@ -3531,7 +4017,51 @@
     "source_version": "SAFARIK-1851-DOC-VI",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 125
+    "words": 125,
+    "translations": [
+      {
+        "id": "m131-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "ebd35747ade6e1a8ad895df2d3c907b21ac73c4c3e7faedc6b65a5d65bb15e0a",
+        "text_sha256": "a247086dbfb1c73de8398826fa4812644968b4ff12f0658538851f9c70c91289",
+        "text_file": "translations/m131-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n131/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m131-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "ebd35747ade6e1a8ad895df2d3c907b21ac73c4c3e7faedc6b65a5d65bb15e0a",
+        "text_sha256": "484ce3b92798a5eb2537bbd0441262f6e387c1edf3f8b7f020dd49c577f2cf56",
+        "text_file": "translations/m131-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n131/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "власи; срьблинь",
+        "sr": "Називи правних страна у овој исправи; њихово средњовековно значење не треба изједначавати са данашњим етничким категоријама.",
+        "en": "Names of the legal parties in this charter; their medieval significance should not be equated with present-day ethnic categories."
+      },
+      {
+        "source_index": 0,
+        "term": "изма",
+        "sr": "Узапћење имовине ради туђег дуга; значење према правном контексту.",
+        "en": "Distraint or seizure on account of another person’s debt; contextual interpretation."
+      }
+    ]
   },
   {
     "number": 133,
@@ -3554,7 +4084,57 @@
     "source_version": "SAFARIK-1851-DOC-XVII",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 292
+    "words": 292,
+    "translations": [
+      {
+        "id": "m133-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "0b21aabccfb680260b2bf533f81ddada60d58dbfb10ad1d917fd332112ea7051",
+        "text_sha256": "70db39c2f7e9cfd9e0127564f9a089075c5610df565a652337a18a425ef9d733",
+        "text_file": "translations/m133-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n147/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m133-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "0b21aabccfb680260b2bf533f81ddada60d58dbfb10ad1d917fd332112ea7051",
+        "text_sha256": "1d3c249aab1bdac217f0c9a14e21799da6beeecc791c44ef861c71f7e01c991e",
+        "text_file": "translations/m133-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n147/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "тисоуща ·снд·",
+        "sr": "Година у словним бројевима сачувана је у записаном облику; читање датума треба проверити.",
+        "en": "The alphabetic year notation is retained; the date reading requires verification."
+      },
+      {
+        "source_index": 0,
+        "term": "доу̀жоу",
+        "sr": "Дужд, владар Млетачке републике.",
+        "en": "Doge, head of the Venetian Republic."
+      },
+      {
+        "source_index": 2,
+        "term": "имена",
+        "sr": "Необична имена транслитерисана су приближно према сведоку, без идентификације са другим облицима.",
+        "en": "Unusual names are transliterated approximately from the witness, without identifying them with other forms."
+      }
+    ]
   },
   {
     "number": 134,
@@ -3577,7 +4157,57 @@
     "source_version": "SAFARIK-1851-DOC-XVIII",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 511
+    "words": 511,
+    "translations": [
+      {
+        "id": "m134-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "9395e82daa74068dbb76b7a5d6f732edeb2f8eff7f2baec1e5753e61144cf39d",
+        "text_sha256": "2d01adc46e32188dfc4e1932c5d15f4b37a4706b3274fc4ede315f287460f656",
+        "text_file": "translations/m134-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n147/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m134-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "9395e82daa74068dbb76b7a5d6f732edeb2f8eff7f2baec1e5753e61144cf39d",
+        "text_sha256": "618c8950f140d5aa8de342cbcd086651983405e43df4481cc66e23616ba31169",
+        "text_file": "translations/m134-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/pamtkdrevnhopsem00safr/page/n147/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "клетвеньикь",
+        "sr": "Везан заклетвом верности; правни однос према краљу.",
+        "en": "Bound by an oath of allegiance to the king."
+      },
+      {
+        "source_index": 0,
+        "term": "сьтьникь",
+        "sr": "Стотник, службено или војно звање.",
+        "en": "Sotnik, an official or military title."
+      },
+      {
+        "source_index": 0,
+        "term": "·снд·",
+        "sr": "Словна година пренета дословно.",
+        "en": "The alphabetic year is retained literally."
+      }
+    ]
   },
   {
     "number": 135,
@@ -3599,7 +4229,51 @@
     "text_sha256": "451cbf6f8600f506047603e83a2fb583b9b18f0eb33aa546831fa406f8b65cf7",
     "transcription_status": "working_transcription",
     "bcp47": "cu",
-    "words": 345
+    "words": 345,
+    "translations": [
+      {
+        "id": "m135-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "451cbf6f8600f506047603e83a2fb583b9b18f0eb33aa546831fa406f8b65cf7",
+        "text_sha256": "455e8857e625472d0883b8f32e66ea09d3480f0541d7098db16848378258c645",
+        "text_file": "translations/m135-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=231",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m135-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "451cbf6f8600f506047603e83a2fb583b9b18f0eb33aa546831fa406f8b65cf7",
+        "text_sha256": "ebb5902e5880deb6ca2eafc7b1a00d6b2f12831d012b6d0621dccac86860633c",
+        "text_file": "translations/m135-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=231",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 2,
+        "term": "словни бројеви",
+        "sr": "Бројеви година и трајања остављени су дословно у записаном облику, без исправљања или рачунања спорних хронологија.",
+        "en": "Year and period numerals are retained literally, without correcting or calculating disputed chronologies."
+      },
+      {
+        "source_index": 21,
+        "term": "дздціевопдчеда",
+        "sr": "Нејасни низ знакова у последњем пасусу сачуван је са белешком, без реконструкције.",
+        "en": "The unclear sequence of characters in the final paragraph is retained with a note, not reconstructed."
+      }
+    ]
   },
   {
     "number": 136,
@@ -3621,7 +4295,45 @@
     "text_sha256": "d1b8d8c482125a9d097f56c3496a29f86d1876b1f0fb5d56ab9c5de815895585",
     "transcription_status": "working_transcription",
     "bcp47": "cu",
-    "words": 114
+    "words": 114,
+    "translations": [
+      {
+        "id": "m136-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "d1b8d8c482125a9d097f56c3496a29f86d1876b1f0fb5d56ab9c5de815895585",
+        "text_sha256": "5263dc0cf098d6c29a5890336cfd8ba8a7daf553e62e6e4fbd2a40b79920db57",
+        "text_file": "translations/m136-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=231",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m136-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "d1b8d8c482125a9d097f56c3496a29f86d1876b1f0fb5d56ab9c5de815895585",
+        "text_sha256": "03c64072fc17b55d37caada91ec2f5c5f70d22897a0de035a7af64803716f41c",
+        "text_file": "translations/m136-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=231",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "626",
+        "sr": "Бројеви и савремене цифре пренесени из сведока, без усаглашавања с историјским датумима.",
+        "en": "The witness’s numbers and printed decimal dates are retained without harmonization with historical chronology."
+      }
+    ]
   },
   {
     "number": 137,
@@ -3643,7 +4355,45 @@
     "text_sha256": "89d130520384a9991fc5397336a3c1b5b273736f73f1600070a2039e27ac47cf",
     "transcription_status": "working_transcription",
     "bcp47": "cu",
-    "words": 138
+    "words": 138,
+    "translations": [
+      {
+        "id": "m137-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "89d130520384a9991fc5397336a3c1b5b273736f73f1600070a2039e27ac47cf",
+        "text_sha256": "53725cdd8ed01556e86b2127aa44feb753e02eac3ff7d66c1bc8871c9d46f1e1",
+        "text_file": "translations/m137-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=227",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m137-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "89d130520384a9991fc5397336a3c1b5b273736f73f1600070a2039e27ac47cf",
+        "text_sha256": "48ee845c57f777d87495ebc9eeba985531a2d9b60c6d8cc0a68858dfe838783f",
+        "text_file": "translations/m137-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=227",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "·҂ѕцкд·",
+        "sr": "Словни бројеви година задржани дословно; не усклађују се с познатим датумима.",
+        "en": "Year numerals retained literally; no harmonization with known dates."
+      }
+    ]
   },
   {
     "number": 138,
@@ -3804,7 +4554,63 @@
     "related_url": null,
     "transcription_status": "working_transcription",
     "bcp47": "cu",
-    "words": 807
+    "words": 807,
+    "translations": [
+      {
+        "id": "m140-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "698e8edb4155cef1fe106b2696175bed0be5062a4e25673418074539759754d4",
+        "text_sha256": "c2ebf70bbebfaf7dcb707709e20e209ade9b20d32c496c1e285307c857171eef",
+        "text_file": "translations/m140-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/zakonikstefanadu00novauoft/zakonikstefanadu00novauoft.pdf#page=167",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m140-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "698e8edb4155cef1fe106b2696175bed0be5062a4e25673418074539759754d4",
+        "text_sha256": "39287e2da248e17c6de941c91bd984d2d6fb948d42c5cc7bc7cfc1c3d93eb4d6",
+        "text_file": "translations/m140-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/download/zakonikstefanadu00novauoft/zakonikstefanadu00novauoft.pdf#page=167",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Фруги",
+        "sr": "Историјски назив за Франке, односно западне Латине; опсег зависи од контекста.",
+        "en": "A historical name for Franks or western Latins; its scope depends on context."
+      },
+      {
+        "source_index": 2,
+        "term": "сумег; ашко господство",
+        "sr": "Задржани су нејасни облици овог историјског преписа; не претпоставља се идентификација личности или области.",
+        "en": "Unclear forms in this historical copy have been retained without conjecturally identifying a person or region."
+      },
+      {
+        "source_index": 2,
+        "term": "Велбужд",
+        "sr": "Приказ битке и бројеви припадају владаревом тексту; превод их не потврђује као утврђене историјске чињенице.",
+        "en": "The account and figures belong to the ruler’s narrative; the translation does not endorse them as established historical facts."
+      },
+      {
+        "source_index": 4,
+        "term": "прот",
+        "sr": "Старешина управе светогорске заједнице.",
+        "en": "The presiding officer of the Athonite monastic community."
+      }
+    ]
   },
   {
     "number": 150,
@@ -3827,7 +4633,51 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 138,
-    "edition_attribution": "Стефан Душан (према заглављу издања); 1356-01-10 (датовање издања)"
+    "edition_attribution": "Стефан Душан (према заглављу издања); 1356-01-10 (датовање издања)",
+    "translations": [
+      {
+        "id": "m150-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "19c1a3a9e4f05e5a58f0299e12aceba7f7b6f899f97e4892605e3705b7e35f0d",
+        "text_sha256": "d5ae315f5ca43e6d724dd2524862e52d3542524256bdb4c7df48e46e884aca79",
+        "text_file": "translations/m150-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n170/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m150-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "19c1a3a9e4f05e5a58f0299e12aceba7f7b6f899f97e4892605e3705b7e35f0d",
+        "text_sha256": "828f050b36444218aa9ef742e1227caec6c67e95de2d82e909f83f8784b99509",
+        "text_file": "translations/m150-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n170/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "кефалија",
+        "sr": "Управник града или области.",
+        "en": "A governor of a city or district."
+      },
+      {
+        "source_index": 0,
+        "term": "6864, индикт 10",
+        "sr": "Датум по византијској ери; датовање индикта и године у издању треба проверити.",
+        "en": "Date expressed in the Byzantine era; the edition’s year and indiction require verification."
+      }
+    ]
   },
   {
     "number": 151,
@@ -3850,7 +4700,57 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 334,
-    "edition_attribution": "Стефан Урош V; 1360-09-29 (датовање издања)"
+    "edition_attribution": "Стефан Урош V; 1360-09-29 (датовање издања)",
+    "translations": [
+      {
+        "id": "m151-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "22e404cfd698391ecd3ab8652c9f9fc2bd59c71109d579a373de596c4061bb37",
+        "text_sha256": "3a061c856a11ea0af31ddd57532e96dd53cef8ce3189a6b6683158a20e06b98b",
+        "text_file": "translations/m151-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n185/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m151-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "22e404cfd698391ecd3ab8652c9f9fc2bd59c71109d579a373de596c4061bb37",
+        "text_sha256": "60d5d14071e369bc7e7c7220a3f6b4358e1ff5fa5cc514201c291ed0d652183d",
+        "text_file": "translations/m151-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n185/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "царине",
+        "sr": "Последња реченица има нејасно негативно читање у овом штампаном сведоку; превод га не исправља претпоставком.",
+        "en": "The final customs clause contains an unclear negative reading in this printed witness; the translation does not silently emend it."
+      },
+      {
+        "source_index": 0,
+        "term": "логотет",
+        "sr": "Високи чиновник владареве канцеларије.",
+        "en": "A high officer of the ruler’s chancery."
+      },
+      {
+        "source_index": 0,
+        "term": "перпер",
+        "sr": "Средњовековна новчана јединица.",
+        "en": "A medieval monetary unit."
+      }
+    ]
   },
   {
     "number": 152,
@@ -3872,7 +4772,51 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 187
+    "words": 187,
+    "translations": [
+      {
+        "id": "m152-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "c8eb862cd1c0b3c82893eaf7375904c35365e3508204e7d345298b2ba598fbd1",
+        "text_sha256": "1cc7237583e7c9e4b3112a541635c978cdd2b8e8678938abe1fcf0fc416b1af8",
+        "text_file": "translations/m152-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n194/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m152-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "c8eb862cd1c0b3c82893eaf7375904c35365e3508204e7d345298b2ba598fbd1",
+        "text_sha256": "f69da6cbb74140aa43d71879951c62cb6efc4f6a581dd03a67a3c73968c8c9dc",
+        "text_file": "translations/m152-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n194/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Ђке Менчетић",
+        "sr": "Лично име је пренето према читању историјског издања; потребна је провера облика.",
+        "en": "The personal name follows the historical printed reading and needs verification."
+      },
+      {
+        "source_index": 0,
+        "term": "вера",
+        "sr": "Владарска гаранција сигурности.",
+        "en": "The rulers’ formal pledge of protection."
+      }
+    ]
   },
   {
     "number": 153,
@@ -3894,7 +4838,57 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 242
+    "words": 242,
+    "translations": [
+      {
+        "id": "m153-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "1d18e683c7463ff432571f9ee5d92db9cabf21de89d7f8ff61d7c85b7b99d8aa",
+        "text_sha256": "8cb607e6a8370bbb19eda7da9ea5a59ea58938db3fe7f0b3de07f6d55a5ca4ab",
+        "text_file": "translations/m153-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n219/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m153-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "1d18e683c7463ff432571f9ee5d92db9cabf21de89d7f8ff61d7c85b7b99d8aa",
+        "text_sha256": "043033672a2186be47400a653056d49b5ca53b6cc2dbfe8f0af539f5b6ef323f",
+        "text_file": "translations/m153-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n219/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "[...]",
+        "sr": "У извору постоји лакуна; није допуњена.",
+        "en": "A lacuna in the source has not been supplied."
+      },
+      {
+        "source_index": 0,
+        "term": "протовестијар",
+        "sr": "Високи чиновник задужен за владареве финансије.",
+        "en": "A high official concerned with the ruler’s finances."
+      },
+      {
+        "source_index": 0,
+        "term": "милостник",
+        "sr": "Чиновник који је посредовао при издавању исправе.",
+        "en": "An official acting in the issue of the charter."
+      }
+    ]
   },
   {
     "number": 154,
@@ -3916,7 +4910,51 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 174
+    "words": 174,
+    "translations": [
+      {
+        "id": "m154-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "d0f182c74a064bbe7f8fb3a30accd5e2130706252e64c14e37b36212e6588c78",
+        "text_sha256": "3cd8385419674c43da7afaced1b2c39cdd1bd4058e9111b6cb6462c1bb247d2b",
+        "text_file": "translations/m154-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n245/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m154-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "d0f182c74a064bbe7f8fb3a30accd5e2130706252e64c14e37b36212e6588c78",
+        "text_sha256": "efb22b7820d74f476003067d28c1ad7d76063d535b8521414925a04df6b36367",
+        "text_file": "translations/m154-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n245/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "винужилькь",
+        "sr": "Нејасна реч у овом читању; није јој приписано претпостављено значење.",
+        "en": "Unclear word in this reading; no conjectural meaning has been supplied."
+      },
+      {
+        "source_index": 0,
+        "term": "Латини",
+        "sr": "У контексту исправе, припадници латинског односно римокатоличког правног и верског окружења Дубровника.",
+        "en": "In this charter, members of the Latin or Roman Catholic legal and religious community of Dubrovnik."
+      }
+    ]
   },
   {
     "number": 155,
@@ -3998,7 +5036,57 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 375
+    "words": 375,
+    "translations": [
+      {
+        "id": "m156-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "ea357c6754d176956bfb8c1f8df50b821bf482713494264dcf5485bc7a036423",
+        "text_sha256": "1d3e447669829feb1afd3807c1756f691912f1156270c1ced864df9537db0018",
+        "text_file": "translations/m156-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n196/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m156-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "ea357c6754d176956bfb8c1f8df50b821bf482713494264dcf5485bc7a036423",
+        "text_sha256": "be80bba812acfa54c1d7c6d8cec201598d1bbeb2c22d71a682eff996b6e1242a",
+        "text_file": "translations/m156-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n196/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "хрисовуља",
+        "sr": "Владарска исправа запечаћена златним печатом.",
+        "en": "A sovereign’s instrument authenticated by a golden seal."
+      },
+      {
+        "source_index": 0,
+        "term": "кир Алена",
+        "sr": "Облик имена краљице из овог штампаног сведока; не замењује се без провере.",
+        "en": "The form of the queen’s name in this printed witness; no conjectural substitute is made."
+      },
+      {
+        "source_index": 4,
+        "term": "милостник",
+        "sr": "Чиновник посредник при издавању исправе; синтакса је нејасна.",
+        "en": "An official acting in the issue of the charter; the syntax is unclear."
+      }
+    ]
   },
   {
     "number": 157,
@@ -4021,7 +5109,57 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 365,
-    "central_author_id": "a-7c73c8ef4a34a100"
+    "central_author_id": "a-7c73c8ef4a34a100",
+    "translations": [
+      {
+        "id": "m157-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "074520abb4a0a1bfd24800b14812d6fa937c919c9fcd31f8bd0cb7284db175bf",
+        "text_sha256": "7c6f607c7479aeb8ecb3591fdbfb32d55817d4a9ef33c3a2b2501e7f6febc252",
+        "text_file": "translations/m157-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n350/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m157-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "074520abb4a0a1bfd24800b14812d6fa937c919c9fcd31f8bd0cb7284db175bf",
+        "text_sha256": "924186a91bfedb596e3cb3276ddcbf1011d66b7f0db90422001061e413ed3afb",
+        "text_file": "translations/m157-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n350/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Х..сно Поље; Ш.митон",
+        "sr": "Називи су делимично нечитљиви у штампаном сведоку; лакуне нису реконструисане.",
+        "en": "These toponyms are partly illegible in the printed witness; the gaps have not been reconstructed."
+      },
+      {
+        "source_index": 0,
+        "term": "унча",
+        "sr": "Новчано-тежинска обавеза; према тексту одвојена од других дажбина.",
+        "en": "A monetary obligation expressed in ounces, distinguished here from other dues."
+      },
+      {
+        "source_index": 0,
+        "term": "сок",
+        "sr": "Посебна средњовековна дажбина или приход, чије конкретно значење у овој исправи захтева проверу.",
+        "en": "A particular medieval due or revenue; its precise meaning in this charter needs review."
+      }
+    ]
   },
   {
     "number": 158,
@@ -4044,7 +5182,51 @@
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
     "words": 514,
-    "central_author_id": "a-7c73c8ef4a34a100"
+    "central_author_id": "a-7c73c8ef4a34a100",
+    "translations": [
+      {
+        "id": "m158-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "5106b8fdebff02273e29a302006502791d7e06e2e5e42e367e1103fc290936ca",
+        "text_sha256": "530893f6e7a58cb7d21a0b441ce19bee910d9764633ea42f8ecc536fef31f1ff",
+        "text_file": "translations/m158-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n348/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m158-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "5106b8fdebff02273e29a302006502791d7e06e2e5e42e367e1103fc290936ca",
+        "text_sha256": "85d568c5ffe562accf5183686088ca2ae81ae7d26712cc71b03d0b29718f3f76",
+        "text_file": "translations/m158-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n348/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "литар",
+        "sr": "Средњовековна мера тежине; није савремени литар запремине.",
+        "en": "A medieval unit of weight, not the modern litre of volume."
+      },
+      {
+        "source_index": 0,
+        "term": "без кротости због таштине",
+        "sr": "Синтакса спорног одломка у историјској транскрипцији захтева колацију.",
+        "en": "The syntax of this passage in the historical transcription requires collation."
+      }
+    ]
   },
   {
     "number": 159,
@@ -4066,7 +5248,51 @@
     "source_pdf_sha256": "21e1aaa4bdb0ad9a70eb7a4dbb5b1eadf1fc24817cec1993074895430f5f2ebd",
     "transcription_status": "working_transcription",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 336
+    "words": 336,
+    "translations": [
+      {
+        "id": "m159-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "f02f440cdcd9db0fb5a0a210fdd18275a215abbad03ecd3529afc33df3d2fbac",
+        "text_sha256": "cc1249a43bca2c716b889031e59b33c396ad3753434b2dc8f968c2674c756597",
+        "text_file": "translations/m159-sr.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n379/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      },
+      {
+        "id": "m159-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "f02f440cdcd9db0fb5a0a210fdd18275a215abbad03ecd3529afc33df3d2fbac",
+        "text_sha256": "f3673195e52bf7b5664fbfafd937fd40dc38c245969b18eeac4ca6d46fb5ff48",
+        "text_file": "translations/m159-en.txt",
+        "translator": "ChatGPT",
+        "edition": "Радни превод конкретног историјског издања.",
+        "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n379/mode/1up",
+        "rights_confirmed": true,
+        "rights": "Нови радни превод историјског текста у јавном домену; обухвата само сачувани текст издања.",
+        "review_status": "Потребна независна филолошка провера."
+      }
+    ],
+    "translation_notes": [
+      {
+        "source_index": 0,
+        "term": "Порта",
+        "sr": "Султанова дворска канцеларија и средиште власти.",
+        "en": "The sultan’s court chancery and seat of authority."
+      },
+      {
+        "source_index": 0,
+        "term": "Једрене",
+        "sr": "Данас Едирне, историјски Адријанопољ.",
+        "en": "Present-day Edirne, historically Adrianople."
+      }
+    ]
   },
   {
     "number": 160,
@@ -4115,6 +5341,28 @@
     "transcription_status": "working_transcription",
     "bcp47": "cu",
     "words": 966
+  },
+  {
+    "number": 162,
+    "id": "m162",
+    "title_sr": "Ћоровићев родослов српских господара",
+    "author_sr": "Непознат",
+    "date": "датовање сведока захтева проверу",
+    "original_language": "српскословенски",
+    "category": "Натписи, записи, летописи",
+    "source_edition": "Љубомир Стојановић, Стари српски родослови и летописи, Сремски Карловци, 1927, стр. 51–53, бр. 69–78",
+    "source_url": "https://archive.org/download/stari-srpski-rodoslovi-i-letopisi/Stari%20srpski%20rodoslovi%20i-letopisi.pdf#page=167",
+    "source_page": "стр. 51–53, бр. 69–78 (PDF 167–169)",
+    "rights": "Јавни домен: историјски текст и издање 1927. (приређивач †1930); без факсимила.",
+    "status": "hosted",
+    "text_file": "texts/m162.txt",
+    "text_sha256": "138b2360268843a9719bd853909a1f1523325678d87f44d23810bf417978fbb9",
+    "notes_sr": "Цео самостални одељак бр. 69–78, од наслова „Родословь срьбскыхь господь“ до завршне молитве. Назив је према приређивачу, не атрибуција Владимиру Ћоровићу. Завршни исказ да је родослов написао Свети Сава јесте тврдња самог текста, не потврђено ауторство. Сачуване штампане редакцијске заграде и ознаке недоумица; графеме и надредни знаци пренети приближним Unicode знацима; независна филолошка колација потребна.",
+    "source_sha256": "ec195f3d441e3685ddcb5516fa91d8a74d4132e0731be5fd616153d4efc2719d",
+    "source_pdf_sha256": "ec195f3d441e3685ddcb5516fa91d8a74d4132e0731be5fd616153d4efc2719d",
+    "transcription_status": "working_transcription",
+    "bcp47": "cu",
+    "words": 757
   },
   {
     "id": "m205",
@@ -5079,7 +6327,41 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 95
+    "words": 95,
+    "translations": [
+      {
+        "id": "m276-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "e43d751e38daf9a01414c9eb4106da6b072d76abd29181c7228d2e17875c567e",
+        "text_sha256": "872eb739f2a298be28de39c75c14cba3005c9b2720c0f8d5bf16179460712974",
+        "text_file": "translations/m276-sr.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.76. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.76",
+        "review_status": "Потребна независна филолошка провера. Број .е. означава пет, дакле пет стотина перпера. Датум без године задржан као у извору."
+      },
+      {
+        "id": "m276-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "e43d751e38daf9a01414c9eb4106da6b072d76abd29181c7228d2e17875c567e",
+        "text_sha256": "5729201fbe9364daad9517597844c2b6cce5d77481f64b667e757cae9df84d34",
+        "text_file": "translations/m276-en.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.76. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.76",
+        "review_status": "Потребна независна филолошка провера. Број .е. означава пет, дакле пет стотина перпера. Датум без године задржан као у извору."
+      }
+    ]
   },
   {
     "id": "m279",
@@ -5111,7 +6393,41 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 171
+    "words": 171,
+    "translations": [
+      {
+        "id": "m279-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "1415655341a659055106bce91982537cd9062c394d1e87eb0b87a56532028d1a",
+        "text_sha256": "4e3376b68912fea512bba58eb971acce627f88e9490288b7fc53035a8e442fc6",
+        "text_file": "translations/m279-sr.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.79. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.79",
+        "review_status": "Потребна независна филолошка провера. Бројеви међу усправним цртама у извору означавају редове, не речи текста. Латинска спољна белешка преведена је засебно; места са допунама угластих заграда изворника нису прећутно проглашена неоштећеним."
+      },
+      {
+        "id": "m279-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "1415655341a659055106bce91982537cd9062c394d1e87eb0b87a56532028d1a",
+        "text_sha256": "ae47657d9007515faa35d14d9259310f9e3b2d602a9af1988d72405323e7e5a1",
+        "text_file": "translations/m279-en.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.79. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Pavle Nikolić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.79",
+        "review_status": "Потребна независна филолошка провера. Бројеви међу усправним цртама у извору означавају редове, не речи текста. Латинска спољна белешка преведена је засебно; места са допунама угластих заграда изворника нису прећутно проглашена неоштећеним."
+      }
+    ]
   },
   {
     "id": "m280",
@@ -5426,7 +6742,41 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 116
+    "words": 116,
+    "translations": [
+      {
+        "id": "m327-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "567dbcef08bba1baa47e7d137273d12d3441902cb76b1405939c703fc8c3c3bb",
+        "text_sha256": "e1389b163484d62dbb15e7fd9152aaa92b644a38c7ea7029fdd61cd48fac8712",
+        "text_file": "translations/m327-sr.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.127. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.127",
+        "review_status": "Потребна независна филолошка провера. „распе“ у овом контексту казнена мера, пренета као одузимање имовине; протовестијар је дворска титула."
+      },
+      {
+        "id": "m327-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "567dbcef08bba1baa47e7d137273d12d3441902cb76b1405939c703fc8c3c3bb",
+        "text_sha256": "387ac29e0a0e4d5aad2d8ca0b03683cd24e9466338e57826cd4eef9961f8be99",
+        "text_file": "translations/m327-en.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.127. Transcription from original manuscript: Nebojša Porčić; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.127",
+        "review_status": "Потребна независна филолошка провера. „распе“ у овом контексту казнена мера, пренета као одузимање имовине; протовестијар је дворска титула."
+      }
+    ]
   },
   {
     "id": "m331",
@@ -5550,7 +6900,41 @@
     "related_id": null,
     "transcription_status": "scholarly_edition",
     "bcp47": "sr-Cyrl-x-medieval",
-    "words": 246
+    "words": 246,
+    "translations": [
+      {
+        "id": "m343-sr",
+        "language": "sr-Cyrl",
+        "status": "complete",
+        "source_sha256": "0c97726cda22853d9ca9a2dc85cef3581a790e694814b82dcbd0339fc07aae68",
+        "text_sha256": "09c82a995c93c017dbf843471d5ca91f9056d5ae40ce75013d4a09ee0aec24bb",
+        "text_file": "translations/m343-sr.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.143. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.143",
+        "review_status": "Потребна независна филолошка провера. „покладе“ су период пред пост; „Никољдан“ празник Светог Николе. Година 6864 по византијској ери одговара децембру 1355, али у преводу је задржана изворна бројка. Старе дворске титуле нису модернизоване."
+      },
+      {
+        "id": "m343-en",
+        "language": "en",
+        "status": "complete",
+        "source_sha256": "0c97726cda22853d9ca9a2dc85cef3581a790e694814b82dcbd0339fc07aae68",
+        "text_sha256": "b480a490e1fe9ad01ebe8bb70a6f50a8549838ce31806a2c4e889fe04bb685d9",
+        "text_file": "translations/m343-en.txt",
+        "rights_confirmed": true,
+        "rights": "CC BY-NC 4.0; радни превод текста савремене научне транскрипције, уз наведену атрибуцију издања. Некомерцијална употреба.",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+        "translator": "ChatGPT",
+        "edition": "Радни превод: Medieval Serbian Charters Action (MeSeCA), Žarko Vujošević (руководилац), Institut für Digitale Geisteswissenschaften, Universität Graz, 2026, o:meseca.143. Transcription from original manuscript: Žarko Vujošević; TEI encoding: Rastko Vujić.",
+        "source_url": "https://gams.uni-graz.at/o:meseca.143",
+        "review_status": "Потребна независна филолошка провера. „покладе“ су период пред пост; „Никољдан“ празник Светог Николе. Година 6864 по византијској ери одговара децембру 1355, али у преводу је задржана изворна бројка. Старе дворске титуле нису модернизоване."
+      }
+    ]
   },
   {
     "id": "m345",
