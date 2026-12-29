@@ -7,7 +7,7 @@ const normal=s=>String(s||'').normalize('NFC').toLowerCase().replace(/[абвг�
 const digest=async s=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),x=>x.toString(16).padStart(2,'0')).join('');
 const cache=new Map(),sources=new Map();let mapPromise,observer,queue=[],running=0;
 const remember=(m,k,fn,max)=>{if(m.has(k))return m.get(k);const v=Promise.resolve().then(fn);m.set(k,v);if(m.size>max)m.delete(m.keys().next().value);return v};
-const safe=p=>{const u=new URL(p,location.origin);if(u.origin!==location.origin||!/^\/(?:theoria|poesia|gens|epistulae|acta|drama|fabula|vita|stilus|pretraga)\//.test(u.pathname))throw Error('source path');return u};
+const safe=p=>{const u=new URL(p,location.origin);if(u.origin!==location.origin||!/^\/(?:theoria|poesia|gens|epistulae|acta|drama|fabula|vita|mediaevalia|stilus|pretraga)\//.test(u.pathname))throw Error('source path');return u};
 async function inflate(b){
  if(b[0]!==31||b[1]!==139)return b;
  if(typeof DecompressionStream==='function')return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());

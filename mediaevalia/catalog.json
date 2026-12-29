@@ -107,8 +107,10 @@
     "status": "cross-reference",
     "text_file": null,
     "text_sha256": null,
-    "related_url": "https://serbian-literature.github.io/epistulae/",
-    "notes_sr": "Право писмо припада Epistulae; Mediaevalia има само упутницу. Историјско издање: В. Ћоровић (прир.), Списи св. Саве, СКА, Београд–Сремски Карловци, 1928. Матична збирка преписке је Epistulae; појединачни запис у тој збирци тек треба потврдити."
+    "related_url": "https://serbian-literature.github.io/epistulae/#letter/med-sava-spiridon",
+    "notes_sr": "Право писмо припада Epistulae; Mediaevalia има само упутницу. Историјско издање: В. Ћоровић (прир.), Списи св. Саве, СКА, Београд–Сремски Карловци, 1928. Матични библиографски запис писма је у збирци Epistulae; овде није поново објављен текст.",
+    "canonical_url": "/epistulae/#letter/med-sava-spiridon",
+    "canonical_id": "med-sava-spiridon"
   },
   {
     "number": 7,
@@ -829,8 +831,10 @@
     "status": "cross-reference",
     "text_file": null,
     "text_sha256": null,
-    "related_url": "https://serbian-literature.github.io/epistulae/",
-    "notes_sr": "Допуштена веза са Епистулама када се потврди одговарајући запис; не дуплирати текст. Матична збирка преписке је Epistulae; појединачни запис у тој збирци тек треба потврдити."
+    "related_url": "https://serbian-literature.github.io/epistulae/#letter/med-jelena-balsic-nikon",
+    "notes_sr": "Преписка са Никоном Јерусалимцем у Горичком зборнику. Матични библиографски запис писма је у збирци Epistulae; овде није поново објављен текст.",
+    "canonical_url": "/epistulae/#letter/med-jelena-balsic-nikon",
+    "canonical_id": "med-jelena-balsic-nikon"
   },
   {
     "number": 46,
@@ -876,15 +880,17 @@
     "date": "друга половина XV века",
     "original_language": "српскословенски",
     "category": "Посланице",
-    "source_edition": "Стара српска књижевност: хрестоматија, библиографски запис",
-    "source_url": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/ubkg/512952981",
-    "source_page": "",
+    "source_edition": "Томислав Јовановић, Стара српска књижевност: хрестоматија II, 2012, стр. 210.",
+    "source_url": "https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2020/05/tomislav_jovanovic_hrestomantija_-_druga.pdf#page=210",
+    "source_page": "стр. 210",
     "rights": "Изворно дело у јавном домену; право на савремени превод/издање није потврђено.",
     "status": "cross-reference",
     "text_file": null,
     "text_sha256": null,
-    "related_url": "https://serbian-literature.github.io/epistulae/",
-    "notes_sr": "Библиографски запис Посланица кир Исаији. Матична збирка преписке је Epistulae; појединачни запис у тој збирци тек треба потврдити."
+    "related_url": "https://serbian-literature.github.io/epistulae/#letter/med-kantakuzin-kir-isaija",
+    "notes_sr": "Одговор Димитрија Кантакузина на изгубљено писмо кир Исаије, сачуван у препису из позног XVII века (Патријаршијска библиотека, бр. 17). Матични библиографски запис је у збирци Epistulae; овде није поново објављен текст.",
+    "canonical_url": "/epistulae/#letter/med-kantakuzin-kir-isaija",
+    "canonical_id": "med-kantakuzin-kir-isaija"
   },
   {
     "number": 49,
@@ -1122,14 +1128,25 @@
     "original_language": "старосрпски (народни језик са српскословенским елементима)",
     "category": "Повеље и хрисовуље",
     "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
-    "source_url": "https://archive.org/details/monumentaserbica00mikluoft",
-    "source_page": "бр. XXIII",
-    "rights": "Историјски текст и наведено старо издање у јавном домену; OCR није колациониран.",
-    "status": "external",
-    "text_file": null,
-    "text_sha256": null,
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n36/mode/2up",
+    "source_page": "бр. XXIII, стр. 19–20",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m061.txt",
+    "text_sha256": "c3274bf20249c7e7da82d83d546633eb0325226a837ff612619b1a17e419a857",
     "related_url": null,
-    "notes_sr": "У издању обећање дубровачким трговцима по повратку на престо."
+    "notes_sr": "Целовит текст у издању из 1858 са грчким потписом и редакцијском заградом на крају. Печат је у издању описан као нечитак; није реконструисан. Ручно читање штампаних страна са Unicode преносом типографских варијанти; поновна филолошка колација пожељна.",
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n36.jpg",
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n37.jpg"
+    ],
+    "source_image_sha256": [
+      "2175d23591d3bbf89e6d39bf597673ecb5ba8d7abd150eafeef51b7fafa50904",
+      "fd79b5bb0b97e2b187783f09567d171294fe735b2652ac458aec99e16a33a941"
+    ],
+    "words": 448,
+    "bcp47": "cu",
+    "editorial_review": "pending_philological_check"
   },
   {
     "number": 62,
@@ -1163,14 +1180,25 @@
     "original_language": "старосрпски (народни језик са српскословенским елементима)",
     "category": "Повеље и хрисовуље",
     "source_edition": "Fr. Miklosich, Monumenta Serbica, Беч, 1858",
-    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/41",
-    "source_page": "бр. XLI, стр. 40–42",
-    "rights": "Историјски текст и наведено старо издање у јавном домену; OCR није колациониран.",
-    "status": "external",
-    "text_file": null,
-    "text_sha256": null,
+    "source_url": "https://archive.org/details/monumentaserbica00mikluoft/page/n57/mode/2up",
+    "source_page": "бр. XLII, стр. 40–41",
+    "rights": "Јавни домен: историјски текст и издање 1858; IA метаподатак NOT_IN_COPYRIGHT.",
+    "status": "hosted",
+    "text_file": "texts/m063.txt",
+    "text_sha256": "b1c739e0ca5cdb0d3793f2c79cdfb72a30d9a19b9b9721eec54e6077b1965e5a",
     "related_url": null,
-    "notes_sr": "Изабран конкретан акт: потврда трговачких повластица оца; постоје и други Урошеви акти."
+    "notes_sr": "Целовит ћирилски акт потврде повластица трговаца у издању 1858; полеђински латински запис описује двојезични акт и није други текст ове транскрипције. Ручно читане штампане стране; Unicode пренос типографских варијанти, задржане редакцијске заграде. Поновна филолошка колација пожељна.",
+    "source_image_url": [
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n57.jpg",
+      "https://archive.org/download/monumentaserbica00mikluoft/page/n58.jpg"
+    ],
+    "source_image_sha256": [
+      "93c8b3dc8abf342eb8e0ca3909b6e5939a070ecafc36723ffe2331314d1dd939",
+      "cee3c8c4275724a7ae949651f6f48bf64238933e5e403487464bb0f31ac6ab6b"
+    ],
+    "words": 301,
+    "bcp47": "cu",
+    "editorial_review": "pending_philological_check"
   },
   {
     "number": 64,

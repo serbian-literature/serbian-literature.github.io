@@ -21,6 +21,24 @@ onmessage=async({data})=>{
    if(s==='gens'&&delta){for(const d of delta.docs){if(!replacement.has(d.k))checked++;const key=String(d.y)+':'+d.k;if(seen.has(d.h)||seenPath.has(key))continue;seen.add(d.h);seenPath.add(key);dated++;words+=d.n;let n=0,pos=[],lines=[];const q=queries[0];for(let j=0;j+q.length<=d.w.length;j++)if(q.every((w,i)=>d.w[j+i]===w)){n++;if(pos.length<100){pos.push(j);let l=0;while(l+1<d.l.length&&d.l[l+1]<=j)l++;lines.push(l+1)}}if(n)rows.push([0,d.t,'',String(d.y),[s],d.u,'local','','',String(n),[d.k,d.h,pos,lines]])}}
    postMessage({kind:'progress',section:s,checked})
   }
+  if(data.sections.includes('mediaevalia')){
+   try{
+    const catalog=await fetch('/mediaevalia/catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Mediaevalia catalogue');return r.json()});
+    const sha=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+    for(const w of catalog.filter(x=>x.status==='hosted')){
+     if(!/^texts\/[a-z0-9_-]+\.txt$/.test(w.text_file)||!w.text_sha256)continue;
+     const key='/mediaevalia/'+w.text_file,r=await fetch(key,{cache:'no-cache'});if(!r.ok)throw Error('Mediaevalia source');
+     const bytes=await r.arrayBuffer();if(await sha(bytes)!==w.text_sha256)throw Error('Mediaevalia witness changed');
+     if(seen.has(w.text_sha256))continue;seen.add(w.text_sha256);
+     const raw=new TextDecoder('utf-8',{fatal:true}).decode(bytes),ts=normal(raw),q=queries[0],lineStarts=[];let cur=0;
+     raw.split('\n').forEach(line=>{lineStarts.push(cur);cur+=normal(line).length});let count=0,positions=[],lines=[];
+     for(let i=0;i+q.length<=ts.length;i++)if(q.every((x,j)=>x===ts[i+j])){count++;if(positions.length<100){positions.push(i);let line=0;while(line+1<lineStarts.length&&lineStarts[line+1]<=i)line++;lines.push(line+1)}}
+     checked++;dated++;words+=ts.length;
+     if(count){const h=await sha(new TextEncoder().encode(String(w.date||'')+'\0'+ts.join(' ')));rows.push([0,w.title_sr,w.author_sr,String(w.date||''),['mediaevalia'],'/mediaevalia/#delo/'+w.id,'local','','',String(count),[key,h,positions,lines]])}
+    }
+    postMessage({kind:'progress',section:'mediaevalia',checked})
+   }catch(e){failed.push('mediaevalia')}
+  }
   rows.sort((a,b)=>Number(b[9])-Number(a[9])||a[1].localeCompare(b[1],'sr'));
   postMessage({kind:'done',rows,checked,dated,words,failed,date:index.date})
  }catch(e){postMessage({kind:'error',message:String(e.message||e)})}
