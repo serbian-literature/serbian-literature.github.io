@@ -11,7 +11,7 @@ window.SLActaLive=(()=>{
  const sameYear=(a,b)=>!a||!b||String(a).match(/\d{4}/)?.[0]===String(b).match(/\d{4}/)?.[0];
  let state=null,rowsPromise=null;
  async function load(profiles){
-  const [people,summary,basis,allAliases,routeData]=await Promise.all([read('/acta/data/people.json'),read('/acta/data/summary.json'),read('/autori/acta-baseline.json'),read('/autori/aliases.json'),read('/acta/data/reading-routes.json').catch(()=>({}))]);
+  const [people,summary,basis,allAliases,routeData,verifiedBios]=await Promise.all([read('/acta/data/people.json'),read('/acta/data/summary.json'),read('/autori/acta-baseline.json'),read('/autori/aliases.json'),read('/acta/data/reading-routes.json').catch(()=>({})),read('/autori/acta-verified-bios.json').catch(()=>[])]);
   if(!Array.isArray(people)||!Number.isInteger(summary.identified_author_contributions)||!Array.isArray(basis.records))throw Error('Invalid ACTA index');
   const assignments=new Map();for(const p of people){if(!p.id||!Array.isArray(p.contributions))throw Error('Invalid person metadata');for(const id of p.contributions){if(assignments.has(id))throw Error('Duplicate ACTA attribution');assignments.set(id,p.id);}}
   if(assignments.size!==summary.identified_author_contributions||people.length!==summary.identified_people)throw Error('ACTA index updating');
@@ -19,7 +19,8 @@ window.SLActaLive=(()=>{
   if(Object.entries(basis.attributions||{}).some(([id,a])=>assignments.get(id)!==a))throw Error('Baseline ACTA source identity changed');
   const baseIds=new Set(basis.records),aliases=allAliases.acta||{},byId=new Map(profiles.map(p=>[p.id,p])),byName=new Map(),maps=new Map(Object.entries(aliases)),add=new Map(),newIds=new Set(),held=[];
   for(const p of profiles)for(const nm of [p.name,p.latin,...(p.aliases||[])]){const k=nameKey(nm);if(!byName.has(k))byName.set(k,new Set());byName.get(k).add(p.id)}
-  let newAttributions=0,resolvedAttributions=0,printedAttributions=0;
+  const peopleById=new Map(people.map(p=>[p.id,p]));const verifiedById=new Map();for(const v of (Array.isArray(verifiedBios)?verifiedBios:[])){if(!v.id||!validName(v.name)||!v.bio||!v.bio_en||!/^https:\/\//.test(v.bio_source||'')||!Array.isArray(v.acta_source_ids)||!v.acta_source_ids.length||v.acta_source_ids.some(id=>!peopleById.has(id)||peopleById.get(id).name!==v.name))continue;if(verifiedById.has(v.id))throw Error('Duplicate verified ACTA biography');verifiedById.set(v.id,v)}
+  const verifiedIdentityIds=new Set();let newAttributions=0,resolvedAttributions=0,printedAttributions=0;
   for(const person of people){
    const ids=person.contributions.filter(x=>!baseIds.has(x));if(!ids.length)continue;
    let pid=aliases[person.id],p=byId.get(pid),matchQuality='archive-id';
@@ -35,7 +36,8 @@ window.SLActaLive=(()=>{
      profiles.push(p);byId.set(pid,p);byName.set(k,new Set([pid]));newIds.add(pid);matchQuality='printed-attribution';
     }
    }
-   if(!p.image&&person.portrait_url&&person.portrait_source&&(matchQuality==='archive-id'||["skg-index-силипридом", "skg-index-хајнриххајне", "skg-index-анатолфранс","skg-index-милутинјовановић","skg-index-вељкопетровић","skg-index-симапандуровић","skg-index-рикардниколић","skg-index-фрањапрешерн"].includes(person.id))){p.image=person.portrait_url;p.image_source=person.portrait_source;p.image_credit=person.portrait_credit_sr||'';p.image_credit_en=person.portrait_credit_en||'';p.image_license=person.portrait_license||'';p.image_license_url=person.portrait_license_url||'';}
+   const verified=verifiedById.get(pid)||(['skg-index-дгросети','skg-index-ернестренан','skg-index-лоренсстерн'].includes(person.id)&&person.bio_identity_verified===true&&person.bio_sr&&person.bio_en&&/^https:\/\//.test(person.bio_source||'')?{id:pid,name:person.name,acta_source_ids:[person.id],bio:person.bio_sr,bio_en:person.bio_en,bio_source:person.bio_source,bio_source_label:'Музејски / биографски извор',bio_additional_sources:[{url:'/acta/#saradnik/'+encodeURIComponent(person.id),label:'ACTA — попис прилога'}]}:null);if(verified&&p.name===verified.name&&verified.acta_source_ids.includes(person.id)){if(!p.bio||!p.bio_source){for(const f of ['bio','bio_en','bio_source','bio_source_label','bio_additional_sources'])if(verified[f]!==undefined)p[f]=verified[f]}p.printed_identity_only=false;p.identity_confirmed=true;p.identity_source_ids=verified.acta_source_ids.slice();p.identity_source=verified.bio_source;verifiedIdentityIds.add(pid)}
+   if(!p.image&&person.portrait_url&&person.portrait_source&&(matchQuality==='archive-id'||["skg-index-силипридом", "skg-index-хајнриххајне", "skg-index-анатолфранс","skg-index-милутинјовановић","skg-index-вељкопетровић","skg-index-симапандуровић","skg-index-рикардниколић","skg-index-фрањапрешерн","skg-index-дгросети","skg-index-ернестренан","skg-index-лоренсстерн"].includes(person.id))){p.image=person.portrait_url;p.image_source=person.portrait_source;p.image_credit=person.portrait_credit_sr||'';p.image_credit_en=person.portrait_credit_en||'';p.image_license=person.portrait_license||'';p.image_license_url=person.portrait_license_url||'';}
    maps.set(person.id,pid);let m=add.get(pid);if(!m){m={ids:[],links:[]};add.set(pid,m)}m.ids.push(...ids);m.links.push({name:person.name,id:person.id,count:ids.length,quality:matchQuality});
    const section=p.sections.acta??={link:'/acta/#saradnik/'+encodeURIComponent(person.id),count:0};section.count+=ids.length;p.count+=ids.length;p.live_acta_count=(p.live_acta_count||0)+ids.length;
    if(matchQuality!=='archive-id')p.live_acta_printed_count=(p.live_acta_printed_count||0)+ids.length;
@@ -43,7 +45,7 @@ window.SLActaLive=(()=>{
   }
   const heldAttributions=held.reduce((n,x)=>n+x.count,0),expected=[...assignments].filter(([id])=>!baseIds.has(id)).length;
   if(newAttributions+heldAttributions!==expected)throw Error('ACTA overlay count mismatch');
-  return state={maps,add,newIds,held,heldAttributions,routes:routeData.acta||{},newAttributions,resolvedAttributions,printedAttributions,sourceCount:summary.toc_records,sourcePeople:people.length,sourceAttributions:assignments.size};
+  return state={maps,add,newIds,held,heldAttributions,routes:routeData.acta||{},newAttributions,resolvedAttributions,printedAttributions,sourceCount:summary.toc_records,sourcePeople:people.length,sourceAttributions:assignments.size,verifiedIdentityCount:verifiedIdentityIds.size};
  }
  async function recordsFor(pid){
   const entry=state?.add.get(pid);if(!entry?.ids.length)return [];
