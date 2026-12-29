@@ -112,7 +112,7 @@ function exactAnnotation(p,m){
  const ids=(m.passages||[]).map(a=>typeof a==='string'?a:a.id||a.passageId).filter(Boolean);
  for(const id of ids){
   let n=document.getElementById(id);
-  if(!n||!p.contains(n))n=$('[data-passage-id],[data-line],[data-ph-paragraph]',p).find(x=>x.dataset.passageId===id||x.dataset.line===id||x.dataset.phParagraph===id);
+  if(!n||!p.contains(n))n=$$('[data-passage-id],[data-line],[data-ph-paragraph]',p).find(x=>x.dataset.passageId===id||x.dataset.line===id||x.dataset.phParagraph===id);
   if(n&&p.contains(n)&&visible(n))return n;
  }
  return null;
@@ -192,9 +192,9 @@ function build(b){
 function consolidate(){
  if(sec!=='theoria')return;
  const host=$('.reader'), primary=host&&$('.tabs [data-mode]',host);if(!host||!primary)return;
- const p=$('.tabs [data-mode]',host);
- for(const box of $('.reader-margin-controls,.normal-reader-view',host)){
-  const d=$('button[data-mode]',box);
+ const p=$$('.tabs [data-mode]',host);
+ for(const box of $$('.reader-margin-controls,.normal-reader-view',host)){
+  const d=$$('button[data-mode]',box);
   const duplicate=d.length>0&&d.every(control=>p.some(x=>x.dataset.mode===control.dataset.mode&&x.disabled===control.disabled&&x.getAttribute('aria-pressed')===control.getAttribute('aria-pressed')));
   box.classList.toggle('sl-study-duplicate',duplicate)
  }
@@ -206,7 +206,7 @@ function scan(){
   if(parts?.block?.isConnected)parts.block.remove();bar=b;build(b);parts.block.dataset.slLang=lang()
  }
  if(!$('#sl-study-focus-exit')){const exit=btn(t('Izađi iz fokusa','Изађи из фокуса','Exit focus'),()=>setFocus(false));exit.id='sl-study-focus-exit';exit.hidden=true;document.body.append(exit)}
- consolidate();apply();if(mapOpen)updateMap();if(study){const key=r.key+'|'+$('.sl-critical-card').length+'|'+$('.sl-reader-tools button,.sl-reader-tools summary').filter(n=>!n.closest('.sl-study-root')).length+'|'+lang();if(parts.context.dataset.key!==key){parts.context.dataset.key=key;context()}}
+ consolidate();apply();if(mapOpen)updateMap();if(study){const key=r.key+'|'+$$('.sl-critical-card').length+'|'+$$('.sl-reader-tools button,.sl-reader-tools summary').filter(n=>!n.closest('.sl-study-root')).length+'|'+lang();if(parts.context.dataset.key!==key){parts.context.dataset.key=key;context()}}
 }
 function schedule(){if(!raf)raf=requestAnimationFrame(scan)}
 function queueScroll(){if(scrollRAF)return;scrollRAF=requestAnimationFrame(()=>{scrollRAF=0;if(parts&&!parts.map.hidden){const p=currentPane();if(p)currentMap(p)}})}
