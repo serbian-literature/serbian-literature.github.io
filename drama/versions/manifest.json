@@ -1,0 +1,81 @@
+{
+  "schema": "drama-corrected-transcription-versions-v1",
+  "note_sr": "Алтернативни дигитални преписи без дословно поновљених редова. Нису ново критичко или дипломатичко издање. Стари извори, преводи и везе остају непромењени.",
+  "note_en": "Alternative digital transcriptions with exact duplicated rows removed. These are not new critical or diplomatic editions. Original sources, translations and anchors remain unchanged.",
+  "versions": [
+    {
+      "id": "d2-5f2795d069b30-deduplicated-3408370dfff8",
+      "work_id": "d2-5f2795d069b30",
+      "source_path": "versions/d2-5f2795d069b30.deduplicated.sr.txt",
+      "translation_path": "versions/d2-5f2795d069b30.deduplicated.en.txt",
+      "source_sha256": "3408370dfff88d45379bdd6e8acc66caa9312195cab71dbf418473e9bbc17918",
+      "translation_sha256": "8603533c810c0b3a32181fed4cf20b62200d11a110671154af18264a7e9b05cd",
+      "original_source_sha256": "dbd40ffedf1fa4dee42c6db0c8dbbaa52a43a50536613ac0171d07b09b458268",
+      "original_translation_sha256": "8d290862f3080a530eba40ea4414940ee4d29f18292848ee63270d31857f9c10",
+      "rows": 2953,
+      "original_rows": 3059,
+      "removed_duplicate_rows_1_based": [
+        2954,
+        3059
+      ],
+      "original_occurrence_1_based": [
+        2298,
+        2403
+      ],
+      "row_mapping": {
+        "old_rows_1_to": 2953,
+        "unchanged": true,
+        "duplicated_old_rows": [
+          2954,
+          3059
+        ],
+        "map_to_earlier_rows": [
+          2298,
+          2403
+        ],
+        "old_rows_after": 3059,
+        "subtract": 106
+      },
+      "historical_source_url": "https://sr.wikisource.org/w/index.php?oldid=145480",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Removed only the exact repeated block in both source and aligned translation; not a historical edition correction."
+    },
+    {
+      "id": "d2-03678265e0462-deduplicated-82ff91d51be3",
+      "work_id": "d2-03678265e0462",
+      "source_path": "versions/d2-03678265e0462.deduplicated.sr.txt",
+      "translation_path": "versions/d2-03678265e0462.deduplicated.en.txt",
+      "source_sha256": "82ff91d51be391e398c44c6f0fb4489b83984eee85a514254b24b7f6dcfa65cf",
+      "translation_sha256": "caf5bbb0d5d15ef03e6993335bd30610be5dbf78db2515c0bf6e98df8737617e",
+      "original_source_sha256": "19de63436fe5f43d24123dfc661ca52d9fbccd3d5b5633b4a3e6d0330b808f7f",
+      "original_translation_sha256": "1199e6f20ecf24da0c7aeb0d50004692be72bd889fdefa4847b433de110ac93d",
+      "rows": 3294,
+      "original_rows": 3554,
+      "removed_duplicate_rows_1_based": [
+        1761,
+        2020
+      ],
+      "original_occurrence_1_based": [
+        1501,
+        1760
+      ],
+      "row_mapping": {
+        "old_rows_1_to": 1760,
+        "unchanged": true,
+        "duplicated_old_rows": [
+          1761,
+          2020
+        ],
+        "map_to_earlier_rows": [
+          1501,
+          1760
+        ],
+        "old_rows_after": 2020,
+        "subtract": 260
+      },
+      "historical_source_url": "https://sr.wikisource.org/w/index.php?oldid=58403",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Removed only the exact repeated block in both source and aligned translation; not a historical edition correction."
+    }
+  ]
+}
