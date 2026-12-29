@@ -271,3 +271,28 @@ function schedule(){if(!raf)raf=requestAnimationFrame(scan)}
 new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});
 addEventListener('hashchange',schedule);schedule();
 })();
+
+/* Open critical notes before offering navigation. Works with touch, mouse, keyboard. */
+(function(){
+'use strict';
+if(window.slCriticalPopupReady)return;
+window.slCriticalPopupReady=true;
+const sel='.critical-verse-ref,.critical-note-toggle,.sl-critical-marker';
+function label(lat,cy,en){const l=document.documentElement.lang||'sr-Latn';return l.startsWith('en')?en:l.includes('Cyrl')?cy:lat}
+function make(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+const style=make('style');style.textContent=
+'.sl-critical-dialog{box-sizing:border-box;width:min(34rem,calc(100vw - 2rem));max-width:calc(100vw - 2rem);max-height:min(76vh,76dvh);padding:0;border:1px solid #6f526f;border-radius:12px;background:var(--paper,#fffdf8);color:var(--ink,#272329);box-shadow:0 14px 60px #0004;overflow:auto;overscroll-behavior:contain;font:inherit;line-height:1.5}.sl-critical-dialog::backdrop{background:#0006}.sl-critical-dialog-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:.7rem;padding:.8rem 1rem;background:var(--paper,#fffdf8);border-bottom:1px solid #9a7aaf55;z-index:1}.sl-critical-dialog-head h2{font-size:1.1rem;line-height:1.3;margin:0}.sl-critical-dialog-close{flex:0 0 auto;min-width:44px;min-height:44px;border:1px solid currentColor;border-radius:50%;background:transparent;color:inherit;font:1.3rem/1 sans-serif;cursor:pointer}.sl-critical-dialog-body{padding:1rem;overflow-wrap:anywhere;min-width:0}.sl-critical-dialog-body .critical-popup-note{display:flex;flex-direction:column;gap:.55rem}.sl-critical-dialog-body .critical-popup-note+.critical-popup-note{border-top:1px solid #9a7aaf55;padding-top:1rem;margin-top:1rem}.sl-critical-dialog-body a{display:block;width:fit-content;max-width:100%;padding:.55rem .75rem;border:1px solid currentColor;border-radius:6px;text-decoration:none;color:inherit;font-weight:650;line-height:1.35;overflow-wrap:anywhere;min-height:44px;box-sizing:border-box}.sl-critical-dialog-body a:hover,.sl-critical-dialog-body a:focus-visible{background:#79528d15}.sl-critical-dialog-body q{display:block;margin:.25rem 0;font-size:1rem;line-height:1.55}.sl-critical-dialog-body p{margin:.5rem 0}.critical-verse-ref,.sl-critical-marker{cursor:pointer}.sl-critical-dialog-body .critical-popup-note small{font-size:.8rem}@media(hover:none),(pointer:coarse),(max-width:760px){.critical-note-wrap .critical-note-popup,.critical-note-wrap:hover .critical-note-popup,.critical-note-wrap:focus-within .critical-note-popup,.critical-note-wrap .critical-note-toggle[aria-expanded=true]+.critical-note-popup,.sl-critical-marker:hover .sl-critical-tip,.sl-critical-marker:focus-visible .sl-critical-tip{display:none!important}.sl-critical-dialog{margin:auto auto max(1rem,env(safe-area-inset-bottom));max-height:min(76vh,76dvh)}.critical-note-toggle{min-width:32px;min-height:32px}}';
+document.head.append(style);
+let dialog,body,returnFocus;
+function ensure(){if(dialog)return;dialog=make('dialog','sl-critical-dialog');dialog.setAttribute('aria-labelledby','sl-critical-dialog-title');const head=make('div','sl-critical-dialog-head'),title=make('h2');title.id='sl-critical-dialog-title';const close=make('button','sl-critical-dialog-close','×');close.type='button';close.setAttribute('aria-label',label('Zatvori','Затвори','Close'));close.addEventListener('click',()=>dialog.close());head.append(title,close);body=make('div','sl-critical-dialog-body');dialog.append(head,body);document.body.append(dialog);dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()});dialog.addEventListener('close',()=>{returnFocus?.setAttribute('aria-expanded','false');if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});returnFocus=null});}
+function open(trigger){const wrap=trigger.closest('.critical-note-wrap'),existing=wrap?.querySelector('.critical-note-popup'),tip=trigger.querySelector('.sl-critical-tip');ensure();body.replaceChildren();dialog.querySelector('h2').textContent=label('Kritička napomena','Критичка напомена','Critical note');
+ if(existing){for(const n of existing.childNodes)body.append(n.cloneNode(true))}
+ else if(tip){body.append(make('p','',tip.textContent))}
+ let link=trigger.closest('a')||wrap?.querySelector('a.critical-verse-ref');
+ if(!body.querySelector('a[href]')&&link){const a=make('a','',label('Otvori izvorni rad ↗','Отвори изворни рад ↗','Open the source ↗'));a.href=link.href;a.target='_blank';a.rel='noopener noreferrer';body.append(a)}
+ if(!body.textContent.trim())return;
+ returnFocus=trigger;trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-expanded','true');if(!dialog.open)dialog.showModal();dialog.querySelector('.sl-critical-dialog-close').focus({preventScroll:true})
+}
+document.addEventListener('click',e=>{const trigger=e.target.closest?.(sel);if(!trigger||trigger.closest('.sl-critical-dialog'))return;if(!trigger.closest('.critical-note-wrap')&&!trigger.matches('.sl-critical-marker'))return;e.preventDefault();e.stopImmediatePropagation();open(trigger)},true);
+addEventListener('hashchange',()=>{if(dialog?.open)dialog.close()});
+})();
