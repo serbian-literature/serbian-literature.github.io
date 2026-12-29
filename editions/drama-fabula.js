@@ -132,9 +132,34 @@ async function work(w,anchor,token){
  const sel=parts.reduce((v,p,i)=>p[2]<=pos?i:v,0);
  $('#reader').innerHTML='<div class="tools"><select id="part" aria-label="'+t('Целина','Section')+'">'+parts.map((p,i)=>'<option value="'+p[2]+'" '+(i===sel?'selected':'')+'>'+(i+1)+' · '+d(p[0].slice(0,76))+'</option>').join('')+'</select>'+(drama?'<select id="speaker" aria-label="'+menus().lica+'"><option value="">'+t('Сва лица','All characters')+'</option>'+options([...groups.keys()])+'</select>':'')+'<input type="search" id="inside" placeholder="'+t('У тексту','Within text')+'"><button id="find">'+t('Нађи','Find')+'</button></div><div id="hits"></div><div class="actions">'+(w.tei?external(w.source_url,'TEI XML'):'<a download href="'+e(w.text||w.id+'.txt')+'">TXT ↓</a>')+'<button id="alphabet">'+(lang==='sr-Cyrl'?'Lat':'Ћир')+'</button></div>'+((drama||fab)&&en?'<div class="drama-translation"><div class="actions" role="group" aria-label="'+t('Начин читања','Reading mode')+'"><button type="button" data-mode="sr" aria-pressed="true">'+t('Изворник','Original')+'</button><button type="button" data-mode="en" aria-pressed="false">'+t('Енглески превод','English translation')+'</button><button type="button" data-mode="both" aria-pressed="false">'+t('Упоредно читање','Compare')+'</button><a download href="'+e(translations[w.id].path)+'">EN TXT ↓</a></div><small class="df-translation-note">'+t('Машински превод · без независне људске ревизије','Machine translation · no independent human review')+' · '+external('/?lang='+lang+'#o-prevodjenju',t('О превођењу','About translation'))+'</small></div>':(drama||fab)&&translations[w.id]?'<p class="notice">'+t('Превод није учитан или није усклађен са овом верзијом извора.','Translation is unavailable or not aligned to this source revision.')+'</p>':'')+'<article></article><div class="actions" id="paging"></div>';
  let alphabetMode=lang!=='sr-Cyrl',readingMode=(drama||fab)&&en&&lang==='en'?'en':'sr';
+ const sourceNotes=new Map((w.source_notes||[]).filter(n=>n.source_sha256===a.sourceSha256&&Number.isInteger(n.anchor_row_1_based)&&a[n.anchor_row_1_based-1]?.trim()===n.anchor_text&&n.marker==='*'&&/^https:\/\//.test(n.source_url||'')).map(n=>[n.anchor_row_1_based-1,n]));
+ let sourceNoteBox=null,sourceNoteAnchor=null,sourceNotePinned=false,sourceNoteTimer=null;
+ function hideSourceNote(restore=false){clearTimeout(sourceNoteTimer);if(sourceNoteAnchor){sourceNoteAnchor.setAttribute('aria-expanded','false');if(restore)sourceNoteAnchor.focus({preventScroll:true})}sourceNoteBox?.remove();sourceNoteBox=null;sourceNoteAnchor=null;sourceNotePinned=false}
+ function showSourceNote(button,pinned=false){
+  const note=sourceNotes.get(Number(button.dataset.sourceNote));if(!note)return;
+  if(sourceNoteAnchor===button&&sourceNoteBox){if(pinned)sourceNotePinned=true;clearTimeout(sourceNoteTimer);return}
+  hideSourceNote();sourceNoteAnchor=button;sourceNotePinned=pinned;button.setAttribute('aria-expanded','true');
+  const english=button.dataset.noteLang==='en',year=String(note.source_title||'').match(/\b\d{4}\b/g)?.at(-1)||'',heading=(english?'Author’s footnote':alphabetMode?'Napomena autora':'Напомена аутора')+(year?' · '+year:'');
+  const body=english?note.en:alphabetMode?lat(note.sr):note.sr;
+  sourceNoteBox=document.createElement('aside');sourceNoteBox.className='df-source-note-pop';sourceNoteBox.id='df-source-note-pop';sourceNoteBox.setAttribute('role','region');sourceNoteBox.setAttribute('aria-label',heading);
+  sourceNoteBox.innerHTML='<div class="df-source-note-head"><strong>'+e(heading)+'</strong><button class="df-source-note-close" type="button" aria-label="'+e(t('Затвори','Close'))+'">×</button></div><p>'+e(body)+'</p><a target="_blank" rel="noopener noreferrer" href="'+e(note.source_url)+'">'+e((english?'Edition':alphabetMode?'Izdanje':'Издање')+(year?' '+year:'')+(note.scan_page?' · '+(english?'scan ':alphabetMode?'snimak ':'снимак ')+note.scan_page:'')+' ↗')+'</a>';
+  main.append(sourceNoteBox);
+  const r=button.getBoundingClientRect(),box=sourceNoteBox.getBoundingClientRect(),left=Math.max(8,Math.min(r.left,innerWidth-box.width-8)),top=r.bottom+8+box.height<innerHeight-8?r.bottom+8:Math.max(8,r.top-box.height-8);
+  sourceNoteBox.style.left=left+'px';sourceNoteBox.style.top=top+'px';
+  sourceNoteBox.onpointerenter=()=>clearTimeout(sourceNoteTimer);
+  sourceNoteBox.onpointerleave=()=>{if(!sourceNotePinned&&!sourceNoteBox.contains(document.activeElement))sourceNoteTimer=setTimeout(()=>hideSourceNote(),120)};
+  sourceNoteBox.querySelector('button').onclick=()=>hideSourceNote(true);
+  sourceNoteBox.onkeydown=ev=>{if(ev.key==='Escape'){ev.preventDefault();hideSourceNote(true)}};
+ }
+ function noteMarker(html,i,english){
+  if(!sourceNotes.has(i)||!html.endsWith('*'))return html;
+  const label=english?'Author’s footnote':alphabetMode?'Napomena autora':'Напомена аутора';
+  return html.slice(0,-1)+'<button type="button" class="df-source-note-marker" data-source-note="'+i+'" data-note-lang="'+(english?'en':'sr')+'" aria-label="'+e(label)+'" aria-expanded="false" aria-controls="df-source-note-pop">*</button>'
+ }
  const go=i=>{const hash='#delo/'+code(w.id)+'/p'+i;if(location.hash===hash)jump(i);else location.hash=hash};
  function jump(i){const x=document.getElementById('p'+i);if(x){x.classList.add('found');x.scrollIntoView({block:'center'})}}
  function draw(){
+ hideSourceNote();
  const start=parts[sel][2],stop=parts[sel+1]?.[2]??a.length;
  const view=s=>e(alphabetMode?lat(s):s);
  let h=w.tei?'':'<h2>'+view(parts[sel][0])+'</h2>';
@@ -142,7 +167,8 @@ async function work(w,anchor,token){
   const p=a[i].trim();if(!p)continue;
   const info=drama&&window.DramaSpeech?DramaSpeech.info(w,i):null,who=drama?(indexed?(info?.name||''):speaker(p)):'',prefix=info?.prefix??who.length;
   let text=characterLinks?characterLinks.render(i,{latinScript:alphabetMode}):(who?'<button type="button" class="speaker-link" data-speaker="'+e(who)+'">'+view(p.slice(0,prefix))+'</button>':'')+view(p.slice(prefix));
-  const englishText=en?(characterLinks?characterLinks.render(i,{english:true}):e(en[i])):'';
+  let englishText=en?(characterLinks?characterLinks.render(i,{english:true}):e(en[i])):'';
+  if(sourceNotes.has(i)){text=noteMarker(text,i,false);englishText=noteMarker(englishText,i,true)}
   if(vita)text+=view.passageLetter(w,p);
   if(w.tei&&parts[sel][2]===i)text='<b>'+text+'</b>';if(drama&&!characterLinks)text=text.replace(/\([^()]{1,500}\)/g,z=>'<i>'+z+'</i>');
   if((drama||fab)&&en&&readingMode==='both')h+='<div id="p'+i+'" class="drama-pair"><div><p><a class="line" href="#delo/'+code(w.id)+'/p'+i+'">'+(i+1)+'</a>'+text+'</p></div><div lang="en"><p>'+englishText+'</p></div></div>';
@@ -154,7 +180,14 @@ async function work(w,anchor,token){
  $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
  if($('#before'))$('#before').onclick=()=>go(parts[sel-1][2]);if($('#after'))$('#after').onclick=()=>go(parts[sel+1][2]);
  }
- draw();if(drama){$('article').addEventListener('click',ev=>{const b=ev.target.closest('[data-speaker]');if(b){readerCharacterFocus=b;showSpeeches(w,a,b.dataset.speaker);$('#side-close')?.focus({preventScroll:true})}});if($('#speaker'))$('#speaker').addEventListener('change',ev=>{if(ev.target.value)showSpeeches(w,a,ev.target.value)})}if(drama&&en){const margin=document.createElement('div');margin.className='reading-margin';margin.innerHTML='<button data-read="sr" title="'+t('Изворник','Original')+'">SR</button><button data-read="en" title="'+t('Енглески превод','English translation')+'">EN</button><button data-read="both" title="'+t('Упоредно читање','Parallel reading')+'">▥</button>';main.append(margin);margin.onclick=ev=>{const mode=ev.target.closest('[data-read]')?.dataset.read;if(mode){let p=[...$('article').querySelectorAll('[id^=p]')].find(el=>el.getBoundingClientRect().bottom>70)?.id;readingMode=mode;draw();if(p)document.getElementById(p)?.scrollIntoView({block:'center'})}}}if(anchor)requestAnimationFrame(()=>jump(pos));
+ draw();if(sourceNotes.size){const article=$('article');
+ article.addEventListener('pointerover',ev=>{const b=ev.target.closest('[data-source-note]');if(b&&ev.pointerType!=='touch')showSourceNote(b)});
+ article.addEventListener('pointerout',ev=>{const b=ev.target.closest('[data-source-note]');if(b&&!b.contains(ev.relatedTarget)&&!sourceNotePinned)sourceNoteTimer=setTimeout(()=>hideSourceNote(),140)});
+ article.addEventListener('focusin',ev=>{const b=ev.target.closest('[data-source-note]');if(b)showSourceNote(b)});
+ article.addEventListener('focusout',ev=>{if(ev.target.closest('[data-source-note]')&&!sourceNotePinned&&!sourceNoteBox?.contains(ev.relatedTarget))sourceNoteTimer=setTimeout(()=>hideSourceNote(),140)});
+ article.addEventListener('click',ev=>{const b=ev.target.closest('[data-source-note]');if(b){ev.preventDefault();showSourceNote(b,true);if(ev.detail===0)sourceNoteBox?.querySelector('a')?.focus()}else if(sourceNoteBox)hideSourceNote()});
+ article.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&sourceNoteBox){ev.preventDefault();hideSourceNote()}});
+ }if(drama){$('article').addEventListener('click',ev=>{const b=ev.target.closest('[data-speaker]');if(b){readerCharacterFocus=b;showSpeeches(w,a,b.dataset.speaker);$('#side-close')?.focus({preventScroll:true})}});if($('#speaker'))$('#speaker').addEventListener('change',ev=>{if(ev.target.value)showSpeeches(w,a,ev.target.value)})}if(drama&&en){const margin=document.createElement('div');margin.className='reading-margin';margin.innerHTML='<button data-read="sr" title="'+t('Изворник','Original')+'">SR</button><button data-read="en" title="'+t('Енглески превод','English translation')+'">EN</button><button data-read="both" title="'+t('Упоредно читање','Parallel reading')+'">▥</button>';main.append(margin);margin.onclick=ev=>{const mode=ev.target.closest('[data-read]')?.dataset.read;if(mode){let p=[...$('article').querySelectorAll('[id^=p]')].find(el=>el.getBoundingClientRect().bottom>70)?.id;readingMode=mode;draw();if(p)document.getElementById(p)?.scrollIntoView({block:'center'})}}}if(anchor)requestAnimationFrame(()=>jump(pos));
  if((drama||fab)&&en)document.querySelectorAll('.drama-translation [data-mode]').forEach(b=>b.onclick=()=>{readingMode=b.dataset.mode;draw()});
  $('#alphabet').onclick=()=>{alphabetMode=!alphabetMode;$('#alphabet').textContent=alphabetMode?'Ћир':'Lat';draw()};
  $('#part').onchange=ev=>go(+ev.target.value);

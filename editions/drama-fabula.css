@@ -60,3 +60,12 @@ html[data-section="drama"]{--df-crop:url('/gens/art/guslar.jpg')}html[data-secti
 @media(max-width:360px){.df-filter-row,.df-search-intro .df-filter-row{grid-template-columns:1fr}.df-hero h1{font-size:2.85rem}}
 .df-about-grid{display:grid;gap:21px;margin:22px 0 30px}.df-about-card{background:#fffdf8;border:1px solid var(--df-line);border-radius:11px;overflow:hidden;box-shadow:0 2px 6px #3046370a}.df-about-card>.edition-card-art{height:14px;background:var(--tone) var(--df-crop) center/cover}.df-about-card>div:last-child{padding:19px 23px 23px}.df-about-card h2{margin:0 0 18px;font:500 1.55rem/1.22 Lora,Georgia,serif}.df-about-card li{margin:.3rem 0}.df-about-card figure{max-width:650px;margin:0 0 15px}.df-about-card img{width:100%;height:auto;max-height:300px;object-fit:contain;background:#f1ece2}.df-about-card figcaption{margin-top:7px}.df-type-specimen{border-left:3px solid var(--tone);padding:14px 19px;background:#f7f4ed;font:500 clamp(1.05rem,3vw,1.45rem)/1.55 Lora,Georgia,serif}.df-about-translation{font-size:.86rem}
 .df-search-hits mark{background:color-mix(in srgb,var(--tone) 18%,#fffdf8);color:inherit;font-weight:600}
+
+/* Source notes: the marker remains in the exact source row; the popover is outside text paragraphs. */
+.df-source-note-marker{display:inline!important;padding:0 2px!important;margin:0!important;min-width:0!important;min-height:0!important;border:0!important;border-bottom:1px dotted currentColor!important;border-radius:0!important;background:none!important;color:#285f59!important;font:inherit!important;font-weight:700!important;line-height:1!important;vertical-align:baseline;cursor:help}
+.df-source-note-marker:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.df-source-note-pop{position:fixed;z-index:2400;width:min(26rem,calc(100vw - 16px));max-height:min(300px,65vh);overflow:auto;box-sizing:border-box;background:#fffdf8;color:#302a24;border:1px solid #b9ac95;border-radius:7px;box-shadow:0 8px 26px #1a171737;padding:13px 15px;font:15px/1.45 system-ui,sans-serif}
+.df-source-note-pop .df-source-note-head{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#285f59}
+.df-source-note-pop .df-source-note-close{border:0;background:transparent;color:inherit;font:23px/1 system-ui;min-width:30px;min-height:30px;cursor:pointer}
+.df-source-note-pop p{margin:7px 0 10px;font:inherit}
+.df-source-note-pop a{color:#285f59;text-decoration:underline;overflow-wrap:anywhere}

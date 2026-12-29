@@ -1361,5 +1361,22 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2795 ; https://snp.org.rs/enciklopedija/?p=17856 ; https://sr.wikisource.org/w/index.php?oldid=70449 ; https://sr.wikisource.org/w/index.php?oldid=53552",
     "source_revision": "53552; child revisions 70449, 70444, 53577, 53868, 53579, 53869, 53585, 53870, 53588, 53871, 53589, 53600, 53601, 53602, 53603, 53604, 53605, 53606, 53607, 53608, 53684, 53685, 53686, 53693, 53694, 53695, 53701, 53702, 53703, 53704, 53705, 53706, 53707, 53708, 53709, 53710, 53711, 53714, 53715, 53716, 53717, 53718, 53719, 53720, 53721, 53722, 70194, 70195, 70197, 70198, 70199, 70203, 70204, 53739, 53738, 53858, 53853, 53857, 53859, 53860, 53861, 53862, 53863, 53864, 53865, 70316"
+  },
+  "d2-5992c8a5153dc": {
+    "path": "translations/d2-5992c8a5153dc.en.txt",
+    "source_path": "d2-5992c8a5153dc.txt",
+    "source_sha256": "dea5804b7bcf91d3e5fa063787c86ec05cb884de0f36aa7fb26c110f99820ac0",
+    "translation_sha256": "390a604a372945273921673c62db0b221bab44d40d4ba4c81135c25d87e5b508",
+    "lines": 947,
+    "words": 17318,
+    "source_words": 14809,
+    "status": "complete",
+    "method": "Direct AI literary English meaning translation, 947 source-aligned rows; no Microsoft or other translation API. Exact modernized digital witness (underlying edition unidentified).",
+    "review_status": "AI revised against exact hosted witness; independent human review not documented. Historical 1849 full dramatic coverage supported by 114/114 approximate page anchors and manual checks of low-score pages; no diplomatic edition collation claimed. Authorial source footnote at row704 absent from hosted export, supplied separately from 1849 facsimile.",
+    "segments": 947,
+    "source_revision": "57594",
+    "historical_edition_url": "https://digital.bms.rs/ebiblioteka/publications/view/2569",
+    "source_note_ref": "decanski-1849-source-note-704",
+    "source_note_required": true
   }
 }
