@@ -33,13 +33,58 @@ function passageText(n){
  return s.replace(/\s+/g,' ').trim();
 }
 function normalizeTag(raw){return String(raw||'').trim().replace(/_/g,'-').toLowerCase()}
-function language(n,p,s){
+const routeId=()=>{try{return decodeURIComponent(location.hash.slice(1).split(/[/?]/)[1]||'')}catch{return ''}};
+let vitaCatalog=null,vitaPromise=null;
+function nativeContext(){
+ const id=routeId();
+ if(!periodical&&['drama','fabula'].includes(section)){
+  const source=window.SLReaderSearchWork;
+  // The native reader emits the language and exact paragraph ID for every displayed witness.
+  if(source?.key!==section+':delo/'+id||typeof source.records!=='function')return null;
+  try{const byId=new Map();for(const r of source.records()){if(!byId.has(r.id))byId.set(r.id,new Set());byId.get(r.id).add(r.lang)}return {byId}}catch{return null}
+ }
+ if(!periodical&&section==='vita'){
+  // Vita's original-language metadata is the same catalogue consulted by its reader.
+  // Loading this small metadata-only file sends no selected passage or other text.
+  if(!vitaCatalog&&!vitaPromise)vitaPromise=fetch('/vita/catalog.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(list=>{if(Array.isArray(list))vitaCatalog=new Map(list.map(w=>[w.id,w]));schedule()}).catch(()=>{});
+  return {work:vitaCatalog?.get(id)};
+ }
+ if(section==='stilus')return {work:window.StilusV2?.payload?.descWorks?.find(w=>w.id===id)};
+ return null;
+}
+function language(n,p,s,ctx){
  // Never inherit the interface language. The language must identify this witness.
  let raw='';
  if(section==='poesia'&&!periodical){try{const v=data.poems.find(x=>x.id===location.hash.slice(1).split(/[/?]/)[1])?.versions?.find(x=>String(x.id)===p.dataset.col);if(!v||!full(v))return '';raw=v.language||v.lang||''}catch{return ''}}
  else {
   for(let el=n;el&&el!==document.body&&el!==document.documentElement;el=el.parentElement){if(el.hasAttribute('lang')){raw=el.getAttribute('lang');break}if(el===p.parentElement)break}
   if(!raw&&section==='theoria')raw=p.dataset.pane||'';
+  if(!periodical&&['drama','fabula'].includes(section)&&ctx?.byId){
+   const rowId=n.closest('[id^="p"]')?.id,known=ctx.byId.get(rowId);
+   if(!known)return '';
+   // The first cell in a genuine parallel row is the native original; the second is explicitly tagged en.
+   raw=raw||'sr';
+   if(!known.has(normalizeTag(raw).startsWith('en')?'en':'sr'))return '';
+  }
+  if(!periodical&&section==='vita'){
+   const w=ctx?.work;
+   if(!w||w.bibliography_only||w.analysis_only)return '';
+   if(!raw){
+    // Native Vita semantics: the English originals carry original_language=en;
+    // legacy Serbian records use missing original_language, and old witnesses are gated below.
+    const date=Number(String(w.year||w.writing||'').match(/\b\d{4}\b/)?.[0]||0);
+    if(date&&date<1800)return '';
+    raw=w.original_language||'sr';
+   }
+  }
+  if(!raw&&section==='stilus'){
+   const w=ctx?.work;if(!w)return '';
+   // The analytic register identifies each witness by its own BCP47 script and year,
+   // with no fallback from the interface language or from visual character guessing.
+   const date=Number(w.year||0);
+   if(!date||date<1800||/srpskoslov|slav(en|o)srp|српскослов|славеносрп|црквенослов/i.test([w.variety,w.period,w.genre,w.quality].join(' ')))return '';
+   raw=w.language||w.original_language||w.script||'';
+  }
  }
  const l=normalizeTag(raw);
  if(/^en(?:-|$)/.test(l))return 'en';
@@ -51,13 +96,13 @@ function language(n,p,s){
 }
 function rows(){
  if(!cfg[0].split('|').includes(route()))return [];
- const list=[];
+ const list=[],ctx=nativeContext();
  for(const p of $$(cfg[1]).filter(visible)){
   for(const e of $$(cfg[2],p).filter(visible)){
    if(section==='poesia'&&!e.querySelector('.verse-text'))continue;
    const nodes=e.matches('.drama-pair')?$$(':scope > div > p',e):[section==='poesia'?$('.verse-text',e):e];
    for(const n of nodes.filter(visible)){
-    const s=passageText(n),l=language(n,p,s);if(!s||!l)continue;
+    const s=passageText(n),l=language(n,p,s,ctx);if(!s||!l)continue;
     list.push({n,p,s,l});
    }
   }
