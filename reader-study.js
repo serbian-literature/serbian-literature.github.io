@@ -11,7 +11,7 @@ const K='sl.reader.v1.study',MARKS='sl.reader.v1.bookmarks',LAST='sl.reader.v1.p
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(cfg));return true}catch{return false}};
 const defaults={family:'original',spacing:'original',width:'original',margin:'original',align:'original'};
-let cfg={...defaults,...read(K,{})},focus=false,study=false,settingsOpen=false,mapOpen=false,paneHint=null,bar=null,parts=null,raf=0,lastUpdate=0,mapKey='',scrollRAF=0,lastMapPane=null,activeRoute='';
+let cfg={...defaults,...read(K,{})},focus=false,study=false,settingsOpen=false,mapOpen=false,paneHint=null,bar=null,parts=null,raf=0,lastUpdate=0,mapKey='',scrollRAF=0,lastMapPane=null,activeRoute='',contextOpen=false,mapBeforeStudy=false,studyCentral=null;
 const lang=()=>root.lang||'sr-Latn';
 const t=(lat,cy,en)=>lang().startsWith('en')?en:lang().toLowerCase().includes('cyrl')?cy:lat;
 const options={
@@ -59,7 +59,23 @@ function css(){
  if($('#sl-study-style'))return;
  const s=make('style');s.id='sl-study-style';s.textContent=
  '.sl-study-root{border-top:1px solid color-mix(in srgb,currentColor 20%,transparent);padding-top:.55rem;margin-top:.65rem;min-width:0;font:normal .91rem/1.45 system-ui,sans-serif;color:inherit}.sl-study-actions{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.sl-study-root button:focus-visible,.sl-study-root select:focus-visible,.sl-study-root input:focus-visible,#sl-study-focus-exit:focus-visible{outline:2px solid currentColor;outline-offset:3px}.sl-study-root [hidden],.sl-study-duplicate{display:none!important}.sl-study-status{font-size:.8rem;opacity:.85;margin-top:.35rem}.sl-study-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.6rem .9rem;margin-top:.65rem;padding:.6rem;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:.35rem}.sl-study-settings label{min-width:0;display:flex;flex-direction:column;gap:.24rem;font-size:.83rem;font-weight:600}.sl-study-settings select{width:100%;font:inherit;font-weight:400;background:var(--paper,#fbf9f4);color:inherit;border:1px solid currentColor;border-radius:.28rem;padding:.35rem;min-height:2rem}.sl-study-map,.sl-study-context{min-width:0;border:1px solid color-mix(in srgb,currentColor 22%,transparent);padding:.65rem;border-radius:.35rem;margin-top:.65rem}.sl-study-map h3,.sl-study-context h3{font:600 .94rem/1.3 system-ui,sans-serif;margin:0 0 .5rem;color:inherit}.sl-study-track{position:relative;min-width:0;padding:.2rem 0 .5rem}.sl-study-track input{display:block;width:100%;min-height:28px;accent-color:currentColor;cursor:pointer;margin:0}.sl-study-ticks{position:relative;height:8px;margin:0 8px}.sl-study-ticks i{position:absolute;top:0;width:2px;height:7px;background:currentColor;transform:translateX(-50%)}.sl-study-ticks i.annotation{width:5px;border-radius:50%;background:#b16d29}.sl-study-map output{font-size:.83rem;display:block;margin-bottom:.3rem}.sl-study-links{display:flex;flex-wrap:wrap;gap:.35rem;max-height:10rem;overflow:auto;padding:3px}.sl-study-links button{font-size:.81rem;text-align:start;overflow-wrap:anywhere}.sl-study-links button[aria-current=true]{font-weight:700;border-width:2px}.sl-study-map small,.sl-study-context small{display:block;margin:.4rem 0;font-size:.8rem}.sl-study-dashboard{min-width:0}.sl-study-study .sl-study-dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.7rem}.sl-study-context ul{margin:.25rem 0 .2rem;padding-inline-start:1.25em;max-height:12rem;overflow:auto}.sl-study-context li{margin:.35rem 0}.sl-study-context a{color:inherit;text-decoration:underline;overflow-wrap:anywhere}.sl-study-context button{margin:.2rem .2rem .2rem 0}.sl-study-focus body>header,.sl-study-focus body>footer{display:none!important}.sl-study-focus [data-sl-study-action="focus"]{display:none!important}#sl-study-focus-exit{position:fixed;right:12px;top:12px;z-index:1000;max-width:calc(100vw - 24px);min-height:44px;background:var(--paper,#fbf9f4);color:var(--ink,#282421);border:1px solid currentColor;border-radius:.4rem;padding:.45rem .65rem;font:600 .86rem/1.4 system-ui,sans-serif;box-shadow:0 1px 5px #0003;cursor:pointer}#sl-study-focus-exit[hidden]{display:none!important}.sl-reader-dark .sl-study-settings select,.sl-reader-dark #sl-study-focus-exit{background:#171b20!important;color:#e8e3d9!important}.sl-study-family .sl-reader-content,.sl-study-family .sl-reader-content :is(p,.passage,.vline,.paragraph,.verse-text,.verse-line,.speech-text){font-family:var(--sl-study-family)!important}.sl-study-spacing .sl-reader-content,.sl-study-spacing .sl-reader-content :is(p,.passage,.vline,.paragraph,.verse-text,.verse-line,.speech-text){line-height:var(--sl-study-spacing)!important}.sl-study-width .sl-reader-content :is(p,.passage,.paragraph,.speech-text){max-inline-size:min(100%,var(--sl-study-width))!important;margin-inline:auto!important}.sl-study-margin .sl-reader-content{box-sizing:border-box;padding-inline:min(var(--sl-study-margin),5vw)!important}.sl-study-align .sl-reader-content :is(p,.passage,.paragraph,.speech-text):not(.verse-text):not(.verse-line):not(.vline){text-align:var(--sl-study-align)!important}.sl-study-align .sl-reader-content :is(.verse,.vline,.verse-line,.verse-text) p{text-align:inherit!important}.sl-study-width :is(#text-body,#v2-text-body).sl-reader-content{max-inline-size:min(100%,var(--sl-study-width))!important;margin-inline:auto!important}.sl-study-align :is(#text-body,#v2-text-body).sl-reader-content{text-align:var(--sl-study-align)!important}@media(max-width:650px){.sl-study-study .sl-study-dashboard{grid-template-columns:minmax(0,1fr)}.sl-study-root button,.sl-study-settings select{min-height:44px}.sl-study-links{max-height:8rem}.sl-study-settings{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sl-study-root .sl-study-actions>*{flex:0 1 auto}}@media(max-width:350px){.sl-study-settings{grid-template-columns:minmax(0,1fr)}}';
+ s.textContent+=`\n.sl-study-rail-head{display:flex;gap:.4rem;align-items:center;justify-content:space-between;margin-bottom:.5rem}.sl-study-rail-head h3{margin:0;min-width:0;overflow-wrap:anywhere}.sl-study-rail-close{display:none}.sl-study-rails{--sl-study-rail-width:clamp(180px,16vw,256px);--sl-study-gutter:calc(var(--sl-study-rail-width) + 20px)}.sl-study-rails.sl-study-reserve .sl-study-central{max-width:min(var(--sl-study-native-max,9999px),calc(100vw - 2 * var(--sl-study-gutter)))!important;margin-inline:auto!important;box-sizing:border-box!important}.sl-study-rails .sl-study-dashboard{display:block!important;height:0;margin:0;padding:0}.sl-study-rails .sl-study-dashboard>.sl-study-map,.sl-study-rails .sl-study-dashboard>.sl-study-context{position:fixed;top:var(--sl-study-rail-top,88px);bottom:12px;width:var(--sl-study-rail-width);box-sizing:border-box;max-height:none;overflow:auto;overscroll-behavior:contain;z-index:30;margin:0;padding:.85rem;background:var(--paper,#fbf9f4);box-shadow:0 4px 18px #0002}.sl-study-rails .sl-study-dashboard>.sl-study-map{left:10px}.sl-study-rails .sl-study-dashboard>.sl-study-context{right:10px}.sl-study-rails .sl-study-links,.sl-study-rails .sl-study-context ul{max-height:none;overflow:visible;flex-direction:column;align-items:stretch}.sl-study-rails .sl-study-links button{width:100%}.sl-study-rails .sl-study-rail-close{display:inline-block;min-width:32px;min-height:32px;padding:.22rem .35rem}.sl-reader-dark.sl-study-rails .sl-study-dashboard>.sl-study-map,.sl-reader-dark.sl-study-rails .sl-study-dashboard>.sl-study-context{background:#171b20!important;color:#e8e3d9!important}.sl-study-drawer{box-sizing:border-box;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:1rem 1rem 0 0;margin:auto auto 0;width:min(100%,36rem);max-width:100vw;max-height:min(85vh,85dvh);padding:0 1rem 1rem;color:var(--ink,#282421);background:var(--paper,#fbf9f4);overflow:auto;overscroll-behavior:contain;font:normal .94rem/1.45 system-ui,sans-serif}.sl-study-drawer::backdrop{background:#16120e77}.sl-study-drawer .sl-study-drawer-head{position:sticky;top:0;z-index:3;background:var(--paper,#fbf9f4);padding:.65rem 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}.sl-study-drawer .sl-study-drawer-head>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.5rem}.sl-study-drawer h2{margin:0;font:700 1.08rem/1.35 system-ui,sans-serif}.sl-study-drawer button{min-height:42px}.sl-study-drawer .sl-study-links,.sl-study-drawer .sl-study-context ul{max-height:13rem}.sl-reader-dark .sl-study-drawer,.sl-reader-dark .sl-study-drawer .sl-study-drawer-head{background:#171b20!important;color:#e8e3d9!important}`;
  document.head.append(s);
+}
+function desktopRailHost(){return innerWidth>=1180?currentPane()?.closest('main')||null:null}
+function resetCentral(){if(studyCentral){studyCentral.classList.remove('sl-study-central');studyCentral.style.removeProperty('--sl-study-native-max');studyCentral=null}}
+function updateStudyLayout(active){
+ const railHost=active&&study?desktopRailHost():null,rails=!!railHost;
+ if(studyCentral!==railHost){resetCentral();if(railHost){const max=getComputedStyle(railHost).maxWidth;studyCentral=railHost;railHost.style.setProperty('--sl-study-native-max',max==='none'?'9999px':max);railHost.classList.add('sl-study-central')}}
+ root.classList.toggle('sl-study-rails',rails);root.classList.toggle('sl-study-reserve',rails&&(mapOpen||contextOpen));
+ if(rails){const fixed=$$('body>header,body>nav').filter(n=>['fixed','sticky'].includes(getComputedStyle(n).position)&&visible(n));const top=Math.min(150,Math.max(12,...fixed.map(n=>n.getBoundingClientRect().bottom+12)));root.style.setProperty('--sl-study-rail-top',top+'px')}else root.style.removeProperty('--sl-study-rail-top');
+ if(!parts)return;
+ const drawer=parts.drawer,modal=!!(active&&study&&!rails&&drawer&&typeof drawer.showModal==='function');
+ if(modal){if(parts.map.parentElement!==drawer){drawer.append(parts.map,parts.context)}if(!drawer.open){try{drawer.showModal();parts.drawerClose.focus({preventScroll:true})}catch{parts.dashboard.append(parts.map,parts.context)}}}
+ else {if(drawer?.open)drawer.close();if(parts.map.parentElement!==parts.dashboard)parts.dashboard.append(parts.map,parts.context)}
+ parts.contextButton.hidden=!study;stateButton(parts.study,study);
+ setExpanded(parts.mapButton,parts.map,mapOpen);setExpanded(parts.contextButton,parts.context,study&&contextOpen);
+ parts.drawerMap.setAttribute('aria-expanded',String(mapOpen));parts.drawerContext.setAttribute('aria-expanded',String(study&&contextOpen));
 }
 function apply(){
  const active=!!route()&&panes().length>0;
@@ -70,10 +86,10 @@ function apply(){
   else root.style.removeProperty('--sl-study-'+k)
  }
  root.classList.toggle('sl-study-focus',active&&focus);
- root.classList.toggle('sl-study-study',active&&study);
+ root.classList.toggle('sl-study-study',active&&study);updateStudyLayout(active);
  const exit=$('#sl-study-focus-exit');if(exit){exit.hidden=!active||!focus;exit.textContent=t('Izađi iz fokusa','Изађи из фокуса','Exit focus')}
 }
-function setFocus(v){preserve(()=>{focus=!!v;apply()});const back=bar&&$('[data-sl-study-action=focus]',bar),exit=$('#sl-study-focus-exit');requestAnimationFrame(()=>{const target=focus?exit:back;if(target&&!target.hidden)target.focus({preventScroll:true})})}
+function setFocus(v){preserve(()=>{focus=!!v;if(focus&&study){study=false;mapOpen=mapBeforeStudy;contextOpen=false}apply()});const back=bar&&$('[data-sl-study-action=focus]',bar),exit=$('#sl-study-focus-exit');requestAnimationFrame(()=>{const target=focus?exit:back;if(target&&!target.hidden)target.focus({preventScroll:true})})}
 function stateButton(b,on){b.setAttribute('aria-pressed',String(!!on))}
 function setExpanded(b,p,on){p.hidden=!on;b.setAttribute('aria-expanded',String(!!on))}
 function setStatus(txt){const n=parts?.status;if(n)n.textContent=txt}
@@ -95,7 +111,7 @@ function seek(p,ratio){
  if(a.b===window)window.scrollTo(0,Math.max(0,window.scrollY+p.getBoundingClientRect().top-65+target));else a.b.scrollTop=target;
 }
 function nodeRatio(p,n){const a=descriptor(p);if(!a.total)return 0;let top=a.b===window?p.getBoundingClientRect().top:a.b.getBoundingClientRect().top-a.b.scrollTop;return Math.min(1,Math.max(0,(n.getBoundingClientRect().top-top)/a.total))}
-function jumpNode(p,n){if(!n||!visible(n))return;const b=scrollBox(p);if(b===window)window.scrollBy(0,n.getBoundingClientRect().top-86);else b.scrollTop+=n.getBoundingClientRect().top-b.getBoundingClientRect().top-12}
+function jumpNode(p,n){if(!n||!visible(n))return;leaveDrawer();const b=scrollBox(p);if(b===window)window.scrollBy(0,n.getBoundingClientRect().top-86);else b.scrollTop+=n.getBoundingClientRect().top-b.getBoundingClientRect().top-12}
 function exactBookmark(p,m){
  const a=m.marker||{};
  if(sec==='stilus'){try{const x=new URL(m.url,location.origin).hash.split('/')[2];const y=location.hash.split('/')[2];if((x==='v2')!==(y==='v2'))return null}catch{return null}}
@@ -138,7 +154,7 @@ function updateMap(){
  parts.chapterLabel.hidden=!c||c.options.length<2;
  if(c&&c.options.length>=2){
   for(const o of Array.from(c.options).slice(0,300)){
-   const b=btn(o.textContent,()=>{const target=chapterSelect();if(!target||!Array.from(target.options).some(x=>x.value===o.value))return;target.value=o.value;target.dispatchEvent(new Event('change',{bubbles:true}));mapKey='';schedule()});
+   const b=btn(o.textContent,()=>{const target=chapterSelect();if(!target||!Array.from(target.options).some(x=>x.value===o.value))return;leaveDrawer();target.value=o.value;target.dispatchEvent(new Event('change',{bubbles:true}));mapKey='';schedule()});
    b.setAttribute('aria-current',String(o.selected));parts.chapters.append(b)
   }
  }
@@ -159,24 +175,27 @@ function context(){
  ['[data-sl-reader-search],#sl-reader-search-toggle,.sl-reader-search-toggle,.sl-reader-search-control summary,.sl-reader-search-control button',t('Pretraga dela','Претрага дела','Search within work')],
  ['[data-sl-annotation-action],#sl-annotation-toggle,.sl-annotation-toggle',t('Lične beleške','Личне белешке','Personal notes')]
  ];
- for(const [sel,name] of labels){const control=$(sel);if(control&&control!==parts.commands&&!parts.commands.contains(control))parts.commands.append(btn(name,()=>{if(control.isConnected){control.scrollIntoView({block:'nearest'});control.focus({preventScroll:true});control.click()}}))}
+ for(const [sel,name] of labels){const control=$(sel);if(control&&control!==parts.commands&&!parts.commands.contains(control))parts.commands.append(btn(name,()=>{if(control.isConnected){const modal=!!parts?.drawer?.open;if(modal)leaveDrawer();requestAnimationFrame(()=>{if(control.isConnected){control.scrollIntoView({block:'nearest'});control.focus({preventScroll:true});control.click()}})}}))}
  parts.contextEmpty.hidden=!!parts.links.children.length;
 }
-function toggleStudy(v){preserve(()=>{study=!!v;if(study)focus=false;mapOpen=study||mapOpen;apply()});if(parts){stateButton(parts.study,study);setExpanded(parts.mapButton,parts.map,mapOpen);parts.context.hidden=!study;mapKey='';updateMap();context()}}
+function togglePanels(which){preserve(()=>{if(which==='map')mapOpen=!mapOpen;else contextOpen=!contextOpen;apply()});mapKey='';if(mapOpen)updateMap();if(study&&contextOpen)context()}
+function toggleStudy(v){const was=study;preserve(()=>{study=!!v;if(study&&!was){focus=false;mapBeforeStudy=mapOpen;mapOpen=true;contextOpen=true}else if(!study&&was){mapOpen=mapBeforeStudy;contextOpen=false}apply()});if(parts){mapKey='';updateMap();context();if(!study&&was)requestAnimationFrame(()=>parts?.study?.focus({preventScroll:true}))}}
+function leaveDrawer(){if(study&&!desktopRailHost())toggleStudy(false)}
 function build(b){
  const block=make('section','sl-study-root'),actions=make('div','sl-study-actions');
  block.setAttribute('aria-label',t('Tipografija i studijski prikaz','Типографија и студијски приказ','Typography and study view'));
  const settings=make('div','sl-study-settings');settings.id='sl-study-settings';settings.hidden=!settingsOpen;
  const map=make('div','sl-study-map');map.id='sl-study-map';map.hidden=!mapOpen;
- const contextBox=make('div','sl-study-context');contextBox.hidden=!study;
+ const contextBox=make('div','sl-study-context');contextBox.id='sl-study-context';contextBox.hidden=!study||!contextOpen;
  const status=make('div','sl-study-status');status.setAttribute('role','status');
  const settingsButton=btn(t('Tipografija','Типографија','Typography'),()=>{settingsOpen=!settingsOpen;setExpanded(settingsButton,settings,settingsOpen)});
  settingsButton.setAttribute('aria-controls',settings.id);setExpanded(settingsButton,settings,settingsOpen);
- const mapButton=btn(t('Mapa čitanja','Мапа читања','Reading map'),()=>{mapOpen=!mapOpen;setExpanded(mapButton,map,mapOpen);if(mapOpen){mapKey='';updateMap()}});
+ const mapButton=btn(t('Mapa čitanja','Мапа читања','Reading map'),()=>togglePanels('map'));
  mapButton.setAttribute('aria-controls',map.id);setExpanded(mapButton,map,mapOpen);
  const focusButton=btn(t('Fokus','Фокус','Focus'),()=>setFocus(true));focusButton.dataset.slStudyAction='focus';
  const studyButton=btn(t('Studijski prikaz','Студијски приказ','Study view'),()=>toggleStudy(!study));stateButton(studyButton,study);
- actions.append(settingsButton,mapButton,studyButton,focusButton);
+ const contextButton=btn(t('Kontekst','Контекст','Context'),()=>togglePanels('context'));contextButton.setAttribute('aria-controls',contextBox.id);setExpanded(contextButton,contextBox,study&&contextOpen);contextButton.hidden=!study;
+ actions.append(settingsButton,mapButton,studyButton,focusButton,contextButton);
  const captions={family:t('Font','Фонт','Font family'),spacing:t('Prored','Проред','Line spacing'),width:t('Širina reda','Ширина реда','Line width'),margin:t('Margine','Маргине','Margins'),align:t('Poravnanje','Поравнање','Alignment')},selects={};
  for(const [k,list] of Object.entries(options)){const lab=make('label','',captions[k]),s=make('select');s.setAttribute('aria-label',captions[k]);for(const row of list){const o=make('option','',t(row[1],row[2],row[3]));o.value=row[0];s.append(o)}s.value=cfg[k];s.addEventListener('change',()=>{preserve(()=>{cfg[k]=s.value;apply()});if(!save())setStatus(t('Podešavanje nije sačuvano na uređaju.','Подешавање није сачувано на уређају.','Settings could not be saved on this device.'));mapKey=''});lab.append(s);settings.append(lab);selects[k]=s}
  settings.append(btn(t('Vrati izvorna podešavanja','Врати изворна подешавања','Restore original typography'),()=>{preserve(()=>{cfg={...defaults};for(const k of Object.keys(selects))selects[k].value=cfg[k];apply();save()});mapKey=''}));
@@ -184,11 +203,15 @@ function build(b){
  const progressLabel=make('small','',t('Položaj u prikazanom tekstu','Положај у приказаном тексту','Position in the displayed text')),progress=make('output','');
  progressLabel.id='sl-study-progress-label';range.setAttribute('aria-labelledby',progressLabel.id);range.addEventListener('input',()=>{progress.value=range.value+'%';range.setAttribute('aria-valuetext',range.value+'%')});range.addEventListener('change',()=>{const p=currentPane();if(p)seek(p,Number(range.value)/100)});
  const chapterLabel=make('small','',t('Odeljci dela','Одељци дела','Work sections')),chapters=make('div','sl-study-links'),markSummary=make('small'),bookmarks=make('div','sl-study-links');
- map.append(make('h3','',t('Mapa čitanja','Мапа читања','Reading map')),progressLabel,progress,track,chapterLabel,chapters,markSummary,bookmarks);
+ const mapHead=make('div','sl-study-rail-head'),mapClose=btn('×',()=>{togglePanels('map');mapButton.focus({preventScroll:true})},'sl-study-rail-close');mapClose.setAttribute('aria-label',t('Skupi mapu čitanja','Скупи мапу читања','Collapse reading map'));mapHead.append(make('h3','',t('Mapa čitanja','Мапа читања','Reading map')),mapClose);
+ map.append(mapHead,progressLabel,progress,track,chapterLabel,chapters,markSummary,bookmarks);
  const links=make('ul'),commands=make('div'),empty=make('small','',t('U ovom prikazu nema povezanih kritičkih tekstova.','У овом приказу нема повезаних критичких текстова.','No linked critical studies are shown in this view.'));
- contextBox.append(make('h3','',t('Kontekst i beleške','Контекст и белешке','Context and notes')),commands,links,empty);
- const dash=make('div','sl-study-dashboard');dash.append(map,contextBox);block.append(actions,settings,dash,status);b.append(block);
- parts={block,settings,map,context:contextBox,status,range,ticks,progress,progressLabel,chapters,chapterLabel,bookmarks,markSummary,study:studyButton,mapButton,links,commands,contextEmpty:empty};mapKey='';
+ const contextHead=make('div','sl-study-rail-head'),contextClose=btn('×',()=>{togglePanels('context');contextButton.focus({preventScroll:true})},'sl-study-rail-close');contextClose.setAttribute('aria-label',t('Skupi kontekst','Скупи контекст','Collapse context'));contextHead.append(make('h3','',t('Kontekst i beleške','Контекст и белешке','Context and notes')),contextClose);
+ contextBox.append(contextHead,commands,links,empty);
+ const drawer=make('dialog','sl-study-drawer'),drawerHead=make('div','sl-study-drawer-head'),drawerTop=make('div'),drawerTitle=make('h2','',t('Studijski prikaz','Студијски приказ','Study view')),drawerClose=btn(t('Zatvori','Затвори','Close'),()=>toggleStudy(false));drawerTitle.id='sl-study-drawer-title';drawer.setAttribute('aria-labelledby',drawerTitle.id);drawerTop.append(drawerTitle,drawerClose);
+ const drawerBtns=make('div','sl-study-actions'),drawerMap=btn(t('Mapa čitanja','Мапа читања','Reading map'),()=>togglePanels('map')),drawerContext=btn(t('Kontekst','Контекст','Context'),()=>togglePanels('context'));drawerMap.setAttribute('aria-controls',map.id);drawerContext.setAttribute('aria-controls',contextBox.id);drawerBtns.append(drawerMap,drawerContext);drawerHead.append(drawerTop,drawerBtns);drawer.append(drawerHead);drawer.addEventListener('cancel',e=>{e.preventDefault();toggleStudy(false)});
+ const dash=make('div','sl-study-dashboard');dash.append(map,contextBox);block.append(actions,settings,dash,drawer,status);b.append(block);
+ parts={block,settings,map,context:contextBox,status,range,ticks,progress,progressLabel,chapters,chapterLabel,bookmarks,markSummary,study:studyButton,mapButton,contextButton,links,commands,contextEmpty:empty,dashboard:dash,drawer,drawerClose,drawerMap,drawerContext};mapKey='';
 }
 function consolidate(){
  if(sec!=='theoria')return;
@@ -202,9 +225,9 @@ function consolidate(){
 }
 function scan(){
  raf=0;const b=$('.sl-reader-tools'),r=route(),ps=panes();
- if(activeRoute!==(r?.key||'')){activeRoute=r?.key||'';focus=false;study=false;mapKey='';lastMapPane=null}if(!r||!b||!ps.length){if(bar&&parts?.block?.isConnected)parts.block.remove();bar=null;parts=null;paneHint=null;mapKey='';apply();return}
+ if(activeRoute!==(r?.key||'')){activeRoute=r?.key||'';focus=false;if(study)mapOpen=mapBeforeStudy;study=false;contextOpen=false;mapKey='';lastMapPane=null}if(!r||!b||!ps.length){if(parts?.drawer?.open)parts.drawer.close();if(bar&&parts?.block?.isConnected)parts.block.remove();bar=null;parts=null;paneHint=null;mapKey='';apply();return}
  if(b!==bar||!parts?.block?.isConnected||parts.block.dataset.slLang!==lang()){
-  if(parts?.block?.isConnected)parts.block.remove();bar=b;build(b);parts.block.dataset.slLang=lang()
+  if(parts?.drawer?.open)parts.drawer.close();if(parts?.block?.isConnected)parts.block.remove();bar=b;build(b);parts.block.dataset.slLang=lang()
  }
  if(!$('#sl-study-focus-exit')){const exit=btn(t('Izađi iz fokusa','Изађи из фокуса','Exit focus'),()=>setFocus(false));exit.id='sl-study-focus-exit';exit.hidden=true;document.body.append(exit)}
  consolidate();apply();if(mapOpen)updateMap();if(study){const key=r.key+'|'+$$('.sl-critical-card').length+'|'+$$('.sl-reader-tools button,.sl-reader-tools summary').filter(n=>!n.closest('.sl-study-root')).length+'|'+lang();if(parts.context.dataset.key!==key){parts.context.dataset.key=key;context()}}
@@ -215,7 +238,7 @@ document.addEventListener('pointerdown',e=>{const p=e.target.closest?.('.sl-read
 document.addEventListener('focusin',e=>{const p=e.target.closest?.('.sl-reader-content');if(p){paneHint=p;mapKey='';schedule()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&focus&&!e.defaultPrevented&&!e.target.closest?.('[role=dialog],.sl-critical-tip,.note-popover,.footnote-popover')&&!document.querySelector('[role=dialog][aria-modal=true]:not([hidden])')){e.preventDefault();setFocus(false)}});
 addEventListener('hashchange',()=>{paneHint=null;mapKey='';schedule()});
-addEventListener('resize',()=>{mapKey='';schedule()},{passive:true});
+addEventListener('resize',()=>{mapKey='';preserve(()=>apply());schedule()},{passive:true});
 addEventListener('scroll',queueScroll,{capture:true,passive:true});
 addEventListener('sl-reader-annotations-change',()=>{mapKey='';schedule()});
 addEventListener('sl-reader-annotations-verified',()=>{mapKey='';schedule()});
