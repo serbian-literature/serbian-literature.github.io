@@ -434,28 +434,82 @@
           "title": "Пјесме Алексе Шантића",
           "author": "Петар Кочић",
           "kind": "criticism",
-          "excerpt": "Почетни и завршни стихови, као и сва топла садржина ове пјесме, нешто је ново и особено у поезији Шантићевој:",
-          "paragraph": "p-10aea7defca8c664-1",
+          "excerpt": "Ова очајно јетка тужбалица, са својим широким социјалним духом",
+          "paragraph": "p-13325dfe1b051ba3-1",
           "sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5",
           "source_path": "corpus/sr/T328.txt",
-          "href": "/theoria/#delo/T328/sr/p-10aea7defca8c664-1",
+          "href": "/theoria/#delo/T328/sr/p-13325dfe1b051ba3-1",
           "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#13",
           "edition": "Petar Kočić, “Poems by Aleksa Šantić”, Otadžbina, year I, no. 23. Digital transcription: Project Rastko, Sabrana djela, 2002.",
           "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko.",
-          "anchor": {
-            "version": "PV-1447-3f80f9052b0ee12f",
-            "lines": [
-              "PV-1447-3f80f9052b0ee12f-l001",
-              "PV-1447-3f80f9052b0ee12f-l002",
-              "PV-1447-3f80f9052b0ee12f-l003"
-            ],
-            "texts": [
-              "О класје моје испод голих брда,",
-              "Мој црни хљебе, крвљу поштрапани,",
-              "Ко ми те штеди, ко ли ми те брани"
-            ],
-            "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd"
-          }
+          "anchors": [
+            {
+              "version": "PV-1447-3f80f9052b0ee12f",
+              "lines": [
+                "PV-1447-3f80f9052b0ee12f-l001",
+                "PV-1447-3f80f9052b0ee12f-l002",
+                "PV-1447-3f80f9052b0ee12f-l003"
+              ],
+              "texts": [
+                "О класје моје испод голих брда,",
+                "Мој црни хљебе, крвљу поштрапани,",
+                "Ко ми те штеди, ко ли ми те брани"
+              ],
+              "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
+              "citation_paragraph": "p-148152cb4ea047dc-1",
+              "citation_href": "/theoria/#delo/T328/sr/p-148152cb4ea047dc-1"
+            },
+            {
+              "version": "PV-1447-3f80f9052b0ee12f",
+              "lines": [
+                "PV-1447-3f80f9052b0ee12f-l005",
+                "PV-1447-3f80f9052b0ee12f-l006",
+                "PV-1447-3f80f9052b0ee12f-l007"
+              ],
+              "texts": [
+                "Скоро ће жетва... Једро зрње зрије...",
+                "У сунцу трепти моје родно село.",
+                "Но мутни облак притиска ми чело,"
+              ],
+              "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
+              "citation_paragraph": "p-a0d6196b48c26188-1",
+              "citation_href": "/theoria/#delo/T328/sr/p-a0d6196b48c26188-1"
+            },
+            {
+              "version": "PV-1447-3f80f9052b0ee12f",
+              "lines": [
+                "PV-1447-3f80f9052b0ee12f-l014",
+                "PV-1447-3f80f9052b0ee12f-l015",
+                "PV-1447-3f80f9052b0ee12f-l016"
+              ],
+              "texts": [
+                "Појешће силни при гозби и пиру...",
+                "А теби само, ко̑ псу у синџиру,",
+                "Бациће мрве... О, срам и грдоба!..."
+              ],
+              "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
+              "citation_paragraph": "p-8c3287726cdab650-1",
+              "citation_href": "/theoria/#delo/T328/sr/p-8c3287726cdab650-1"
+            },
+            {
+              "version": "PV-1447-3f80f9052b0ee12f",
+              "lines": [
+                "PV-1447-3f80f9052b0ee12f-l020",
+                "PV-1447-3f80f9052b0ee12f-l021",
+                "PV-1447-3f80f9052b0ee12f-l022",
+                "PV-1447-3f80f9052b0ee12f-l023"
+              ],
+              "texts": [
+                "Тегли и вуци, и у јарму скапај!",
+                "О класје моје испод голих брда,",
+                "Мој црни хљебе, крвљу поштрапани,",
+                "Ко ми те штеди, ко ли ми те брани"
+              ],
+              "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
+              "citation_paragraph": "p-da694258b22f833c-1",
+              "citation_href": "/theoria/#delo/T328/sr/p-da694258b22f833c-1"
+            }
+          ]
         },
         {
           "id": "T362",
@@ -544,15 +598,33 @@
           "section": "theoria",
           "title": "Лажни модернизам у српској књижевности",
           "author": "Јован Скерлић",
-          "kind": "mention",
-          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
-          "paragraph": "p-49b5d3524008af4c-1",
+          "kind": "criticism",
+          "excerpt": "Таква је песма „Престанак Јаве”:",
+          "paragraph": "p-ecdd4d4f4bfe581f-1",
           "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
           "source_path": "corpus/sr/T036.txt",
-          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "href": "/theoria/#delo/T036/sr/p-ecdd4d4f4bfe581f-1",
           "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
           "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
-          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24022-7d6a1adfc6d50bbf",
+              "lines": [
+                "PV-24022-8fab295538cc7550-l004",
+                "PV-24022-8fab295538cc7550-l005",
+                "PV-24022-8fab295538cc7550-l006"
+              ],
+              "texts": [
+                "У сну, пролазом око моје главе",
+                "Сви догађаји и стварност престају.",
+                "Долазе дани и ноћи без јаве."
+              ],
+              "source_sha256": "1b0699155f89ffa55c08b5b8cb3a5a831d621480ebf71c8a349d40eb15a9edd7",
+              "citation_paragraph": "p-aa34a29e56769311-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-aa34a29e56769311-1"
+            }
+          ]
         }
       ],
       "PW-ws-12560": [
@@ -563,23 +635,6 @@
           "author": "Јован Скерлић",
           "kind": "mention",
           "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”, „Са×заклопљеним очима”, „Распадање”",
-          "paragraph": "p-49b5d3524008af4c-1",
-          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
-          "source_path": "corpus/sr/T036.txt",
-          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
-          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
-          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
-        }
-      ],
-      "PW-ws-61056": [
-        {
-          "id": "T036",
-          "section": "theoria",
-          "title": "Лажни модернизам у српској књижевности",
-          "author": "Јован Скерлић",
-          "kind": "mention",
-          "excerpt": "Г. Пандуровић је своје песме називао: „На гробу велике страсти”, „Песме таме”, „Мртви пламенови”, „Резигнација”, „Miserere”",
           "paragraph": "p-49b5d3524008af4c-1",
           "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
           "source_path": "corpus/sr/T036.txt",
@@ -604,20 +659,766 @@
           "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%B0_%D0%91%D0%BE%D1%98%D0%B8%D1%9B%D0%B0",
           "edition": "Српски књижевни гласник, 1. мај 1914. Књига XXXII, Број 9. Стр. 714-716.",
           "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
-          "anchor": {
-            "version": "PV-16705-671009906c3a4504",
-            "lines": [
-              "PV-16705-671009906c3a4504-l006",
-              "PV-16705-671009906c3a4504-l007",
-              "PV-16705-671009906c3a4504-l008"
-            ],
-            "texts": [
-              "Црне, истоветне, страшну причу зборе,",
-              "Како је ужасно с другим једнак бити.",
-              "Тишина: пролазност И вечност се боре."
-            ],
-            "source_sha256": "f6ce3f4986cf8d54c3050a2d17ce3d771fa6da91cfdce2a8535da2bbd8a29dc8"
-          }
+          "anchors": [
+            {
+              "version": "PV-16705-671009906c3a4504",
+              "lines": [
+                "PV-16705-671009906c3a4504-l006",
+                "PV-16705-671009906c3a4504-l007",
+                "PV-16705-671009906c3a4504-l008",
+                "PV-16705-671009906c3a4504-l009",
+                "PV-16705-671009906c3a4504-l010"
+              ],
+              "texts": [
+                "Црне, истоветне, страшну причу зборе,",
+                "Како је ужасно с другим једнак бити.",
+                "Тишина: пролазност И вечност се боре.",
+                "Све крај мене пада у њихове нити.",
+                "Ала је ужасно с другим једнак бити!"
+              ],
+              "source_sha256": "f6ce3f4986cf8d54c3050a2d17ce3d771fa6da91cfdce2a8535da2bbd8a29dc8",
+              "citation_paragraph": "p-2730ec943b43c03c-1",
+              "citation_href": "/theoria/#delo/T067/sr/p-2730ec943b43c03c-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-19839": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Г. Петковић јој шаље мадригал у роду Армана Дивала:",
+          "paragraph": "p-fba5fb3ffa9aaa17-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-fba5fb3ffa9aaa17-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-19839-190891ae26aff322",
+              "lines": [
+                "PV-19839-cad2fdf26625e050-l010",
+                "PV-19839-cad2fdf26625e050-l011",
+                "PV-19839-cad2fdf26625e050-l012",
+                "PV-19839-cad2fdf26625e050-l013"
+              ],
+              "texts": [
+                "У бујној ти коси спава помрчина,",
+                "А на глави шешир помодан и бео:",
+                "Крај мене, кроз грају",
+                "Прошла си у сјају."
+              ],
+              "source_sha256": "c31b719a477b36d110529f31276660a20b8e996ec6d2957c301bd3857f188499",
+              "citation_paragraph": "p-8427c5030c63e456-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-8427c5030c63e456-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-2037": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "У „Утопљеним Душама” сваки час се сусреће са том формом. Књига почиње:",
+          "paragraph": "p-902e9e82b5f74009-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-902e9e82b5f74009-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-2037-cc51f07d49834a8b",
+              "lines": [
+                "PV-2037-cc51f07d49834a8b-l001",
+                "PV-2037-cc51f07d49834a8b-l002",
+                "PV-2037-cc51f07d49834a8b-l003"
+              ],
+              "texts": [
+                "То је онај живот где сам пао и ја",
+                "с невиних даљина, са очима звезда",
+                "И са сузом мојом што несвесно сија"
+              ],
+              "source_sha256": "35679a0355a01e28a9a6e330c382c4f1fc7a2a7cb6f3024c4171784d2d7c6a02",
+              "citation_paragraph": "p-935d2d438156a703-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-935d2d438156a703-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-23993": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Он је, као Јанус, са два лица:",
+          "paragraph": "p-3da28f81da4ea4f5-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-3da28f81da4ea4f5-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-23993-5d1316bf00dbe220",
+              "lines": [
+                "PV-23993-785d7270dbd7711e-l018",
+                "PV-23993-785d7270dbd7711e-l019"
+              ],
+              "texts": [
+                "Мрачан и ведар ја идем животом",
+                "До старих, црних и светлих обала,"
+              ],
+              "source_sha256": "a63ceab0ef0b87f89187a2ac8437cca713393a1015d1b74acd8d4f9e89d3bb25",
+              "citation_paragraph": "p-a415e54fb6b4b0f6-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-a415e54fb6b4b0f6-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-23994": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Г. Петковић је себи поставио програм, и створио своју Химну.",
+          "paragraph": "p-d24914bc0cc9fadf-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-d24914bc0cc9fadf-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-23994-fcba593524dd46c7",
+              "lines": [
+                "PV-23994-bf91a1665cf4453e-l014",
+                "PV-23994-bf91a1665cf4453e-l015",
+                "PV-23994-bf91a1665cf4453e-l016",
+                "PV-23994-bf91a1665cf4453e-l017"
+              ],
+              "texts": [
+                "За лице твоје огледала није.",
+                "Живи међ људма у музици блуда.",
+                "Живи! И нек ти влага срце пије.",
+                "Живи у земљи срамоте и луда."
+              ],
+              "source_sha256": "04fd14e32944906ceca92ab5999a83b78fac8c5935301f0f7801feb6829c4705",
+              "citation_paragraph": "p-34f8c193f36ed1b9-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-34f8c193f36ed1b9-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-23995": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Он има једну „Разумљиву Песму” — једну од врло, врло ретких разумљивих песама у целој овој збирци! — и ту нам вели:",
+          "paragraph": "p-cdafd6617220d999-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-cdafd6617220d999-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-23995-0a4538f9bd21102a",
+              "lines": [
+                "PV-23995-9a809f85b91fd8ab-l010",
+                "PV-23995-9a809f85b91fd8ab-l011"
+              ],
+              "texts": [
+                "Не марим иначе за живот и бриге",
+                "Народа и људи, за принципе разне,"
+              ],
+              "source_sha256": "87b1f0f2eca994f848a788ecd7503a8ffac9f0cdef08c4c935d3356b3b553a30",
+              "citation_paragraph": "p-667d1dd26c4b6757-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-667d1dd26c4b6757-1"
+            },
+            {
+              "version": "PV-23995-0a4538f9bd21102a",
+              "lines": [
+                "PV-23995-9a809f85b91fd8ab-l013",
+                "PV-23995-9a809f85b91fd8ab-l014",
+                "PV-23995-9a809f85b91fd8ab-l015",
+                "PV-23995-9a809f85b91fd8ab-l016"
+              ],
+              "texts": [
+                "Што их коњи вуку и све главе празне.",
+                "Волим облак, цвеће, кад цвета и вене,",
+                "Ал' никако људе што ропћу и пиште:",
+                "Што другога боли, не боли и мене;"
+              ],
+              "source_sha256": "87b1f0f2eca994f848a788ecd7503a8ffac9f0cdef08c4c935d3356b3b553a30",
+              "citation_paragraph": "p-0d5871eb4b767e25-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-0d5871eb4b767e25-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24000": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "како су му осећања банална и прозаична, а језик сиромашан и старински, најбоље се види из његове оригиналне песме Идила:",
+          "paragraph": "p-126e5cceec4a95ec-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-126e5cceec4a95ec-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24000-4fe89dbd0c337dc6",
+              "lines": [
+                "PV-24000-ccb5492fc0f493b3-l002",
+                "PV-24000-ccb5492fc0f493b3-l003",
+                "PV-24000-ccb5492fc0f493b3-l004",
+                "PV-24000-ccb5492fc0f493b3-l005"
+              ],
+              "texts": [
+                "Река тече мирно, благо; вода блиста;",
+                "Сунце сија, звоно лупка, овце пасу;",
+                "Поветарац лако гази преко листа;",
+                "Одмара се и сам ваздух у том часу."
+              ],
+              "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
+              "citation_paragraph": "p-aaca72028d11cc6a-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-aaca72028d11cc6a-1"
+            },
+            {
+              "version": "PV-24000-4fe89dbd0c337dc6",
+              "lines": [
+                "PV-24000-ccb5492fc0f493b3-l007",
+                "PV-24000-ccb5492fc0f493b3-l008",
+                "PV-24000-ccb5492fc0f493b3-l009",
+                "PV-24000-ccb5492fc0f493b3-l010",
+                "PV-24000-ccb5492fc0f493b3-l011",
+                "PV-24000-ccb5492fc0f493b3-l012",
+                "PV-24000-ccb5492fc0f493b3-l013",
+                "PV-24000-ccb5492fc0f493b3-l014",
+                "PV-24000-ccb5492fc0f493b3-l015",
+                "PV-24000-ccb5492fc0f493b3-l016"
+              ],
+              "texts": [
+                "Лепо момче, лице свеже, црте здраве;",
+                "А већ доле вир је дубок, вода плава;",
+                "Рибе мале лова траже, излет праве.",
+                "Чобанин се тако смеши мило, боно!",
+                "Шта ли сања и ког гледа сада у сну?",
+                "Овце пасу, мирно иду; лупка звоно;",
+                "Сунце сија, земља пуцка... вода пљусну.",
+                "Небо ћути, земља ћути, мир свуд влада;",
+                "Све је немо, тихо, вечно, нигде гласа;",
+                "Све бескрајно, недогледно, као нада,"
+              ],
+              "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
+              "citation_paragraph": "p-9608af63a6f0b37e-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-9608af63a6f0b37e-1"
+            },
+            {
+              "version": "PV-24000-4fe89dbd0c337dc6",
+              "lines": [
+                "PV-24000-ccb5492fc0f493b3-l018",
+                "PV-24000-ccb5492fc0f493b3-l019",
+                "PV-24000-ccb5492fc0f493b3-l020",
+                "PV-24000-ccb5492fc0f493b3-l021",
+                "PV-24000-ccb5492fc0f493b3-l022",
+                "PV-24000-ccb5492fc0f493b3-l023",
+                "PV-24000-ccb5492fc0f493b3-l024",
+                "PV-24000-ccb5492fc0f493b3-l025"
+              ],
+              "texts": [
+                "Од искони, од векова се постоји.",
+                "Васиона, вечна сила, вечност прати:",
+                "Чобан мртав, небо гледа, свуд дан стоји,",
+                "Небо гледа, ал' помоћи не зна дати.",
+                "А због греха што учини река иста,",
+                "Сунце сија, као и пре, топло, благо;",
+                "Поветарац лако гази преко листа;",
+                "Овце пасу, и вода се тако блиста."
+              ],
+              "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
+              "citation_paragraph": "p-bb34f7dc454c4c3d-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-bb34f7dc454c4c3d-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24006": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Г. Петковић је трансцендентална појава у природи, и он има чула која други људи немају:",
+          "paragraph": "p-edc2a3608f0456f5-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-edc2a3608f0456f5-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24006-d9204410cbcff8c4",
+              "lines": [
+                "PV-24006-d45f37b7553da267-l026",
+                "PV-24006-d45f37b7553da267-l027"
+              ],
+              "texts": [
+                "И тад пипах ваздух, тражећ каква трага,",
+                "Али речи твоје нисам могô наћи;"
+              ],
+              "source_sha256": "d89ec147c1f1a1d51cedcb66c2468fffe860b645f53122475f72b04b92a686d9",
+              "citation_paragraph": "p-3570add45543513a-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-3570add45543513a-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24016": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Његова забава:\n„Оргије”:",
+          "paragraph": "p-1b51821927714c68-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-1b51821927714c68-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24016-8ba2b148fbfb9266",
+              "lines": [
+                "PV-24016-9ba6a8cec48edc3d-l026",
+                "PV-24016-9ba6a8cec48edc3d-l027"
+              ],
+              "texts": [
+                "Пијемо с уста и чаша. Маштом лудила",
+                "Стварамо зрак:"
+              ],
+              "source_sha256": "e62d2a18920d460665c2d8fa3c8ec6d82b46039b98fbb35a4d74862e2bd02719",
+              "citation_paragraph": "p-4d50d6fc390d9422-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-4d50d6fc390d9422-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24020": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "У једном несумњивом часу „разума сутону” пева:",
+          "paragraph": "p-84a89728989cf3b3-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-84a89728989cf3b3-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24020-c1cf1a964294713c",
+              "lines": [
+                "PV-24020-62824900b6125f78-l011",
+                "PV-24020-62824900b6125f78-l012",
+                "PV-24020-62824900b6125f78-l013",
+                "PV-24020-62824900b6125f78-l014"
+              ],
+              "texts": [
+                "По мртвом дану месечина бела",
+                "И ход тишине прелива се у тон",
+                "Тајанствености, у разума сутон,",
+                "Свет илузија до самог опела."
+              ],
+              "source_sha256": "9d9f59982464474ff4ef4b17acbc60ba4fcc487b0459321d46d9f3b536b3b95a",
+              "citation_paragraph": "p-2ae425b644dcdfcb-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-2ae425b644dcdfcb-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-24028": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "тако и код Г. Петковића драге имају егзотична имена. Г. Петковић пева:",
+          "paragraph": "p-94afb3f5600a9a4b-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-94afb3f5600a9a4b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-24028-7c1507230cea4586",
+              "lines": [
+                "PV-24028-d953a0ae32a11ed5-l030",
+                "PV-24028-d953a0ae32a11ed5-l031"
+              ],
+              "texts": [
+                "И сузе се лију",
+                "Што ми нисмо оно што смо некад били."
+              ],
+              "source_sha256": "ce1fbacb1acea625104dbafa59ea91a6f942f7b3a2ceb31d94406e543479e3b2",
+              "citation_paragraph": "p-7c06127987efa448-1",
+              "citation_href": "/theoria/#delo/T036/sr/p-7c06127987efa448-1"
+            }
+          ]
+        }
+      ],
+      "PW-roster-070e03bfff39": [
+        {
+          "id": "T107",
+          "section": "theoria",
+          "title": "Песме Милете Јакшића",
+          "author": "Љубомир Недић",
+          "kind": "criticism",
+          "excerpt": "Што је у овој песми главно, то није осећање: њега у песми и нема; него идеја.",
+          "paragraph": "p-0f5e147f90e69691-1",
+          "sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81",
+          "source_path": "corpus/sr/T107.txt",
+          "href": "/theoria/#delo/T107/sr/p-0f5e147f90e69691-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B5_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B%D0%B0",
+          "edition": "Зора, 1. 6. 1900. Година V, Број VI, стр. 207-215.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-roster-8a9c88222f5f56a7",
+              "lines": [
+                "PV-roster-8a9c88222f5f56a7-l001",
+                "PV-roster-8a9c88222f5f56a7-l002",
+                "PV-roster-8a9c88222f5f56a7-l003"
+              ],
+              "texts": [
+                "Гледала је у дубокој ноћи",
+                "   Црно небо пуно вечне тајне,",
+                "На очи јој две звезде слетеше"
+              ],
+              "citation_paragraph": "p-862d5cdd0b7e596c-1",
+              "citation_href": "/theoria/#delo/T107/sr/p-862d5cdd0b7e596c-1"
+            },
+            {
+              "version": "PV-roster-8a9c88222f5f56a7",
+              "lines": [
+                "PV-roster-8a9c88222f5f56a7-l009",
+                "PV-roster-8a9c88222f5f56a7-l010",
+                "PV-roster-8a9c88222f5f56a7-l011",
+                "PV-roster-8a9c88222f5f56a7-l012"
+              ],
+              "texts": [
+                "Гледала је када облак букне",
+                "   Муња суне, храст доле обори,",
+                "Па када је на ме погледала",
+                "   Моје срце у пепео створи."
+              ],
+              "citation_paragraph": "p-399a51ae868e8aad-1",
+              "citation_href": "/theoria/#delo/T107/sr/p-399a51ae868e8aad-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-60869": [
+        {
+          "id": "T112",
+          "section": "theoria",
+          "title": "„Пјесме” Јована Дучића",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Па онај други, канда симболичан, опис ноћи (У сумраку), са усамљеним сеоским гробљем",
+          "paragraph": "p-e631aadd0f832393-1",
+          "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+          "source_path": "corpus/sr/T112.txt",
+          "href": "/theoria/#delo/T112/sr/p-e631aadd0f832393-1",
+          "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+          "edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-60869-c81f09b965a2136d",
+              "lines": [
+                "PV-60869-c81f09b965a2136d-l014",
+                "PV-60869-c81f09b965a2136d-l015"
+              ],
+              "texts": [
+                "Ноћ, и ту се спава... А кȏ сабласт чудна,",
+                "Међ гробљем и селом још кривуда стаза,"
+              ],
+              "source_sha256": "c094ea47d556dcf72f3368707cfd72cd6f9825e02b4503d8f54ce67090494acc",
+              "citation_paragraph": "p-f4eb50fbeeb084f2-1",
+              "citation_href": "/theoria/#delo/T112/sr/p-f4eb50fbeeb084f2-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-60878": [
+        {
+          "id": "T112",
+          "section": "theoria",
+          "title": "„Пјесме” Јована Дучића",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Ко се не би сетио француских парнасоваца, који су своје стихове не писали но резали",
+          "paragraph": "p-2ff7559da5d7eb98-1",
+          "sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b",
+          "source_path": "corpus/sr/T112.txt",
+          "href": "/theoria/#delo/T112/sr/p-2ff7559da5d7eb98-1",
+          "source_url": "https://sr.wikisource.org/wiki/%E2%80%9E%D0%9F%D1%98%D0%B5%D1%81%D0%BC%D0%B5%E2%80%9D_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%94%D1%83%D1%87%D0%B8%D1%9B%D0%B0",
+          "edition": "Летопис Матице српске, књига 210. Свеска VI. за годину 1901. У Новом Саду, у издању Матице српске, стр. 77—86.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-acta-skg-1901-01-04-035-89137a1cd8445470",
+              "lines": [
+                "PV-acta-skg-1901-01-04-035-89137a1cd8445470-l015",
+                "PV-acta-skg-1901-01-04-035-89137a1cd8445470-l016"
+              ],
+              "texts": [
+                "Спи небо и земља — и не знаде нико",
+                "За ту страшну љубав сред мртве алеје."
+              ],
+              "source_sha256": "89137a1cd84454702d8afe4ce6c14862b211eb02cca881f15ffed1368e7b7d06",
+              "citation_paragraph": "p-f835154387b090fd-1",
+              "citation_href": "/theoria/#delo/T112/sr/p-f835154387b090fd-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-61085": [
+        {
+          "id": "T127",
+          "section": "theoria",
+          "title": "Песник Царских сонета",
+          "author": "Аница Савић Ребац",
+          "kind": "criticism",
+          "excerpt": "Чисто сентиментално изражено је то у стиховима:",
+          "paragraph": "p-e176204e173d2a4b-1",
+          "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+          "source_path": "corpus/sr/T127.txt",
+          "href": "/theoria/#delo/T127/sr/p-e176204e173d2a4b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+          "edition": "Време, 26. април 1924. Стр. 24.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "anchors": [
+            {
+              "version": "PV-61085-aa4a28568fe9cb11",
+              "lines": [
+                "PV-61085-aa4a28568fe9cb11-l003",
+                "PV-61085-aa4a28568fe9cb11-l004"
+              ],
+              "texts": [
+                "Срећа коју имам уништава сада",
+                "Бесконачну другу срећу коју желим."
+              ],
+              "source_sha256": "9922f49afea9d63f3416c2b18597462884c086a516516644138c62ad20bb124c",
+              "citation_paragraph": "p-9155f7614047b850-1",
+              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1"
+            },
+            {
+              "version": "PV-61768-e58c2d4e9efb79b9",
+              "lines": [
+                "PV-61768-e58c2d4e9efb79b9-l003",
+                "PV-61768-e58c2d4e9efb79b9-l004"
+              ],
+              "texts": [
+                "Срећа коју имам уништава сада",
+                "Бесконачну другу срећу коју желим."
+              ],
+              "source_sha256": "9441530121e0b1e1d338d1328ed71a8d36e8a41f89a06d5948cd5568c6bac1a9",
+              "citation_paragraph": "p-9155f7614047b850-1",
+              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-11488": [
+        {
+          "id": "T170",
+          "section": "theoria",
+          "title": "Ђура Јакшић као приповедач",
+          "author": "Јован Скерлић",
+          "kind": "criticism",
+          "excerpt": "Код Јакшића је то било искрено и дубоко уверење у којем је цео свој живот провео.",
+          "paragraph": "p-bc4dbb6d2e52938c-1",
+          "sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+          "source_path": "corpus/sr_reading/T170.txt",
+          "href": "/theoria/#delo/T170/sr/p-bc4dbb6d2e52938c-1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+          "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "anchors": [
+            {
+              "version": "PV-11488-f3bec19655e84b95",
+              "lines": [
+                "PV-11488-f3bec19655e84b95-l003",
+                "PV-11488-f3bec19655e84b95-l004"
+              ],
+              "texts": [
+                "С крвавом сабљом на бојној муци",
+                "Бољи сам био — бољи од вас!"
+              ],
+              "source_sha256": "607cb83a457b7bd546d5c68c3b6498dbeaab98c8296114523c77d882ba810e09",
+              "citation_paragraph": "p-95b04ccbe04bed0f-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-95b04ccbe04bed0f-1"
+            }
+          ]
+        }
+      ],
+      "PW-ws-61096": [
+        {
+          "id": "T127",
+          "section": "theoria",
+          "title": "Песник Царских сонета",
+          "author": "Аница Савић Ребац",
+          "kind": "criticism",
+          "excerpt": "Ја не знам песника који је болније и слађе опевао посмртни живот старе љубави у новој, и отисак вечности у пролазности љубави, но што је то учинио Дучић у Мирној песми и у Тренуцима.",
+          "paragraph": "p-67e430d0c993372b-1",
+          "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+          "source_path": "corpus/sr/T127.txt",
+          "href": "/theoria/#delo/T127/sr/p-67e430d0c993372b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+          "edition": "Време, 26. април 1924. Стр. 24.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-61097": [
+        {
+          "id": "T127",
+          "section": "theoria",
+          "title": "Песник Царских сонета",
+          "author": "Аница Савић Ребац",
+          "kind": "criticism",
+          "excerpt": "Ја не знам песника који је болније и слађе опевао посмртни живот старе љубави у новој, и отисак вечности у пролазности љубави, но што је то учинио Дучић у Мирној песми и у Тренуцима.",
+          "paragraph": "p-67e430d0c993372b-1",
+          "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+          "source_path": "corpus/sr/T127.txt",
+          "href": "/theoria/#delo/T127/sr/p-67e430d0c993372b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+          "edition": "Време, 26. април 1924. Стр. 24.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-61094": [
+        {
+          "id": "T127",
+          "section": "theoria",
+          "title": "Песник Царских сонета",
+          "author": "Аница Савић Ребац",
+          "kind": "criticism",
+          "excerpt": "Зато витез у песми За звездама пролази мимо острво љубави у тежњи за новом, бескрајном лепотом.",
+          "paragraph": "p-e176204e173d2a4b-1",
+          "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+          "source_path": "corpus/sr/T127.txt",
+          "href": "/theoria/#delo/T127/sr/p-e176204e173d2a4b-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+          "edition": "Време, 26. април 1924. Стр. 24.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-61090": [
+        {
+          "id": "T127",
+          "section": "theoria",
+          "title": "Песник Царских сонета",
+          "author": "Аница Савић Ребац",
+          "kind": "criticism",
+          "excerpt": "Као чисто естетски доживљај у космосу опевана је љубав на пр. у песми Очи",
+          "paragraph": "p-7a8e59f897807549-1",
+          "sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953",
+          "source_path": "corpus/sr/T127.txt",
+          "href": "/theoria/#delo/T127/sr/p-7a8e59f897807549-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D0%BD%D0%B5%D1%82%D0%B0",
+          "edition": "Време, 26. април 1924. Стр. 24.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-24024": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "његове песме се зову: „Престанак Јаве”, „Коб”, „Гробница Лепоте”, „Нирвана”",
+          "paragraph": "p-49b5d3524008af4c-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-49b5d3524008af4c-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-ws-24029": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "Такве су песме „Распадање”, „Глад мира”, „Можда Спава”.",
+          "paragraph": "p-2f298600be7e7353-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-2f298600be7e7353-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
+        }
+      ],
+      "PW-exp-af2b75f59072": [
+        {
+          "id": "T036",
+          "section": "theoria",
+          "title": "Лажни модернизам у српској књижевности",
+          "author": "Јован Скерлић",
+          "kind": "mention",
+          "excerpt": "Такве су песме „Распадање”, „Глад мира”, „Можда Спава”.",
+          "paragraph": "p-2f298600be7e7353-1",
+          "sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404",
+          "source_path": "corpus/sr/T036.txt",
+          "href": "/theoria/#delo/T036/sr/p-2f298600be7e7353-1",
+          "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+          "edition": "Српски књижевни гласник, 1. септембар 1911. Књига XXVII, Број 5. Стр. 348-363.",
+          "rights": "Serbia life+70; respect CC BY-SA for transcription/editorial contributions; historical author died before 1946 or work published by 1930; source edition attribution retained."
         }
       ]
     },
@@ -705,6 +1506,23 @@
           "source_url": "https://archive.org/details/merged_Marko_Car_Nacionalni_duh_u_literaturi_i_umjetnosti_1",
           "edition": "Marko Car, Nacionalni duh u literaturi i umjetnosti, Rijeka: G. Trbojević, 1914, pp. 21–33.",
           "rights": "1914 historical publication, author died in 1953; public domain in Serbia and the United States."
+        }
+      ],
+      "T184": [
+        {
+          "id": "T327",
+          "section": "theoria",
+          "title": "Писци и књиге, V",
+          "author": "Петар Кочић",
+          "kind": "mention",
+          "excerpt": "Поред капиталних дјела од велике књижевноисторијске вриједности, као што су \"Јаков Игњатовић\", Омладина и њена књижевност\", \"Српска књижевност у XVIII веку\"",
+          "paragraph": "p-4ecf11cde195c7c0-1",
+          "sha256": "f4a4e105ef2e8ed27231bca430fab1e0c9054b14e4b43fa96a9551fb9c01cfe1",
+          "source_path": "corpus/sr/T327.txt",
+          "href": "/theoria/#delo/T327/sr/p-4ecf11cde195c7c0-1",
+          "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#12",
+          "edition": "Petar Kočić, “Writers and Books, V”, Otadžbina, year I, no. 20; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
         }
       ]
     },

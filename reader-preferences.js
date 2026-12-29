@@ -245,19 +245,19 @@ const css=()=>{if(document.getElementById('sl-critical-style'))return;const s=el
 const kind=x=>label(...(kinds[x.kind]||kinds.criticism));
 function buildCard(x){const a=link(x,'sl-critical-card edition-card');a.append(el('small','',kind(x)+' · Theoria'),el('h3','',x.title),el('p','',x.author),el('blockquote','',x.excerpt),el('small','',x.edition));return a}
 const letterMap=Object.fromEntries([...('абвгдђежзијклљмнњопрстћуфхцчџш')].map((c,i)=>[c,'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
-const normalizeLine=s=>String(s||'').normalize('NFC').toLowerCase().split('').map(c=>letterMap[c]||c).join('').replace(/[^\p{L}\p{N}]/gu,'');
+const normalizeLine=s=>String(s||'').normalize('NFC').toLowerCase().split('').map(c=>letterMap[c]||c).join('').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
 function annotate(rows,host){
  if(sec!=='poesia'||!host)return;
  const byGroup=new Map();
- for(const x of rows){const a=x.anchor;if(!a||!a.lines?.length)continue;const k=a.version+'|'+a.lines.join('|');if(!byGroup.has(k))byGroup.set(k,[]);byGroup.get(k).push(x)}
+ for(const x of rows){for(const a of (x.anchors||[x.anchor])){if(!a||!a.lines?.length)continue;const k=a.version+'|'+a.lines.join('|');if(!byGroup.has(k))byGroup.set(k,[]);byGroup.get(k).push({...x,anchor:a})}}
  for(const group of byGroup.values()){
   const a=group[0].anchor, nodes=a.lines.map(id=>[...host.querySelectorAll('.verse')].find(n=>n.dataset.version===a.version&&n.dataset.line===id));
-  if(nodes.some((n,i)=>!n||!normalizeLine(n.querySelector('.verse-text')?.textContent).startsWith(normalizeLine(a.texts[i])))||nodes[0].querySelector('.sl-critical-marker'))continue;
+  if(nodes.some((n,i)=>!n||!normalizeLine(n.querySelector('.verse-text')?.textContent).startsWith(normalizeLine(a.texts[i]))))continue;
   nodes.forEach(n=>n.classList.add('sl-critical-group'));
-  for(const x of group){const aa=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);aa.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);aa.append(tip);nodes[0].append(aa)}
+  for(const x of group){const unique=x.id+'|'+a.lines.join('|');if([...nodes[0].querySelectorAll('.sl-critical-marker')].some(n=>n.dataset.criticalGroup===unique))continue;const aa=link(x,'sl-critical-marker',label('Krit.','Крит.','Crit.'));aa.dataset.criticalGroup=unique;if(x.anchor.citation_href){const u=href({...x,href:x.anchor.citation_href});if(u)aa.dataset.criticalCitation=u}const tip=el('span','sl-critical-tip',x.author+' · '+x.title+' — '+x.excerpt);aa.setAttribute('aria-label',x.author+' · '+x.title+' — '+x.excerpt);aa.append(tip);nodes[0].append(aa)}
  }
 }
-function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-1').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
+function scan(){raf=0;const id=key(),main=document.querySelector('main');if(!id||!main)return;if(!data){if(!loading){loading=true;fetch('/editions/critical-links.json?v=20261229-2').then(r=>{if(!r.ok)throw Error('critical links');return r.json()}).then(x=>{data=x.sections?.[sec]||{};schedule()}).catch(()=>{data={}})}return}
  const rows=(data[id]||[]).filter(x=>href(x));if(!rows.length)return;const host=main.querySelector(sec==='theoria'?'.reader':sec==='poesia'?'.reader':'#reader');if(!main.querySelector('h1'))return;css();annotate(rows,host);
  if(main.querySelector('.sl-critical-notes[data-work="'+CSS.escape(id)+'"]'))return;
  const old=main.querySelector('.sl-critical-notes');if(old)old.remove();
@@ -290,6 +290,7 @@ function open(trigger){const wrap=trigger.closest('.critical-note-wrap'),existin
  else if(tip){body.append(make('p','',tip.textContent))}
  let link=trigger.closest('a')||wrap?.querySelector('a.critical-verse-ref');
  if(!body.querySelector('a[href]')&&link){const a=make('a','',label('Otvori izvorni rad ↗','Отвори изворни рад ↗','Open the source ↗'));a.href=link.href;a.target='_blank';a.rel='noopener noreferrer';body.append(a)}
+ if(trigger.dataset.criticalCitation){const u=new URL(trigger.dataset.criticalCitation,location.href);if(u.origin===location.origin&&u.pathname==='/theoria/'&&/^#delo\/T\d+\/sr\/p-[a-f0-9]{16}-\d+$/.test(u.hash)){const a=make('a','',label('Mesto navedenih stihova ↗','Место наведених стихова ↗','Cited verse location ↗'));a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';body.append(a)}}
  if(!body.textContent.trim())return;
  returnFocus=trigger;trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-expanded','true');if(!dialog.open)dialog.showModal();dialog.querySelector('.sl-critical-dialog-close').focus({preventScroll:true})
 }
