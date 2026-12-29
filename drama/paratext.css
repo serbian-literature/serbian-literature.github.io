@@ -1,0 +1,7 @@
+#reader article .drama-paratext{padding:.24rem .2rem;margin:.2rem 0;line-height:1.5;overflow-wrap:anywhere;scroll-margin-top:6rem}
+#reader article .drama-paratext .line{display:none!important}
+#reader article .drama-paratext-author,#reader article .drama-paratext-title,#reader article .drama-paratext-genre{text-align:center}
+#reader article .drama-paratext-title{font-weight:700;font-size:1.16em}
+#reader article .drama-paratext-heading,#reader article .drama-paratext-cast-heading{font-weight:700;margin-top:.8rem}
+#reader article .drama-paratext-cast{font-size:.95em}
+#reader article .drama-paratext.drama-pair>div{min-width:0}
