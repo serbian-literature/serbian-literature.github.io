@@ -47,7 +47,7 @@ let cfg={size:100,dark:false,...readStore(settingsKey,{})},ctx=null, timer=0, ob
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const periodicalPage=/\/periodika\.html$/.test(location.pathname),config=periodicalPage?{routes:['periodical'],host:'#reader',panes:'#reader article',toolbar:'#reader'}:{
  theoria:{routes:['delo'],host:'.reader',panes:'.reading-text',toolbar:'.reader .spread'},
- gens:{routes:['delo','pripovetka'],host:'.reader,.tale-reader',panes:'.reader .pane,.tale-reader .tale-prose',toolbar:'.reader,.tale-reader'},
+ gens:{routes:['delo','pripovetka','kratka-forma'],host:'.reader,.tale-reader',panes:'.reader .pane,.tale-reader .tale-prose',toolbar:'.reader,.tale-reader'},
  epistulae:{routes:['letter'],host:'.reader',panes:'.letter-body',toolbar:'.letter-body'},
  poesia:{routes:['pesma'],host:'.reader',panes:'.verse-column',toolbar:'.reader'},
  acta:{routes:['prilog'],host:'.reader-card',panes:'.reading',toolbar:'.single-reader,.split'},
@@ -164,7 +164,7 @@ function updateStyle(){root.style.setProperty('--sl-reader-scale',Math.max(85,Ma
 function setCfg(changes){cfg={...cfg,...changes};putStore(settingsKey,cfg);updateStyle()}
 function setScript(which){
  const isCy=which==='cy', sel=$('#reader-script');if(periodicalPage&&window.SLPeriodical?.setScript){window.SLPeriodical.setScript(which);return}
- if(section==='gens'&&typeof state!=='undefined'){const r=route(),p=byId.get(duplicateById.get(r.id)?.variant_id||r.id);if(p&&sourceCollection(p)==='sanu'&&p.language_code!=='SH')return showMessage(tx('Ovo izdanje zadržava izvorno pismo.','This edition retains the original script.','Ово издање задржава изворно писмо.'));state.gpTranslit=!isCy;if(r.name==='delo')showReader(r.id,r.parts[2]);else showTale(r.id,r.parts[2]);return}
+ if(section==='gens'&&route().name!=='kratka-forma'&&typeof state!=='undefined'){const r=route(),p=byId.get(duplicateById.get(r.id)?.variant_id||r.id);if(p&&sourceCollection(p)==='sanu'&&p.language_code!=='SH')return showMessage(tx('Ovo izdanje zadržava izvorno pismo.','This edition retains the original script.','Ово издање задржава изворно писмо.'));state.gpTranslit=!isCy;if(r.name==='delo')showReader(r.id,r.parts[2]);else showTale(r.id,r.parts[2]);return}
  if(sel){const val=isCy?'cy':'lat';if(Array.from(sel.options).some(o=>o.value===val)){sel.value=val;sel.dispatchEvent(new Event('change',{bubbles:true}));return}}
  // Existing specialized reader controls and the native site switch preserve source/translation policies.
  const alp=$('#alphabet');if(alp&&((isCy&&/Ћир|Cyr/i.test(alp.textContent))||(!isCy&&/Lat/i.test(alp.textContent)))){alp.click();return}
@@ -351,4 +351,18 @@ document.addEventListener('focusin',e=>{const n=e.target.closest?.(selector);if(
 document.addEventListener('focusout',e=>{if(active&&!active.contains(e.relatedTarget))close()});
 document.addEventListener('click',e=>{if(e.target.closest?.(selector))close()},true);
 let hoverFrame=0;document.addEventListener('scroll',()=>{if(!active||hoverFrame)return;hoverFrame=requestAnimationFrame(()=>{hoverFrame=0;const n=active;if(!n)return;const r=n.getBoundingClientRect();if(!n.isConnected||r.bottom<0||r.top>innerHeight){close();return}active=null;reveal(n)})},true);addEventListener('resize',close);addEventListener('hashchange',close);
+})();
+
+/* Reader study tools are independent, loaded on demand on full-text routes. */
+(()=>{
+ if(window.SLReaderModuleLoader)return;window.SLReaderModuleLoader=true;
+ let loaded=false,frame=0;
+ function load(){
+  if(loaded||!document.querySelector('.sl-reader-tools,.sl-reader-controls,#reader #inside,.letter-body,.verse-column[data-col],.reader .pane,.tale-reader .tale-prose,.reading-text[data-pane],.reading[data-para],#text-body [data-ph-paragraph],#v2-text-body [data-ph-paragraph]'))return;
+  loaded=true;
+  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status']){const s=document.createElement('script');s.src='/'+name+'.js?v=20261229-1';s.async=true;document.head.append(s)}
+ }
+ function schedule(){if(!loaded&&!frame)frame=requestAnimationFrame(()=>{frame=0;load()})}
+ const observer=new MutationObserver(()=>{if(loaded){observer.disconnect();return}schedule()});
+ observer.observe(document.body,{childList:true,subtree:true});addEventListener('hashchange',schedule);schedule();
 })();

@@ -185,7 +185,18 @@ async function work(w,anchor,token){
  $('#paging').innerHTML=(sel?'<button id="before">← '+t('Претходно','Previous')+'</button>':'')+'<span>'+(sel+1)+' / '+parts.length+'</span>'+(sel+1<parts.length?'<button id="after">'+t('Следеће','Next')+' →</button>':'');
  if($('#before'))$('#before').onclick=()=>go(parts[sel-1][2]);if($('#after'))$('#after').onclick=()=>go(parts[sel+1][2]);
  }
- draw();if(sourceNotes.size){const article=$('article');
+ // Reader-search adapter: expose only the current verified native text arrays.
+ // Preserve this reader's existing search controls and fallback when module is unavailable.
+ window.SLReaderSearchWork={key:sec+':delo/'+w.id,records:()=>{
+  const who=$('#speaker')?.value,indices=who&&groups.has(who)?groups.get(who):a.map((_,i)=>i),rows=[];
+  const original=readingMode!=='en'||!(drama||fab)||!en,translated=(drama||fab)&&en&&readingMode!=='sr';
+  for(const i of indices){
+   if(original&&a[i]?.trim())rows.push({id:'p'+i,version:'sr',lang:'sr',text:alphabetMode?lat(a[i]):a[i]});
+   if(translated&&en[i]?.trim())rows.push({id:'p'+i,version:'en',lang:'en',text:en[i]});
+  }
+  return rows;
+ }};
+ draw();window.SLReaderSearch?.refresh();if(sourceNotes.size){const article=$('article');
  article.addEventListener('pointerover',ev=>{const b=ev.target.closest('[data-source-note]');if(b&&ev.pointerType!=='touch')showSourceNote(b)});
  article.addEventListener('pointerout',ev=>{const b=ev.target.closest('[data-source-note]');if(b&&!b.contains(ev.relatedTarget)&&!sourceNotePinned)sourceNoteTimer=setTimeout(()=>hideSourceNote(),140)});
  article.addEventListener('focusin',ev=>{const b=ev.target.closest('[data-source-note]');if(b)showSourceNote(b)});
@@ -197,6 +208,7 @@ async function work(w,anchor,token){
  $('#alphabet').onclick=()=>{alphabetMode=!alphabetMode;$('#alphabet').textContent=alphabetMode?'Ћир':'Lat';draw()};
  $('#part').onchange=ev=>go(+ev.target.value);
  function find(){
+ if(window.SLReaderSearch){window.SLReaderSearch.find($('#inside').value);return}
  const q=norm($('#inside').value),who=$('#speaker')?.value;
  if(!q&&!who){$('#hits').innerHTML='';return}
  const hits=(who?groups.get(who):a.map((_,i)=>i)).filter(i=>norm(a[i]).includes(q));
@@ -300,3 +312,4 @@ Promise.all([read('catalog.json').then(JSON.parse),vita?[]:read('/acta/data/cont
  press=b.filter(w=>w.type===(drama?'theatre':'prose'));ready=true;render()
 }).catch(error);
 })();
+
