@@ -1253,5 +1253,23 @@
     "source_license": "Historical work (first publication 1872, author died 1875), Wikisource public domain notice; transcription source CC BY-SA 4.0.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=3038 (1872 printed publication); https://sr.wikisource.org/w/index.php?oldid=101325 (public-domain authorial work and attributed transcription)."
+  },
+  "d2-e79eb43a179f3": {
+    "path": "translations/d2-e79eb43a179f3.en.txt",
+    "source_sha256": "de0243e079aa8f5d55f416e0280e1c972d15924d69525d5228a3c4eae6a962dc",
+    "translation_sha256": "a2d6216707d7cb1cf4e9c7a0db921c38aad2b50938251612fd68835f015feb04",
+    "lines": 308,
+    "segments": 308,
+    "words": 5928,
+    "source_words": 5079,
+    "status": "complete",
+    "method": "Direct ChatGPT dramatic literary English translation, exact line alignment, all 14 scenes and cast; no external translation provider. The historical term bula (Muslim woman, often veiled) is retained in dialogue to preserve the running joke and identified in the translated title.",
+    "review_status": "AI revised against exact hosted Wikisource transcription; no independent human philological review or comparison to the historical printed witness. Retains all source dialogue, stage directions, period references and textual quirks.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=56601",
+    "source_witness_id": "d2-e79eb43a179f3",
+    "source_license": "Author died 1899; separately printed historical edition Novi Sad, 1928, documented by the Serbian National Theatre encyclopedia; exact hosted Wikisource witness marked public domain, transcription source CC BY-SA 4.0.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://snp.org.rs/enciklopedija/?p=18995 ; https://sr.wikisource.org/w/index.php?oldid=56601",
+    "source_revision": "56601; child page revisions 56604, 63991, 63992, 63993, 63994, 64003, 63995, 64002, 63996, 64001, 63997, 64000, 63998, 63999, 63960"
   }
 }
