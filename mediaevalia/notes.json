@@ -718,5 +718,45 @@
     "url": "https://doisrpska.nub.rs/index.php/VRZ/article/view/12915",
     "quote": "Запису о паду Београда под Турке и похари Срема",
     "note_sr": "Самарџић издваја овај запис као оригиналан ванбогослужбени прилог Горажданског псалтира из 1521, који га разликује од других штампаних псалтира."
+  },
+  {
+    "id": "m100-edition-2",
+    "work_id": "m100",
+    "kind": "edition",
+    "source_sha256": "889ceb23028ac651ca75b10826346acbdfee0d6a5f5780060afbea362c008884",
+    "anchors": [
+      {
+        "paragraph": 7,
+        "form": "вьлинвилъ (?)",
+        "offset": 7622
+      }
+    ],
+    "source_author": "Стојан Новаковић",
+    "title": "Служба и живот св. Ђурђа Кратовца",
+    "year": 1867,
+    "page": "138",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Glasnik_Srbskog_u%C4%8Denog_dru%C5%A1tva_%28IA_glasniksrbskogu23drugoog%29.pdf#page=603",
+    "quote": "",
+    "note_sr": "Издавач је означио нејасно читање знаком питања."
+  },
+  {
+    "id": "m100-edition-4",
+    "work_id": "m100",
+    "kind": "edition",
+    "source_sha256": "889ceb23028ac651ca75b10826346acbdfee0d6a5f5780060afbea362c008884",
+    "anchors": [
+      {
+        "paragraph": 13,
+        "form": "Иоанн",
+        "offset": 1347
+      }
+    ],
+    "source_author": "Стојан Новаковић",
+    "title": "Служба и живот св. Ђурђа Кратовца",
+    "year": 1867,
+    "page": "152",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Glasnik_Srbskog_u%C4%8Denog_dru%C5%A1tva_%28IA_glasniksrbskogu23drugoog%29.pdf#page=617",
+    "quote": "Тако пише.",
+    "note_sr": "Тако пише."
   }
 ]
