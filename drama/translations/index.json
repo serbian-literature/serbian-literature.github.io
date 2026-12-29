@@ -1343,5 +1343,23 @@
     "source_license": "Historical authorial work first printed 1848, author died 1856; Wikisource pinned digital transcription attributed under CC BY-SA 4.0. Underlying edition of hosted modernized text unidentified.",
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "Historical 1848 first-edition witness (BMS, volume id 2568, scans 7–88 / printed pp1–80): https://digital.bms.rs/ebiblioteka/publications/view/2568 ; independent theatre bibliography https://snp.org.rs/enciklopedija/?p=15281 ; exact digital source https://sr.wikisource.org/w/index.php?oldid=57597 (Wikisource PD authorial-work notice and CC BY-SA). No facsimile images republished. Historical witness cited separately, not claimed as source of hosted modernized witness."
+  },
+  "d2-de40b58bc5fe3": {
+    "path": "translations/d2-de40b58bc5fe3.en.txt",
+    "source_sha256": "92dca42172fbd34d0bdfc85ca1aec7916a9ba7b1dca139693b06e0d7767f4168",
+    "translation_sha256": "82b32ee36c88a8b2082a202162884608a4c96fc5f564e948fda8696eda09dab4",
+    "lines": 3351,
+    "segments": 3351,
+    "words": 19102,
+    "source_words": 15158,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation, one aligned row per row of the exact existing hosted Cyrillic transcription, including cast, all five acts, 64 scene headings, dialogue and stage directions; verse metre and rhyme not replicated. No external translator.",
+    "review_status": "AI revised and structurally checked against the exact hosted text; no independent human review. Historical 1862 Latin-script BMS scan title, epigraph, cast, all five act openings/endings and final dialogue checked visually (scan pp5–136; printed first-act p5, subsequent openings pp34, 58, 77, 101, final p132). Hosted Cyrillic transcription omits printed title-page author credit and final errata page (scan137), and corrects the printed misnumbered Act IV heading according to that errata. Minor OCR/spelling differences remain; not a claim of a fully collated or diplomatic 1862 edition. Translation is complete only for the exact hosted witness; source unchanged.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=53552",
+    "source_witness_id": "d2-de40b58bc5fe3",
+    "source_license": "Jovan Subotić died 1886; author text first published Zagreb 1862 (Antun Jakić; BMS item 2795, 132,[1] pp). Existing hosted Wikisource Cyrillic transcription is licensed CC BY-SA 4.0; historical print in Latin script is a distinct witness. No BMS scan or OCR reproduced.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2795 ; https://snp.org.rs/enciklopedija/?p=17856 ; https://sr.wikisource.org/w/index.php?oldid=70449 ; https://sr.wikisource.org/w/index.php?oldid=53552",
+    "source_revision": "53552; child revisions 70449, 70444, 53577, 53868, 53579, 53869, 53585, 53870, 53588, 53871, 53589, 53600, 53601, 53602, 53603, 53604, 53605, 53606, 53607, 53608, 53684, 53685, 53686, 53693, 53694, 53695, 53701, 53702, 53703, 53704, 53705, 53706, 53707, 53708, 53709, 53710, 53711, 53714, 53715, 53716, 53717, 53718, 53719, 53720, 53721, 53722, 70194, 70195, 70197, 70198, 70199, 70203, 70204, 53739, 53738, 53858, 53853, 53857, 53859, 53860, 53861, 53862, 53863, 53864, 53865, 70316"
   }
 }
