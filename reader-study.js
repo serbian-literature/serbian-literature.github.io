@@ -176,8 +176,8 @@ function context(){
  for(const a of notes){const u=new URL(a.href,location.href);if(u.origin!==location.origin)continue;const li=make('li'),link=make('a','',a.querySelector('h3')?.textContent.trim()||a.textContent.trim().slice(0,110));link.href=u.pathname+u.search+u.hash;link.target='_blank';link.rel='noopener';li.append(link);parts.links.append(li)}
  const labels=[
  ['.sl-bookmarks summary',t('Obeleživači','Обележивачи','Bookmarks')],
- ['[data-sl-reader-search],#sl-reader-search-toggle,.sl-reader-search-toggle,.sl-reader-search-control summary,.sl-reader-search-control button',t('Pretraga dela','Претрага дела','Search within work')],
- ['[data-sl-annotation-action],#sl-annotation-toggle,.sl-annotation-toggle',t('Lične beleške','Личне белешке','Personal notes')]
+ ['[data-sl-reader-search],#sl-reader-search-toggle,.sl-reader-search-toggle,button.sl-reader-search-control,.sl-reader-search-control summary,.sl-reader-search-control button',t('Pretraga dela','Претрага дела','Search within work')],
+ ['[data-sl-annotation-action],#sl-annotation-toggle,.sl-annotation-toggle,.sl-annotations-trigger',t('Lične beleške','Личне белешке','Personal notes')]
  ];
  for(const [sel,name] of labels){const control=$(sel);if(control&&control!==parts.commands&&!parts.commands.contains(control))parts.commands.append(btn(name,()=>{if(control.isConnected){const modal=!!parts?.drawer?.open;if(modal)leaveDrawer();requestAnimationFrame(()=>{if(control.isConnected){control.scrollIntoView({block:'nearest'});control.focus({preventScroll:true});control.click()}})}}))}
  parts.contextEmpty.hidden=!!parts.links.children.length;
@@ -235,7 +235,7 @@ function scan(){
   if(parts?.drawer?.open)parts.drawer.close();if(parts?.block?.isConnected)parts.block.remove();bar=b;build(b);parts.block.dataset.slLang=lang()
  }
  if(!$('#sl-study-focus-exit')){const exit=btn(t('Izađi iz fokusa','Изађи из фокуса','Exit focus'),()=>setFocus(false));exit.id='sl-study-focus-exit';exit.hidden=true;document.body.append(exit)}
- consolidate();apply();if(mapOpen)updateMap();if(study&&contextOpen){const p=currentPane(),key=r.key+'|'+witness(p)+'|'+$$('.sl-critical-card').length+'|'+$$('.sl-reader-tools button,.sl-reader-tools summary').filter(n=>!n.closest('.sl-study-root')).length+'|'+workNotes(r).map(m=>m.id+':'+m.updated).join('/')+'|'+lang();if(contextPane!==p||parts.context.dataset.key!==key){contextPane=p;parts.context.dataset.key=key;context()}}
+ consolidate();apply();if(mapOpen)updateMap();if(study&&contextOpen){const p=currentPane(),key=r.key+'|'+witness(p)+'|'+$$('.sl-critical-card').length+'|'+$$('.sl-reader-tools button,.sl-reader-tools summary,.sl-annotations-trigger,.sl-reader-search-control').filter(n=>!n.closest('.sl-study-root')).length+'|'+workNotes(r).map(m=>m.id+':'+m.updated).join('/')+'|'+lang();if(contextPane!==p||parts.context.dataset.key!==key){contextPane=p;parts.context.dataset.key=key;context()}}
 }
 function schedule(){if(!raf)raf=requestAnimationFrame(scan)}
 function queueScroll(){if(scrollRAF)return;scrollRAF=requestAnimationFrame(()=>{scrollRAF=0;if(parts&&!parts.map.hidden){const p=currentPane();if(p)currentMap(p)}})}
