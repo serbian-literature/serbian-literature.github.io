@@ -1502,5 +1502,24 @@
     "rights_evidence": "https://sr.wikisource.org/w/index.php?oldid=80414 ; https://sr.wikisource.org/w/index.php?oldid=80579 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B011 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-06-B012 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B013 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-07-B014 ; https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_DCD37ABD2F5C668992380985275FB5C3-1881-08-B015",
     "source_revision": "80579; child revisions 80414, 77814, 77830, 80415, 80541, 80542, 80543, 80544, 80548, 80546, 80547, 80550, 80551, 80552, 80555, 80556, 80558, 80559, 80560, 80561, 80562, 80563, 80566, 80565, 80568, 80570, 80572, 80573, 80574, 80575, 80576, 80577",
     "source_path": "d2-5955769e6417a.txt"
+  },
+  "d2-4d434e19fa110": {
+    "path": "translations/d2-4d434e19fa110.en.txt",
+    "source_sha256": "349d5e038cb359feed289d019714f11e62c6b01e595a2b731dfbdc271a15b88d",
+    "translation_sha256": "25b0e5f1ce98cc2b8f9f5f853eefc0aeb4720d454560f69a08d9388e4ab62897",
+    "lines": 1134,
+    "segments": 1134,
+    "words": 19930,
+    "source_words": 16801,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic meaning translation, one aligned row per exact hosted Serbian source row, including cast, all five acts, 37 scene headings, dialogue, quoted song words (not music), and stage directions. No external translation provider.",
+    "review_status": "AI translated and structurally checked against exact hosted modernized transcription; no independent human philological review. The 1853 historical publication title, cast, all five act boundaries and final dialogue/curtain were verified directly against BMS scans (printed pp.1,17,43,62,90,116; scans 9,25,51,70,98,124), with line 971 merged speaker checked directly against printed p.101 (scan109); exact underlying edition of hosted witness unspecified, not full diplomatic collation. The 1853 title page includes performance information absent from hosted text. Source typos are interpreted contextually, not silently corrected in the Serbian. Authorial song words translated for meaning, not musical melody or rhyme.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=62449",
+    "source_witness_id": "d2-4d434e19fa110",
+    "source_license": "Historical authorial work by Jovan Sterija Popović (d.1856), printed Novi Sad 1853. Pinned Wikisource digital transcription listed CC BY-SA 4.0; no library scans or OCR reproduced publicly.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://digital.bms.rs/ebiblioteka/publications/view/2570 ; https://plus.cobiss.net/cobiss/sr/sr/bib/bmsns/54341895 ; https://snp.org.rs/enciklopedija/?p=14458 ; https://sr.wikisource.org/w/index.php?oldid=62449",
+    "source_revision": "62449; child revisions 62442, 62447, 62446, 62445, 62451, 62452, 62453, 62454, 62455, 62456, 62457, 62458, 62459, 62460, 62461, 62462, 62463, 62464, 62465, 62466, 62467, 62468, 62469, 62470, 62471, 62472, 62473, 62474, 62475, 62476, 62477, 62478, 62479, 62480, 62481, 62482, 62483, 62484",
+    "source_path": "d2-4d434e19fa110.txt"
   }
 }
