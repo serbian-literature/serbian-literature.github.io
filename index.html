@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="sr-Cyrl"><head><meta charset="utf-8"><script src="/section-language.js?v=20261228-2"></script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Српска књижевност | Serbian Literature</title>
-<link rel="icon" type="image/svg+xml" href="sl.svg?v=6"><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus, Epistulae, Poesia, Acta и Metrum."><meta name="theme-color" content="#f7f1e5">
+<link rel="icon" type="image/svg+xml" href="sl.svg?v=6"><meta name="description" content="Дигитални пројекат српске књижевности: Theoria, Gens, Stilus, Epistulae, Poesia, Acta и Metrum."><meta name="theme-color" content="#e9eae6">
 <style>
 @font-face{font-family:Lora;src:url('/gens/fonts/Lora-Variable.ttf') format('truetype');font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:Cormorant;src:url('/epistulae/fonts/CormorantGaramond.woff') format('woff');font-weight:300 700;font-display:swap}.letters h2{font-family:Cormorant,Georgia,serif;font-weight:600}
@@ -50,220 +50,21 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{overflow-x:clip}main{is
 .skip{position:fixed;left:-200vw;z-index:20;background:white;padding:14px}.skip:focus{left:10px}header{position:sticky;top:0;z-index:12;background:#f8f4e9;color:var(--ink);border-bottom:1px solid #c9bfa8}
 .topbar,.brand,.tools,nav,.langs,.folio,.controls,.foot,.begin,.cardfoot{display:flex;align-items:center}.topbar,.foot,.folio,.cardfoot{justify-content:space-between}.topbar{height:69px}.brand img{width:35px;height:41px;object-fit:contain}.brand span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.tools,nav{gap:clamp(15px,3.2vw,43px);font-size:13px}.langs{gap:4px;border-left:1px solid var(--line);padding-left:18px}button{background:transparent;border:0}.langs button{padding:7px;font:500 13px Arial,sans-serif;border-bottom:1px solid transparent}.langs [aria-pressed=true],header a:hover{color:var(--accent);border-color:currentColor}
 .read-progress{height:2px;background:#a64b37;position:absolute;left:0;bottom:0;width:var(--progress,0%);transition:width .08s linear}.reading .read-progress{display:none}
-.experience-spine{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}.spine-line{fill:none;stroke-width:60;opacity:.13;stroke:#aa915e;vector-effect:non-scaling-stroke}.spine-fine{fill:none;stroke:#a34735;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:var(--thread,1);opacity:.85}
-
-
-@keyframes ink-in{0%{transform:translateY(35px);opacity:0;clip-path:inset(0 0 100% 0)}100%{transform:translateY(0);opacity:1;clip-path:inset(-20% -20% -20% -20%)}}
-
-
-
-
-
-
-
-.story{margin:0;max-width:none;width:auto;position:relative;padding:14vh 6vw 11vh;background:transparent;z-index:2;overflow:visible}.story:before{content:'';height:120px;position:absolute;left:0;right:0;top:-110px;background:#f6f2e8;clip-path:polygon(0 75%,26% 100%,45% 44%,62% 60%,100% 0,100% 100%,0 100%);z-index:-1}.story h2{font:600 clamp(43px,6vw,91px)/.93 Cormorant,Georgia,serif;letter-spacing:-.03em;margin:0 0 12px;max-width:14ch}.story .chapter-label{font:600 .69rem/1.4 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0 0 21px;display:flex;align-items:center;gap:12px}.story .chapter-label:before{display:block;content:'';background:var(--accent);width:36px;height:1px}
-.scene{min-height:130vh;display:grid;grid-template-columns:1.03fr .97fr;gap:8%;align-items:start;position:relative}.scene-image{position:sticky;top:16vh;align-self:start;min-width:0;min-height:58vh;display:flex;flex-direction:column;justify-content:center}.art-frame{position:relative;aspect-ratio:1.35;isolation:isolate}.art-frame:before{content:'';position:absolute;inset:3% 16% -7% -6%;z-index:-1;border:1px solid #aa8b53;transform:rotate(-4deg)}.story-img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:clip-path .75s cubic-bezier(.22,.68,.22,1),transform .75s;clip-path:inset(0);transform:translateX(var(--story-drift,0px)) rotate(var(--story-angle,0deg))}.story-img.second{clip-path:inset(0 0 0 100%);transform:translate(20%,7%) rotate(5deg);object-position:50% 50%}.scene-image.secondActive .story-img.second{clip-path:inset(0);transform:translate(0,0) rotate(0)}.scene-image.secondActive .story-img.first{transform:translate(-8%,5%) rotate(-3deg)}
-figure{margin:0}figcaption{font-size:12px;color:var(--muted);margin-top:15px;line-height:1.5}.story-credit{position:relative;z-index:3;background:var(--paper);padding:4px;width:fit-content}.passage{font-size:clamp(17px,1.55vw,22px);line-height:1.76}.story-panel{min-height:63vh;display:flex;flex-direction:column;justify-content:center;padding:20px 0 35px;background:var(--paper);position:relative}.story-panel p{margin:0 0 1.1em;max-width:40ch}.story-panel .topic{font:600 clamp(27px,3.6vw,50px)/1.1 Cormorant,Georgia,serif;letter-spacing:-.025em;margin:0 0 24px;color:var(--ink)}.inklink{width:fit-content;color:var(--accent);font-size:14px;border-bottom:1px solid;padding-bottom:5px}.scene-image .story-credit .second-credit{display:none}.scene-image.secondActive .first-credit{display:none}.scene-image.secondActive .second-credit{display:block}
-.motion-on .rise{opacity:0;transform:translateY(44px);transition:opacity .75s,transform .75s cubic-bezier(.18,.7,.2,1)}.motion-on .rise.entered{opacity:1;transform:none}
-.chapter{position:relative;z-index:2;padding:9vh 6vw 5vh;margin:0;display:grid;grid-template-columns:minmax(0,1fr) 1fr;align-items:end;gap:20px;background:#e5ddc8;clip-path:polygon(0 0,100% 4.5%,100% 100%,0 100%);overflow:hidden}.chapter h2{font:600 clamp(50px,7vw,100px)/1 Cormorant,Georgia,serif;letter-spacing:-.035em;margin:0}.chapter p{max-width:37ch;color:#51493d;text-align:right;font-size:14px;justify-self:end}.projects{position:relative;z-index:2;background:#e5ddc8;width:auto;margin:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(6px,1vw,16px);padding:10px 6vw 10vh;align-items:start}.card{--shade:#38543c;display:block;position:relative;aspect-ratio:1;isolation:isolate;overflow:hidden;container-type:inline-size;background:var(--shade);min-width:0;box-shadow:0 0 0 1px #7663434d}.gens{--shade:#823830}.stilus{--shade:#74521a}.letters{--shade:#653f58}.poesia{--shade:#30496a}.acta{--shade:#353432}.metrum{--shade:#873f16}.card:after{content:'';position:absolute;inset:0;pointer-events:none;transform:scaleX(1.16775);background:var(--initial) center/contain no-repeat;transition:clip-path .42s cubic-bezier(.22,.68,.22,1);clip-path:inset(0)}
-.reveal{background:var(--shade);color:white;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:8%;z-index:1;clip-path:inset(0 100% 0 0);transition:clip-path .4s cubic-bezier(.22,.68,.22,1);overflow:auto}.reveal h2{font:600 clamp(20px,13.7cqw,43px)/1 Cormorant,Georgia,serif;margin:0 0 5cqw;letter-spacing:-.02em}.kind{display:none}.desc{font-size:max(10px,6.2cqw);line-height:1.35;text-wrap:pretty;max-height:52%;overflow:auto}.cardfoot{width:100%;font-size:max(9px,5.1cqw);gap:3px;line-height:1.15;margin-top:7px;flex-wrap:wrap}.visit{margin-left:auto;text-align:right}.live{cursor:pointer}.card:is(:hover,:focus,:focus-visible) .reveal{clip-path:inset(0)}.card:focus-visible{outline:3px solid var(--accent);outline-offset:3px;z-index:5}.motion-on .card.rise{transition-delay:calc(var(--i,0)*.055s)}
-.illumination-credit{grid-column:1/-1;text-align:right;font-size:11px;color:var(--muted);margin:7px 0 0}.illumination-credit a:hover{text-decoration:underline}
-.translation-invite,.about{position:relative;z-index:2;padding:45px 0;border-top:1px solid var(--line)}.translation-invite{margin-top:7vh;background:var(--night);color:var(--ivory);padding:clamp(24px,4vw,46px);border:0;border-radius:0;overflow:hidden}.translation-invite:after{content:'';position:absolute;right:-6%;top:-25%;height:165%;width:25%;pointer-events:none;background:url('/gens/art/ostrvo-ljubavi.jpg') 55% 50%/cover;clip-path:polygon(30% 0,100% 0,100% 100%,0 100%);opacity:.19}.translation-invite>div,.translation-button{position:relative;z-index:1}.translation-invite p{color:#e2decc}.translation-invite h2{font:600 clamp(34px,4vw,53px)/1 Cormorant,Georgia,serif;margin:0 0 13px}.translation-button{background:#fffdf7;color:#292d27;border-color:#fffdf7;border-radius:0}.translation-button:hover{background:#e7ddc4;color:#292d27;filter:none}.about{width:min(90%,850px);margin:8vh auto 0;display:block}.about h2{font:600 clamp(35px,4vw,54px)/1 Cormorant,Georgia,serif;margin:0 0 20px}.about p{margin-bottom:1em}.reading .experience-spine{display:none}
-footer{position:relative;z-index:2;background:#293c35;color:var(--ivory);font-size:13px;padding:28px 0}.foot{gap:12px}
-@media(min-width:1600px){.projects{grid-template-columns:repeat(7,minmax(0,165px));justify-content:center;gap:20px}.chapter{padding-inline:max(6vw,calc((100vw - 1280px)/2))}}
-@media(max-width:1100px){.projects{grid-template-columns:repeat(4,minmax(0,172px));justify-content:center;gap:10px}.cover h1{font-size:clamp(51px,7.75vw,94px)}.canvas{width:62%;left:9%}.cover-art{left:44%}}
-@media(max-width:760px){html{scroll-padding-top:115px}.topbar{height:auto;padding:8px 0 42px;position:relative}.brand img{width:30px;height:35px}.tools,.langs{gap:3px}.langs{border:0;padding:0}.topbar nav{position:absolute;bottom:7px;left:0;right:0;justify-content:space-between;gap:10px;font-size:12px}.intro{height:min(820px,max(650px,calc(100svh - 90px)));min-height:650px;display:block;padding:32px 6vw 80px;overflow:hidden}.cover{max-width:100%;z-index:6}.cover h1{font-size:clamp(44px,12.6vw,84px);margin:10px 0 14px}.cover p{font-size:15px;max-width:34ch}.begin{margin-top:16px}.cover .rubric{font-size:9px}.cover-art{inset:39% 0 0 17%;overflow:hidden}.canvas{height:86%;width:60%;left:8%;top:5%;border-width:4px}.cover-art .landscape{width:88%;height:78%;right:-24%;top:-7%}.cover-art .harvest{bottom:0;height:42%}.hero-ribbon{top:33%;height:67%}.folio{bottom:6%;gap:5px;border:0;background:#293c35a6;padding:5px 0}.folio .scrollhint{display:none}.controls button{width:31px;height:31px}#credit{font-size:10px;max-width:64%}.story{padding:8vh 6vw}.story:before{height:54px;top:-52px}.story h2{font-size:clamp(43px,10vw,71px);margin-bottom:20px}.scene{display:block;min-height:0}.scene-image{position:relative;top:0;min-height:0;margin-bottom:22px}.art-frame{aspect-ratio:1.45}.story-img{transform:none}.story-panel{min-height:0;padding:18px 0;background:var(--paper)}.story-panel p{font-size:16px}.story-panel .topic{font-size:32px;margin-bottom:12px}.scene-image .story-img.second{display:none}.scene-image .story-img.first{transform:none!important}.scene-image.secondActive .first-credit{display:block}.scene-image.secondActive .second-credit{display:none}.chapter{padding:7vh 6vw 3vh;gap:12px}.chapter h2{font-size:49px}.chapter p{font-size:11px}.projects{grid-template-columns:repeat(2,minmax(0,158px));gap:12px;padding:10px 6vw 7vh}.experience-spine{opacity:.4}.motion-on .rise{transform:translateY(20px)}}
-@media(hover:none){.projects{row-gap:22px}.card{aspect-ratio:auto;overflow:visible;background:transparent;box-shadow:none}.card:before{content:'';display:block;aspect-ratio:1}.card:after{top:0;bottom:auto;aspect-ratio:1;width:100%;transform:scaleX(1.16775);clip-path:inset(0 7.2%)}.card .reveal{clip-path:none;position:static;background:none;color:var(--shade);padding:9px 5px 6px;overflow:visible}.card .reveal h2{font-size:clamp(24px,13cqw,36px);margin:0 0 4px}.card .desc{font-size:12px;line-height:1.45;max-height:none;overflow:visible}.card .cardfoot{margin-top:9px;font-size:10px}.card .visit{white-space:normal}.soon .cardfoot{justify-content:flex-start}}
-@media(max-width:355px){.chapter{display:block}.chapter p{text-align:left;max-width:100%;margin-top:8px}.canvas{width:65%;left:4%}.cover p{font-size:14px}.projects{gap:8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:none!important}.hero-ribbon path,.canvas,.cover-art .layer,.story-img{transform:none!important}.motion-on .rise{opacity:1;transform:none}.spine-fine{stroke-dashoffset:0}.scene{min-height:0}.story-panel{min-height:0}.scene-image{position:relative;top:0}}
-.palette-credits{font-size:12px;color:var(--muted);margin-top:10px}.palette-credits a:hover{text-decoration:underline}
-.mobile-art{display:none}@media(max-width:760px){.mobile-art{display:block;margin:0 0 22px}.mobile-art img{width:100%;height:auto}.mobile-art figcaption{margin:6px 0}}
-.scene-image .story-img.first{transform:translate(var(--firstX,0px),var(--firstY,0px)) rotate(var(--firstAngle,0deg));transition:transform .12s linear}.scene-image .story-img.second{clip-path:inset(0 0 0 var(--peel,100%));transform:translate(var(--leafX,20%),var(--leafY,7%)) rotate(var(--leafAngle,5deg));transition:clip-path .12s linear,transform .12s linear}.collection-thread{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.64}.collection-thread path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}.collection-thread-wide{stroke:#b09a6a;stroke-width:26;opacity:.2}.collection-thread-line{stroke:#a64b37;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:var(--collection-ink,1)}.chapter h2,.chapter p{position:relative;z-index:1}.chapter p{background:#e5ddc8;padding:5px 0 5px 12px}
-@media(max-width:760px){.chapter p{padding:4px 0}.scene-image .story-img.first{transform:none!important}.collection-thread{opacity:.32}}
-@media(prefers-reduced-motion:reduce){.collection-thread-line{stroke-dashoffset:0}.scene-image .story-img.first,.scene-image .story-img.second{transform:none!important}.scene-image.secondActive .story-img.second{clip-path:inset(0)}}
-@media(prefers-reduced-motion:reduce){.mobile-art{display:block;margin:0 0 20px}.mobile-art img{max-width:100%;height:auto}.scene-image .story-img.second{display:none}.scene-image .story-img.first{display:block;clip-path:none}.scene-image{min-height:0}.scene{min-height:0}.story-panel{min-height:0}.read-progress{display:none}}
-.card.dev .cardfoot{font-weight:600}.card.dev .cardfoot span{border-top:1px solid #ffffff70;padding-top:4px}.card.dev .reveal h2{font-size:clamp(20px,13.7cqw,43px)}@media(hover:none){.card.dev .cardfoot span{border-top-color:#655f5530}}
-.intro{--px:0px;--py:0px;--cut:0;position:relative;isolation:isolate;z-index:2;display:flex;align-items:center;min-height:max(640px,calc(100svh - 69px));padding:7vh 5vw 13vh;background:#f8f4e9;color:#211f1a;overflow:hidden;border-bottom:2px solid}
-.intro:before{content:'';position:absolute;inset:0;background:#b83120;clip-path:polygon(72% 0,100% 0,100% 100%,44% 100%);transform:translateX(calc(var(--cut)*-8%));animation:press .85s both}
-@keyframes press{from{translate:40% 0}}
-.cover{position:relative;z-index:3;width:48%}
-.cover h1{font:700 8.2vw/.88 Cormorant,Georgia,serif;letter-spacing:-.056em;margin:22px 0 32px}
-.cover h1 span{display:block;animation:ink-in .85s both}
-.cover h1 span+span{animation-delay:.13s}
-.cover h1 span:first-child{color:#a12c1d}
-.cover p{font:400 clamp(16px,1.3vw,22px)/1.65 Lora,serif;max-width:min(36vw,40ch);margin:0}
-.cover .rubric,.hero-actions{font:600 12px/1.4 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.hero-actions{display:flex;gap:22px;align-items:center;margin-top:32px;font-size:11px;letter-spacing:.065em}
-.begin{gap:10px;border-bottom:2px solid;padding:10px 0}
-.skip-story{padding:12px 16px;background:#211f1a;color:#fff}
-.skip-story:hover{background:#a12c1d}.begin:hover{color:#a12c1d}
-.woodcut{position:absolute;width:59%;height:100%;right:-3%;top:0;pointer-events:none}
-.prints{position:absolute;inset:0}
-.prints .painting{position:absolute;width:100%;height:100%;inset:0;opacity:0;transition:opacity .5s}
-.prints .current{opacity:1}
-.prints svg{filter:grayscale(1) contrast(1.7) brightness(1.21) sepia(.22);overflow:visible}
-.prints img{object-fit:cover;clip-path:polygon(40% 0,100% 0,100% 100%,4% 100%)}
-.crowd,.singer{transition:transform .24s ease-out;transform-box:fill-box;transform-origin:center}
-.crowd{animation:gather 1s both;transform:translate(calc(var(--px)*-.45 + var(--cut)*13%),calc(var(--py)*-.5 + var(--cut)*15%))}
-.singer{animation:play 1.18s both;transform:translate(calc(var(--px)*.68 - var(--cut)*6%),calc(var(--py)*.7 + var(--cut)*-12%)) scale(calc(1 + var(--cut)*.17))}
-@keyframes gather{from{translate:-14% 8%;opacity:0;clip-path:inset(0 100% 0 0)}to{translate:0 0;opacity:1;clip-path:inset(0)}}
-@keyframes play{from{translate:32% 10%;opacity:0}to{translate:0 0;opacity:1}}
-.intro .folio{position:absolute;bottom:4%;right:4%;left:auto;z-index:5;gap:14px;background:#f8f4e9;color:#211f1a;border:2px solid;padding:5px 14px 5px 5px;font-size:13px;box-shadow:4px 4px #211f1a}
-.controls button{font:22px Georgia;padding:6px 10px}.controls button:hover{color:white;background:#211f1a}
-.scrollhint,.story:before{display:none}
-@media(max-width:880px){
-.intro{display:block;padding:38px 6vw 0;min-height:0;height:auto}
-.intro:before{clip-path:polygon(100% 36%,100% 100%,0 100%,0 92%)}
-.cover{width:100%}.cover h1{font-size:min(16vw,100px);margin:15px 0 20px}.cover p{max-width:46ch;font-size:16px}
-.woodcut{position:relative;right:auto;width:109%;height:auto;aspect-ratio:1.38;margin:0 0 55px -4%}
-.hero-actions{margin:18px 0 4px;gap:12px;font-size:10px}
-.intro .folio{bottom:14px;left:4%;right:4%;font-size:12px;gap:6px;justify-content:space-between}.controls button{padding:4px 8px}
-}
-@media(max-width:420px){.hero-actions{letter-spacing:0}.skip-story{padding:10px}.cover p{font-size:15px}.intro .folio{font-size:11px}}
-@media(min-width:881px){.woodcut{width:min(59vw,111svh);right:0}.prints svg{width:105%;left:1%}.prints img{clip-path:polygon(42% 0,100% 0,100% 100%,12% 100%)}}
-@media(max-width:880px){.prints img{clip-path:polygon(0 9%,100% 1%,100% 96%,0% 100%)}.begin{margin:0}.intro .controls{flex-shrink:0}}
-@media(prefers-reduced-motion:reduce){.prints .crowd,.prints .singer{transform:none}}
-/* The drawing spans the cover and the facing page. */
-main{overflow-x:clip}
-.intro{z-index:3;overflow:visible;border:0}
-.intro:before{clip-path:polygon(72% 0,100% 0,100% 100%,44% 100%);transform:none}
-.prints svg{left:0;width:100%;transform-origin:center;transition:opacity .35s}
-.prints svg.current{opacity:var(--floating,1)}
-.intro .folio{left:5vw;right:auto;bottom:5%;box-shadow:none;border:none;padding:0;background:transparent}
-.intro .controls{gap:4px}
-.intro .controls button{width:39px;height:39px;padding:0;line-height:1;border:1px solid currentColor}
-#credit:hover{text-decoration:underline}
-.story{padding:0 5vw 5vh;background:#f8f4e9}
-.story:after{content:'';position:absolute;inset:0 0 auto;height:clamp(90px,18vh,220px);background:#b83120;clip-path:polygon(44% 0,100% 0,100% 98%,42% 16%);z-index:-1}
-.scene{padding-top:13vh;grid-template-columns:1fr 1.04fr;gap:6vw}
-.scene-image{grid-column:2;grid-row:1;opacity:var(--mounted,1)}
-.art-frame{aspect-ratio:650/471}
-.art-frame:before{inset:10px -10px -10px 10px;transform:none;border:1px solid #211f1a}
-.art-frame .story-img{object-fit:fill;transition:none}
-.art-frame .story-img.first{transform:none!important}
-.art-frame .story-img.second{object-fit:cover;transform:none!important;clip-path:polygon(var(--edge,115%) 0,120% 0,120% 100%,calc(var(--edge,115%) - 15%) 100%)!important}
-.story-panel{background:transparent;min-height:70vh}
-.story-panel h2.topic{font-size:clamp(42px,5vw,90px);line-height:.99;margin-bottom:30px}
-.story-panel .topic:before{content:'';display:block;width:42px;border-top:4px solid #a12c1d;margin-bottom:20px}
-.story-panel p{font-size:clamp(16px,1.32vw,21px)}
-.story-panel .inklink{font-size:16px}
-.chapter,.projects{background:#f8f4e9}
-.chapter{border-top:2px solid #211f1a;clip-path:none;padding:5vh 5vw 4vh;align-items:center}
-.chapter p{background:none;padding:0;font-size:15px;margin:0}
-.projects.wrap{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(12px,1.6vw,28px);padding:0 5vw 6vh}
-.projects .card{flex:0 0 calc((100% - 3 * clamp(12px,1.6vw,28px))/4);max-width:380px}
-.illumination-credit{width:100%;margin:0}
-.projects .desc{font-size:clamp(14px,5.4cqw,18px);line-height:1.4;max-height:none}
-.projects .cardfoot{font-size:clamp(12px,4.2cqw,15px);line-height:1.3}
-.projects .card .reveal h2{font-size:clamp(28px,14cqw,54px)}
-.projects .card:focus:not(:focus-visible,:hover) .reveal{clip-path:inset(0 100% 0 0)}
-.projects .card:focus-visible .reveal{transition:none}
-@media(hover:hover) and (pointer:fine){
-.live{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Ccircle cx='18' cy='18' r='17' fill='%23fff7de' stroke='%238f692e'/%3E%3Cpath d='M11 25L25 11M12 11H25V24' fill='none' stroke='%23413728' stroke-width='1.6'/%3E%3C/svg%3E") 18 18,pointer}
-}
-@media(max-width:1150px){.projects .card{flex-basis:calc(33.333% - 16px)}}
-@media(max-width:875px){.projects .card{flex-basis:calc(50% - 10px)}}
-@media(max-width:880px){
-.intro:before{clip-path:polygon(100% 38%,100% 100%,0 100%,0 92%)}
-.intro .folio{left:4%;right:4%;bottom:12px;background:#f8f4e9;justify-content:space-between;padding:4px 8px}
-.intro .controls button{width:32px;height:32px}
-.woodcut{margin-bottom:62px}
-.story:after{clip-path:polygon(0 0,100% 0,100% 78%,0 18%)}
-}
-@media(max-width:760px){
-.scene{padding-top:8vh}
-.story-panel{min-height:0}
-.scene-image{margin-bottom:10px}
-.chapter{grid-template-columns:1fr;gap:12px}
-.chapter p{text-align:left;justify-self:start;font-size:14px}
-.intro .folio{opacity:var(--folio-alpha,1)}
-}
-@media(max-width:540px) and (hover:hover){.projects .card{flex-basis:100%}}
-@media(hover:none){
-.projects.wrap{row-gap:25px}
-.projects .card{overflow:hidden}
-.projects .card .reveal{padding:11px 0 0;clip-path:none!important}
-.projects .card .reveal h2{font-size:clamp(24px,13cqw,40px)}
-.projects .card .desc{font-size:14px}
-.projects .card .cardfoot{font-size:12px}
-}
-@media(max-width:360px){.projects .card{flex-basis:100%}}
-@media(prefers-reduced-motion:reduce){
-.prints svg.current{transform:none!important;opacity:1}
-.scene-image,.intro .folio{opacity:1}
-}
-/* A single detail of Žetva, split across the ten collection columns. */
-.chapter{border:0;padding-top:0;gap:26px}
-.frieze{display:flex;grid-column:1/-1;height:clamp(94px,13vw,245px);overflow:hidden;margin-inline:-5vw}
-.frieze i{display:block;flex:1;background:url('/gens/art/zetva.jpg') calc(var(--panel)*100% / 9) 59% / 1000% auto no-repeat;transition:background-position .5s}
-.frieze i:hover{background-position-y:49%}
-@supports (animation-timeline:view()){
-@media(prefers-reduced-motion:no-preference){
-.frieze{view-timeline:--harvest}
-.frieze i{animation:unfold linear both;animation-timeline:--harvest;animation-range:entry-crossing calc(var(--panel)*4%) entry-crossing 99%}
-@keyframes unfold{from{clip-path:polygon(0 100%,100% 100%,100% 100%,0 100%);translate:0 20px}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);translate:0 0}}
-}}
-@media(max-width:760px){.chapter{gap:14px}.intro .folio:focus-within{opacity:1}}
-@media(max-width:880px){
-.intro{padding-bottom:70px}
-.woodcut{margin:0 0 0 -4%}
-.intro:before{clip-path:polygon(100% 45%,100% 100%,0 100%,0 90%)}
-.intro .folio{opacity:var(--folio-alpha,1)}
-.intro .folio:focus-within{opacity:1}
-.hero-actions{position:relative;z-index:5}
-}
-@media(max-width:760px){
-.scene{padding-top:10vh}
-.story:after{height:18vh}
-}
-@media(min-width:761px) and (max-width:880px){
-.scene{gap:5vw}.scene-image{min-height:45vh}
-}
-@media(min-width:881px) and (max-height:670px){
-.intro{min-height:670px}
-}
-@media(hover:none){.projects .card .reveal{transition:none}}
-@media(prefers-reduced-motion:reduce){
-.frieze i:hover{background-position-y:59%}
-.prints svg.current{opacity:1!important}
-}
-/* On narrow screens the text passes beneath the shared picture. */
-.switch-print{display:none}
-@media(max-width:760px){
-.scene-image{z-index:4;background:var(--paper);padding-block:9px;margin:0;scroll-margin-top:0}
-.art-frame{width:100%;max-width:46svh;margin:auto}
-.scene-image .story-img.second{display:block}
-.scene-image.secondActive .first-credit{display:none}
-.scene-image.secondActive .second-credit{display:block}
-.scene-image .story-credit{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:7px 0 0;padding:0;min-height:45px;border-bottom:1px solid var(--line)}
-.switch-print{display:block;flex-shrink:0;min-height:44px;padding:4px;color:var(--accent);font-size:13px;text-decoration:underline;text-underline-offset:4px}
-.scene-image.manual .story-img.second{transition:clip-path .65s cubic-bezier(.22,.68,.22,1)}
-.scene-image .art-frame:before{display:none}
-.scene-image .story-credit a{font-size:11px}
-.story-panel .inklink{scroll-margin-top:52svh}
-@media(min-height:680px) and (prefers-reduced-motion:no-preference){
-.scene-image{position:sticky;top:var(--nav-height,86px)}
-.second-panel{min-height:60svh;justify-content:flex-start;padding-top:8vh}
-.mobile-art{display:none}
-}
-}
-@media(min-width:1420px){.projects.wrap .card{flex-basis:calc((100% - 4 * clamp(12px,1.6vw,28px))/5)}}
-.global-search{position:relative;z-index:6;width:min(100%,480px);margin:24px 0 0}.global-search label{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.06em;display:block;color:#655f55;margin-bottom:6px}.global-search-row{display:flex;gap:0;background:#fffdf5;border:1px solid #ac9b86;border-radius:4px;overflow:hidden;box-shadow:0 3px 10px #33271b0c}.global-search input[type=search]{flex:1;min-width:0;border:0;background:transparent;font:400 15px/1.4 Lora,Georgia,serif;padding:12px;color:#211f1a}.global-search button{flex:none;background:#9f4936;color:#fff;font:600 12px/1.4 Arial,sans-serif;padding:10px 14px}.global-search-row:focus-within{outline:2px solid #9f4936;outline-offset:2px}.global-search input:focus{outline:none}.global-search button:hover{background:#753b2b}@media(max-width:880px){.global-search{margin-top:19px}.global-search input[type=search]{padding:11px;font-size:14px}.hero-actions{margin-top:16px}}
-.global-search-panel.translation-invite{background:var(--paper);color:var(--ink);border:1px solid var(--line);grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);margin-top:4vh;padding:clamp(18px,3vw,32px)}.global-search-panel.translation-invite:after{display:none}.global-search-panel.translation-invite h2{font-size:clamp(30px,4vw,46px);margin:0 0 8px}.global-search-panel.translation-invite p{color:var(--muted)}.global-search-panel .global-search{width:100%;max-width:none;margin:0;z-index:1}.global-search-panel .global-search button{min-height:44px}.global-search-panel .global-search label{color:var(--muted)}@media(max-width:680px){.global-search-panel.translation-invite{grid-template-columns:1fr;gap:12px}}@media(max-width:420px){.topbar{padding-bottom:64px}.topbar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:5px 8px;font-size:11px}.topbar nav a{white-space:nowrap}}
-.intro{overflow:hidden;--floating:1}.intro .woodcut .painting.current{opacity:1;filter:none;object-fit:cover;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%)}.intro .folio{right:5vw;left:auto;bottom:4%;background:#f8f4e9;border:1px solid #b8aa91;padding:8px 12px;max-width:40%}.intro:before{animation:none}.story{padding:clamp(28px,5vw,74px) 6vw;background:var(--paper);overflow:hidden}.story:before,.story:after{display:none}.walk-intro-copy{max-width:76ch;margin:auto;font:400 clamp(17px,1.5vw,22px)/1.8 Lora,Georgia,serif}.walk-intro-copy p{margin:0 0 1em}.walk-intro-copy p:last-child{margin-bottom:0}.chapter{min-height:0!important}.topbar nav a{white-space:nowrap}.topbar .tools{min-width:0}@media(max-width:880px){.intro .woodcut .painting.current{clip-path:none;object-fit:contain}.intro .folio{max-width:100%;left:6vw;right:6vw;bottom:10px;font-size:11px;justify-content:flex-end}.intro .woodcut{margin-bottom:68px}.story{padding:24px 6vw}.walk-intro-copy{font-size:17px}}
-</style><link rel="stylesheet" href="/korpus/portal.css?v=20261228-walk1"><script defer src="/autori/links.js?v=1"></script><script defer src="/pretraga/landing.js?v=20261228-global1"></script></head>
+footer{position:relative;z-index:2;color:#fff}.reading .stage,.reading .story{display:none}
+.card:after{content:'';background:var(--initial) center/contain no-repeat}.kind{display:none}.card{--shade:#38543c;position:relative}.gens{--shade:#823830}.stilus{--shade:#74521a}.letters{--shade:#653f58}.poesia{--shade:#30496a}.acta{--shade:#353432}.metrum{--shade:#873f16}
+</style><link rel="stylesheet" href="/korpus/portal.css?v=20261228-walk1"><link rel="stylesheet" href="/home.css?v=1"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/vollkorn-cyrillic-wght-normal.woff2"><script defer src="/autori/links.js?v=1"></script><script defer src="/pretraga/landing.js?v=20261228-global1"></script></head>
 <body><a class="skip" href="#main" data-i="skip">Пређи на садржај</a>
 <header><div class="wrap topbar"><a href="/" class="brand" aria-label="Почетна"><img src="sl.svg?v=6" width="36" height="42" alt=""></a><div class="tools"><nav><a href="#collections" data-i="collections">Збирке</a><a class="catalog-nav" href="/korpus/">Каталог</a><a href="/autori/" data-central-authors>Аутори</a><a href="/istrazivanja/" data-i="researchNav">Истраживања</a><a href="/pretraga/" data-i="searchNav">Претрага</a><a class="about-link" href="#o-projektu/opste" data-i="about">О пројекту</a></nav><div class="langs" aria-label="Language"><button type="button" data-lang="sr-Cyrl" aria-pressed="true">Ћир</button><button type="button" data-lang="sr-Latn" aria-pressed="false">Lat</button><button type="button" data-lang="en" aria-pressed="false">En</button></div></div></div><div class="read-progress" aria-hidden="true"></div></header>
 <main id="main">
 
 
 <section class="intro">
-<div class="cover"><h1><span data-i="first">Српска</span> <span data-i="second">књижевност</span></h1><p data-i="lead">Песме, књиге, кратке приче и писма српских писаца, на једном месту.</p><div class="hero-actions"><a class="begin" href="#story"><span aria-hidden="true">↓</span><strong data-i="begin">О пројекту</strong></a><a class="skip-story" href="#collections"><span data-i="goCollections">Отворите збирке</span> <span aria-hidden="true">→</span></a></div></div>
-<div class="woodcut" aria-hidden="true"><div class="prints"><img class="painting current" src="/gens/art/guslar.jpg" alt="" fetchpriority="high"></div></div>
-<div class="folio"><a id="credit" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg" data-i="guslar">Урош Предић · Деца око гуслара, 1882.</a></div>
+<div class="cover"><h1><span class="sr"><span data-i="first">Српска</span> <span data-i="second">књижевност</span></span><span class="word one" aria-hidden="true">Српска</span><span class="word two" aria-hidden="true">књижевност</span></h1><div class="lead-box"><p data-i="lead">Песме, књиге, кратке приче и писма српских писаца, на једном месту.</p><div class="hero-actions"><a class="skip-story" href="#collections"><span data-i="goCollections">Отворите збирке</span> <span aria-hidden="true">→</span></a><a class="begin" href="#story"><span aria-hidden="true">↓</span><strong data-i="begin">О пројекту</strong></a></div></div></div>
+<div class="stage"><img src="/art/home/anastas-guslar.webp" alt="" fetchpriority="high" style="--pos:50% 66%"></div>
+<div class="stagebar"><a id="credit" class="credit" href="https://commons.wikimedia.org/wiki/File:Anastas_Jovanovi%C4%87_Srbi_oko_guslara.jpg"></a><button class="swap" type="button" aria-label="Промени слику"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg></button></div>
 </section>
-<section class="story" id="story"><div class="walk-intro-copy"><p data-i="story1"></p><p data-i="story2"></p></div></section>
-<section id="corpus-story" class="corpus-story"><h2>Један каталог, више збирки</h2><div class="corpus-groups"></div></section><section class="chapter" id="collections"><div aria-hidden="true" class="frieze"><i style="--panel:0"></i><i style="--panel:1"></i><i style="--panel:2"></i><i style="--panel:3"></i><i style="--panel:4"></i><i style="--panel:5"></i><i style="--panel:6"></i><i style="--panel:7"></i><i style="--panel:8"></i><i style="--panel:9"></i></div><h2 class="rise" data-i="collections">Збирке</h2></section>
+<section class="story" id="story"><div class="walk-intro-copy"><p data-i="story1"></p><p data-i="story2"></p></div><figure class="drawing"><img class="wall" src="/art/home/guslar.webp" alt="" loading="lazy"><img class="lit" src="/art/home/guslar.webp" alt="" loading="lazy"><a class="credit" href="https://commons.wikimedia.org/wiki/File%3AUro%C5%A1_Predi%C4%87%2C_The_Children_around_the_Guslar%2C_1882%2C_National_Museum_of_Serbia.jpg">Урош Предић · Деца око гуслара, 1882.</a></figure></section>
+<section id="corpus-story" class="corpus-story"><h2>Један каталог, више збирки</h2><div class="corpus-groups"></div></section><section class="chapter" id="collections"><h2 class="rise" data-i="collections">Збирке</h2></section>
 <section class="projects wrap" aria-label="Projects">
 <a target="_blank" rel="noopener" class="card live acta" href="/acta/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Acta</span></h2><p class="kind" data-i="actaKind">Периодика</p><p class="desc" data-i="actaDesc">Часописи, новине и друга периодична издања.</p><div class="cardfoot"><span id="acta-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
 <a target="_blank" rel="noopener" class="card live drama" style="--initial:url(/sl-drama.svg);--shade:#77253b" href="/drama/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Drama</span></h2><p class="desc" data-i="dramaSummary">Драмски текстови, лица, реплике и позоришна критика.</p><div class="cardfoot"><span id="drama-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
@@ -275,13 +76,14 @@ main{overflow-x:clip}
 <a target="_blank" rel="noopener" class="card live stilus" href="/stilus/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Stilus</span></h2><p class="kind" data-i="stilusKind">Стилска анализа</p><p class="desc" data-i="stilusDesc">Мрежа српских писаца заснована на стилским и језичким сличностима.</p><div class="cardfoot"><span id="stilus-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
 <a target="_blank" rel="noopener" class="card live theoria" href="/theoria/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Theoria</span></h2><p class="kind" data-i="theoriakind">Теоријска, критичка и научна проза</p><p class="desc" data-i="theoriadesc">Расправе, критике и студије српских аутора, са кључним појмовима и полемикама.</p><div class="cardfoot"><span id="theoria-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
 <a target="_blank" rel="noopener" class="card live vita" style="--initial:url(/sl-vita.svg);--shade:#52508c" href="/vita/"><div class="reveal"><h2 class="section-logo"><span class="logo-title">Vita</span></h2><p class="desc" data-i="vitaSummary">Мемоари, дневници, аутобиографска проза и путописи.</p><div class="cardfoot"><span id="vita-count"></span><span class="visit" data-i="visit">Отвори збирку →</span></div></div></a>
-<p class="illumination-credit"><a href="https://commons.wikimedia.org/wiki/File:Kutepov%27s_hunting_V3_-_letter_%D0%A1.jpg" target="_blank" rel="noopener" data-i="illuminationCredit">Извор орнамента иницијала: Е. Л., Н. Кутепов, III, 1896–1911.</a></p></section><section class="translation-invite global-search-panel" id="global-search-section"><div><h2 data-i="searchNav">Претрага</h2><p data-i="searchDesc">Наслови, аутори и појмови из свих збирки.</p></div><form id="global-search" class="global-search" action="/pretraga/" method="get" role="search"><label for="global-search-input">Претражи све збирке</label><div class="global-search-row"><input id="global-search-input" name="q" type="search" placeholder="Наслов, аутор, појам…" required maxlength="250"><input type="hidden" name="lang" value="sr-Cyrl"><button type="submit">Претражи</button></div></form></section><section class="translation-invite" id="translation-invite"><div><h2 id="translation-intro-title">О превођењу</h2><p id="translation-intro-text">Када „стари сват” у преводу постане старији гост, губи се значење те улоге у свадбеном обреду. На примерима из збирки видимо где је потребна фуснота и шта открива упоредно читање.</p></div><a class="translation-button" id="translation-intro-button" href="#o-projektu/o-prevodjenju">Прочитајте <span aria-hidden="true">→</span></a></section><section class="translation-invite" id="tei-download"><div><h2 data-i="teiHeading">TEI / XML</h2><p data-i="teiNote">Текстови и библиографски записи у TEI P5 формату, за даље истраживање корпуса.</p></div><a class="translation-button" href="/tei/"><span data-i="teiDownload">Преузми TEI</span> <span aria-hidden="true">↓</span></a></section><section class="about" id="about"><div><h2 data-i="about">О пројекту</h2><div class="project-intro"><p data-i="abouttext">Писма, књиге и часописи припадају истој књижевној историји. Serbian Literature окупља их у јединственом каталогу, са подацима о изворима, преводима и везама између дела и аутора.</p></div></div></section><article class="translation-page" id="project-page" hidden aria-labelledby="translation-title"><a href="#main" class="translation-back" id="translation-back">← Почетна страница</a><nav id="project-tabs" class="project-tabs"></nav><div id="project-copy" hidden></div><div id="translation-article"></div></article></main>
+<figure class="gallery"><div class="view"><img src="/art/home/boj-kosovo.webp" alt="" loading="lazy"></div><a class="credit" href="#o-projektu/slikarstvo"></a></figure>
+<p class="illumination-credit"><a href="https://commons.wikimedia.org/wiki/File:Kutepov%27s_hunting_V3_-_letter_%D0%A1.jpg" target="_blank" rel="noopener" data-i="illuminationCredit">Извор орнамента иницијала: Е. Л., Н. Кутепов, III, 1896–1911.</a></p></section><section class="translation-invite global-search-panel" id="global-search-section"><div><h2 data-i="searchNav">Претрага</h2><p data-i="searchDesc">Наслови, аутори и појмови из свих збирки.</p></div><form id="global-search" class="global-search" action="/pretraga/" method="get" role="search"><label for="global-search-input">Претражи све збирке</label><div class="global-search-row"><input id="global-search-input" name="q" type="search" placeholder="Наслов, аутор, појам…" required maxlength="250"><input type="hidden" name="lang" value="sr-Cyrl"><button type="submit">Претражи</button></div></form></section><section class="translation-invite" id="translation-invite"><div class="pair-box"><div class="pair" aria-hidden="true"><img src="/art/home/vecera-grafika.webp" alt="" loading="lazy"><img class="colour" src="/art/home/vecera-boja.webp" alt="" loading="lazy"><i></i></div><a class="credit" href="#o-projektu/slikarstvo"></a></div><div><h2 id="translation-intro-title">О превођењу</h2><p id="translation-intro-text">Када „стари сват” у преводу постане старији гост, губи се значење те улоге у свадбеном обреду. На примерима из збирки видимо где је потребна фуснота и шта открива упоредно читање.</p></div><a class="translation-button" id="translation-intro-button" href="#o-projektu/o-prevodjenju">Прочитајте <span aria-hidden="true">→</span></a></section><section class="translation-invite" id="tei-download"><div><h2 data-i="teiHeading">TEI / XML</h2><p data-i="teiNote">Текстови и библиографски записи у TEI P5 формату, за даље истраживање корпуса.</p></div><a class="translation-button" href="/tei/"><span data-i="teiDownload">Преузми TEI</span> <span aria-hidden="true">↓</span></a></section><section class="about" id="about"><figure><img src="/art/home/mali-filozof.webp" alt="" loading="lazy"><a class="credit" href="#o-projektu/slikarstvo"></a></figure><div><h2 data-i="about">О пројекту</h2><div class="project-intro"><p data-i="abouttext">Писма, књиге и часописи припадају истој књижевној историји. Serbian Literature окупља их у јединственом каталогу, са подацима о изворима, преводима и везама између дела и аутора.</p></div></div></section><article class="translation-page" id="project-page" hidden aria-labelledby="translation-title"><a href="#main" class="translation-back" id="translation-back">← Почетна страница</a><nav id="project-tabs" class="project-tabs"></nav><div id="project-copy" hidden></div><div id="translation-article"></div></article></main>
 <footer><div class="wrap foot"><a href="#main" aria-label="Top">↑</a><a href="/tei/" data-i="teiDownload">Преузми TEI</a><a href="https://github.com/serbian-literature" target="_blank" rel="noopener">GitHub →</a></div></footer>
 <script>
 const cy={poesiaKind:'Ауторска поезија',poesiaDesc:'Српска ауторска поезија од средњег века до данас.',actaKind:'Периодика',actaDesc:'Часописи, новине и друга периодична издања.',metrumKind:'Версификација',metrumDesc:'Српски стих и његове метричке особине у збиркама Poesia и Gens.',skip:'Пређи на садржај',about:'О пројекту',eyebrow:'Дигитални пројекат',title:'Српска књижевност',intro:'Десет целина посвећених читању, истраживању и представљању српске књижевне баштине.',available:'Доступно',theoriakind:'Теоријска, критичка и научна проза',theoriadesc:'Расправе, критике и студије српских аутора, са кључним појмовима и полемикама.',genskind:'Народна књижевност',gensdesc:'Епске и лирске песме, народне приповетке, ликови, места и носиоци предања.',visit:'Отвори збирку →',soon:'У припреми',stilusKind:'Стилска анализа',stilusDesc:'Мрежа српских писаца заснована на стилским и језичким сличностима.',letters:'Преписка',lettersKind:'Преписка',lettersDesc:'Преписка српских писаца и интелектуалаца.',coming:'Ускоро',abouttext:'Писма, књиге и часописи припадају истој књижевној историји. Serbian Literature окупља их у јединственом каталогу, са подацима о изворима, преводима и везама између дела и аутора.',art:'Надежда Петровић · Жетва у Србији (1904.) →'};
 const en={poesiaKind:'Authored poetry',poesiaDesc:'Serbian authored poetry from the Middle Ages to the present.',actaKind:'Periodicals',actaDesc:'Journals, newspapers and other periodicals.',metrumKind:'Versification',metrumDesc:'Serbian verse and its metre, studied in Poesia and Gens.',skip:'Skip to content',about:'About the project',eyebrow:'Digital project',title:'Serbian literature',intro:'Ten projects dedicated to reading, exploring and presenting Serbian literary heritage.',available:'Available',theoriakind:'Theoretical, critical and scientific prose',theoriadesc:'Essays, criticism and studies by Serbian writers, with key concepts and debates.',genskind:'Folk literature',gensdesc:'Epic and lyric poetry, folk tales, characters, places and bearers of oral tradition.',visit:'Open collection →',soon:'In development',stilusKind:'Stylistic analysis',stilusDesc:'A network of Serbian writers based on stylistic and linguistic similarities.',letters:'Correspondence',lettersKind:'Correspondence',lettersDesc:'Correspondence of Serbian writers and intellectuals.',coming:'Coming soon',abouttext:'Letters, books and journals belong to the same literary history. Serbian Literature brings them together in one catalogue, with their sources, translations and connections between works and writers.',art:'Nadežda Petrović · Harvest in Serbia (1904) →'};
 const letters={'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Ђ':'Đ','Е':'E','Ж':'Ž','З':'Z','И':'I','Ј':'J','К':'K','Л':'L','Љ':'Lj','М':'M','Н':'N','Њ':'Nj','О':'O','П':'P','Р':'R','С':'S','Т':'T','Ћ':'Ć','У':'U','Ф':'F','Х':'H','Ц':'C','Ч':'Č','Џ':'Dž','Ш':'Š'};Object.keys(letters).forEach(k=>letters[k.toLowerCase()]=letters[k].toLowerCase());const lat=s=>Array.from(s,c=>letters[c]||c).join('');
-let lang='sr-Cyrl';try{const s=localStorage.getItem('serbian-literature-lang');if(['sr-Cyrl','sr-Latn','en'].includes(s))lang=s}catch{}let counts={theoria:641,gens:6529,epistulae:3585,stilus:5437,poesia:1602,acta:247,drama:157,fabula:383,vita:219,metrum:80885},taleCount=327,shortCount=1018,gensHosted=5410,gensExternal=1119;const linkLang=new URLSearchParams(location.search).get('lang');if(['sr-Cyrl','sr-Latn','en'].includes(linkLang))lang=linkLang;
+let lang='sr-Cyrl';try{const s=localStorage.getItem('serbian-literature-lang');if(['sr-Cyrl','sr-Latn','en'].includes(s))lang=s}catch{}let counts={theoria:641,gens:6529,epistulae:3585,stilus:5437,poesia:1602,acta:247,drama:161,fabula:383,vita:219,metrum:80885},taleCount=327,shortCount=1018,gensHosted=5410,gensExternal=1119;const linkLang=new URLSearchParams(location.search).get('lang');if(['sr-Cyrl','sr-Latn','en'].includes(linkLang))lang=linkLang;
 Object.assign(cy,{
 researchNav:'Истраживања',searchNav:'Претрага',searchDesc:'Наслови, аутори и појмови из свих збирки.',
 teiHeading:'TEI / XML',teiNote:'Текстови и библиографски записи у TEI P5 формату, за даље истраживање корпуса.',teiDownload:'Преузми TEI',
@@ -390,4 +192,4 @@ function render(){paintLabel();if(document.querySelector('.project-intro')?.data
 document.querySelectorAll('button[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('serbian-literature-lang',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch{}render()}));render();const read=p=>fetch(p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});Promise.all([read('/theoria/corpus/catalogue.json'),read('/theoria/corpus/external-works.json')]).then(([a,b])=>{counts.theoria=a.length+b.length;render()}).catch(()=>{});Promise.all([read('/gens/corpus/manifest.json'),read('/gens/corpus/variant-groups.json').catch(()=>({groups:[]}))]).then(([m,v])=>{taleCount=Number.isInteger(m.tale_counts?.groups)?m.tale_counts.groups:null;shortCount=m.short_form_counts?.total??null;counts.gens=m.source_witnesses??m.total;gensHosted=m.hosted_poem_witnesses??([6237,6453].includes(counts.gens)?5398:counts.gens===6529?5410:null);gensExternal=m.external_poem_witnesses??(counts.gens===6237?839:counts.gens===6453?1055:counts.gens===6529?1119:null);render()}).catch(()=>{});Promise.all([read('/epistulae/data/letter-batches.json'),read('/epistulae/data/supplement.json').catch(()=>[]),read('/epistulae/data/accessions.json').catch(()=>({records:[]}))]).then(([m,extra,batch])=>{if(!Number.isInteger(m.count)||m.count<0)throw Error('Invalid count');counts.epistulae=m.count+extra.length+batch.records.length;render()}).catch(()=>read('/epistulae/data/letters.json').then(a=>{counts.epistulae=a.length;render()}).catch(()=>{}));
 read('/stilus/data/cross-corpus/manifest.json').then(m=>{const n=m.unique_linked_work_groups;if(!Number.isInteger(n)||n<1)throw Error('Invalid Stilus whole-corpus count');counts.stilus=n;render()}).catch(()=>{});
 for(const key of ['drama','fabula','vita'])read('/'+key+'/catalog.json').then(a=>{if(Array.isArray(a)){counts[key]=a.length;render()}}).catch(()=>{});read('/acta/data/contributions.json').then(a=>{if(Array.isArray(a)){counts.acta=a.length;render()}}).catch(()=>{});read('/poesia/data/poems.json').then(m=>{const n=Array.isArray(m)?m.length:m.count;if(Number.isInteger(n)){counts.poesia=n;render()}}).catch(()=>{});read('/metrum/data/manifest.json').then(m=>{const n=m.gensIncrementalSummary?.measured??m.analytical?.measured??m.measured;if(Number.isInteger(n)){counts.metrum=n;render()}}).catch(()=>{});
-</script><script src="/korpus/portal.js?v=20261228-walk2"></script></body></html>
+</script><script src="/korpus/portal.js?v=20261228-walk2"></script><script src="/home.js?v=1"></script></body></html>
