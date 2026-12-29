@@ -367,7 +367,7 @@ let hoverFrame=0;document.addEventListener('scroll',()=>{if(!active||hoverFrame)
  function load(){
   if(loaded||!document.querySelector('.sl-reader-tools,.sl-reader-controls,#reader #inside,.letter-body,.verse-column[data-col],.reader .pane,.tale-reader .tale-prose,.reading-text[data-pane],.reading[data-para],#text-body [data-ph-paragraph],#v2-text-body [data-ph-paragraph]'))return;
   loaded=true;
-  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status','reader-dictionary','reader-tts']){const s=document.createElement('script');s.src='/'+name+'.js?v='+ (location.pathname.split('/')[1]==='mediaevalia'?'20261229-mediaevalia2':'20261229-reader-final4');s.async=true;document.head.append(s)}
+  for(const name of ['reader-search','reader-study','reader-annotations','reader-citation','reader-facsimile-status','reader-dictionary','reader-tts']){const s=document.createElement('script');s.src='/'+name+'.js?v='+ (name==='reader-tts'?'20261229-tts2':location.pathname.split('/')[1]==='mediaevalia'?'20261229-mediaevalia2':'20261229-reader-final4');s.async=true;document.head.append(s)}
  }
  function schedule(){if(!loaded&&!frame)frame=requestAnimationFrame(()=>{frame=0;load()})}
  const observer=new MutationObserver(()=>{if(loaded){observer.disconnect();return}schedule()});
