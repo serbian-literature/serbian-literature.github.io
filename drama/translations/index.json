@@ -1289,5 +1289,23 @@
     "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "rights_evidence": "https://snp.org.rs/enciklopedija/?p=1435 ; https://www.iib.ac.rs/assets/files/MiscellaneaNS39%282018%29.pdf#page=42 ; https://sr.wikisource.org/w/index.php?oldid=72331",
     "source_revision": "72331"
+  },
+  "d2-b65d7755dbf8f": {
+    "path": "translations/d2-b65d7755dbf8f.en.txt",
+    "source_sha256": "17de6067d6de94a26bd14138659028654ab62500a7a7057199e42c6b65bc5a19",
+    "translation_sha256": "e4e9cdaac466d80c6665b5945a325349010d9808f63e2b2e4f2714645bff646c",
+    "lines": 1307,
+    "segments": 1307,
+    "words": 8355,
+    "source_words": 6870,
+    "status": "complete",
+    "method": "Direct ChatGPT English dramatic verse meaning translation, exact line alignment of the title, cast, four tableaux, dialogue, songs and stage directions; no external translation provider. Not a rhyme-and-metre prepev.",
+    "review_status": "AI revised against exact hosted Wikisource transcription; no independent human philological review or full printed-witness collation. Source typographical ambiguities interpreted when recoverable from context, repeated lines and source omissions retained. Original witness unchanged.",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=70693",
+    "source_witness_id": "d2-b65d7755dbf8f",
+    "source_license": "Author Jovan Subotić died 1886. Historical 1870 publication and production documented by Serbian National Theatre encyclopedia and historical edition title page. Hosted Wikisource witness marked public domain; transcription CC BY-SA 4.0.",
+    "translation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "https://snp.org.rs/enciklopedija/?p=6508 ; https://snp.org.rs/enciklopedija/?p=15984 ; https://sr.wikisource.org/w/index.php?oldid=70692 ; https://sr.wikisource.org/w/index.php?oldid=70693",
+    "source_revision": "70693; 70692, 70695, 70696, 70697, 70698, 70699"
   }
 }
