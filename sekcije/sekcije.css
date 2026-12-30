@@ -72,7 +72,7 @@ html.sk main :is(.sl-card-frame,.card.available,.card.unavailable,.home-genre) :
 html.sk main :is(.sl-card-frame,.card.available,.card.unavailable) :is(p,small,span,div,li){font-family:Lora,Georgia,serif}
 html.sk main .sk-win{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--sk-tone) 34%,transparent),color-mix(in srgb,var(--sk-tone) 93%,transparent) 78%),var(--sk-art) center/cover fixed;clip-path:inset(0 0 100% 0);transition:clip-path .65s var(--sk-ease)}
 @media(hover:hover){html.sk main :is(.sk-card):is(:hover,:focus-within,:focus-visible)>.sk-win{clip-path:inset(0)}
-html.sk main :is(.sk-card):is(:hover,:focus-visible):has(>.sk-win) :is(h2,h3,h4,p,small,span,div,a,strong,b,em):not(.sk-win):not(:is(button,button *)){color:#fff!important}
+html.sk main :is(.sk-card):is(:hover,:focus-visible):has(>.sk-win) :is(h2,h3,h4,p,small,span,div,a,strong,b,em):not(.sk-win):not(:is(.sk-card button,.sk-card button *)){color:#fff!important}
 html.sk main .sk-card:hover:has(>.sk-win) :is(.tag,.badge,.chip,.status,.availability,[class*=notice],[class*=badge],[class*=pill],[class*=availability]){background-color:transparent!important;border-color:#ffffff80!important}}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
  html.sk main .sk-card{animation:sk-stand linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
@@ -187,8 +187,10 @@ html.sk body>header nav a{text-decoration:none!important}
 html.sk body>header button:is([data-lang],[data-l]){background:none!important;border:0!important;box-shadow:none!important;color:var(--sk-muted)!important;font:500 15px Lora,Georgia,serif!important}
 html.sk body>header button:is([data-lang],[data-l]):is([aria-pressed=true],.active){color:var(--sk-red)!important;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:7px}
 html.sk main button:is(.filter-chip,.chip,.pill,.sl-reader-tools button):is(.active,[aria-pressed=true]){color:var(--sk-ink)!important}
-html.sk main button:is(.btn,.button,.primary,[type=submit]):not(.secondary,.ghost){background:var(--sk-tone)!important;border-color:var(--sk-tone)!important;color:#fff!important}
-html.sk main button:is(.btn,.button,.primary,[type=submit]):not(.secondary,.ghost):hover{background:var(--sk-red)!important;border-color:var(--sk-red)!important}
+html.sk main button:is(.primary,[type=submit],[aria-pressed=true].button,[aria-pressed=true].btn):not(.secondary,.ghost){background:var(--sk-tone)!important;border-color:var(--sk-tone)!important;color:#fff!important}
+html.sk main button:is(.primary,[type=submit]):not(.secondary,.ghost):hover{background:var(--sk-red)!important;border-color:var(--sk-red)!important}
+html.sk main button:is(.btn,.button):not(.primary,[type=submit],[aria-pressed=true]){background:none!important;border:0!important;border-bottom:1.5px solid var(--sk-line)!important;color:var(--sk-ink)!important;font-weight:400!important}
+html.sk main button:is(.btn,.button):not(.primary,[type=submit],[aria-pressed=true]):hover{border-color:var(--sk-red)!important;color:var(--sk-red)!important}
 html.sk main .research-nav{border-color:var(--sk-line)!important}
 html.sk.sk main :is(.sk-card,.catalog-card,.letter-card,.full,.dn-box,.notice,details,.df-reader-block,.sl-bookmarks,.sl-facsimile-status,.chart,.panel,.lexicon-card,.dn-pairs,.dn-stage,.role-register,.debate-section,.time-control,.boundary-key){background-color:transparent!important;background-image:none!important}
 html.sk main .sk-win{background:linear-gradient(color-mix(in srgb,var(--sk-tone) 62%,transparent),color-mix(in srgb,var(--sk-tone) 94%,transparent) 80%),var(--sk-art) center/cover fixed}
@@ -253,7 +255,132 @@ html.sk .sk-text main .actions{margin-block:10px!important}
 @media(max-width:760px){html.sk main .poet-card-shell .sk-card,html.sk main .sk-card{padding-inline:0 6px!important}.sk-text .sk-stage{height:72px}}
 html.sk[data-sk=epistulae] main .portrait.card:not(:has(img)){background:linear-gradient(color-mix(in srgb,var(--sk-tone) 74%,transparent) 0 0),var(--sk-art) center/cover fixed!important}
 html.sk[data-sk=epistulae] main .portrait.card:not(:has(img)) *{color:#fff!important;border:0!important;font:600 64px/1 Cormorant,Georgia,serif!important;background:none!important}
-html.sk main :is(.sk-card,.sk-card *)~button,html.sk main button:is([class*=bookmark],[class*=save],.mark),html.sk main [class*=bookmark-button]{background:none!important;border:0!important;box-shadow:none!important}
+html.sk main button:is([class*=bookmark],[class*=save],.mark),html.sk main [class*=bookmark-button]{background:none!important;border:0!important;box-shadow:none!important}
 html.sk main button:is([class*=saved],[class*=favorites]){background:none!important}
 @media(max-width:760px){html.sk main .author .photo{width:50px!important;height:64px!important}html.sk main .author:has(.photo:not([hidden])) :is(b,small,.tags){padding-right:56px}html.sk main .sk-card :is(h2,h3,b:first-of-type){hyphens:auto}}
 html.sk main #df-saved-toggle{background:none!important;border:0!important;border-bottom:1.5px solid var(--sk-line)!important}
+.sk-list main h1{margin-bottom:.24em!important}
+html.sk[data-sk=theoria] main .index-arrow{color:var(--sk-muted)!important}
+
+html.sk main::before{background-image:none!important}html.sk:not(.sk-home) main::before,html.sk main::after{display:none!important}
+html.sk main :is(h1,h2)::before{display:none!important}
+html.sk main :is(table,.spread,.food-stats>div,.srk-table,.srk-metric-help,.notice,.origin-note,.poem-controls,.poem-query,.v2-note,td,tr){background-color:transparent!important}
+html.sk main tbody tr:hover{background-color:color-mix(in srgb,var(--sk-tone) 9%,transparent)!important}
+html.sk main .poem-controls{border-width:1.5px 0 0!important;border-color:var(--sk-red)!important;padding-inline:0!important}html.sk main .poem-query{border:0!important}
+html.sk main .food-stats>div{border:0!important;border-top:1.5px solid var(--sk-red)!important;padding-inline:0!important}html.sk main .food-stats>div::before{display:none!important}html.sk main .food-stats strong{font:600 clamp(38px,4.4vw,66px)/1 Cormorant,Georgia,serif!important;letter-spacing:-.03em}
+html.sk[data-sk=drama] main .role-stats>div,html.sk[data-sk=drama] main div:has(>strong:first-child+span):not([class]){background:none!important}
+html.sk main .spread{border:0!important}
+html.sk.sl-reader-dark main .sl-reader-content{background:var(--sl-reader-night)!important}
+html.sk[data-sk=epistulae] main .page-title::after{background-position:50% 16%!important}
+html.sk main .genre-choice{border:0!important;border-top:1.5px solid var(--sk-line)!important;background:none!important}html.sk main .genre-choice:is([aria-pressed=true],[aria-current],.active,.selected,:hover){border-color:var(--sk-red)!important}
+html.sk main button:is(.pill):is(.active,[aria-pressed=true]),html.sk main :is(.work-view-toggle,.v2-tabs,.tabs) :is(.active,[aria-pressed=true]){background:var(--sk-tone)!important;color:#fff!important}
+
+html.sk main .character-metrics{background:none!important}html.sk main .character-metrics>div{border:0!important;border-top:1.5px solid var(--sk-red)!important;background:none!important;padding-inline:0!important}html.sk main .character-metrics>div::before{display:none!important}html.sk main .character-metrics strong{font:600 clamp(38px,4.4vw,66px)/1 Cormorant,Georgia,serif!important;letter-spacing:-.03em}
+
+html.sk main .sk-card :is(small,p,span,strong){font-family:Lora,Georgia,serif!important}html.sk main .character-card .edition-card-copy{padding-left:0!important}
+html.sk :is(main,#sk-x#sk-y) .sk-card .edition-card-copy{padding-left:0!important}
+html.sk main .eyebrow,html.sk main .kicker,html.sk main .sub-eyebrow{font-family:Lora,Georgia,serif!important}
+html.sk :is(main,#sk-x#sk-y) .sk-card :is(h2,h3,h4){font-family:Cormorant,Georgia,serif!important;font-weight:600!important;font-size:clamp(24px,1.9vw,29px)!important}
+@media(hover:hover){html.sk :is(main,#sk-x#sk-y) .sk-card:is(:hover,:focus-visible) :is(h2,h3,h4,h2 *,h3 *,b:first-of-type){color:#fff!important}}
+html.sk :is(main,#sk-x#sk-y) .character-card h3{color:var(--sk-tone)!important}
+@media(hover:hover){html.sk :is(main,#sk-x#sk-y) .character-card:is(:hover,:focus-visible) h3{color:#fff!important}}
+/* a slip of the painting lies under every line; a card opens it whole */
+html.sk main .sk-card{padding-inline:0!important}
+html.sk main .sk-card>.sk-win{visibility:visible;clip-path:inset(0 var(--sk-o) calc(100% - 9px) var(--sk-o));--sk-o:12px;inset:0 -12px;transition:clip-path .65s var(--sk-ease)!important;background:linear-gradient(transparent 0 9px,color-mix(in srgb,var(--sk-tone) 60%,transparent) 9px,color-mix(in srgb,var(--sk-tone) 94%,transparent) 82%),var(--sk-art) center/cover fixed}
+@media(hover:hover){html.sk main .sk-card:is(:hover,:focus-within,:focus-visible)>.sk-win{inset:0 -12px;clip-path:inset(0)}}
+html.sk main .sk-card:not(.author){padding-top:28px!important}
+html.sk main .author-card.sk-card,html.sk main .sk-card:has(>.edition-card-copy){padding-top:9px!important}
+html.sk main .author-card :is(.person-body,.portrait-credit){padding-inline:0!important}
+html.sk main .author.sk-card{padding-top:20px!important}html.sk main .author .photo{top:20px;right:10px}
+html.sk main.sk-many .sk-card>.sk-win{visibility:hidden}
+@media(hover:hover){html.sk main.sk-many .sk-card:is(:hover,:focus-visible)>.sk-win{visibility:visible}}
+html.sk main .sk-card .meta{margin-top:10px!important}
+/* figures stand clear of their words */
+html.sk main :is(.sl-standard-stat,.stat,.food-stats>div,.character-metrics>div) strong{font-variant-numeric:lining-nums!important;display:block;padding-bottom:7px}
+/* one quiet row of tools; the verse is what matters */
+.sk-text main .sl-reader-tools{padding:6px 0!important;border-block-color:var(--sk-line)!important;border-block-width:1px!important;color:var(--sk-muted)}
+.sk-text main :is(.sl-reader-tools,.actions,.reader-header,.verse-title) :is(button,a.button):not(.primary,.bookmark-button,h1 *){border:0!important;background:none!important;padding:7px 9px!important;min-height:0!important;color:var(--sk-muted)!important;font:400 14px/1.4 Lora,Georgia,serif!important;background-image:linear-gradient(var(--sk-red),var(--sk-red))!important;background-position:9px calc(100% - 3px)!important;background-size:0 1.5px!important;background-repeat:no-repeat!important;transition:background-size .4s var(--sk-ease),color .3s}
+.sk-text main :is(.sl-reader-tools,.actions,.reader-header,.verse-title) :is(button,a.button):not(.primary,.bookmark-button,h1 *):is(:hover,:focus-visible,.active,[aria-pressed=true]){color:var(--sk-ink)!important;background-size:calc(100% - 18px) 1.5px!important}
+.sk-text main .reader-header button.primary{padding:7px 9px!important;background:none!important;color:var(--sk-tone)!important;border:0!important;font:600 14px/1.4 Lora,Georgia,serif!important;box-shadow:inset 0 -2px var(--sk-red)!important}
+.sk-text main summary{font-size:18px!important;padding-block:5px!important}
+.sk-text main .sl-reader-content{padding-block:clamp(26px,3.4vw,52px)!important}
+.sk-text main .sl-reader-content .verse{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:calc(var(--sl-reader-base,17px)*1.42)}
+@media(hover:hover){.sk-text main .sl-reader-content .vline :is([class*=copy]){opacity:0;transition:opacity .25s}.sk-text main .sl-reader-content .vline:is(:hover,:focus-within) [class*=copy]{opacity:1}}
+/* one row of doors */
+@media(min-width:1180px){html.sk body>header nav{flex-wrap:nowrap!important;column-gap:0!important}html.sk body>header nav :is(a,summary){padding-inline:clamp(6px,.62vw,11px)!important;white-space:nowrap}}
+@media(max-width:760px){html.sk main .section-filters{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--sk-gut));padding-inline:var(--sk-gut);mask:linear-gradient(90deg,#000 88%,transparent)}html.sk main .section-filters button{flex:none;white-space:nowrap}}
+html.sk main select{text-overflow:ellipsis}
+.sk-text main .verse-column .stanza{width:min(100%,640px);margin-inline:auto!important;box-sizing:border-box}
+.sk-text main .reader-toolbar :is(button,a.button),.sk-text main .version-bar button,.sk-text main button.button[aria-pressed=true]:not(.primary){background-color:transparent!important;color:var(--sk-ink)!important}
+html.sk.sl-reader-dark main :is(.sl-reader-tools,.sl-reader-content){--sk-ink:#f5ecdc;--sk-muted:#c8bba6;--sk-line:#4a4036;--sk-red:#e8694a;--sl-reader-night:#1e1813;background:#1e1813!important;color:var(--sk-ink)}
+html.sk.sl-reader-dark main .sl-reader-tools{padding-inline:18px!important}
+html.sk.sl-reader-dark main .sl-reader-tools :is(summary,output,strong,p,label){color:var(--sk-ink)!important}
+html.sk[data-sk=sve] main .sk-card>.sk-win{background-attachment:scroll;background-size:auto,auto 300%;background-position:0 0,50% 42%}
+/* reader: two short rows, then the verse */
+.sk-text main .sl-reader-tools{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding:4px 0!important}
+.sk-text main .sl-reader-tools>*{margin-block:0!important;padding-block:0!important;border:0!important;flex:0 1 auto;max-width:100%}
+.sk-text main .sl-reader-tools>:is(details[open],.sl-search-ui,.sl-dictionary-panel,.sl-epub-choices,.sl-reader-status){flex-basis:100%}
+.sk-text main .sl-reader-tools :is(button,a.button):not(.primary){padding:7px!important;font-size:13px!important;background-position:7px calc(100% - 3px)!important}
+.sk-text main .sl-reader-tools :is(.sl-reader-controls,.sl-study-actions){gap:0 2px!important}
+.sk-text main .sl-reader-tools summary{font:400 13px/1.4 Lora,Georgia,serif!important;color:var(--sk-muted)!important;padding:7px 0!important}
+.sk-text main .sl-tts-controls{font-size:13px!important}.sk-text main .sl-tts-controls>strong{font-weight:400!important;color:var(--sk-muted)}.sk-text main .sl-tts-controls>output{display:inline!important;margin-left:8px;color:var(--sk-muted)}
+.sk-text main .reader-header{padding-block:6px 8px!important}.sk-text main .reader-header .ph-summary{margin-block:4px!important;padding-block:6px!important;border-color:transparent!important}.sk-text main .reader-header .gens-philology-reader{margin-block:4px 6px!important}.sk-text main .reader-header .readtools{margin-top:4px!important}
+.sk-text main .gens-analysis-disclosure{margin-block:6px!important;padding-block:0!important}
+.sk-text main .gens-analysis-disclosure>summary{padding-inline:0!important}
+.sk-text body>main{padding-top:14px!important}
+.sk-text .sk-stage{height:clamp(84px,12svh,112px)}
+.sk-text main .sl-reader-content{padding-top:clamp(20px,2.4vw,34px)!important}
+.sk-text main .sl-reader-content>.verse:only-child,.sk-text main .sl-reader-content:not(:has(.stanza)) .verse{width:fit-content;max-width:min(100%,700px);margin-inline:auto!important}
+.sk-text main .critical-verse-ref{color:inherit!important;text-decoration:underline solid 1px color-mix(in srgb,var(--sk-tone) 38%,transparent)!important;text-underline-offset:.24em!important;transition:text-decoration-color .3s}.sk-text main .critical-verse-ref:hover{text-decoration-color:var(--sk-red)!important}
+@media(max-width:760px){
+.sk-text main .sl-reader-content .verse{font-size:calc(var(--sl-reader-base,17px)*1.2)}
+.sk-text main .sl-reader-content{padding-inline:0!important}
+.sk-text main .vline{position:relative;padding:0 26px 0 28px!important;text-indent:0!important}
+.sk-text main .vline>.line-no{position:absolute;left:0;top:.35em}
+.sk-text main .vline [class*=passage-copy]{position:absolute!important;right:0;top:0;margin:0!important;opacity:.45}
+.sk-text main .sl-reader-tools :is(.sl-reader-controls,.sl-study-actions){flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;width:calc(100vw - 2*var(--sk-gut));mask:linear-gradient(90deg,#000 88%,transparent)}
+.sk-text main .sl-reader-tools :is(.sl-reader-controls,.sl-study-actions)>*{flex:none;white-space:nowrap}
+html.sk .sl-back-top{padding:9px 11px!important;font-size:12.5px!important;opacity:.9}}
+/* every card has its own cut of the painting */
+html.sk main .sk-card>.sk-win{clip-path:inset(0 12px calc(100% - 15px) 12px);background-image:linear-gradient(transparent 0 15px,color-mix(in srgb,var(--sk-tone) 60%,transparent) 15px,color-mix(in srgb,var(--sk-tone) 94%,transparent) 82%),var(--sk-art);background-attachment:scroll;background-size:auto,auto 340%;background-position:0 0,18% 30%}
+@media(hover:hover){html.sk main .sk-card:is(:hover,:focus-within,:focus-visible)>.sk-win{inset:0 -9px;clip-path:inset(0)}
+html.sk main .sk-card:hover .sl-save-control,html.sk main :is(.sl-card-shell,.work-card-shell,.sl-save-shell,li,div):has(>.sk-card:hover)>.sl-save-control{color:#fff!important}}
+html.sk main .sk-card:not(.author){padding-top:32px!important}html.sk main .author-card.sk-card,html.sk main .sk-card:has(>.edition-card-copy){padding-top:15px!important}html.sk main .author.sk-card{padding-top:26px!important}html.sk main .author .photo{top:26px;right:0;filter:grayscale(.45) sepia(.22)}
+/* small alignments */
+html.sk main .df-sort{display:flex!important;align-items:center!important;gap:10px}html.sk main .df-sort>label{height:auto!important;padding:4px 0 0!important}
+html.sk[data-sk=sve] body>header nav :is(a,summary){background-position:0 100%!important;padding-bottom:5px!important}
+html.sk[data-sk=rhythmus] main .bar{filter:saturate(1.35) brightness(1.18);background-position:50% 70%!important}
+@media(max-width:760px){.sk-text main .sl-reader-content .verse{font-size:calc(var(--sl-reader-base,17px)*1.12)}.sk-text main .vline .critical-note-toggle{padding-inline:2px!important;min-width:0!important}
+html.sk:not([data-sk=poesia],[data-sk=theoria]) body>header nav:not(:has(details)){flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none;width:100%!important;mask:linear-gradient(90deg,#000 90%,transparent)}html.sk:not([data-sk=poesia],[data-sk=theoria]) body>header nav:not(:has(details))>*{flex:none;white-space:nowrap}
+html.sk body>header nav:has(details) :is(a,summary){padding-block:5px!important}}
+html.sk.sk.sk main button.pill:is(.active,[aria-pressed=true]){color:#fff!important}
+html.sk main .sk-card{--sk-h:42px}html.sk main .sk-card:is(.author,.character-card,.author-card){--sk-h:16px}html.sk[data-sk=rhythmus] main .sk-card{--sk-h:22px}
+html.sk main .sk-card>.sk-win{clip-path:inset(0 12px calc(100% - var(--sk-h)) 12px);background-image:linear-gradient(transparent 0 var(--sk-h),color-mix(in srgb,var(--sk-tone) 60%,transparent) var(--sk-h),color-mix(in srgb,var(--sk-tone) 94%,transparent) 82%),var(--sk-art);background-position:0 0,var(--sk-x,30%) var(--sk-y,40%);background-size:auto,auto max(340%,560px)}
+@media(hover:hover){html.sk main .sk-card:is(:hover,:focus-within,:focus-visible)>.sk-win{clip-path:inset(0)}}
+html.sk main .sk-card:not(.author){padding-top:calc(var(--sk-h) + 18px)!important}html.sk main .author-card.sk-card,html.sk main .sk-card:has(>.edition-card-copy){padding-top:var(--sk-h)!important}
+html.sk main .df-work-card>.df-bookmark{translate:0 27px;transition:color .3s}html.sk.sk main .df-work-card:has(>.sk-card:hover)>.df-bookmark{color:#f4ecda!important}
+.sk-card:hover .sl-save-control{color:#f4ecda!important}
+/* reader of songs: the choices share one row */
+.sk-text main .reader-head{display:flex;flex-wrap:wrap;align-items:center;column-gap:22px}.sk-text main .reader-head>:not(.reader-settings){flex:1 0 100%}.sk-text main .reader-head h1{margin-bottom:6px!important}.sk-text main .reader-head .lede{max-width:none!important;margin-bottom:0!important;font-size:16px!important}.sk-text main .reader-head .card-summary{margin-block:4px!important}
+.sk-text main .reader-head .reader-settings{margin-block:2px!important}.sk-text main .reader-head .reader-settings select{height:34px!important;min-height:34px!important;margin:0!important}
+.sk-text main :is(.reader-head,.reader-actions) :is(button,a).button{border:0!important;background:linear-gradient(var(--sk-red),var(--sk-red)) 9px calc(100% - 3px)/0 1.5px no-repeat!important;padding:7px 9px!important;min-height:0!important;height:auto!important;color:var(--sk-muted)!important;font:400 14px/1.4 Lora,Georgia,serif!important;transition:background-size .4s var(--sk-ease),color .3s}
+.sk-text main :is(.reader-head,.reader-actions) :is(button,a).button:is(:hover,:focus-visible,.active,.primary,[aria-pressed=true]){background-size:calc(100% - 18px) 1.5px!important;color:var(--sk-ink)!important}
+.sk-text main .reader-actions{margin-block:2px!important;justify-content:flex-start!important}.sk-text main .reader-actions .actions{margin:0!important}.sk-text main .reader+.reader-actions{justify-content:space-between!important;margin-top:24px!important}
+.sk-text main .reader-head :is(button.button):first-child,.sk-text main .reader-actions>.actions>:first-child{margin-left:-9px}
+.sk-text main :is(.reader-head,.reader-actions,.sl-reader-tools,.readtools)>*{min-width:0}
+.sk-text main .sl-reader-controls{margin-left:-7px}.sk-text main .sl-study-actions{margin-left:-7px}
+@media(max-width:760px){.sk-text .sl-back-top{right:auto!important;left:0!important;bottom:0!important}html.sk main .sk-card{--sk-h:34px}.sk-text main .reader-head .reader-settings,.sk-text main .reader-actions .actions{flex-wrap:wrap}.sk-text main .reader-head .reader-settings{flex:1 0 100%}}
+html.sk main.sk-many .sk-card>.sk-win{visibility:visible}
+html.sk[data-sk=theoria] main :is(.controls,.theoria-phil-filters) label:is(.field,.filter){background:none!important;border:0!important;padding-inline:0!important;height:auto!important;min-height:0!important;overflow:visible!important}
+html.sk[data-sk=theoria] main .theoria-phil-filters label.filter{display:block!important;padding:0!important}html.sk[data-sk=theoria] main .theoria-phil-filters select{display:block;width:100%!important;height:36px!important}
+html.sk[data-sk=theoria] main .phil-filter-label{font:400 13px/1.4 Lora,Georgia,serif!important}
+html.sk main .sk-card>.sl-save-control{translate:0 26px}
+html.sk[data-sk=theoria] main .sk-card>a.sl-primary,html.sk[data-sk=theoria] main .sk-card>a.sl-primary>:not(i){padding-inline:0!important}
+html.sk[data-sk=theoria] main :is(.sort,.sl-sort-right,.sort-control,.view-toggle,.tabs,.segmented){background:none!important}
+html.sk[data-sk=theoria] main .controls label.filter select{width:auto!important;flex:1 1 0;min-width:0;max-width:calc(100% - 32px)}
+/* pages whose text is already there wait a breath, so that nothing jumps */
+html:not(.sk):has(script[blocking]) body{animation:sk-wait 1.4s step-end both}@keyframes sk-wait{0%{visibility:hidden}100%{visibility:visible}}
+.sk-text main .reader-head .reader-settings select{padding-block:0!important;line-height:32px!important}
+.sk-text main .reader-head .reader-settings button.button:is(.primary,.active,[aria-pressed=true]){background-color:transparent!important;color:var(--sk-ink)!important}
+/* calm visitors still see the paintings arrive, without movement */
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:reduce){html.sk main:not(.sk-many) .sk-card{animation:sk-calm linear both!important;animation-timeline:view()!important;animation-range:entry 0% entry 80%!important}@keyframes sk-calm{from{opacity:.0}to{opacity:1}}}}

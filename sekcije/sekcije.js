@@ -10,7 +10,7 @@ epistulae:{a:1.5358,h:.44,f:.5,d:[[.24,.40,.26],[.76,.22,.3]],c:['Милан М�
 fabula:{a:1.4045,h:.63,f:.6,d:[[.55,.5,.24],[.16,.42,.26]],c:['Надежда Петровић · Београдско предграђе, 1908.','Nadežda Petrović · Belgrade Suburb, 1908','Nade%C5%BEda_Petrovi%C4%87_-_Belgrade_Suburb_-_Google_Art_Project.jpg']},
 gens:{a:1.4142,h:.415,f:.55,d:[[.42,.33,.24],[.62,.42,.24]],c:['Урош Предић · Косовка девојка, 1919.','Uroš Predić · Kosovo Maiden, 1919','Kosovo_Maiden%2C_Uro%C5%A1_Predi%C4%87%2C_1919.jpg']},
 mediaevalia:{a:1.3057,h:.446,f:.5,d:[[.24,.28,.24],[.78,.28,.24]],c:['Мирослављево јеванђеље, око 1180.','Miroslav Gospel, c. 1180','Miroslav%27s_Gospel_WDL2363.jpg']},
-poesia:{a:1.8889,h:.37,f:.45,d:[[.34,.17,.2],[.78,.3,.26]],c:['Марко Мурат · Дах дубровачког прољећа, 1903.','Marko Murat · A Breath of Spring in Dubrovnik, 1903','Dah_dubrovackog_proleca.jpg']},
+poesia:{a:1.8889,h:.37,b:.2,f:.45,d:[[.34,.17,.2],[.78,.3,.26]],c:['Марко Мурат · Дах дубровачког прољећа, 1903.','Marko Murat · A Breath of Spring in Dubrovnik, 1903','Dah_dubrovackog_proleca.jpg']},
 rhythmus:{a:1,h:.42,f:.6,d:[[.42,.6,.3],[.3,.3,.4]],c:['Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji,_1904.jpg']},
 stilus:{a:1.4481,h:.55,f:.5,d:[[.36,.28,.28],[.7,.7,.3]],c:['Надежда Петровић · Јесен у Лоншану, 1911.','Nadežda Petrović · Autumn in Longchamp, 1911','Nade%C5%BEda_Petrovi%C4%87_-_Jesen_u_Longchampu%2C_1911.jpg']},
 theoria:{a:1.7102,h:.58,f:.5,d:[[.48,.3,.22],[.2,.6,.28]],c:['Ђорђе Крстић · Манастир Жича, 1881.','Đorđe Krstić · Žiča Monastery, 1881','%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg']},
@@ -43,7 +43,7 @@ const NX=34,NY=13;
 function sortTiles(){const c=document.createElement('canvas');c.width=NX;c.height=NY;const g=c.getContext('2d',{willReadFrequently:true});const v=cover(1366,480);g.drawImage(img,-v.X/v.sc*img.width/A.a*0+0,0,img.width,img.height,0,0,NX,NY);let d;try{d=g.getImageData(0,0,NX,NY).data}catch{return}
  const l=[];for(let i=0;i<NX*NY;i++){const r=d[i*4],gg=d[i*4+1],b=d[i*4+2],mx=Math.max(r,gg,b),mn=Math.min(r,gg,b);let hu=0;if(mx!==mn){hu=mx===r?(gg-b)/(mx-mn):mx===gg?2+(b-r)/(mx-mn):4+(r-gg)/(mx-mn);hu=(hu*60+360)%360}l.push({i,k:Math.round(((hu+30)%360)/36)*1000+(r*.3+gg*.59+b*.11),v:[r,gg,b]})}
  const o=[...l].sort((a,b)=>a.k-b.k);tiles=[];o.forEach((e,n)=>{const cc=Math.floor(n/NY),rr=n%NY;tiles[e.i]={cx:cc,cy:rr,v:e.v}})}
-function cover(w,h){const hz=clamp(A.h,.38,.6),l=h*hz,s=Math.max(l/A.h,(h-l)/(1-A.h),w/A.a)*(K==='poesia'?1.11:K==='theoria'?1.09:1),pw=s*A.a,x=clamp(w/2-A.f*pw,w-pw,0);return{L:l,sc:s,X:x,Y:l-A.h*s}}
+function cover(w,h){const hz=clamp(A.h,.38,.6),l=h*hz,s=Math.max(l/(h<170&&A.b?A.b:A.h),(h-l)/(1-(h<170&&A.b?A.b:A.h)),w/A.a)*(K==='poesia'?1.11:K==='theoria'?1.09:1),pw=s*A.a,x=clamp(w/2-A.f*pw,w-pw,0);return{L:l,sc:s,X:x,Y:l-(h<170&&A.b?A.b:A.h)*s}}
 // исечак слике у координатама позорнице
 function bit(x,y,w,h,dx=x,dy=y,dw=w,dh=h,src=img){if(w<=0||h<=0||dw<=0||dh<=0)return;const f=src.height/sc;let sx=(x-X)*f,sy=(y-Y)*f,sw=w*f,sh=h*f;if(sx<0){dx+=-sx/sw*dw;dw+=sx/sw*dw;sw+=sx;sx=0}if(sy<0){dy+=-sy/sh*dh;dh+=sy/sh*dh;sh+=sy;sy=0}if(sx+sw>src.width){const o=sx+sw-src.width;dw-=o/sw*dw;sw-=o}if(sy+sh>src.height){const o=sy+sh-src.height;dh-=o/sh*dh;sh-=o}if(sw>0&&sh>0)G.drawImage(src,sx,sy,sw,sh,dx,dy,dw,dh)}
 const near=(x,r)=>m.on*Math.exp(-Math.pow((x-m.ax)/r,2));
@@ -51,14 +51,14 @@ const near=(x,r)=>m.on*Math.exp(-Math.pow((x-m.ax)/r,2));
 const HIST=[.01,.04,.2,.95,1.65,5.14,3.96,23.21,2.19,43.81,6.46,8.39,1.21,.88,.5,1.16,.11,.04,.03,.02];
 const act={
  // једанаест збирки на истој линији
- sve(k,t){const n=11,o=GL[seg],vis=small.matches?6:11,cw=W/vis;for(let i=0;i<vis;i++){const j=(i*4+o)%n,e=out(clamp((1-k)*2.1-i/vis*1.05)),nr=near((i+.5)*cw,cw*.8),z=Math.max(cw/(img.width/n),H/img.height),sw=cw/z,sh=H/z,sx=j*img.width/n+(img.width/n-sw)/2,hy=img.height*A.h,sy=clamp(hy-L/z,0,img.height-sh)-nr*10/z,up=L*e*(1-.0),dn=(H-L)*e;
-  cx.drawImage(img,sx,Math.max(0,sy+(L-up)/z),sw,(up+dn)/z,i*cw+nr*3,L-up-nr*8,cw-nr*6+(nr>.05?0:.5),up+dn+nr*16)}},
+ sve(k,t){const n=11,o=GL[seg],vis=small.matches?6:11,cw=W/vis;for(let i=0;i<vis;i++){const j=(i*4+o)%n,e=out(clamp((1-k)*2.1-i/vis*1.05)),nr=near((i+.5)*cw,cw*.8),st=(1-nr*.8)*(small.matches?.5:1),ru=st*.42*rnd(j*3.7+1),rd=st*.36*rnd(j*5.3+2),gp=small.matches?3:7,z=Math.max(cw/(img.width/n),H/img.height),sw=cw/z,sh=H/z,sx=j*img.width/n+(img.width/n-sw)/2,hy=img.height*A.h,sy=clamp(hy-L/z,0,img.height-sh)-nr*10/z,up=L*e*(1-ru),dn=(H-L)*e*(1-rd);
+  cx.drawImage(img,sx,Math.max(0,sy+(L-up)/z),sw,(up+dn)/z,i*cw+gp/2,L-up,cw-gp,up+dn)}},
  // стуб новина: слика се прелама у ступце, а боја долази тамо где је поглед
  acta(k,t){const C=small.matches?3:6,g=mix(0,9,k),cw=W/C;for(let c=0;c<C;c++){let y=0,r=0;while(y<H){const h=H*(.2+.3*rnd(c*9+r)),e=k*(.5+rnd(c*5+r*3)),dy=(rnd(c*3+r*7)-.5)*H*.5*e,dx=(rnd(c+r*11)-.5)*W*.05*e;const hh=Math.min(h,H-y);bit(c*cw,y,cw,hh,c*cw+g/2+dx,y+g/2+dy,cw-g,hh-g,gray);y+=h;r++}}
   const a=m.on>.02?m.ax:W*(.5+.62*Math.sin(t/5200)),R=Math.min(W,H*1.5)*.36;if(k<.75){cx.save();cx.globalAlpha=1-k/.75;mask(rad(a,m.on>.02?m.ay:H*.5,R*1.3),()=>bit(0,0,W,H));cx.restore()}},
  // завеса
  drama(k,t){cx.fillStyle='#0d0a0b';cx.fillRect(0,0,W,H);bit(0,0,W,H);cx.save();cx.globalCompositeOperation='screen';const x=m.on>.02?m.ax:W*(.42+.1*Math.sin(t/3100)),y=m.on>.02?m.ay:H*.42;mask(rad(x,y,H*.62,.95),()=>bit(0,0,W,H));cx.restore();
-  const n=small.matches?9:16,half=W/2*k*1.06;if(half>1)for(const s of [0,1])for(let i=0;i<n;i++){const w0=half/n,xx=s?W-half+i*w0:i*w0;const g=cx.createLinearGradient(xx,0,xx+w0,0);g.addColorStop(0,'#2b0912');g.addColorStop(.45+.1*Math.sin(t/900+i),'#8d2b44');g.addColorStop(1,'#2b0912');cx.fillStyle=g;cx.fillRect(xx-.5,0,w0+1,H)}},
+  const n=small.matches?9:16,half=W/2*k*1.06;if(half>1)for(const s of [0,1])for(let i=0;i<n;i++){const w0=half/n,xx=s?W-half+i*w0:i*w0;const g=cx.createLinearGradient(xx,0,xx+w0,0);g.addColorStop(0,'#2b0912');g.addColorStop(.45+.1*Math.sin(t/900+i),'#8d2b44');g.addColorStop(1,'#2b0912');cx.globalAlpha=.86;cx.fillStyle=g;cx.fillRect(xx-.3,0,w0+.6,H);cx.globalAlpha=1}},
  // писмо се отвара
  epistulae(k){const a=k*1.28,y1=H*.31,y2=H*.68,c=Math.cos(a),s=Math.sin(a);bit(0,y1,W,y2-y1);fold(0,y1,y1,-1,c,s);fold(y2,H,y2,1,c,s);if(k<.96&&k>.004){cx.fillStyle='rgba(35,29,23,.16)';cx.fillRect(0,y1-.5,W,1);cx.fillRect(0,y2-.5,W,1)}},
  // полица: листови постају књиге
@@ -95,7 +95,7 @@ function draw(now){
  act[K](k,now);cx.restore();
  const fr=['acta','drama','mediaevalia','stilus'].includes(K)?tl:tl*Math.max(0,1-k*2.2);if(fr>.01){cx.strokeStyle=`rgba(35,29,23,${fr})`;cx.lineWidth=1.6;cx.beginPath();cx.moveTo(...a[3]);cx.lineTo(...a[0]);cx.lineTo(...a[1]);cx.lineTo(...a[2]);cx.stroke()}
  const lp=calm.matches?1:out(clamp((now-t0)/1300));cx.fillStyle='#c4401f';cx.fillRect(0,Math.round((L-.75)*D)/D,W*lp,1.5);
- if(home&&!calm.matches&&!small.matches&&tl>.02)A.d.forEach((d,i)=>{const e=out(clamp(p*2.6-.18-i*.22)),w=W*.17,h=w*.62,x=i?W-w*.78-W*.012*0-w*.02:w*-.0+W*.018,y=mix(H*1.05,(i?H*.12:H*.3)-p*H*(i?.32:.12),e)+m.on*(m.ay/H-.5)*(i?-14:18),dx=m.on*(m.ax/W-.5)*(i?-26:22);if(e<=0)return;const sw=d[2]*img.width,sh=sw*.62,s=.022*(i?-1:1)*W*.17;cx.save();cx.beginPath();const q4=[[x+dx+s,y],[x+dx+w-s*.3,y+h*.02],[x+dx+w,y+h],[x+dx,y+h*.97]];q4.forEach((c,j)=>j?cx.lineTo(...c):cx.moveTo(...c));cx.closePath();cx.lineWidth=9;cx.strokeStyle='#f4ecda';cx.stroke();cx.save();cx.clip();cx.drawImage(img,clamp(d[0]*img.width-sw/2,0,img.width-sw),clamp(d[1]*img.height-sh/2,0,img.height-sh),sw,sh,x+dx-4,y-4,w+8,h+8);cx.restore();cx.lineWidth=1.6;cx.strokeStyle='#231d17';cx.stroke();cx.restore()});
+ if(home&&!calm.matches&&!small.matches&&tl>.02)A.d.forEach((d,i)=>{const e=out(clamp(p*2.6-.18-i*.22)),w=W*.17,h=w*.62,x=i?W-w-W*.022:W*.018,y=mix(H*1.05,(i?H*.14:H*.3)-p*H*(i?.06:.12),e)+m.on*(m.ay/H-.5)*(i?-14:18),dx=m.on*(m.ax/W-.5)*(i?-26:22);if(e<=0)return;const sw=d[2]*img.width,sh=sw*.62,s=.022*(i?-1:1)*W*.17;cx.save();cx.beginPath();const q4=[[x+dx+s,y],[x+dx+w-s*.3,y+h*.02],[x+dx+w,y+h],[x+dx,y+h*.97]];q4.forEach((c,j)=>j?cx.lineTo(...c):cx.moveTo(...c));cx.closePath();cx.lineWidth=9;cx.strokeStyle='#f4ecda';cx.stroke();cx.save();cx.clip();cx.drawImage(img,clamp(d[0]*img.width-sw/2,0,img.width-sw),clamp(d[1]*img.height-sh/2,0,img.height-sh),sw,sh,x+dx-4,y-4,w+8,h+8);cx.restore();cx.lineWidth=1.6;cx.strokeStyle='#231d17';cx.stroke();cx.restore()});
 }
 const live=()=>['drama','acta','mediaevalia','gens','theoria','vita'].includes(K);
 let idle=0,slow=false;
@@ -120,14 +120,14 @@ function where(){const main=$('main');if(!main)return;
  const h=$$(HERO,main).find(e=>{const t=$('h1',e);return t&&t.textContent.trim().toLowerCase()===K&&e.getClientRects().length});
  $$('.sk-hero',main).forEach(e=>e!==h&&e.classList.remove('sk-hero'));if(h)h.classList.add('sk-hero');
  const hash=decodeURIComponent(location.hash.slice(1)).split('?')[0],text=!h&&(hash.includes('/')&&!/^(o|about|o-projektu)\b/.test(hash)||!!$('.sl-reader-content,.reader,#reader',main));
- root.classList.toggle('sk-home',!!h);root.classList.toggle('sk-list',!h&&!text);root.classList.toggle('sk-text',!h&&text);
+ const home=!!h||(!hash&&K!=='sve'&&!$('h1',main));root.classList.toggle('sk-home',home);root.classList.toggle('sk-list',!home&&!text);root.classList.toggle('sk-text',!home&&text);
  const nk=hash.split('/').slice(0,2).join('/');if(key!==nk&&key!==''){main.classList.remove('sk-turn');void main.offsetWidth;main.classList.add('sk-turn')}key=nk||'.';
  const hd=$('h1',main);if(hd){const x=hd.getBoundingClientRect().left;if(x>0&&x<innerWidth/2)stage.style.setProperty('--sk-left',Math.round(x+(h?parseFloat(getComputedStyle(hd).fontSize)*.045:0))+'px')}
- windows(main);main.classList.toggle('sk-many',main.getElementsByClassName('sk-card').length>150);wake()}
+ windows(main);main.classList.toggle('sk-many',$$(CARDS,main).length>150);wake()}
 const CARDS='.sl-card-frame,.card.available,.card.unavailable,.home-genre,a.card,a.author,a.research-card,.study-card,a.pcard';
-function windows(main){for(const c of $$(CARDS,main))if(!c.querySelector(':scope>.sk-win')){const w=document.createElement('i');w.className='sk-win';w.setAttribute('aria-hidden','true');
+let cutN=0;const idleRun=window.requestIdleCallback||(f=>setTimeout(f,60));function windows(main){let did=0;for(const c of $$(CARDS,main))if(!c.classList.contains('sk-card')||!c.querySelector(':scope>.sk-win')){if(++did>90){idleRun(()=>windows(main));break}const w=document.createElement('i');w.className='sk-win';w.setAttribute('aria-hidden','true');
  if(K==='sve'){const n=c.dataset.section||(c.getAttribute('href')||'').split('/')[1];if(S[n]&&n!=='sve'){c.style.setProperty('--sk-art',`url(/sekcije/${n}${small.matches?'-s':''}.webp)`);c.dataset.skc=n}}
- c.classList.add('sk-card');c.prepend(w)}}
+ const n=cutN++;w.style.setProperty('--sk-x',Math.round(8+84*rnd(n*1.7+3))+'%');w.style.setProperty('--sk-y',Math.round(14+62*rnd(n*2.9+8))+'%');c.classList.add('sk-card');c.prepend(w)}}
 let pend=false;const later=()=>{if(!pend){pend=true;requestAnimationFrame(()=>{pend=false;where()})}};
 function start(){const main=$('main');if(!main)return;stage.style.transition='none';setTimeout(()=>stage.style.transition='',900);main.parentNode.insertBefore(stage,main);const end=document.createElement('div');end.className='sk-end';end.setAttribute('aria-hidden','true');end.append(document.createElement('i'));end.style.setProperty('--sk-pos',A.f*100+'% '+A.h*100+'%');main.after(end);label();where();
  main.addEventListener('animationend',e=>{if(e.target===main)main.classList.remove('sk-turn')});
