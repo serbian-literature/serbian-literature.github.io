@@ -210,6 +210,12 @@ html.sk main .sk-win{visibility:hidden;transition:clip-path .65s var(--sk-ease),
 html.sk main.sk-many .sk-card{animation:none!important}
 /* the woven waiting pattern of the site, on paper */
 html.sl-wait #sl-loader{background:#f4ecda!important;--sl-thread:#c4401f!important;color:#231d17!important}
+html.sk.sl-wait,html.sk.sl-wait body{background:var(--sk-paper)!important}
+html.sk.sl-wait body>:is(header,.sk-stage):not(#sl-loader){visibility:visible!important}
+html.sk.sl-wait body>header:empty{min-height:104px}html.sk.sl-wait body>.development{display:none!important}
+html.sk.sl-wait #sl-loader{background:none!important;inset:0 0 auto!important;height:calc(100vh - var(--sk-low,60vh))!important;height:calc(100svh - var(--sk-low,60svh))!important;transform:translateY(var(--sk-low,60vh))!important;pointer-events:none}
+html.sk.sl-wait #sl-loader button{pointer-events:auto}
+html.sk body>main{transition:opacity .6s ease}html.sk.sl-wait body>main{opacity:0}
 html.sl-wait #sl-loader .sl-kilim::before{opacity:.3!important}
 
 /* one column for everything */
@@ -384,3 +390,9 @@ html:not(.sk):has(script[blocking]) body{animation:sk-wait 1.4s step-end both}@k
 .sk-text main .reader-head .reader-settings button.button:is(.primary,.active,[aria-pressed=true]){background-color:transparent!important;color:var(--sk-ink)!important}
 /* calm visitors still see the paintings arrive, without movement */
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:reduce){html.sk main:not(.sk-many) .sk-card{animation:sk-calm linear both!important;animation-timeline:view()!important;animation-range:entry 0% entry 80%!important}@keyframes sk-calm{from{opacity:.0}to{opacity:1}}}}
+
+/* храна у делима и текстолошки картон: иста мрежа као свуда */
+html.sk main .food-article{width:100%!important;max-width:none!important;margin-inline:0!important}html.sk main .food-intro{padding-bottom:26px}
+html.sk body>header:has(>#portal){width:100%!important;max-width:none!important;border:0}html.sk body>header>#portal{display:block;width:var(--sk-w);margin-inline:auto;font:400 13px/1.5 Lora,Georgia,serif;color:var(--sk-soft,#6b6257)}
+html.sk body>header:has(>#portal) button{border:0!important;background:none!important;color:inherit!important;padding:.35rem .1rem!important;margin-left:18px;font:400 15px/1.4 Lora,Georgia,serif;border-bottom:2px solid transparent!important}html.sk body>header:has(>#portal) button[aria-pressed=true]{color:#c4401f!important;border-bottom-color:#c4401f!important}
+@media(pointer:coarse){html.sk body>header:has(>#portal) button{min-height:44px;min-width:38px}}

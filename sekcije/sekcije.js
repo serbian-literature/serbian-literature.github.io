@@ -2,16 +2,16 @@
 /* Слика збирке стоји на црвеној линији; свака збирка је раставља и саставља на свој начин. */
 (()=>{
 const CW='https://commons.wikimedia.org/wiki/File:';
-// a: ширина/висина, h: где је хоризонт, f: средиште, d: исечци [x,y,ширина], c: слика и извор
+// t: колико се слика спушта кад је кадар широк; a: ширина/висина, h: где је хоризонт, f: средиште, d: исечци [x,y,ширина], c: слика и извор
 const S={
 acta:{a:2.6123,h:.4,f:.62,d:[[.80,.43,.2],[.30,.46,.2]],c:['Урош Предић · Изглед Београда, 1913.','Uroš Predić · View of Belgrade, 1913','Uro%C5%A1_Predi%C4%87_-_Izgled_Beograda_%28Panorama_Beograda%29%2C_Narodni_muzej_Srbije%2C_1913.jpg']},
 drama:{a:1.595,h:.64,f:.5,d:[[.34,.52,.26],[.66,.24,.3]],c:['Ђорђе Крстић · Бабакај, 1892.','Đorđe Krstić · Babakaj, 1892','%C4%90.Krsti%C4%87_Babakaj_1892.jpg']},
 epistulae:{a:1.5358,h:.44,f:.5,d:[[.24,.40,.26],[.76,.22,.3]],c:['Милан Миловановић · Цар Душанов мост на Вардару, 1907.','Milan Milovanović · Emperor Dušan’s Bridge on the Vardar, 1907','Milan_Milovanovi%C4%87_-_Du%C5%A1anov_most_%281907%29.jpg']},
 fabula:{a:1.4045,h:.63,f:.6,d:[[.55,.5,.24],[.16,.42,.26]],c:['Надежда Петровић · Београдско предграђе, 1908.','Nadežda Petrović · Belgrade Suburb, 1908','Nade%C5%BEda_Petrovi%C4%87_-_Belgrade_Suburb_-_Google_Art_Project.jpg']},
-gens:{a:1.4142,h:.415,f:.55,d:[[.42,.33,.24],[.62,.42,.24]],c:['Урош Предић · Косовка девојка, 1919.','Uroš Predić · Kosovo Maiden, 1919','Kosovo_Maiden%2C_Uro%C5%A1_Predi%C4%87%2C_1919.jpg']},
+gens:{a:1.4142,h:.415,t:.25,f:.55,d:[[.42,.33,.24],[.62,.42,.24]],c:['Урош Предић · Косовка девојка, 1919.','Uroš Predić · Kosovo Maiden, 1919','Kosovo_Maiden%2C_Uro%C5%A1_Predi%C4%87%2C_1919.jpg']},
 mediaevalia:{a:1.3057,h:.446,f:.5,d:[[.24,.28,.24],[.78,.28,.24]],c:['Мирослављево јеванђеље, око 1180.','Miroslav Gospel, c. 1180','Miroslav%27s_Gospel_WDL2363.jpg']},
-poesia:{a:1.8889,h:.37,b:.2,f:.45,d:[[.34,.17,.2],[.78,.3,.26]],c:['Марко Мурат · Дах дубровачког прољећа, 1903.','Marko Murat · A Breath of Spring in Dubrovnik, 1903','Dah_dubrovackog_proleca.jpg']},
-rhythmus:{a:1,h:.42,f:.6,d:[[.42,.6,.3],[.3,.3,.4]],c:['Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji,_1904.jpg']},
+poesia:{a:1.8889,h:.37,b:.2,t:.01,f:.45,d:[[.34,.17,.2],[.78,.3,.26]],c:['Марко Мурат · Дах дубровачког прољећа, 1903.','Marko Murat · A Breath of Spring in Dubrovnik, 1903','Dah_dubrovackog_proleca.jpg']},
+rhythmus:{a:1,h:.42,t:.5,f:.6,d:[[.42,.6,.3],[.3,.3,.4]],c:['Надежда Петровић · Жетва у Србији, 1904.','Nadežda Petrović · Harvest in Serbia, 1904','Nade%C5%BEda_Petrovi%C4%87_-_%C5%BDetva_u_Srbiji,_1904.jpg']},
 stilus:{a:1.4481,h:.55,f:.5,d:[[.36,.28,.28],[.7,.7,.3]],c:['Надежда Петровић · Јесен у Лоншану, 1911.','Nadežda Petrović · Autumn in Longchamp, 1911','Nade%C5%BEda_Petrovi%C4%87_-_Jesen_u_Longchampu%2C_1911.jpg']},
 theoria:{a:1.7102,h:.58,f:.5,d:[[.48,.3,.22],[.2,.6,.28]],c:['Ђорђе Крстић · Манастир Жича, 1881.','Đorđe Krstić · Žiča Monastery, 1881','%C4%90or%C4%91e_Krsti%C4%87_-_Manastir_%C5%BDi%C4%8Da,_1881.jpg']},
 vita:{a:1.4358,h:.365,f:.58,d:[[.6,.42,.24],[.2,.25,.28]],c:['Милан Миловановић · На обали код Хиландара, 1907.','Milan Milovanović · On the Coast near Hilandar, 1907','Milan_Milovanovi%C4%87_-_On_the_Coast_of_Hilandar_%281907%29.jpg']},
@@ -43,7 +43,7 @@ const NX=34,NY=13;
 function sortTiles(){const c=document.createElement('canvas');c.width=NX;c.height=NY;const g=c.getContext('2d',{willReadFrequently:true});const v=cover(1366,480);g.drawImage(img,-v.X/v.sc*img.width/A.a*0+0,0,img.width,img.height,0,0,NX,NY);let d;try{d=g.getImageData(0,0,NX,NY).data}catch{return}
  const l=[];for(let i=0;i<NX*NY;i++){const r=d[i*4],gg=d[i*4+1],b=d[i*4+2],mx=Math.max(r,gg,b),mn=Math.min(r,gg,b);let hu=0;if(mx!==mn){hu=mx===r?(gg-b)/(mx-mn):mx===gg?2+(b-r)/(mx-mn):4+(r-gg)/(mx-mn);hu=(hu*60+360)%360}l.push({i,k:Math.round(((hu+30)%360)/36)*1000+(r*.3+gg*.59+b*.11),v:[r,gg,b]})}
  const o=[...l].sort((a,b)=>a.k-b.k);tiles=[];o.forEach((e,n)=>{const cc=Math.floor(n/NY),rr=n%NY;tiles[e.i]={cx:cc,cy:rr,v:e.v}})}
-function cover(w,h){const hz=clamp(A.h,.38,.6),l=h*hz,s=Math.max(l/(h<170&&A.b?A.b:A.h),(h-l)/(1-(h<170&&A.b?A.b:A.h)),w/A.a)*(K==='poesia'?1.11:K==='theoria'?1.09:1),pw=s*A.a,x=clamp(w/2-A.f*pw,w-pw,0);return{L:l,sc:s,X:x,Y:l-(h<170&&A.b?A.b:A.h)*s}}
+function cover(w,h){const hz=clamp(A.h,.38,.6),l=h*hz,z=K==='poesia'?1.11:K==='theoria'?1.09:1;let b=h<170&&A.b?A.b:A.h;const s0=w/A.a*z,wide=A.t!==undefined&&h/s0<.92;if(wide)b=(A.t*(s0-h)+l)/s0;const s=wide?s0:Math.max(l/b,(h-l)/(1-b),w/A.a)*z,pw=s*A.a,x=clamp(w/2-A.f*pw,w-pw,0);return{L:l,sc:s,X:x,Y:l-b*s}}
 // исечак слике у координатама позорнице
 function bit(x,y,w,h,dx=x,dy=y,dw=w,dh=h,src=img){if(w<=0||h<=0||dw<=0||dh<=0)return;const f=src.height/sc;let sx=(x-X)*f,sy=(y-Y)*f,sw=w*f,sh=h*f;if(sx<0){dx+=-sx/sw*dw;dw+=sx/sw*dw;sw+=sx;sx=0}if(sy<0){dy+=-sy/sh*dh;dh+=sy/sh*dh;sh+=sy;sy=0}if(sx+sw>src.width){const o=sx+sw-src.width;dw-=o/sw*dw;sw-=o}if(sy+sh>src.height){const o=sy+sh-src.height;dh-=o/sh*dh;sh-=o}if(sw>0&&sh>0)G.drawImage(src,sx,sy,sw,sh,dx,dy,dw,dh)}
 const near=(x,r)=>m.on*Math.exp(-Math.pow((x-m.ax)/r,2));
@@ -104,11 +104,13 @@ function frame(now){if(slow&&now-last<38){requestAnimationFrame(frame);return}co
  if(img){q0=clamp((now-t0-120)/1700);q=calm.matches?1:out(q0);if(q0<1)busy=true}
  const tp=vis.height>120?clamp(scrollY/vis.height):0,dp=tp-p;p=Math.abs(dp)<.0006?tp:p+dp*(1-Math.exp(-dt/90));if(p!==tp)busy=true;
  const f=1-Math.exp(-dt/140),w=m.hot?1:0;if(Math.abs(w-m.on)>.003){m.on+=(w-m.on)*f;busy=true}else m.on=w;if(m.on>.003&&(Math.abs(m.x-m.ax)+Math.abs(m.y-m.ay)>.3)){m.ax+=(m.x-m.ax)*f;m.ay+=(m.y-m.ay)*f;busy=true}
- if(Math.abs(vis.height-H)>.5)busy=true;
+ if(Math.abs(vis.height-H)>.5){busy=true;low()}
  if(inview)draw(now);
  if(busy)idle=now;slow=!busy;
  if((busy||(live()&&now-idle<14000&&!calm.matches&&inview&&vis.height>120&&p<.7&&!document.hidden))&&inview||q0<1&&img)requestAnimationFrame(frame);else{run=false;slow=false}}
-function wake(){idle=performance.now();slow=false;if(!run){run=true;last=performance.now();requestAnimationFrame(frame)}}
+/* док збирка чека податке: заглавље и слика су већ ту, а тканица чека испод њих */
+const low=()=>{if(!root.classList.contains('sl-wait'))return;const h=$('body>header'),b=Math.max(0,h?h.getBoundingClientRect().bottom:0,stage.getBoundingClientRect().bottom);root.style.setProperty('--sk-low',Math.round(Math.min(b,innerHeight-90))+'px')};
+function wake(){low();idle=performance.now();slow=false;if(!run){run=true;last=performance.now();requestAnimationFrame(frame)}}
 stage.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=stage.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top;if(m.on<.02){m.ax=m.x;m.ay=m.y}m.hot=true;wake()});
 stage.addEventListener('pointerleave',()=>{m.hot=false;wake()});
 addEventListener('scroll',wake,{passive:true});addEventListener('resize',wake);document.addEventListener('visibilitychange',wake);stage.addEventListener('transitionend',wake);
