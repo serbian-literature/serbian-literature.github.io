@@ -670,7 +670,7 @@ html.sk.sk.sk.sk main .sk-froot label:has(>[type=checkbox]){display:flex!importa
 html.sk.sk.sk main #section-filters.sk-fo{width:100%!important;margin-inline:0!important;padding-inline:0!important;box-sizing:border-box;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 12px!important}
 }
 /* плоча алатки: јасне групе, права стања */
-html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box{width:min(476px,94vw)!important}
+@media(min-width:900px){html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box{width:min(476px,94vw)!important}}
 html.sk.sk.sk.sk.sk.sk.sk-al .sk-al-box .sk-al-slot{padding:16px 0!important;border:0!important}
 html.sk.sk.sk.sk.sk.sk.sk-al .sk-al-box .sk-al-slot+.sk-al-slot{border-top:1.5px solid var(--sk-red)!important}
 html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(.reader-settings:not(:has(label)),.readtools,.tabs,.actions,.sl-reader-controls,.sl-study-actions,.med-version-controls,.reader-facsimile,.source-list,.sl-search-controls){display:flex!important;flex-wrap:wrap!important;gap:0!important;margin:0 0 12px!important;padding:0 1px 1px 0!important}
@@ -690,10 +690,6 @@ html.sk.sk.sk-al .sk-al-box summary::after{content:""!important;position:absolut
 html.sk.sk.sk-al .sk-al-box details[open]>summary::after{transform:translateY(4px) rotate(225deg)}
 html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(small,.sl-page-reason,.sl-reader-status,.df-translation-note){font:400 13.5px/1.5 Lora,Georgia,serif!important;color:var(--sk-muted)!important}
 html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot label:has(select){display:grid!important;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px}
-/* брза пречица за језик: траке са ивице, у боји збирке */
-@media(min-width:900px){html.sk.sk.sk.sk.sk-al.sk-text .reading-margin{right:0!important;left:auto!important;display:grid!important;gap:4px!important;width:auto!important;padding:0!important;margin:0!important;background:none!important;border:0!important;justify-items:end;z-index:5}
-html.sk.sk.sk.sk.sk-al.sk-text .reading-margin>:is(button,a){box-sizing:border-box;display:grid!important;place-items:center;width:44px!important;height:40px!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;background:color-mix(in srgb,var(--sk-tone) 86%,#000)!important;color:#fbf6e9!important;font:500 13px/1 Lora,Georgia,serif!important;transition:width .4s var(--sk-ease)}
-html.sk.sk.sk.sk.sk-al.sk-text .reading-margin>:is(button,a):is(:hover,:focus-visible,.active,[aria-pressed=true]){width:58px!important}}
 /* драма: празна трака између увода и текста */
 html.sk.sk.sk.sk.sk-al.sk-text[data-sk=drama] main #df-dossier,html.sk.sk.sk.sk.sk-al.sk-text[data-sk=drama] main .ph-summary{margin-bottom:0!important;border-bottom:0!important}
 html.sk.sk.sk.sk.sk-al.sk-text:is([data-sk=drama],[data-sk=vita],[data-sk=fabula]) main #reader{margin-top:10px!important;padding-top:0!important}
@@ -720,7 +716,7 @@ html.sk.sk.sk main .sk-chart>.barrow{min-height:var(--rr)!important;height:var(-
 html.sk.sk.sk main .sk-chart>.barrow>strong{font:600 26px/1 Cormorant,Georgia,serif!important;font-variant-numeric:lining-nums tabular-nums!important}
 html.sk.sk.sk main .sk-chart>.barrow>span:last-child{font-size:26px!important}
 html.sk.sk.sk main .sk-chart .bar-track{position:relative;height:calc(var(--rr) - 3px)!important;overflow:hidden!important}
-html.sk.sk.sk main .sk-chart .bar-track::before{content:"";position:absolute;inset:0;background:var(--sk-art) var(--bx) var(--by)/var(--bs) auto no-repeat;opacity:.13;filter:saturate(.5)}
+html.sk.sk.sk main .sk-chart .bar-track::before{content:"";position:absolute;inset:0;background:var(--sk-art) var(--bx) var(--by)/var(--bs) auto no-repeat;opacity:.08;filter:saturate(.6)}
 html.sk.sk.sk main .sk-chart .bar{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-width:0!important;border:0!important;animation:none!important;filter:saturate(1.2) brightness(1.08)!important;background:var(--sk-art) var(--bx) var(--by)/var(--bs) auto no-repeat!important;clip-path:inset(0 100% 0 0);transition:clip-path 1.2s var(--sk-ease) calc(var(--i)*38ms),filter .3s}
 html.sk.sk.sk main .sk-chart.sk-in .bar{clip-path:inset(0 min(calc(100% - var(--w)),calc(100% - 3px)) 0 0)}
 html.sk.sk.sk main .sk-chart .bar-track::after{content:"";position:absolute;top:0;bottom:0;left:max(var(--w),3px);width:2px;margin-left:-2px;background:var(--sk-red);opacity:0;transition:opacity .5s calc(var(--i)*38ms + .9s)}
@@ -728,7 +724,7 @@ html.sk.sk.sk main .sk-chart.sk-in .bar-track::after{opacity:1}
 html.sk.sk.sk main .sk-chart>.barrow:hover .bar-track::before{opacity:.42}
 html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card{--sk-h:58px}
 html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card>span{font:600 20px/1.1 Cormorant,Georgia,serif!important}
-html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card.active{--sk-h:84px}html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card.active>span{color:var(--sk-red)!important}
+html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card.active{--sk-h:58px}html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card.active>span{color:var(--sk-red)!important}
 @media(max-width:760px){html.sk.sk.sk main .sk-chart{--rr:40px}html.sk.sk.sk main .sk-chart>.barrow>:is(strong,span:last-child){font-size:21px!important}html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card,html.sk.sk.sk[data-sk=rhythmus] main .analysis-card.sk-card.active{--sk-h:44px}}
 @media(prefers-reduced-motion:reduce){html.sk main .sk-chart .bar,html.sk body>header nav,.sk-mb i{transition:none!important}}
 html.sk.sk.sk[data-sk=gens] body>header nav summary::after{content:none!important}
@@ -736,3 +732,10 @@ html.sk.sk.sk[data-sk=gens] body>header nav summary::after{content:none!importan
 html.sk.sk.sk main .sk-froot:has(>button#reset,>button.reset,>button[type=reset])+.sl-reset-filters,html.sk.sk.sk main .sk-froot~.sl-reset-filters.sk-two{display:none!important}
 @media(max-width:760px){html.sk.sk.sk main .sk-chart{padding-inline:0!important}html.sk.sk.sk main .sk-chart>.barrow{display:grid!important;grid-template-columns:34px minmax(0,1fr) 70px!important;gap:8px!important;padding-inline:0!important}html.sk.sk.sk main .sk-chart .bar-track::before{opacity:.2}}
 @media(max-width:1100px){html.sk.sk.sk[data-sk=gens] body>header nav summary::before{content:none!important}}
+/* исечци су оштри: слика се не увећава преко своје величине */
+html.sk.sk.sk main .sk-card:not(.author,.author-card,.character-card)>.sk-win{background-size:auto,auto max(106%,600px)}
+html.sk.sk.sk main .sk-card.sk-card:is(.author,.author-card,.character-card)>.sk-win{background-size:auto,auto max(106%,420px)}
+html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=acta]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/acta.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=drama]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/drama.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=epistulae]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/epistulae.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=fabula]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/fabula.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=gens]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/gens.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=mediaevalia]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/mediaevalia.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=poesia]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/poesia.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=stilus]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/stilus.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=theoria]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/theoria.webp)!important}html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=vita]:is(:nth-child(14n+1),:nth-child(14n+10)){--sk-art:url(/sekcije/vita.webp)!important}
+html.sk.sk.sk.sk[data-sk=sve] main #results>.sk-card:is(:nth-child(14n+1),:nth-child(14n+10))>.sk-win{background-size:auto,auto max(106%,720px)}
+html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot label:has(select){flex:1 0 100%!important;grid-template-columns:minmax(120px,auto) minmax(0,1fr)!important}
+html.sk.sk.sk.sk .sl-back-top{width:44px!important;height:44px!important;box-sizing:border-box!important;padding:0 0 0 16px!important;right:0!important;font-size:16px!important;line-height:44px!important;overflow:hidden!important;white-space:nowrap!important;text-align:left!important;letter-spacing:14px!important}
