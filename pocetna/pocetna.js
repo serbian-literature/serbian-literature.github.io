@@ -32,7 +32,7 @@ function measure(){
  {const ch=cover.offsetHeight,top=phone?26:30,pad=phone?22:clamp(H*.03,14,30),A=Math.max(low?60:120,(H-top-pad-ch-(phone?22:clamp(H*.035,16,34)))/(up+dn));const L=top+up*A;cover.style.top=L+dn*A+pad+'px';S.push(base(L,A,uneven,{boost:phone?2.6:1.9}))}
  {const th=story.offsetHeight,free=H-th,d=phone?clamp(free*.17,26,90):H*.155,u=phone?clamp(free*.24,46,130):H*.2,L=(phone?30:H*.085)+u;story.style.top=L+d+Math.max(24,(H-L-d-th)*.42)+'px';const s=base(L,1,uneven.map(()=>1),{boost:1.4});s.up=hs.map(()=>u);s.dn=hs.map(()=>d);S.push(s)}
  arts=$$('.corpus-group',corpus);
- GROUPS.forEach((G,n)=>{const cap=arts[n]&&arts[n].lastElementChild,th=cap?cap.offsetHeight:150,top=low?50:phone?(H<580?66:78):clamp(H*.115,64,100),closed=phone?4:Math.max(7,W*.0062);
+ GROUPS.forEach((G,n)=>{const cap=arts[n]&&arts[n].lastElementChild,th=cap?cap.offsetHeight:150,hd0=corpus.firstElementChild,top=low?50:phone?(H<580?66:78):Math.max(clamp(H*.115,64,100),hd0.offsetTop+hd0.offsetHeight+26),closed=phone?4:Math.max(7,W*.0062);
   const hu=Math.max(...G.map(k=>M[k].h)),hd=Math.max(...G.map(k=>1-M[k].h)),A=Math.max(low?80:phone?104:140,Math.min((H-top-th-ic*.62-(low?10:phone?16:clamp(H*.045,18,42)))/(hu+hd),phone?W*1.05:H*.62)),L=top+hu*A,maxd=hd*A;
   if(arts[n])arts[n].style.setProperty('--cap',L+maxd+ic*(phone?.62:.6)+'px');
   const openW=(W-(N-G.length)*closed)/G.length,s=base(L,A,IDS.map(k=>G.includes(k)?openW/W:closed/W),{boost:0,open:G});
