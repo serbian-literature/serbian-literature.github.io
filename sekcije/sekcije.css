@@ -407,7 +407,7 @@ html.sk.sk.sk-text main .sl-reader-tools~:is(.spread.single,.provenance){max-wid
 html.sk.sk.sk-text.sl-reader-dark main .sl-reader-tools{border-left:0!important}
 html.sk.sk.sk-text main .sl-reader-tools .sl-search-ui,html.sk.sk.sk-text main .sl-reader-tools .sl-search-ui form{display:flex;flex-wrap:wrap;gap:6px 4px}html.sk.sk.sk-text main .sl-reader-tools .sl-search-ui[hidden]{display:none}html.sk.sk.sk-text main .sl-reader-tools .sl-search-ui :is(input[type=search],input[type=text],input:not([type]),label:has(input)){flex:1 0 100%;width:100%!important;min-width:0;box-sizing:border-box}
 }
-@media(min-width:761px){.sk-text main .sl-reader-content .verse{font-size:calc(var(--sl-reader-base,18px)*1.24)}}
+@media(min-width:761px){.sk-text main .sl-reader-content .verse{font-size:calc(var(--sl-reader-base,15px)*1.54);line-height:1.62}}
 /* телефон: све алатке у једном реду, стрелица у углу */
 @media(max-width:760px){
 html.sk.sk.sk-text main .sl-reader-tools:not(:has(>:is(details[open],.sl-search-ui:not([hidden]),.sl-dictionary-panel:not([hidden]),.sl-epub-choices:not([hidden])))){flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;mask:linear-gradient(90deg,#000 90%,transparent)}
@@ -424,3 +424,27 @@ html.sk{--sk-muted:#5a4e40}
 html.sk main .sk-card>.sl-save-control{translate:0 50px}html.sk main .df-work-card>.df-bookmark{translate:0 51px}}
 @media(max-width:760px){html.sk main .sk-card{--sk-h:52px}html.sk main .sk-card:is(.author,.character-card,.author-card){--sk-h:26px}html.sk main .author.sk-card{padding-top:38px!important}html.sk main .author .photo{top:38px}}
 html.sk[data-sk=sve] main .sk-card :is(small,.meta,.small,.muted){font-size:max(14px,1em)}
+
+/* стих је главни: напомена о извору се стишава */
+html.sk.sk-text main .verse-title strong{font-weight:400!important;color:var(--sk-muted)!important}
+/* аутори: сваки има свој размак и свој крупни или широки кадар */
+@media(min-width:761px){html.sk.sk main .sk-card:is(.author,.character-card,.author-card){--sk-h:46px}html.sk.sk main .author.sk-card{padding-top:58px!important}html.sk.sk main .author .photo{top:58px}}
+html.sk.sk main .sk-card:is(.author,.author-card):nth-child(3n+1)>.sk-win{background-size:auto,auto max(135%,250px)}
+html.sk.sk main .sk-card:is(.author,.author-card):nth-child(3n+2)>.sk-win{background-size:auto,auto max(220%,430px)}
+html.sk.sk main .sk-card:is(.author,.author-card):nth-child(3n)>.sk-win{background-size:auto,auto max(400%,820px)}
+/* телефон: знак и језици у првом реду, мени у другом */
+@media(max-width:760px){
+html.sk:not([data-sk=poesia],[data-sk=theoria]) body>header.shell,html.sk body>header>:is(.shell:not(.portal-return):not(.masthead),.nav,.navwrap):has(>nav){display:flex!important;flex-wrap:wrap!important;align-items:center;gap:8px 8px!important}
+html.sk body>header.shell>nav,html.sk body>header>:is(.shell:not(.portal-return):not(.masthead),.nav,.navwrap)>nav{order:5!important;flex:1 0 100%!important}
+html.sk body>header.shell>.brand,html.sk body>header>:is(.shell,.nav,.navwrap)>.brand{flex:0 1 auto;min-width:0;margin-right:auto!important}
+html.sk[data-sk=sve] body>header.shell>.brand,html.sk[data-sk=sve] body>header>.shell>.brand{font-size:15px!important;gap:8px!important;white-space:nowrap}
+html.sk body>header :is(#languages,.languages,.langs,#lang){order:3;margin:0!important;flex:none}
+html.sk body>header :is(#languages,.languages,.langs,#lang) button{padding-inline:6px!important}
+html.sk[data-sk=gens] body>header nav{gap:2px 15px!important;justify-content:flex-start!important}html.sk[data-sk=gens] body>header nav :is(a,summary){font-size:14px!important}
+html.sk[data-sk=sve] body>header>nav:has(>.langs){flex-wrap:wrap!important;overflow:visible!important;mask:none!important;gap:4px 16px!important}
+html.sk[data-sk=sve] body>header>nav>.langs{order:1!important;flex:1 0 calc(100% - 64px)!important;justify-content:flex-end}
+html.sk[data-sk=sve] body>header>nav:has(>.langs)>a:not(:first-child){order:2}
+.sk-text main :is(.reader-actions,.reader-actions .actions,.actions,.card-summary){justify-content:flex-start!important}
+.sk-text main .card-summary>*{justify-self:start!important;margin-left:0!important}
+}
+@media(max-width:760px){html.sk[data-sk=sve] body>header .langs{gap:0!important}html.sk[data-sk=sve] body>header .langs button{width:auto!important;min-width:0!important;padding-inline:8px!important}html.sk[data-sk=sve] body>header>.shell.toolbar{padding-top:10px!important;padding-bottom:6px!important}}
