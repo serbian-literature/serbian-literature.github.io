@@ -448,3 +448,32 @@ html.sk[data-sk=sve] body>header>nav:has(>.langs)>a:not(:first-child){order:2}
 .sk-text main .card-summary>*{justify-self:start!important;margin-left:0!important}
 }
 @media(max-width:760px){html.sk[data-sk=sve] body>header .langs{gap:0!important}html.sk[data-sk=sve] body>header .langs button{width:auto!important;min-width:0!important;padding-inline:8px!important}html.sk[data-sk=sve] body>header>.shell.toolbar{padding-top:10px!important;padding-bottom:6px!important}}
+
+/* једанаест облика: свака збирка слаже слику и наслов на свој начин */
+@media(min-width:900px){
+.sk-own.sk-home{--sk-st:min(62svh,680px,calc(100svh - 300px));--sk-lap:0px}
+.sk-own.sk-home .sk-stage{height:var(--sk-st)}
+.sk-own.sk-home .sk-stage .sk-credit{left:auto;right:12px;bottom:auto;top:10px;background:var(--sk-paper)}
+.sk-own.sk-home:is([data-sk=acta],[data-sk=drama],[data-sk=epistulae],[data-sk=mediaevalia],[data-sk=theoria],[data-sk=vita]) .sk-stage{position:relative;top:auto}
+.sk-own.sk-home:is([data-sk=acta],[data-sk=drama],[data-sk=epistulae],[data-sk=mediaevalia],[data-sk=theoria],[data-sk=vita]) body>main{margin-top:calc(-1*var(--sk-lap))!important;background:linear-gradient(transparent 0 var(--sk-lap),var(--sk-paper) var(--sk-lap))!important;border-image:linear-gradient(transparent 0 var(--sk-lap),var(--sk-paper) var(--sk-lap)) fill 0//0 100vw;pointer-events:none}
+.sk-own.sk-home:is([data-sk=acta],[data-sk=drama],[data-sk=epistulae],[data-sk=mediaevalia],[data-sk=theoria],[data-sk=vita]) body>main>*{pointer-events:auto}
+.sk-own.sk-home:is([data-sk=acta],[data-sk=drama],[data-sk=epistulae],[data-sk=mediaevalia],[data-sk=theoria],[data-sk=vita]) main .sk-hero{pointer-events:none}
+.sk-own.sk-home main .sk-hero :is(h1,p,a,button,figure){pointer-events:auto}
+.sk-own.sk-home:is([data-sk=acta],[data-sk=drama],[data-sk=epistulae],[data-sk=mediaevalia],[data-sk=theoria],[data-sk=vita]) body>main::before{display:none!important}
+.sk-own.sk-home[data-sk=acta]{--sk-st:min(76svh,820px);--sk-lap:calc(var(--sk-st)*.45)}
+.sk-own.sk-home[data-sk=drama]{--sk-st:calc(100svh - 96px);--sk-lap:clamp(270px,36svh,360px)}
+.sk-own.sk-home[data-sk=epistulae]{--sk-st:min(78svh,820px);--sk-lap:calc(var(--sk-st)*.55)}
+.sk-own.sk-home[data-sk=mediaevalia]{--sk-st:min(78svh,820px);--sk-lap:calc(var(--sk-st)*.52)}
+.sk-own.sk-home[data-sk=theoria]{--sk-st:min(76svh,800px);--sk-lap:calc(var(--sk-st)*.42)}
+.sk-own.sk-home[data-sk=vita]{--sk-st:min(76svh,800px);--sk-lap:calc(var(--sk-st)*.58)}
+.sk-own.sk-home[data-sk=drama] main .sk-hero :is(h1,.sl-opening-description,.description,.lede,.intro){color:#f4ecda!important}
+.sk-own.sk-home[data-sk=drama] .sk-stage .sk-credit{background:none;color:#e9dcc0}
+
+.sk-own.sk-home[data-sk=epistulae] main .sk-hero figure{margin-top:clamp(190px,30svh,300px)!important}
+.sk-own.sk-home[data-sk=epistulae] main .sk-hero figure img{max-height:min(30svh,270px)!important}
+.sk-own.sk-home[data-sk=acta] main .sk-hero figure{margin-top:0!important}
+.sk-own.sk-home[data-sk=theoria] main .sk-hero figure{margin-top:clamp(60px,12svh,120px)!important}
+.sk-own.sk-home[data-sk=drama] main .sk-hero figure{margin-top:clamp(20px,5svh,60px)!important}
+.sk-own.sk-home[data-sk=drama] main .sk-hero figure img{max-height:min(38svh,330px)!important}
+}
+@media(min-width:900px){.sk-own.sk-home[data-sk=vita] main .sk-hero .strip{margin-top:clamp(230px,33svh,310px)!important;outline:6px solid var(--sk-paper);z-index:3}}
