@@ -193,3 +193,23 @@ let p=0;const later=()=>{if(!p){p=1;requestAnimationFrame(()=>{p=0;go()})}};
 new MutationObserver(ms=>{if(ms.some(m=>m.attributeName==='lang'))$$('.sk-al-btn.fil>span').forEach(s=>{if(s.textContent!==say('f'))s.textContent=say('f')});later()}).observe(root,{attributes:true,attributeFilter:['lang','class']});
 const start=()=>{const m=$('main');if(!m)return;go();new MutationObserver(later).observe(m,{childList:true,subtree:true})};
 document.readyState==='loading'?document.addEventListener('DOMContentLoaded',start):start()})();
+/* један мени на телефону за све збирке; графикон као једна слика */
+(()=>{const root=document.documentElement;if(!root.classList.contains('sk'))return;const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+const own=root.dataset.sk!=='sve',M=()=>root.lang==='en'?'Menu':/lat/i.test(root.lang)?'Meni':'Мени';
+let mb=null;const shut=f=>{if(!root.classList.contains('sk-mo'))return;root.classList.remove('sk-mo');mb&&mb.setAttribute('aria-expanded','false');if(f&&mb)mb.focus()};
+function menu(){const h=$('body>header'),nav=h&&$('nav',h),row=nav&&nav.parentElement;if(!row||!$('.brand',row))return;if(!nav.id)nav.id='sk-nav';
+ if(!mb){mb=document.createElement('button');mb.type='button';mb.className='sk-mb';mb.setAttribute('aria-expanded','false');mb.append(...[0,1,2].map(()=>document.createElement('i')));mb.onclick=()=>{const o=!root.classList.contains('sk-mo');root.classList.toggle('sk-mo',o);mb.setAttribute('aria-expanded',o)}}
+ if(mb.parentElement!==row)row.append(mb);mb.setAttribute('aria-controls',nav.id);const l=M();if(mb.getAttribute('aria-label')!==l)mb.setAttribute('aria-label',l)}
+if(own){addEventListener('click',e=>{if(e.target.closest('body>header nav a')||!e.target.closest('body>header'))shut()});addEventListener('keydown',e=>{if(e.key==='Escape')shut(1)})}
+/* графикон */
+let art=0;const u=getComputedStyle(root).getPropertyValue('--sk-art').match(/url\(["']?([^"')]+)/);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('sk-in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+function chart(){const main=$('main');if(!main)return;for(const r of $$('.sk-froot~.sl-reset-filters',main)){const f=$$('.sk-froot',main).find(e=>e.parentElement===r.parentElement),two=!!f&&$$('button',f).some(b=>b.textContent.trim()===r.textContent.trim());if(r.classList.contains('sk-two')!==two)r.classList.toggle('sk-two',two)}const ps=new Set($$('.barrow',main).map(e=>e.parentElement));if(!ps.size)return;
+ if(!art){if(u&&art===0){art=null;const i=new Image;i.onload=()=>{art=i.naturalWidth/i.naturalHeight;chart()};i.src=u[1]}return}
+ for(const c of ps){const rows=$$(':scope>.barrow',c).filter(r=>$('.bar-track>.bar',r)&&$$('.bar',r).length===1);if(rows.length<5||rows.length>60)continue;
+  if(!c.classList.contains('sk-chart')){c.classList.add('sk-chart');io.observe(c)}
+  const t0=$('.bar-track',rows[0]).getBoundingClientRect(),W=t0.width,tn=$('.bar-track',rows.at(-1)).getBoundingClientRect(),H=tn.bottom-t0.top;if(!W)continue;const h=Math.max(W/art,H),w=h*art,bx=(W-w)/2,oy=(H-h)*.62;
+  rows.forEach((r,i)=>{const t=$('.bar-track',r),b=$('.bar',t),s=t.style,y=t.getBoundingClientRect().top-t0.top;s.setProperty('--w',b.style.width||'0%');s.setProperty('--i',Math.min(i,24));s.setProperty('--bs',w.toFixed(1)+'px');s.setProperty('--bx',bx.toFixed(1)+'px');s.setProperty('--by',(oy-y).toFixed(1)+'px')})}}
+let p=0;const later=()=>{if(!p){p=1;requestAnimationFrame(()=>{p=0;if(own)menu();chart()})}};
+const start=()=>{later();const h=$('body>header'),m=$('main');const o=new MutationObserver(later);if(h&&own)o.observe(h,{childList:true,subtree:true});if(m)o.observe(m,{childList:true,subtree:true});new MutationObserver(later).observe(root,{attributes:true,attributeFilter:['lang']});addEventListener('resize',later)};
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',start):start()})();
