@@ -147,3 +147,49 @@ function start(){const main=$('main');if(!main)return;stage.style.transition='no
  addEventListener('hashchange',later);wake()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+/* алати читача и филтери стоје иза по једног дугмета; ништа се не уклања, само премешта у плочу */
+(()=>{const root=document.documentElement;if(!root.classList.contains('sk'))return;const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+const el=(t,c)=>{const e=document.createElement(t);e.className=c;return e};
+const T={f:{cyr:'Филтери',lat:'Filteri',en:'Filters'},r:{cyr:'Подешавања читања',lat:'Podešavanja čitanja',en:'Reading preferences'},x:{cyr:'Затвори',lat:'Zatvori',en:'Close'}},say=k=>T[k][root.lang==='en'?'en':/lat/i.test(root.lang)?'lat':'cyr'];
+const small=matchMedia('(max-width:899px)');
+let btn=null,box=null,fopen=false;
+const button=(label,cls)=>{const b=el('button','sk-al-btn '+cls),a=el('i','sk-al-art'),s=el('span','');b.type='button';b.setAttribute('aria-expanded','false');a.setAttribute('aria-hidden','true');s.textContent=label;b.append(a,s);return b};
+function shut(back){if(!btn)return;btn.setAttribute('aria-expanded','false');root.classList.remove('sk-open');if(back)btn.focus()}
+/* читач: редослед у плочи */
+const PARTS=['.reader-settings,.readtools,.drama-translation,.tabs,.med-version-controls','#reader>.tools>:not(#part,.sl-origin-toggle)','.sl-reader-tools','.reader-actions,.actions','.verse-title,.reader-head .card-summary>button,.reader-facsimile,.source-list'];
+function reader(main){const t=$('.sl-reader-tools',main)||($('#reader>.tools',main)&&$('#reader',main));if(!t&&!btn)return;
+ const body=$$('.sl-reader-content,.spread,#reader>article,#reader',main).find(e=>!e.closest('.sk-al-box'));
+ if(!body||!root.classList.contains('sk-text')){if(btn&&!btn.isConnected){btn=box=null;root.classList.remove('sk-al','sk-open')}return}
+ if(!btn||!btn.isConnected){if(!t)return;const old=$$('.sk-al-box.cita',main),ob=$$('.sk-al-btn.cita',main);root.classList.remove('sk-open');
+  btn=button($('.sl-reader-tools',main)?.getAttribute('aria-label')||say('r'),'cita');box=el('div','sk-al-box cita');box.id='sk-al-cita';box.setAttribute('role','group');box.setAttribute('aria-label',btn.textContent);btn.setAttribute('aria-controls',box.id);
+  const x=el('button','sk-al-x'),art=el('i','sk-al-top');x.type='button';x.textContent='×';x.setAttribute('aria-label',say('x'));x.onclick=()=>shut(1);art.setAttribute('aria-hidden','true');box.append(x,art);PARTS.forEach(()=>box.append(el('div','sk-al-slot')));old.forEach(o=>{$$('.sk-al-slot',o).forEach((q,i)=>$$('.sk-al-slot',box)[i].append(...q.children));o.remove()});ob.forEach(o=>o.remove());
+  btn.onclick=()=>{const o=btn.getAttribute('aria-expanded')!=='true';btn.setAttribute('aria-expanded',o);root.classList.toggle('sk-open',o)};
+  const wide=(t.isConnected&&t.closest('.wrap'))||$('.wrap.reader',main)||main;$$('.sk-page').forEach(e=>e.classList.remove('sk-page'));if(!$('.reader>aside+article',main))wide.classList.add('sk-page');wide.prepend(btn,box);root.classList.add('sk-al')}
+ const slots=$$('.sk-al-slot',box),first=$('.verse,.pane,article',body)||body;
+ PARTS.forEach((q,i)=>{let n=$$(q,main).filter(e=>!e.closest('.sk-al-box')&&!e.parentElement.closest('.sl-reader-tools,dialog,.critical-notes-card')&&(e.matches('.verse-title')||first.compareDocumentPosition(e)&2));n=n.filter(e=>!n.some(o=>o!==e&&o.contains(e)));if(!n.length)return;
+  /* читач је сам обновио своје контроле: старе одлазе, нове долазе */
+  const key=e=>e.id||String(e.className).split(' ')[0];const ks=n.map(key);[...slots[i].children].forEach(o=>{if(ks.includes(key(o)))o.remove()});slots[i].append(...n)});
+ slots.forEach(s=>{const h=!s.childElementCount;if(s.hidden!==h)s.hidden=h});
+ /* што није текст, а стоји испред њега, иде испод текста */
+ const top=btn.parentElement,kids=[...top.children],bi=kids.findIndex(e=>e===body||e.contains(body)&&!e.contains(btn));let any=0;
+ kids.forEach((e,i)=>{if(i<bi&&e.matches('details,.df-related,#drama-character-network')){e.classList.add('sk-after');any=1}});
+ top.classList.toggle('sk-flow',!!any);if(any)kids.forEach((e,i)=>{e.style.order=e.classList.contains('sk-after')?1:i>bi?2:0})}
+/* филтери */
+const FR='.filterbox,.df-controls,main .controls,main>form.tools,.home-catalogue-form,main>.filters,#filters';
+function filters(main){if(root.classList.contains('sk-text'))return;for(const r of $$(FR,main)){if(r.closest('.sl-reader-tools,.sk-al-box')||r.parentElement.closest('.sk-froot')||$(':scope>.sk-al-btn',r))continue;const all=r.matches('.filters');if($$('select',r).length<2||(!all&&!$('input:not([type=checkbox])',r)))continue;
+  let keep=null;for(const c of [...r.children]){const has=c.matches('input:not([type=checkbox])')||$('input:not([type=checkbox])',c),sel=c.matches('select')||$('select',c);if(!all&&!keep&&has&&(!sel||c.matches('.home-query'))){keep=c;c.classList.add('sk-keep')}else c.classList.add('sk-f')}
+  const more=r.closest('.collection-line')?$$('.theoria-phil-filters',main):r.id==='filters'?$$('#section-filters',main):[];
+  r.classList.add('sk-froot');more.forEach(e=>e.classList.add('sk-fx'));
+  if(r.id==='filters')more.forEach(e=>{if(r.nextElementSibling!==e)r.after(e)});
+  const b=button(say('f'),'fil'),set=()=>{b.setAttribute('aria-expanded',fopen);r.classList.toggle('sk-fo',fopen);more.forEach(e=>e.classList.toggle('sk-fo',fopen))};b.onclick=()=>{fopen=!fopen;set()};keep?keep.after(b):r.prepend(b);set()}
+ const d=$('main details:has(>.filters)');if(d&&!d.dataset.sk){d.dataset.sk=1;d.open=false}}
+function late(main){for(const c of $$('.sk-froot>:not(.sk-f,.sk-keep,.sk-al-btn)',main))c.classList.add('sk-f');
+ for(const q of $$('#section-filters button',main)){if(q.style.getPropertyValue('--al'))continue;const n=q.textContent.trim().split(' ')[0].toLowerCase();if(/^(acta|drama|epistulae|fabula|gens|mediaevalia|poesia|rhythmus|stilus|theoria|vita)$/.test(n))q.style.setProperty('--al',`url(/sekcije/${n}-s.webp)`)}}
+function go(){const main=$('main');if(!main)return;reader(main);filters(main);late(main)}
+let ly=scrollY;addEventListener('scroll',()=>{if(!btn)return;const y=scrollY,d=y-ly;if(Math.abs(d)<6)return;ly=y;btn.classList.toggle('sk-far',small.matches&&y>420&&d<0)},{passive:true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&root.classList.contains('sk-open'))shut(1)});
+addEventListener('pointerdown',e=>{if(root.classList.contains('sk-open')&&!e.target.closest('.sk-al-btn,.sk-al-box,dialog,[role=dialog]'))shut()});
+let p=0;const later=()=>{if(!p){p=1;requestAnimationFrame(()=>{p=0;go()})}};
+new MutationObserver(ms=>{if(ms.some(m=>m.attributeName==='lang'))$$('.sk-al-btn.fil>span').forEach(s=>{if(s.textContent!==say('f'))s.textContent=say('f')});later()}).observe(root,{attributes:true,attributeFilter:['lang','class']});
+const start=()=>{const m=$('main');if(!m)return;go();new MutationObserver(later).observe(m,{childList:true,subtree:true})};
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',start):start()})();

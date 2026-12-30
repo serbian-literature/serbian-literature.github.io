@@ -477,3 +477,136 @@ html.sk[data-sk=sve] body>header>nav:has(>.langs)>a:not(:first-child){order:2}
 .sk-own.sk-home[data-sk=drama] main .sk-hero figure img{max-height:min(38svh,330px)!important}
 }
 @media(min-width:900px){.sk-own.sk-home[data-sk=vita] main .sk-hero .strip{margin-top:clamp(230px,33svh,310px)!important;outline:6px solid var(--sk-paper);z-index:3}}
+/* ---- алатке ---- */
+.sk-al-btn{appearance:none;border:0;background:none;padding:0;cursor:pointer;color:var(--sk-ink);font:400 15px/1.25 Lora,Georgia,serif;text-align:left}
+.sk-al-btn:focus-visible{outline:2px solid var(--sk-red);outline-offset:4px}
+.sk-al-art{display:block;background:var(--sk-art) 58% 34%/900px auto no-repeat;transition:height .7s var(--sk-ease),background-position .9s var(--sk-ease)}
+/* читач */
+html.sk.sk-al.sk-text .sk-stage{height:clamp(150px,23svh,220px)}
+html.sk.sk-al main .sk-al-btn.cita{position:sticky;top:0;z-index:6;float:right;width:104px;margin:-86px 0 0 0!important;height:auto}
+.sk-al-btn.cita .sk-al-art{height:150px;outline:5px solid var(--sk-paper);border-bottom:1.5px solid var(--sk-red);background-size:620px auto;background-position:56% 40%}
+.sk-al-btn.cita:is(:hover,[aria-expanded=true]) .sk-al-art{height:172px;background-position:70% 30%}
+.sk-al-btn.cita span{display:block;padding:12px 0 6px}
+html.sk.sk-al.sk-text main .reader-head{display:block!important;padding:0!important;margin:0!important;border:0!important;width:auto!important}
+html.sk.sk-al.sk-text main .reader-head h1{font-size:clamp(46px,6.1vw,92px)!important;line-height:.95!important;letter-spacing:-.03em!important;margin:6px 0 16px -.03em!important;max-width:16ch!important;text-wrap:balance}
+html.sk.sk-al.sk-text main .reader-head .lede{font-size:17px!important;line-height:1.5!important;margin:0!important}
+html.sk.sk.sk-al.sk-text main .reader:not(.sk-page){border:0!important;padding:0!important;margin:34px 0 0!important;background:none!important;width:auto!important}
+html.sk.sk.sk-al.sk-text main .verse-column{padding:0!important;margin:0!important;max-width:none!important;border:0!important;width:auto!important}
+html.sk.sk.sk-al.sk-text main .verse-column .stanza{margin-left:0!important;margin-right:0!important;padding-left:0!important;max-width:44rem!important}
+@media(min-width:900px){html.sk.sk-al.sk-text main>.back{position:absolute;margin-top:18px}html.sk.sk-al.sk-text main{position:relative;padding-top:26px!important}
+html.sk.sk.sk-al.sk-text main .verse{font-size:clamp(24px,1.95vw,30px)!important;line-height:1.56!important}}
+.sk-al-box.cita{position:fixed;z-index:60;top:0;right:0;bottom:0;width:min(452px,92vw);box-sizing:border-box;padding:0 40px 40px;overflow:auto;overscroll-behavior:contain;background:var(--sk-paper);border-left:1.5px solid var(--sk-red);box-shadow:-30px 0 80px rgba(50,34,20,.16);visibility:hidden;clip-path:polygon(100% 0,100% 0,100% 100%,130% 100%);transition:clip-path .75s var(--sk-ease),visibility 0s .75s;scrollbar-width:thin}
+.sk-open .sk-al-box.cita{visibility:visible;clip-path:polygon(-20% 0,100% 0,100% 100%,-20% 100%);transition:clip-path .75s var(--sk-ease),visibility 0s}
+.sk-al-top{display:block;height:168px;margin:0 -40px 22px;background:var(--sk-art) 62% 36%/1150px auto no-repeat;border-bottom:1.5px solid var(--sk-red)}
+.sk-open .sk-al-btn.cita{z-index:61}
+html.sk.sk-al main .sk-al-box.cita>*:not(.sk-al-top){display:block;float:none!important;position:static!important;width:auto!important;max-width:none!important;max-height:none!important;margin:0!important;padding:14px 0!important;border:0!important;border-bottom:1px solid var(--sk-line)!important;overflow:visible!important;background:none!important;mask:none!important}
+html.sk.sk-al main .sk-al-box.cita>*:last-child{border:0!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .sl-reader-tools>*{display:block;width:auto!important;margin:0!important;padding:0!important;flex:none}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .sl-reader-tools>[hidden]{display:none}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(.sl-reader-controls,.sl-study-actions,.actions,.reader-settings){display:flex!important;flex-wrap:wrap!important;gap:0 6px!important;margin:0 0 0 -9px!important;overflow:visible!important;width:auto!important;mask:none!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(button,a.button):not(.primary){padding:8px 9px!important;margin:0!important;font-size:16px!important;line-height:1.4!important;color:var(--sk-ink)!important;white-space:nowrap;border:0!important;background-position:9px calc(100% - 5px)!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(summary,label,output,strong){font:400 16px/1.4 Lora,Georgia,serif!important;color:var(--sk-ink)!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box summary{padding:9px 0!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box output{padding:8px 4px!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(.verse-title,.card-summary){font-size:14px!important;color:var(--sk-muted)!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .verse-title strong{display:block!important;font-size:14px!important;color:var(--sk-muted)!important;margin:0 0 4px!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(.verse-title,.card-summary)>button{margin-left:-9px!important}
+@media(max-width:899px){
+html.sk.sk-al.sk-text .sk-stage{height:128px}
+html.sk.sk-al main .sk-al-btn.cita{position:relative;top:auto;float:right;width:auto;margin:6px 0 0!important;display:flex;align-items:center;gap:10px;flex-direction:row-reverse}
+html.sk.sk-al main .sk-al-btn.cita .sk-al-art{width:40px;height:40px;outline:0;background-size:200px auto;background-position:52% 34%}
+html.sk.sk-al main .sk-al-btn.cita span{padding:0;font-size:15px}
+html.sk.sk-al main .sk-al-btn.cita.sk-far{position:fixed;right:0;bottom:18px;z-index:20;padding:5px 0 5px 5px;background:var(--sk-paper);animation:sk-far .5s var(--sk-ease) both}
+html.sk.sk-al main .sk-al-btn.cita.sk-far span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html.sk.sk-al main .sk-al-btn.cita.sk-far .sk-al-art{width:46px;height:46px}
+@keyframes sk-far{from{transform:translateX(100%)}}
+html.sk.sk-al.sk-text main>.back{display:inline-block;margin-top:14px!important}
+html.sk.sk-al.sk-text main .reader-head{clear:both}
+.sk-al-box.cita{top:auto;left:0;width:auto;height:min(76svh,640px);padding:0 20px 84px;border-left:0;border-top:1.5px solid var(--sk-red);box-shadow:0 -24px 60px rgba(50,34,20,.22);clip-path:polygon(0 100%,100% 130%,100% 100%,0 100%)}
+.sk-open .sk-al-box.cita{clip-path:polygon(0 -20%,100% -20%,100% 100%,0 100%)}
+.sk-al-top{height:92px;margin:0 -20px 12px;background-size:620px auto;background-position:50% 32%}
+html.sk.sk-al.sk-text main .reader-head h1{font-size:clamp(42px,13vw,60px)!important;margin:14px 0 12px!important}
+html.sk.sk.sk-al.sk-text main .reader:not(.sk-page){margin-top:26px!important}
+.sk-al .sl-back-top{display:none!important}}
+
+@media(min-width:900px){html.sk.sk.sk-al.sk-text main .verse-column .stanza{position:relative;left:0}}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-x{position:sticky!important;top:0;float:right!important;display:block!important;z-index:3;width:52px!important;height:52px;margin:-191px -40px 0 0!important;padding:0!important;font:400 30px/50px Lora,Georgia,serif!important;text-align:center;background:var(--sk-paper)!important;border:0 solid var(--sk-red)!important;border-width:0 0 1.5px 1.5px!important;cursor:pointer}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-x:hover{background:var(--sk-red)!important;color:var(--sk-paper)!important}
+.sk-al main>:is(.reader-head,.reader,.back),.sk-al body>header,.sk-al .sk-stage{transition:opacity .6s,height .9s var(--sk-ease)}
+.sk-al.sk-open .sk-page>*:not(.sk-al-btn,.sk-al-box){opacity:.34}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box>*:not(.sk-al-top,.sk-al-x){text-align:left!important;justify-content:flex-start!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box :is(.actions,.reader-settings,.reader-actions){justify-content:flex-start!important;text-align:left!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .reader-settings:has(label){margin-left:0!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .sl-reader-tools{padding:14px 0!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .reader-settings button{background-color:transparent!important;color:var(--sk-ink)!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .reader-settings button:is(.primary,.active,[aria-pressed=true]){padding:8px 9px!important;margin:0!important;font:400 16px/1.4 Lora,Georgia,serif!important;color:var(--sk-red)!important;background-size:calc(100% - 18px) 1.5px!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-al-box .sl-origin-toggle{margin-left:-9px!important}
+@media(max-width:899px){html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-x{margin:-104px -20px 0 0!important}}
+
+@media(min-width:900px){html.sk.sk.sk-al.sk-text main .verse-column :is(.stanza,.verse){width:auto!important;margin-left:0!important}html.sk.sk.sk-al.sk-text main .verse-column .stanza{padding-inline:0!important;margin-inline:0 auto!important}
+}
+@media(max-width:899px){.sk-al-box.cita{height:min(68svh,580px)}}
+html.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .reader-settings:not(:has(label)){margin:0!important;text-indent:0}html.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .reader-settings:not(:has(label))>:first-child{margin-left:-9px!important}
+html.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sl-origin-toggle{margin-left:-9px!important}
+
+html.sk.sk-al.sk-text main .reader-head .card-summary{display:block!important;margin:9px 0 0!important;padding:0!important;border:0!important}
+html.sk.sk-al.sk-text main .reader-head .card-summary .small{font:400 14px/1.55 Lora,Georgia,serif!important;color:var(--sk-muted)!important;display:block;max-width:62ch}
+
+/* страница читача: један стубац, слика изнад, алати са стране */
+html.sk.sk-al.sk-text main h1{max-width:min(16ch,100%)!important;text-wrap:balance;font-size:clamp(46px,6.1vw,92px)!important;line-height:.95!important;letter-spacing:-.03em!important;margin:6px 0 16px -.03em!important}
+html.sk.sk-al .sk-al-box [hidden]{display:none!important}
+html.sk.sk.sk.sk-al .sk-al-box .sk-al-slot{padding:13px 0!important;border-bottom:1px solid var(--sk-line)}
+html.sk.sk.sk.sk-al .sk-al-box .sk-al-slot:last-child{border:0}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot>*{display:block;float:none!important;position:static!important;width:auto!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;overflow:visible!important;background:none!important;mask:none!important;text-align:left!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot>:is(.reader-settings,.readtools,.tabs,.actions,.reader-actions,.drama-translation,.med-version-controls,.source-list,.reader-facsimile){display:flex!important;flex-wrap:wrap!important;align-items:center;gap:2px 6px!important;justify-content:flex-start!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(button,a.button,.reader-facsimile a,.source-list a){display:inline-block!important;width:auto!important;height:auto!important;min-height:0!important;padding:8px 18px 8px 0!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important;font:400 16px/1.4 Lora,Georgia,serif!important;letter-spacing:0!important;text-transform:none!important;text-align:left!important;color:var(--sk-ink)!important;text-decoration:none!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(button,a):is(:hover,:focus-visible){color:var(--sk-red)!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot button:is(.active,.primary,[aria-pressed=true]){color:var(--sk-red)!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(.sl-reader-controls,.sl-study-actions,.actions){margin:0!important;gap:0!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot :is(select,input:not([type=checkbox],[type=range])){width:100%!important;max-width:none!important;height:42px!important;margin:2px 0 8px!important;font:400 16px/1.3 Lora,Georgia,serif!important;border:0!important;border-bottom:1.5px solid currentColor!important;background-color:transparent!important;color:var(--sk-ink)!important}
+html.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot output{padding:8px 18px 8px 0!important}
+.sk-al-box.cita{--sk-muted:#5f5446}
+@media(min-width:900px){
+html.sk.sk.sk-al.sk-text main .sk-page,html.sk.sk.sk-al.sk-text main.sk-page{position:relative;box-sizing:border-box;padding:26px 0 80px 25.4%!important}
+html.sk.sk-al.sk-text .sk-page>.back,html.sk.sk-al.sk-text .sk-page>.reader-header>.back:first-child,html.sk.sk-al.sk-text .sk-page>.line:first-of-type{position:absolute!important;left:0;top:26px;margin:18px 0 0!important}
+html.sk.sk-al.sk-text .sk-page>.reader-header{position:static!important;padding:0!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-page>*:not(.sk-al-btn,.sk-al-box),html.sk.sk.sk.sk-al.sk-text main.sk-page>*:not(.sk-al-btn,.sk-al-box){width:auto!important;margin-left:0!important;margin-right:0!important;max-width:min(100%,760px)!important}
+html.sk.sk.sk.sk-al.sk-text main .sk-page>*:not(.sk-al-btn,.sk-al-box):has(.verse-column~.verse-column,.pane~.pane,.text-pane~.text-pane,.read-text~.read-text,.v-col~.v-col,.tale-prose~.tale-prose),html.sk.sk.sk.sk-al.sk-text main.sk-page>*:not(.sk-al-btn,.sk-al-box):has(.verse-column~.verse-column,.pane~.pane,.text-pane~.text-pane,.read-text~.read-text,.tale-prose~.tale-prose){max-width:none!important;margin-left:-34.05%!important}
+html.sk.sk.sk-al.sk-text main .sk-al-btn.cita{margin-bottom:-220px!important;align-self:flex-end}
+html.sk.sk.sk.sk-al.sk-text main.sk-page>.sk-after{max-width:100%!important}
+html.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-page h1{white-space:normal!important;max-width:min(16ch,calc(100vw - 25.4vw - 380px),660px)!important}html.sk.sk.sk.sk.sk.sk.sk-al.sk-text main.sk-page h1{max-width:min(16ch,660px)!important}
+html.sk.sk.sk-al.sk-text main .reader:not(:has(.verse-column~.verse-column,.pane~.pane)) .verse-column .stanza{margin-left:-80px!important}
+}
+.sk-flow{display:flex!important;flex-direction:column}
+html.sk.sk.sk.sk-al.sk-text main .sk-page,html.sk.sk.sk.sk-al.sk-text main .sk-page>:is(h1,h2,p,.label,.line,.reader-metadata,.phil-reader-slots,.reader-header){text-align:left!important;justify-content:flex-start!important}
+@media(min-width:900px){html.sk.sk.sk.sk-al.sk-text main .sk-flow>.sk-al-btn.cita,html.sk.sk.sk.sk-al.sk-text main.sk-flow>.sk-al-btn.cita{margin-bottom:-124px!important}}
+html.sk.sk-al.sk-text .page-title h1{font-size:clamp(40px,4.4vw,66px)!important;max-width:20ch!important}
+.sk-flow>.sk-after{margin-top:34px!important}
+/* тамна тема: цела страница читача */
+html.sk.sk-al.sk-text.sl-reader-dark body,html.sk.sk-al.sk-text.sl-reader-dark main{background:#1e1813!important;border-image:none!important}
+html.sk.sk-al.sk-text.sl-reader-dark main{--sk-ink:#f5ecdc;--sk-muted:#c8bba6;--sk-line:#4a4036;--sk-red:#e8694a;color:#f5ecdc}
+html.sk.sk-al.sk-text.sl-reader-dark main :is(h1,h2,h3,.lede,p,a,summary):not(.sk-al-box *){color:#f5ecdc!important}
+html.sk.sk-al.sk-text.sl-reader-dark main .sk-al-box{background:#1e1813}
+html.sk.sk-al.sk-text.sl-reader-dark main .sk-al-btn.cita{color:#f5ecdc;--sk-paper:#1e1813}
+html.sk.sk-al.sk-text.sl-reader-dark body>header{background:#f4ecda}
+/* филтери: претрага остаје, остало се отвара */
+main .sk-froot{display:flex!important;flex-wrap:wrap!important;align-items:flex-end!important;gap:16px 24px!important;grid-template-columns:none!important}
+main .sk-froot>.sk-keep{flex:1 1 calc(100% - 200px)!important;width:auto!important;max-width:none!important;min-width:0!important;margin:0!important}
+main .sk-froot>.sk-keep:is(input),html.sk main .sk-froot>.sk-keep input:not([type=checkbox]){font:400 clamp(22px,2.3vw,34px)/1.3 Cormorant,Georgia,serif!important;height:60px!important}
+html.sk.sk.sk main .sk-froot>.sk-f,html.sk.sk.sk main .sk-fx:not(.sk-fo){display:none!important}
+html.sk.sk main :is(.sk-froot:not(.sk-fo),.sk-froot:has(.sl-reset-filters))+.sl-reset-filters{display:none!important}
+html.sk.sk.sk main .sk-froot.sk-fo>.sk-f{display:block!important;flex:1 1 150px;width:auto!important;margin:0!important;animation:sk-fold .6s var(--sk-ease) both}
+html.sk.sk.sk main .sk-froot.sk-fo>:is(div,fieldset).sk-f{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 22px!important;flex:1 0 100%!important}
+html.sk.sk.sk main .sk-froot.sk-fo>button.sk-f,html.sk.sk.sk main .sk-froot.sk-fo>.check.sk-f{flex:0 0 auto}
+html.sk.sk.sk main .sk-fx.sk-fo{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 22px!important;animation:sk-fold .6s var(--sk-ease) both}
+@keyframes sk-fold{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(-14px)}to{opacity:1;clip-path:inset(-10px);transform:none}}
+html.sk main .sk-al-btn.fil{display:flex!important;align-items:center;gap:13px;flex:0 0 auto;width:auto!important;padding:0!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important;font:400 18px/1.25 Lora,Georgia,serif!important;color:var(--sk-ink)!important}
+html.sk.sk.sk main #section-filters.sk-fx.sk-fo{overflow:visible!important;mask:none!important;-webkit-mask:none!important;grid-template-columns:repeat(5,1fr);gap:18px 14px!important;margin:26px 0 10px!important}
+html.sk main #section-filters.sk-fx button{display:block!important;box-sizing:border-box;width:100%;height:auto!important;padding:78px 0 6px!important;border:0!important;background:none!important;text-align:left!important;font:400 16px/1.3 Lora,Georgia,serif!important;white-space:normal!important;color:var(--sk-ink)!important;position:relative}
+html.sk main #section-filters.sk-fx button::before{content:""!important;display:block!important;position:absolute!important;inset:0 0 auto 0!important;width:auto!important;height:68px!important;opacity:1!important;transform:none!important;background:var(--al,var(--sk-art)) 50% 40%/auto 190px!important;border-bottom:1.5px solid var(--sk-red)}
+html.sk main #section-filters.sk-fx button:is([aria-pressed=true],.active){color:var(--sk-red)!important}
+html.sk main details[data-sk]>summary{font:400 18px/1.4 Lora,Georgia,serif!important}
+@media(max-width:760px){main .sk-froot>.sk-keep{flex:1 0 100%!important}html.sk.sk.sk main #section-filters.sk-fx.sk-fo{overflow:visible!important;mask:none!important;-webkit-mask:none!important;grid-template-columns:repeat(2,1fr)}html.sk.sk.sk main .sk-froot.sk-fo>.sk-f{flex:1 1 42%}.sk-al-btn.fil .sk-al-art{width:52px;height:46px}}
+@media(prefers-reduced-motion:reduce){main .sk-f,main .sk-fx{animation:none!important}.sk-al-box.cita,.sk-al-art{transition:none!important}}
+.sk-al-btn.fil .sk-al-art{width:66px;height:60px;background-size:900px auto;background-position:32% 40%;border-bottom:1.5px solid var(--sk-red);clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);transition:clip-path .6s var(--sk-ease),background-position .9s var(--sk-ease)}
+.sk-al-btn.fil:is(:hover,[aria-expanded=true]) .sk-al-art{background-position:60% 40%;clip-path:polygon(0 0,92% 0,100% 100%,8% 100%)}
