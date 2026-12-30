@@ -112,7 +112,7 @@ function texts(t,q){
  if(!phone){const o=v(6);layer(chapter,o,(6-t)*30);projects.classList.toggle('off',o<.02);projects.style.opacity=o;if(o>.02)q.s.forEach((s,n)=>{const c=cards[n],top=q.L-s.u;c.style.transform=`translate3d(${s.x.toFixed(2)}px,${top.toFixed(1)}px,0)`;c.style.width=s.w.toFixed(2)+'px';c.style.height=s.u+s.d+'px';c.style.setProperty('--ly',s.u+'px');c.classList.toggle('open',n===(focus>=0?focus:hot))})}
 }
 function credits(n,q,near){
- const ok=n>=0&&(near!==1)&&t<5.35&&(q.f<.12||q.f>.88)&&(!S[near].open||S[near].open.includes(IDS[n]));
+ const ok=n>=0&&(near!==1)&&near<6&&(q.f<.12||q.f>.88)&&(!S[near].open||S[near].open.includes(IDS[n]));
  if(ok&&shownCredit!==n+document.documentElement.lang){shownCredit=n+document.documentElement.lang;creditLink.textContent=tr(C[IDS[n]]);creditLink.href=C[IDS[n]][2];folio.w=folio.offsetWidth}
  folio.style.opacity=ok?1:0;folio.style.pointerEvents=ok?'auto':'none';
  if(ok){const s=q.s[n];folio.style.transform=`translate3d(${clamp(s.x+2,phone?12:4,W-(folio.w||200)-12).toFixed(1)}px,${(q.C-23).toFixed(1)}px,0)`}
