@@ -17,22 +17,30 @@
     "reference_links": 9063
   },
   "anchored": {
-    "conservative_distinct_groups": 2593,
-    "exact_source_excerpt_groups": 1509,
-    "without_exact_excerpt": 1084,
+    "conservative_distinct_groups": 2586,
+    "exact_source_excerpt_groups": 1535,
+    "without_exact_excerpt": 1051,
     "section_work_identities": 718,
     "by_section": {
       "gens": {
         "raw_runtime_groups": 2253,
-        "conservative_groups": 2250,
+        "conservative_groups": 2243,
         "poems": 563,
         "studies": 54,
-        "exact_excerpts": 1187,
-        "primary_verse_quotes": 1091,
+        "exact_excerpts": 1213,
+        "primary_verse_quotes": 1117,
         "explicit_scholarly_context": 48,
         "prior_untyped_critical_quotes": 26,
         "lexicon_context": 22,
-        "without_exact_raw": 1066
+        "without_exact_raw": 1033,
+        "raw_exact_excerpts": 1220,
+        "raw_primary_verse_quotes": 1124,
+        "schubert": {
+          "raw_runtime_groups": 33,
+          "distinct_contiguous_groups": 26,
+          "exact_source_excerpt_groups": 26,
+          "corrected_legacy_page_pointers": 2
+        }
       },
       "poesia": {
         "groups": 149,
@@ -75,7 +83,7 @@
       }
     }
   },
-  "method": "Conservative grouping of contiguous verses in the same work and source; cross-edition Poesia duplicates excluded. Count distinct anchored groups, not bibliography relations, raw verse anchors or duplicate occurrences. Verbatim excerpt can be an explicitly labeled cited primary text, not necessarily a critical scholarly statement. No inference of a scholarly claim from an index citation.",
+  "method": "Conservative grouping of contiguous verses in the same work and source; cross-edition Poesia duplicates excluded. Count distinct anchored groups, not bibliography relations, raw verse anchors or duplicate occurrences. Verbatim excerpt can be an explicitly labeled cited primary text, not necessarily a critical scholarly statement. No inference of a scholarly claim from an index citation. Seven overlapping Schubert note ranges collapsed for counting after exact printed page reconciliation; 33 runtime notes correspond to 26 distinct contiguous source groups.",
   "remaining_gens": {
     "epski_gradovi": {
       "without_quote": 629,
@@ -94,15 +102,20 @@
       "reason": "Author-hosted scan omits printed pp.214–215; unmatched OCR citations kept as references."
     },
     "schubert_sestra_leke_kapetana": {
-      "without_quote": 33
+      "without_quote": 0,
+      "distinct_contiguous_groups": 26,
+      "source": "https://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/en/article/download/242/242/242"
     },
     "mitski_prostor_i_epika": {
       "reason": "Author PDF returned verification wall; no workaround used."
+    },
+    "delic_sestra_leke_kapetana": {
+      "reason": "Official University PDF returned Anubis verification wall; no workaround."
     }
   },
   "verification": {
-    "gens_current_data_blob": "4713ced37cd7c5038feccd6f921f62037506e498",
-    "gens_legacy_blob": "6f3c8fed739aa381ef2791a66ffc5a6a578e75b3",
+    "gens_current_data_blob": "b6f6bb22d8e433cf45092264340a6283bf47859c",
+    "gens_legacy_blob": "d91c4151b8d4018a7cac6eba8644bd820bc0590f",
     "gens_reader_blob": "647a5880ff6ba3e0981d7375d3b87384ff00250d",
     "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
     "gens_sources": "563 exact current poem data files and verse hashes; normal direct official source pages and author-provided PDF text/OCR matched. Public-domain primary verse text only; scholarly context distinct.",
