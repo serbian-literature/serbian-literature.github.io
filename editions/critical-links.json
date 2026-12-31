@@ -82,7 +82,119 @@
           "href": "/theoria/#delo/T503/sr/p-da337432b843801b-1",
           "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n318/mode/1up",
           "edition": "Српски књижевни гласник, књ. III, св. 4 (1901-08-16), стр. 307–313.",
-          "rights": "Original publication 1901; author died 1952. Historical transcription; original source note and quotations preserved."
+          "rights": "Original publication 1901; author died 1952. Historical transcription; original source note and quotations preserved.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p739",
+              "target_excerpt": "У том осмеху исписана је бездна грешне пожуде, ширетлука и нечега што највише личи на љубавни занос, а није то. Сликарска четкица",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p739",
+              "citation_paragraph": "p-785a918a94f25367-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-785a918a94f25367-1",
+              "citation_excerpt": "У том осмеху исписана је бездна грешне пожуде, ширетлука“ и нечега што највише личи на љубавни занос, а није то. Сликарска четкица",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1573",
+              "target_excerpt": "А усамљени игуман, суморнији од влажне јесени, туробнији од кишна облака, седи на усечену букову пању, наслонио превијене ноге на трулу кладу",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1573",
+              "citation_paragraph": "p-164eabe20080c3b7-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-164eabe20080c3b7-1",
+              "citation_excerpt": "А усамљени игуман, суморнији од влажне јесени, туробнији од кишна облака, седи на усечену букову пању, наслонио превијене ноге на трулу кладу",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1574",
+              "target_excerpt": "Тек после неколико добрих гутљаја лице му се разведри, очи стадоше гледати смишљеније, а мисли, једна за другом, све брже и брже,",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1574",
+              "citation_paragraph": "p-2299449aeb7f13a8-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-2299449aeb7f13a8-1",
+              "citation_excerpt": "Тек после неколико добрих гутљаја лице му се разведри, очи стадоше гледати смишљеније, а мисли, једна за другом, све брже и брже,",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1580",
+              "target_excerpt": "снова, од целе мучне прошлости, од свега досадањег живота, остаде само магловито сећање",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1580",
+              "citation_paragraph": "p-a49d7bd4f2ff5a97-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-a49d7bd4f2ff5a97-1",
+              "citation_excerpt": "снова, од целе мучне прошлости, од свега досадањег живота, остаде само магловито сећање",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1581",
+              "target_excerpt": "Леонтије загледа дубоко у прошли живот и, после дуга ћутања, уздахну горко",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1581",
+              "citation_paragraph": "p-2c7ed04041bab72c-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-2c7ed04041bab72c-1",
+              "citation_excerpt": "Леонтије загледа дубоко у прошли живот и, после дуга ћутања, уздахну горко",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1582",
+              "target_excerpt": "О, како је тамо, куд он загледа, све празно, ништавно, бесмислено, тамно!... Брр... како му је хладно! Обузима га ужас... Он замишља",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1582",
+              "citation_paragraph": "p-46287db6f15c2911-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-46287db6f15c2911-1",
+              "citation_excerpt": "О, како је тамо, куд он загледа, све празно, ништавно, бесмислено, тамно!... Брр... како му је хладно! Обузима га ужас... Он замишља",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1583",
+              "target_excerpt": "му је најчудније!... Он је за себе смишљао све нешто особито, неку нарочиту стазу, којом нико није пролазио. А оно испало све",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1583",
+              "citation_paragraph": "p-f0107cda39c284f2-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-f0107cda39c284f2-1",
+              "citation_excerpt": "му је најчудније!... Он је за себе смишљао све нешто особито, неку нарочиту стазу, којом нико није пролазио. А оно испало све",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p1584",
+              "target_excerpt": "Он јасно види цео свој живот унапред, сећајући се живота Савина, Максимова и других. И он ће за њима... неће бити ништа",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1584",
+              "citation_paragraph": "p-365d497de6671355-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-365d497de6671355-1",
+              "citation_excerpt": "Он јасно види цео свој живот унапред, сећајући се живота Савина, Максимова и других. И он ће за њима... неће бити ништа",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Леонтијева је судбина позната, откривена у свој страхоти својој.",
+              "critical_discussion_href": "/theoria/#delo/T503/sr/p-98b7d9bd47ff14cd-1"
+            },
+            {
+              "target_paragraph": "p1585",
+              "target_excerpt": "око свега тога, око свију идеала и снова, око празне прошлости и црне будућности, око цела живота и око себе сама, види",
+              "target_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+              "target_href": "/fabula/#delo/SRP19000/p1585",
+              "citation_paragraph": "p-9fe7361dde99361b-1",
+              "citation_href": "/theoria/#delo/T503/sr/p-9fe7361dde99361b-1",
+              "citation_excerpt": "око свега тога, око свију идеала и снова, око празне прошлости и црне будућности, око цела живота и око себе сама, види",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "9600cd8575e63d5819cd2a1cdde0ff188f9fdf9d9e8398f6b84f5d332879722d",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            }
+          ]
         }
       ],
       "wiki-lazarevic-082af1f37de4": [
@@ -435,7 +547,23 @@
           "href": "/theoria/#delo/T170/sr/p-136ea0642ccff9e4-1",
           "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
           "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
-          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p4",
+              "target_excerpt": "ли, чини ти се да камен уздише; спотакнеш ли се, камен се одрони, а у понорима јечи и грми, рекао би, планине",
+              "target_sha256": "47111d8809a176bde24659631cd24d9812862bc7fb435528e4dcd821b476b6f3",
+              "target_href": "/fabula/#delo/SRP18740/p4",
+              "citation_paragraph": "p-136ea0642ccff9e4-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-136ea0642ccff9e4-1",
+              "citation_excerpt": "ли, чини ти се да камен уздише; спотакнеш ли се, камен се одрони а у понорима јечи и грми, рекао би планине",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "баца орловски поглед на мало село које се беласка у долини.",
+              "critical_discussion_href": "/theoria/#delo/T170/sr/p-136ea0642ccff9e4-1"
+            }
+          ]
         }
       ],
       "SRP18760": [
@@ -469,7 +597,21 @@
           "href": "/theoria/#delo/T170/sr/p-c391d0509633c9d2-1",
           "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
           "edition": "Pisci i knjige 1 - Jovan Skerlic.pdf; source volume 1907, printed pages 1–38; page boundaries checked against table of contents/headings",
-          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation."
+          "rights": "Historical authorial text published in 1907; Jovan Skerlić died in 1914. Cited historical scan and page-by-page AI-assisted collation.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p322",
+              "target_excerpt": "који од глади поумиру, онда ћемо и ми од глади умрети",
+              "target_sha256": "5ee8d057953665249116f9ebc90548b157ec96a7642fb65e42a060b914c2633e",
+              "target_href": "/fabula/#delo/SRP18741/p322",
+              "citation_paragraph": "p-35acbe4c535a3cec-1",
+              "citation_href": "/theoria/#delo/T170/sr/p-35acbe4c535a3cec-1",
+              "citation_excerpt": "који од глади поумиру, онда ћемо и ми од глади умрети",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            }
+          ]
         }
       ],
       "SRP18751": [
@@ -486,7 +628,23 @@
           "href": "/theoria/#delo/T324/sr/p-6b32671062ff395b-1",
           "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#8",
           "edition": "Petar Kočić, “Milovan Đ. Glišić”, Otadžbina, year II, no. 4, p. 1; unsigned, attributed to Kočić in the collected edition. Digital transcription: Project Rastko, Sabrana djela, 2002.",
-          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko."
+          "rights": "Historical authorial text only; modern editorial contributions excluded. Digital source: Project Rastko.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p130",
+              "target_excerpt": "ја не знам шта су ти јадни капетани толико натрунили тим људима што пишу у новине",
+              "target_sha256": "16686a7c8188078567303b25061e649225cd7e31f438210378086312f3cfe636",
+              "target_href": "/fabula/#delo/SRP18751/p130",
+              "citation_paragraph": "p-6b32671062ff395b-1",
+              "citation_href": "/theoria/#delo/T324/sr/p-6b32671062ff395b-1",
+              "citation_excerpt": "ја не знам шта су ти јадни капетани толико натрунили тим људима што пишу у новине",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "e4c4766cd0e4465d7ef14ae16738dfa30b0d656f4d78423b7243438f865f59df",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Максим Сармашевић у \"Глави шећера\" на оне \"лицејце и правнике\" што хоће \"республику\" и \"комуну\":",
+              "critical_discussion_href": "/theoria/#delo/T324/sr/p-6b32671062ff395b-1"
+            }
+          ]
         }
       ],
       "matavulj-528226258": [
@@ -668,7 +826,82 @@
           "href": "/theoria/#delo/T571/sr/p-6e3e448ae4c010d0-1",
           "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/300/mode/1up",
           "edition": "Српски књижевни гласник, књ. VIII, св. IV (1903), стр. 300–304, Позоришни преглед; потпис Милан Грол.",
-          "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play."
+          "rights": "Original historical review published 1903, public domain (reviewer died 1952, reviewed playwright died 1938); independent transcription and translation, no scan image redistribution. Quoted parts of public-domain play reproduced only as integral passages in the historical review, not the separate complete play.",
+          "target_anchors": [
+            {
+              "target_paragraph": "p51",
+              "target_excerpt": "успављивало, него... шта ћеш, године су. Ето, замисли само, Антоније јавља да слави педесет година од венчања. Педесет година, ако Бога знаш",
+              "target_sha256": "968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9",
+              "target_href": "/drama/#delo/bib-8490ce98d0fa0/p51",
+              "citation_paragraph": "p-edee8142e0147e9d-1",
+              "citation_href": "/theoria/#delo/T571/sr/p-edee8142e0147e9d-1",
+              "citation_excerpt": "успављивало, него... шта ћеш, године су. Ето замисли само, Антоније јавља да слави педесет година од венчања. Педесет година, ако Бога знаш",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "target_end_paragraph": "p53",
+              "related_target_paragraphs": [
+                {
+                  "paragraph": "p52",
+                  "excerpt": "читав век... Па и ми смо већ тридесет пету напунили... Није Бога ми тридесет и пет него",
+                  "href": "/drama/#delo/bib-8490ce98d0fa0/p52"
+                },
+                {
+                  "paragraph": "p53",
+                  "excerpt": "тридесет и шест година, као да је јуче било. Старост, старост иде, бабо! Видиш, како лако заспиш",
+                  "href": "/drama/#delo/bib-8490ce98d0fa0/p53"
+                }
+              ]
+            },
+            {
+              "target_paragraph": "p287",
+              "target_excerpt": "се вратио из Пеште, па зашто те већ нема да обиђеш твоју Ленчицу",
+              "target_sha256": "968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9",
+              "target_href": "/drama/#delo/bib-8490ce98d0fa0/p287",
+              "citation_paragraph": "p-11fc74ed1eaa4f06-1",
+              "citation_href": "/theoria/#delo/T571/sr/p-11fc74ed1eaa4f06-1",
+              "citation_excerpt": "се вратио из Пеште, па зашто те већ нема да обиђеш твоју Ленчицу",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p295",
+              "target_excerpt": "Може бити пише Савчица. Ја сам имао некакву сестру од тетке која се звала Савчица",
+              "target_sha256": "968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9",
+              "target_href": "/drama/#delo/bib-8490ce98d0fa0/p295",
+              "citation_paragraph": "p-f7136b2474bcdcd5-1",
+              "citation_href": "/theoria/#delo/T571/sr/p-f7136b2474bcdcd5-1",
+              "citation_excerpt": "Може бити пише Савчица. Ја сам имао некакву сестру од тетке која се звала Савчица",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p297",
+              "target_excerpt": "И то није истина, ја не знам никакву твоју сестру Савчицу",
+              "target_sha256": "968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9",
+              "target_href": "/drama/#delo/bib-8490ce98d0fa0/p297",
+              "citation_paragraph": "p-ad151afd804d3c49-1",
+              "citation_href": "/theoria/#delo/T571/sr/p-ad151afd804d3c49-1",
+              "citation_excerpt": "И то није истина, ја не знам никакву твоју сестру Савчицу",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p559",
+              "target_excerpt": "Бабо, бабо! | (Одведе је напред и лагано да не чује Иван",
+              "target_sha256": "968eb6d0d210abcb0c5627a85e0238017e955601f1eb9e2c1de0662d3c5126c9",
+              "target_href": "/drama/#delo/bib-8490ce98d0fa0/p559",
+              "citation_paragraph": "p-5aa996a7cdf7fb49-1",
+              "citation_href": "/theoria/#delo/T571/sr/p-5aa996a7cdf7fb49-1",
+              "citation_excerpt": "Бабо, бабо! (Одведе је напред и лагано да не чује Иван",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b5705224d47efca3ea56d57effee473763e15f8e1b7de8832a41d287997147ad",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            }
+          ]
         }
       ],
       "d2-b65d7755dbf8f": [
@@ -855,6 +1088,20 @@
               "citation_paragraph": "p-c4d15a9e99943d59-1",
               "citation_href": "/theoria/#delo/T031/sr/p-c4d15a9e99943d59-1",
               "citation_excerpt": "при писању Тврдице било, узимајући навластито на расужденије мало, боље рећи никакво число комедија на нашем језику, таково"
+            },
+            {
+              "target_paragraph": "p33",
+              "target_excerpt": "читатеља или гледатеља (јер је време, мислим, да се и код нас театри заведу) на зевање не натерало, но паче часове",
+              "target_sha256": "1625c48587be2b7e36ce16d335cd9b57ebbaca0906618bf2c1ec33fb35d97462",
+              "target_href": "/drama/#delo/exp-fcc2bc90463a/p33",
+              "citation_paragraph": "p-c4d15a9e99943d59-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-c4d15a9e99943d59-1",
+              "citation_excerpt": "читатеља или гледатеља (јер је време, мислим, да се и код нас театри заведу) на зевање не натерало, но паче часове",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Своја схватања драме изнео је у предговору Тврдици:",
+              "critical_discussion_href": "/theoria/#delo/T031/sr/p-c4d15a9e99943d59-1"
             }
           ]
         }
@@ -925,6 +1172,20 @@
               "citation_paragraph": "p-74ec412865266f84-1",
               "citation_href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1",
               "citation_excerpt": "Чувствујем да ме пустиш, јер ако те ја заопуцам, биће ти сувише"
+            },
+            {
+              "target_paragraph": "p67",
+              "target_excerpt": "О, чича! Ти си прост, Ниси читао Мразовићев Магазин за децу",
+              "target_sha256": "4bdd8db0508b62dbfd6a397868a4932768df4bbd16be829e7fc56b3131e5d5b4",
+              "target_href": "/drama/#delo/exp-05fd01ce5e60/p67",
+              "citation_paragraph": "p-74ec412865266f84-1",
+              "citation_href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1",
+              "citation_excerpt": "О чича, ти си прост, ниси читао Мразовићев Магазин за децу",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "b7310c25a2271fad133fa543f5d596e7d5e7f5ff14b78f0f50a6c369e5dffbcd",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "ту има и књижевне сатире.",
+              "critical_discussion_href": "/theoria/#delo/T271/sr/p-74ec412865266f84-1"
             }
           ]
         }
@@ -6217,6 +6478,360 @@
               "citation_paragraph": "p-7ca29e4b8db82776-1",
               "citation_href": "/theoria/#delo/T033/sr/p-7ca29e4b8db82776-1",
               "citation_excerpt": "један народ на својем матерњем језику књига нејма, принужден је у тамности ума"
+            },
+            {
+              "target_paragraph": "p9",
+              "target_excerpt": "Како можемо друг другу угодити, тихо, мирно и љубезно између себе живовати и дне житија нашега, колико је могуће, облекчати и усладити",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p9",
+              "citation_paragraph": "p-e1e75625748e822f-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-e1e75625748e822f-1",
+              "citation_excerpt": "како можемо друг другу угодити, тихо, мирно и љубезно између себе живовати и дне житија нашега колико је могуће облекчати и усладити",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p21",
+              "target_excerpt": "У деветој или десетој години возраста, без оца, без матере, без сестре рођене, почео сам себе као страна и пришелца у истом",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p21",
+              "citation_paragraph": "p-b11338f3be6f78fb-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-b11338f3be6f78fb-1",
+              "citation_excerpt": "У деветој или десетој години возраста, без оца, без матере, без сестре рођене почео сам себе као страна и пришелца у истом",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Он је то јако осећао, и то неће остати без утицаја на стварање његове унутрашње природе",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-b11338f3be6f78fb-1"
+            },
+            {
+              "target_paragraph": "p52",
+              "target_excerpt": "Тако ми Христа спаситеља, срамота целог српског рода! Људи здрави, читави, ни слепи",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p52",
+              "citation_paragraph": "p-d93cd7d5adb17db4-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-d93cd7d5adb17db4-1",
+              "citation_excerpt": "Тако ми Христа спаситеља, срамота целог српског рода! Људи \"здрави. читави, ни слепи",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p112",
+              "target_excerpt": "С каквим усердијем и топлотом срца сам читао! И све од речи до речи упамтио",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p112",
+              "citation_paragraph": "p-a5c5e917c00637b8-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-a5c5e917c00637b8-1",
+              "citation_excerpt": "С каквим усердијем и топлотом срца сам читао и све од речи до речи упамтио",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Још исте вечери, Доситеј се са новим заносом баци на читање житија и пролога.",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-a5c5e917c00637b8-1"
+            },
+            {
+              "target_paragraph": "p128",
+              "target_excerpt": "кажу пролози, житија и отачници, слепо, без никаква двојеумија и размишљенија, веровао. Мени би се у то време смртни грех видио сврх",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p128",
+              "citation_paragraph": "p-444d27759dfa2a04-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-444d27759dfa2a04-1",
+              "citation_excerpt": "кажу пролози, житија и отачници слепо, без никаква двојеумија и размишљенија, веровао. Мени би се у то време смртни грех видио, сврх",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p130",
+              "target_excerpt": "од мојега рода. Но, колико га више љубим, толико сам му више дужан правду и истину представљати и говорити. Рад сам срцем",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p130",
+              "citation_paragraph": "p-facb68250107d3e1-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-facb68250107d3e1-1",
+              "citation_excerpt": "од мојега рода; но колико га више љубим, толико сам му више дужан правду и истину представљати и говорити. Рад сам срцем",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "и она се никада ничему не сме жртвовати",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-facb68250107d3e1-1"
+            },
+            {
+              "target_paragraph": "p131",
+              "target_excerpt": "сам мислио да они све то из зависти раде; не будући свети, не би ради ни да се ко други посвети. Но,",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p131",
+              "citation_paragraph": "p-444d27759dfa2a04-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-444d27759dfa2a04-1",
+              "citation_excerpt": "сам мислио да они све то из зависти раде: не будући свети, не би ради ни да се ко други. посвети; но",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p133",
+              "target_excerpt": "то је звечало у мојим ушима слађе него сиринско пјеније; а ништа од свега тога не знати! Боље би било да се",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p133",
+              "citation_paragraph": "p-d30dc203ed873a85-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-d30dc203ed873a85-1",
+              "citation_excerpt": "то је звечало у мојим ушима слађе него сиринско пјеније; а ништа од свега тога не знати! Боље би било, да се",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p140",
+              "target_excerpt": "ја ти задајем моју српску веру да из тога неће ништа бити. Тражи науку и гладујући и жеднећи и наготујући",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p140",
+              "citation_paragraph": "p-3f8f343eb8fe6e24-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-3f8f343eb8fe6e24-1",
+              "citation_excerpt": "ја ти задајем моју српску веру, да из тога неће ништа бити; тражи науку, и гладујући и жеднећи, и наготујући",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Њему је био на уму последњи савет његова „поочима“",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-3f8f343eb8fe6e24-1"
+            },
+            {
+              "target_paragraph": "p156",
+              "target_excerpt": "тами и неразумију лежати. Не мислећи, не расуждавајући и не чинећи никакова",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p156",
+              "citation_paragraph": "p-9dd062a8bb1f958d-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-9dd062a8bb1f958d-1",
+              "citation_excerpt": "тами и неразумију лежати. Не мислећи, не расуждавајући и не чинећи никакова",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p158",
+              "target_excerpt": "Леност и нерадња, није ли смртни грех, штетан и пагубан телу и души? Зашто да",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p158",
+              "citation_paragraph": "p-6fc4594c4508d5c5-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-6fc4594c4508d5c5-1",
+              "citation_excerpt": "Леност и нерадња није „ли смртни грех, штетан и пагубан телу и души Зашто да",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p159",
+              "target_excerpt": "Не би ли много полезније и боље било и за православије и за народ да се сви манастири у школе и",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p159",
+              "citation_paragraph": "p-d4d198fdebd9be7e-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-d4d198fdebd9be7e-1",
+              "citation_excerpt": "Не би ли много полезније и боље било и за православије и за народ, да се · сви манастири у школе и",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p161",
+              "target_excerpt": "познај. Сав свет да ти рече да си слеп, ти, имајући очи и чисто видећи, не веруј свему свету. Сав свет да",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p161",
+              "citation_paragraph": "p-eee1023c242ce185-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-eee1023c242ce185-1",
+              "citation_excerpt": "познај. Сав свет да ти рече да си слеп, ти, имајући очи и чисто видећи, не веруј свему свету. Сав свет да",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p166",
+              "target_excerpt": "Учени људи ваља да на простом језику пишу и тако мало",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p166",
+              "citation_paragraph": "p-7ca29e4b8db82776-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-7ca29e4b8db82776-1",
+              "citation_excerpt": "Учени људи ваља да на простом језику пишу и тако мало",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "он је употребио народни језик и дао за то озбиљне и праве разлоге",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-7ca29e4b8db82776-1"
+            },
+            {
+              "target_paragraph": "p167",
+              "target_excerpt": "зли и опаки обичаји да калуђери носе по вароши, по сели, по кућа и по пазари пуне сандучиће костију ручни",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p167",
+              "citation_paragraph": "p-7b3d111ba93a98b2-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-7b3d111ba93a98b2-1",
+              "citation_excerpt": "зли и опаки обичаји, да калуђери носе по вароши, по сели, по кућа и по пазари пуне сандучиће костију ручни",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "target_end_paragraph": "p168",
+              "related_target_paragraphs": [
+                {
+                  "paragraph": "p168",
+                  "excerpt": "Што мислиш, како је разумним Греком тај покор и срамоту гледати, а",
+                  "href": "/vita/#delo/zivot/p168"
+                }
+              ]
+            },
+            {
+              "target_paragraph": "p175",
+              "target_excerpt": "различне науке предају и трудољубиви, пчелам подобни, мед мудрости собирајушти ученици",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p175",
+              "citation_paragraph": "p-1375d93da029fb0a-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-1375d93da029fb0a-1",
+              "citation_excerpt": "различне науке предају, и трудољубиви, пчелам подобни, мед мудрости собирајушти ученици",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p196",
+              "target_excerpt": "мојему живљењу положио; зашто сам у њима не само опитом познао и научио, него и у",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p196",
+              "citation_paragraph": "p-5e750eaa5e936608-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-5e750eaa5e936608-1",
+              "citation_excerpt": "мојему живљењу положио; зашто сам у њима не само опитом познао и научио него и у",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p198",
+              "target_excerpt": "после. Једва то изречем, он учини знак старому архидијакону Стефану, а ови ти са мном",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p198",
+              "citation_paragraph": "p-590f025ed3bc8d0a-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-590f025ed3bc8d0a-1",
+              "citation_excerpt": "после. Једва то изречем, .он учини знак старому архидијакону Стефану, а ови ти са мном",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p200",
+              "target_excerpt": "радовала, колико да је сву мудрост Соломонову у она два-три табака имала. То су други с великом молбом од ње просили и",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p200",
+              "citation_paragraph": "p-b334e7c7c6856ccf-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-b334e7c7c6856ccf-1",
+              "citation_excerpt": "радовала, колико да је сву мудрост Соломонову у она два три табака имала. То су други с великом молбом од ње просили",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p275",
+              "target_excerpt": "будући у состојанију о предмети чтенија мојега судити, нити свашто тако како је написано примати",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p275",
+              "citation_paragraph": "p-172ec09fd9a83d69-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-172ec09fd9a83d69-1",
+              "citation_excerpt": "будући у состојанију о предмети чтенија мојега судити, нити свашто тако како је написано примати",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p277",
+              "target_excerpt": "прекрасном граду као што је Беч благополучан бити. Дела моја и дужности радо",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p277",
+              "citation_paragraph": "p-172ec09fd9a83d69-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-172ec09fd9a83d69-1",
+              "citation_excerpt": "прекрасном граду као што је Беч благополучан бити; дела моја и дужности радо",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p281",
+              "target_excerpt": "се служити му не годину или две, но толико година колико је свети патријарх Јаков за",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p281",
+              "citation_paragraph": "p-ef99b6a3d76c3274-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-ef99b6a3d76c3274-1",
+              "citation_excerpt": "се служити му не годину или две, но толико година, колико је свети патријарх Јаков за",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p290",
+              "target_excerpt": "Ко се год опари, а не каже друштву да чорба жеже, није добар за друштво",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p290",
+              "citation_paragraph": "p-d93cd7d5adb17db4-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-d93cd7d5adb17db4-1",
+              "citation_excerpt": "ко се год опари, а не каже друштву да чорба жеже, није добар за друштво",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p332",
+              "target_excerpt": "естетику и натуралну теологију у славнејшега у Германији философа, професора Еберхарда",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p332",
+              "citation_paragraph": "p-3a5fce7dc9044622-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-3a5fce7dc9044622-1",
+              "citation_excerpt": "естетику и „натуралну теологију“ у „славнејшега у Германији философа, професора Еберхарда",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Тек овде скине своје свештеничко одело",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-3a5fce7dc9044622-1"
+            },
+            {
+              "target_paragraph": "p340",
+              "target_excerpt": "три месеца. И ово је ништа; триста година да живиш, имаш туда шта гледати",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p340",
+              "citation_paragraph": "p-bb0e39b5a5830f39-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-bb0e39b5a5830f39-1",
+              "citation_excerpt": "три месеца. И ово је ништа: триста година да живиш, имаш туда шта гледати",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "target_end_paragraph": "p341",
+              "related_target_paragraphs": [
+                {
+                  "paragraph": "p341",
+                  "excerpt": "Чини ми се да сам ту први ред за живота, на оне књиге гледајући",
+                  "href": "/vita/#delo/zivot/p341"
+                }
+              ],
+              "critical_excerpt": "У Паризу је остао свега три недеље.",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-bb0e39b5a5830f39-1"
+            },
+            {
+              "target_paragraph": "p380",
+              "target_excerpt": "дакле, нек остане, не само Лондон и Париз, него које му драго на свету место",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p380",
+              "citation_paragraph": "p-a9793d3a322d8670-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-a9793d3a322d8670-1",
+              "citation_excerpt": "дакле нек остане не само Лондон и Париз, него које му драго на свету место",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p418",
+              "target_excerpt": "зашто у Бечу и лекције предавати и о овом делу радити - није ми могуће било",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p418",
+              "citation_paragraph": "p-36c826dac352717a-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-36c826dac352717a-1",
+              "citation_excerpt": "зашто у Бечу и лекције предавати и о овом делу радити није ми могуће било",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
             }
           ]
         },
@@ -6250,6 +6865,34 @@
               "citation_paragraph": "p-ac5fedc56195fea6-1",
               "citation_href": "/theoria/#delo/T031/sr/p-ac5fedc56195fea6-1",
               "citation_excerpt": "празновати и у лености и нераденију целу трећу част године за толико множество светковина губити"
+            },
+            {
+              "target_paragraph": "p290",
+              "target_excerpt": "Ко се год опари, а не каже друштву да чорба жеже, није добар за друштво",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p290",
+              "citation_paragraph": "p-4cb5308505a59144-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-4cb5308505a59144-1",
+              "citation_excerpt": "Ко се год опари, а не каже друштву да чорба жеже, није добар за друштво",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "он је имао довољно прилике да види шта је калуђерство",
+              "critical_discussion_href": "/theoria/#delo/T031/sr/p-4cb5308505a59144-1"
+            },
+            {
+              "target_paragraph": "p360",
+              "target_excerpt": "књига само десетак врсти што полезно и разумно после себе",
+              "target_sha256": "4b9aa4b2c988fabd95ddec13463a09cbe00219f2be8e0d5eee2bcd6dfc66d5f1",
+              "target_href": "/vita/#delo/zivot/p360",
+              "citation_paragraph": "p-04b11e2030d6e1ed-1",
+              "citation_href": "/theoria/#delo/T031/sr/p-04b11e2030d6e1ed-1",
+              "citation_excerpt": "књига само десетак врсти што полезно и разумно после себе",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "5215365e672f20bba011addbad30347a5fc25d10a8079620c816842e76d00e08",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness.",
+              "critical_excerpt": "Као своју велику амбицију и програм рада он ставља",
+              "critical_discussion_href": "/theoria/#delo/T031/sr/p-04b11e2030d6e1ed-1"
             }
           ]
         }
@@ -6463,6 +7106,18 @@
               "citation_paragraph": "p-8a308d491a4c2c01-1",
               "citation_href": "/theoria/#delo/T184/sr/p-8a308d491a4c2c01-1",
               "citation_excerpt": "Најрадије о животу говорим, најрадије о смрти\nпишем. Мој је разговор весео и шаљив, моје је\nписање невесело"
+            },
+            {
+              "target_paragraph": "p131",
+              "target_excerpt": "гледе — ти си најближа; вештини твога ума и твојих руку",
+              "target_sha256": "7479439367784455e5579e6259985408da38d488c6a1bb64e8c5df49e5510949",
+              "target_href": "/vita/#delo/vita-nenadovic-nemacka/p131",
+              "citation_paragraph": "p-c4f8c2b043673fe4-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-c4f8c2b043673fe4-1",
+              "citation_excerpt": "гледе — ти си најближа; вештини твога ума и\nтвојих руку",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
             }
           ]
         },
@@ -6550,6 +7205,66 @@
               "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
               "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
               "citation_excerpt": "Турска је војска дошла у Зету, код кућа Беговића\nВезир скадарски сједио је на прозор од куле"
+            },
+            {
+              "target_paragraph": "p59",
+              "target_excerpt": "и спусти барјак с прозора низа зид. Ђуља ће везиру",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "target_href": "/vita/#delo/vita-miljanov-primjeri-cojstva-i-junastva/p59",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "И спусти барјак с прозора\nниза зид. Ђуља ће везиру",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p69",
+              "target_excerpt": "Помози боже, хоћу конопац на грло, а не барјак на Куче",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "target_href": "/vita/#delo/vita-miljanov-primjeri-cojstva-i-junastva/p69",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "Помози Боже, хоћу конопац на грло, а не\nбарјак на Куче",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p73",
+              "target_excerpt": "Још једном, Ђуља, вељу: узми барјак царски да ти не мичу штицу испод ногу",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "target_href": "/vita/#delo/vita-miljanov-primjeri-cojstva-i-junastva/p73",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "Још једном, Ђуља,\nвељу : „Узми барјак царски, да ти не мичу штицу испод\nногу",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p77",
+              "target_excerpt": "Сам ћу ја, пашо, маћ штицу да се не муче твоји Турци",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "target_href": "/vita/#delo/vita-miljanov-primjeri-cojstva-i-junastva/p77",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "Сам ћу ја, пашо, маћ штицу, да се не\nмуче твоји Турци",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
+            },
+            {
+              "target_paragraph": "p81",
+              "target_excerpt": "Остављам на аманет мога свакога Дрекаловићима, а ја умирем за њих весело",
+              "target_sha256": "56d83d731d964e556fadbcd88eaa0f196be629477bbfcf979ef28cc534aa125c",
+              "target_href": "/vita/#delo/vita-miljanov-primjeri-cojstva-i-junastva/p81",
+              "citation_paragraph": "p-0cc902e3d8f2dd5b-1",
+              "citation_href": "/theoria/#delo/T173/sr/p-0cc902e3d8f2dd5b-1",
+              "citation_excerpt": "Остављам на аманет мога свакога Дрекаловићима, а\nја умирем за њих весело",
+              "citation_excerpt_kind": "quoted_primary_text",
+              "citation_source_sha256": "c5dfa784ea30d2b0c9071f549ff00921faf35af7b5657290d2556b3074f9e67b",
+              "verification": "Exact consecutive word match and unique target location in source-bound hosted text or pinned CC BY 4.0 TEI witness; source paragraph and hash verified. The cited critical text may be a designated OCR reading witness."
             }
           ]
         }
