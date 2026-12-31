@@ -961,7 +961,10 @@
               ],
               "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
               "citation_paragraph": "p-148152cb4ea047dc-1",
-              "citation_href": "/theoria/#delo/T328/sr/p-148152cb4ea047dc-1"
+              "citation_href": "/theoria/#delo/T328/sr/p-148152cb4ea047dc-1",
+              "citation_excerpt": "О, класје моје испод голих брда,\nМој црни хљебе, крвљу поштрапани,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5"
             },
             {
               "version": "PV-1447-3f80f9052b0ee12f",
@@ -977,7 +980,10 @@
               ],
               "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
               "citation_paragraph": "p-a0d6196b48c26188-1",
-              "citation_href": "/theoria/#delo/T328/sr/p-a0d6196b48c26188-1"
+              "citation_href": "/theoria/#delo/T328/sr/p-a0d6196b48c26188-1",
+              "citation_excerpt": "Скоро ће жетва. Једро зрње зрије.\nУ сунцу трепти моје родно село...",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5"
             },
             {
               "version": "PV-1447-3f80f9052b0ee12f",
@@ -993,7 +999,10 @@
               ],
               "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
               "citation_paragraph": "p-8c3287726cdab650-1",
-              "citation_href": "/theoria/#delo/T328/sr/p-8c3287726cdab650-1"
+              "citation_href": "/theoria/#delo/T328/sr/p-8c3287726cdab650-1",
+              "citation_excerpt": "Појешће силни при гозби и пиру,\nА теби само, ко псу у синџиру.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5"
             },
             {
               "version": "PV-1447-3f80f9052b0ee12f",
@@ -1011,7 +1020,10 @@
               ],
               "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd",
               "citation_paragraph": "p-da694258b22f833c-1",
-              "citation_href": "/theoria/#delo/T328/sr/p-da694258b22f833c-1"
+              "citation_href": "/theoria/#delo/T328/sr/p-da694258b22f833c-1",
+              "citation_excerpt": "Тегли и вуци, и у јарму скапај!",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "3116cf967bf5e260c45ca58d812804f5bad5fad61755ff781c9bd7fe596f6cb5"
             }
           ]
         },
@@ -1042,7 +1054,34 @@
               "Ко ми те штеди, ко ли ми те брани"
             ],
             "source_sha256": "dc8ba492a5640b914eb8d2bf3aa45bcefb10916be78dc99f1348e875f87cc8bd"
-          }
+          },
+          "anchors": [
+            {
+              "version": "PV-1447-3f80f9052b0ee12f",
+              "lines": [
+                "PV-1447-3f80f9052b0ee12f-l001",
+                "PV-1447-3f80f9052b0ee12f-l002",
+                "PV-1447-3f80f9052b0ee12f-l003"
+              ],
+              "texts": [
+                "О класје моје испод голих брда,",
+                "Мој црни хљебе, крвљу поштрапани,",
+                "Ко ми те штеди, ко ли ми те брани"
+              ],
+              "source_sha256": "3f80f9052b0ee12ffb68a1acbcca0f2347995706b49edf6bdfabf215e654c946",
+              "target_text_sha256": "3f80f9052b0ee12ffb68a1acbcca0f2347995706b49edf6bdfabf215e654c946",
+              "citation_paragraph": "p-65b4c190fbfe7c6a-1",
+              "citation_href": "/theoria/#delo/T362/sr/p-65b4c190fbfe7c6a-1",
+              "citation_excerpt": "О класје моје испод голих брда,\nМој црни хљебе, крвљу поштрапани,\nКо ми те штеди, ко ли ми те брани",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "34ca1edd024b740c93c16a5c2ccda743825711cbc4d4cd6c3b919ddb8b4a8fd1",
+              "note_sr": "Исти стихови се понављају; означено је прво одговарајуће место.",
+              "note_en": "The verses recur; first corresponding occurrence marked.",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "Алекса Шантић дао је искрено саосећајни вапај тежака На њиви:",
+              "critical_discussion_href": "/theoria/#delo/T362/sr/p-df9591fbf180465d-1"
+            }
+          ]
         }
       ],
       "PW-ws-24023": [
@@ -1126,7 +1165,10 @@
               ],
               "source_sha256": "1b0699155f89ffa55c08b5b8cb3a5a831d621480ebf71c8a349d40eb15a9edd7",
               "citation_paragraph": "p-aa34a29e56769311-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-aa34a29e56769311-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-aa34a29e56769311-1",
+              "citation_excerpt": "У сну, пролазом око моје главе",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1182,7 +1224,10 @@
               ],
               "source_sha256": "f6ce3f4986cf8d54c3050a2d17ce3d771fa6da91cfdce2a8535da2bbd8a29dc8",
               "citation_paragraph": "p-2730ec943b43c03c-1",
-              "citation_href": "/theoria/#delo/T067/sr/p-2730ec943b43c03c-1"
+              "citation_href": "/theoria/#delo/T067/sr/p-2730ec943b43c03c-1",
+              "citation_excerpt": "Црне, истоветне, страшну причу зборе,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "63e1d46695ded9e42c8d27a06769187cfbf4da880432688c0632a613462b9d13"
             }
           ]
         }
@@ -1219,7 +1264,10 @@
               ],
               "source_sha256": "c31b719a477b36d110529f31276660a20b8e996ec6d2957c301bd3857f188499",
               "citation_paragraph": "p-8427c5030c63e456-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-8427c5030c63e456-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-8427c5030c63e456-1",
+              "citation_excerpt": "У бујној ти коси спава помрчина,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1254,7 +1302,10 @@
               ],
               "source_sha256": "35679a0355a01e28a9a6e330c382c4f1fc7a2a7cb6f3024c4171784d2d7c6a02",
               "citation_paragraph": "p-935d2d438156a703-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-935d2d438156a703-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-935d2d438156a703-1",
+              "citation_excerpt": "То је онај живот, где сам пао и ја",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1287,7 +1338,10 @@
               ],
               "source_sha256": "a63ceab0ef0b87f89187a2ac8437cca713393a1015d1b74acd8d4f9e89d3bb25",
               "citation_paragraph": "p-a415e54fb6b4b0f6-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-a415e54fb6b4b0f6-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-a415e54fb6b4b0f6-1",
+              "citation_excerpt": "Мрачан и ведар ја идем животом",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1324,7 +1378,10 @@
               ],
               "source_sha256": "04fd14e32944906ceca92ab5999a83b78fac8c5935301f0f7801feb6829c4705",
               "citation_paragraph": "p-34f8c193f36ed1b9-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-34f8c193f36ed1b9-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-34f8c193f36ed1b9-1",
+              "citation_excerpt": "За лице твоје огледала није.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1357,7 +1414,10 @@
               ],
               "source_sha256": "87b1f0f2eca994f848a788ecd7503a8ffac9f0cdef08c4c935d3356b3b553a30",
               "citation_paragraph": "p-667d1dd26c4b6757-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-667d1dd26c4b6757-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-667d1dd26c4b6757-1",
+              "citation_excerpt": "Не марим иначе за живот и бриге",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             },
             {
               "version": "PV-23995-0a4538f9bd21102a",
@@ -1375,7 +1435,10 @@
               ],
               "source_sha256": "87b1f0f2eca994f848a788ecd7503a8ffac9f0cdef08c4c935d3356b3b553a30",
               "citation_paragraph": "p-0d5871eb4b767e25-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-0d5871eb4b767e25-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-0d5871eb4b767e25-1",
+              "citation_excerpt": "Што их коњи вуку и све главе празне.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1412,7 +1475,10 @@
               ],
               "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
               "citation_paragraph": "p-aaca72028d11cc6a-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-aaca72028d11cc6a-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-aaca72028d11cc6a-1",
+              "citation_excerpt": "Река тече мирно, благо; вода блиста;",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             },
             {
               "version": "PV-24000-4fe89dbd0c337dc6",
@@ -1442,7 +1508,10 @@
               ],
               "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
               "citation_paragraph": "p-9608af63a6f0b37e-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-9608af63a6f0b37e-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-9608af63a6f0b37e-1",
+              "citation_excerpt": "Лепо момче, лице свеже, црте здраве;",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             },
             {
               "version": "PV-24000-4fe89dbd0c337dc6",
@@ -1468,7 +1537,10 @@
               ],
               "source_sha256": "e282525c3aac536a983167ad0907a6e2aea81c4bee9dcf2d8ea7394b3ebc8d8b",
               "citation_paragraph": "p-bb34f7dc454c4c3d-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-bb34f7dc454c4c3d-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-bb34f7dc454c4c3d-1",
+              "citation_excerpt": "Од искони, од векова се постоји.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1501,7 +1573,10 @@
               ],
               "source_sha256": "d89ec147c1f1a1d51cedcb66c2468fffe860b645f53122475f72b04b92a686d9",
               "citation_paragraph": "p-3570add45543513a-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-3570add45543513a-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-3570add45543513a-1",
+              "citation_excerpt": "И тад пипах ваздух, тражећ каква трага,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1534,7 +1609,10 @@
               ],
               "source_sha256": "e62d2a18920d460665c2d8fa3c8ec6d82b46039b98fbb35a4d74862e2bd02719",
               "citation_paragraph": "p-4d50d6fc390d9422-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-4d50d6fc390d9422-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-4d50d6fc390d9422-1",
+              "citation_excerpt": "…Пијемо с уста и чаша. Маштом лудила",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1571,7 +1649,10 @@
               ],
               "source_sha256": "9d9f59982464474ff4ef4b17acbc60ba4fcc487b0459321d46d9f3b536b3b95a",
               "citation_paragraph": "p-2ae425b644dcdfcb-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-2ae425b644dcdfcb-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-2ae425b644dcdfcb-1",
+              "citation_excerpt": "По мртвом дану месечина бела",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1604,7 +1685,10 @@
               ],
               "source_sha256": "ce1fbacb1acea625104dbafa59ea91a6f942f7b3a2ceb31d94406e543479e3b2",
               "citation_paragraph": "p-7c06127987efa448-1",
-              "citation_href": "/theoria/#delo/T036/sr/p-7c06127987efa448-1"
+              "citation_href": "/theoria/#delo/T036/sr/p-7c06127987efa448-1",
+              "citation_excerpt": "И сузе се лију",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "1a8ddb809b0816ecc3f3181d6fc4fd8432b99c84b1c645cfa7381da29baaa404"
             }
           ]
         }
@@ -1638,7 +1722,10 @@
                 "На очи јој две звезде слетеше"
               ],
               "citation_paragraph": "p-862d5cdd0b7e596c-1",
-              "citation_href": "/theoria/#delo/T107/sr/p-862d5cdd0b7e596c-1"
+              "citation_href": "/theoria/#delo/T107/sr/p-862d5cdd0b7e596c-1",
+              "citation_excerpt": "Гледала је у дубокој ноћи",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81"
             },
             {
               "version": "PV-roster-8a9c88222f5f56a7",
@@ -1655,7 +1742,10 @@
                 "   Моје срце у пепео створи."
               ],
               "citation_paragraph": "p-399a51ae868e8aad-1",
-              "citation_href": "/theoria/#delo/T107/sr/p-399a51ae868e8aad-1"
+              "citation_href": "/theoria/#delo/T107/sr/p-399a51ae868e8aad-1",
+              "citation_excerpt": "Гледала је када облак букне,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "adfa04fe66a181291824a4dcf7f953a2c3b542ee830b0bd9a1f0db61ea287c81"
             }
           ]
         }
@@ -1688,7 +1778,10 @@
               ],
               "source_sha256": "c094ea47d556dcf72f3368707cfd72cd6f9825e02b4503d8f54ce67090494acc",
               "citation_paragraph": "p-f4eb50fbeeb084f2-1",
-              "citation_href": "/theoria/#delo/T112/sr/p-f4eb50fbeeb084f2-1"
+              "citation_href": "/theoria/#delo/T112/sr/p-f4eb50fbeeb084f2-1",
+              "citation_excerpt": "Ноћ, и ту се спава . . . А ко сабласт чудна,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b"
             }
           ]
         }
@@ -1721,7 +1814,10 @@
               ],
               "source_sha256": "89137a1cd84454702d8afe4ce6c14862b211eb02cca881f15ffed1368e7b7d06",
               "citation_paragraph": "p-f835154387b090fd-1",
-              "citation_href": "/theoria/#delo/T112/sr/p-f835154387b090fd-1"
+              "citation_href": "/theoria/#delo/T112/sr/p-f835154387b090fd-1",
+              "citation_excerpt": "Спи небо и земља, и не знаде нико,",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "4bc224854c3c0f0de2935890c94710a967486d5c10bfea2051d3eca8e585c53b"
             }
           ]
         }
@@ -1754,7 +1850,10 @@
               ],
               "source_sha256": "9922f49afea9d63f3416c2b18597462884c086a516516644138c62ad20bb124c",
               "citation_paragraph": "p-9155f7614047b850-1",
-              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1"
+              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1",
+              "citation_excerpt": "Срећа коју имам уништава сада\nБесконачну другу срећу коју желим.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953"
             },
             {
               "version": "PV-61768-e58c2d4e9efb79b9",
@@ -1768,7 +1867,10 @@
               ],
               "source_sha256": "9441530121e0b1e1d338d1328ed71a8d36e8a41f89a06d5948cd5568c6bac1a9",
               "citation_paragraph": "p-9155f7614047b850-1",
-              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1"
+              "citation_href": "/theoria/#delo/T127/sr/p-9155f7614047b850-1",
+              "citation_excerpt": "Срећа коју имам уништава сада\nБесконачну другу срећу коју желим.",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "147be3ae5b0a9ad1a22d0352c94fe92b21752a86100d4782bfa76600cf013953"
             }
           ]
         }
@@ -1801,7 +1903,10 @@
               ],
               "source_sha256": "607cb83a457b7bd546d5c68c3b6498dbeaab98c8296114523c77d882ba810e09",
               "citation_paragraph": "p-95b04ccbe04bed0f-1",
-              "citation_href": "/theoria/#delo/T170/sr/p-95b04ccbe04bed0f-1"
+              "citation_href": "/theoria/#delo/T170/sr/p-95b04ccbe04bed0f-1",
+              "citation_excerpt": "С крвавом сабљом на бојној муци,\nБољи сам био, бољи од вас!",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "a06aa5c1bd702c7303142e6f422b9aab6cfe080150a1c7f7075d9a9b253362e2"
             }
           ]
         }
@@ -3288,6 +3393,80 @@
               "citation_paragraph": "p-293034a9224bccd0-1",
               "citation_href": "/theoria/#delo/T061/sr/p-293034a9224bccd0-1",
               "citation_excerpt": "Све добре душе теби се веселе"
+            },
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l005",
+                "PV-roster-8197ac46be7f918c-l006",
+                "PV-roster-8197ac46be7f918c-l007",
+                "PV-roster-8197ac46be7f918c-l008",
+                "PV-roster-8197ac46be7f918c-l009"
+              ],
+              "texts": [
+                "Востани, Сербије!",
+                "Давно си заспала,",
+                "У мраку лежала;",
+                "Сада се пробуди,",
+                "И Сербље возбуди!"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "target_text_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "citation_paragraph": "p-29fa23ef1802d01d-1",
+              "citation_href": "/theoria/#delo/T061/sr/p-29fa23ef1802d01d-1",
+              "citation_excerpt": "Востани, Сербије,\n    Давно си заспала,\n    У мраку лежала,\n    Сада се пробуди\n    И Сербље возбуди",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "c7e49817c4e1d57938f301578d7fe5c40932785135f4adedc3f37f145492c034",
+              "note_sr": "Исти стихови се понављају; означено је прво одговарајуће место.",
+              "note_en": "The verses recur; first corresponding occurrence marked.",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "Доситеј Обрадовић био је један од оних врло ретких наших људи који су од првога часа видели историјски значај једне привидно локалне и мале побуне",
+              "critical_discussion_href": "/theoria/#delo/T061/sr/p-89714a3db2498de3-1"
+            }
+          ]
+        },
+        {
+          "id": "T033",
+          "section": "theoria",
+          "title": "Српска књижевност у XVIII веку",
+          "author": "Јован Скерлић",
+          "kind": "quotation",
+          "excerpt": "Давно си заспала\nУ мраку лежала\nСада се пробуди",
+          "paragraph": "p-f50f7d05ab2613ed-1",
+          "sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+          "source_path": "corpus/sr_reading/T033.txt",
+          "href": "/theoria/#delo/T033/sr/p-f50f7d05ab2613ed-1",
+          "source_url": "https://archive.org/details/srpskaknjievnost0000sker",
+          "edition": "Jovan Skerlić, Srpska književnost u XVIII veku, newly corrected edition edited by Vladimir Ćorović, Beograd: Izdavačka knjižarnica Napredak, 1923. 351 numbered pages, with preliminary matter.",
+          "rights": "Serbia life+70; historical publication. Check digitization and jurisdiction-specific terms before republication.; historical author died before 1946 or work published by 1930; source edition attribution retained.",
+          "target_title": "Востани, Сербије!",
+          "target_href": "/poesia/#pesma/PW-roster-f5c250e93a1b",
+          "source_status": "Complete revised edition; new OCR of the full printed text, with source-compared opening; full collation pending.",
+          "anchors": [
+            {
+              "version": "PV-roster-8197ac46be7f918c",
+              "lines": [
+                "PV-roster-8197ac46be7f918c-l006",
+                "PV-roster-8197ac46be7f918c-l007",
+                "PV-roster-8197ac46be7f918c-l008"
+              ],
+              "texts": [
+                "Давно си заспала,",
+                "У мраку лежала;",
+                "Сада се пробуди,"
+              ],
+              "source_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "target_text_sha256": "8197ac46be7f918c6437c958f928be1c7f0f6e1a187335238d3a67ce06eee98c",
+              "citation_paragraph": "p-f50f7d05ab2613ed-1",
+              "citation_href": "/theoria/#delo/T033/sr/p-f50f7d05ab2613ed-1",
+              "citation_excerpt": "Давно си заспала\nУ мраку лежала\nСада се пробуди",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "c31b247b648aa42163b2e95040774f149b30c91ca5de461f13a0508b5ea411b7",
+              "note_sr": "Исти стихови се понављају; означено је прво одговарајуће место.",
+              "note_en": "The verses recur; first corresponding occurrence marked.",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "са одушевљењем поздравља почетак његовог политичког ослобођења:",
+              "critical_discussion_href": "/theoria/#delo/T033/sr/p-016db11825f7450c-1"
             }
           ]
         }
@@ -4179,7 +4358,35 @@
           "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
           "edition": "Pisci i knjige IV (1909), pp. 113–131; aggregate scan physical 117–135.",
           "rights": "Original author life+70 in Serbia; verify edition/transcription and international rights before publication; historical author died before 1946 or work published by 1930; source edition attribution retained.",
-          "anchors": []
+          "anchors": [
+            {
+              "version": "PV-60564-fb0850d958fd88e4",
+              "lines": [
+                "PV-60564-d68e7b4fcc634c9a-l005",
+                "PV-60564-d68e7b4fcc634c9a-l006",
+                "PV-60564-d68e7b4fcc634c9a-l007",
+                "PV-60564-d68e7b4fcc634c9a-l008"
+              ],
+              "texts": [
+                "На оружје!",
+                "Србин је јунак, јунак је гром,",
+                "Смрскаће теме душману свом.",
+                "На оружје! на оружје!"
+              ],
+              "source_sha256": "fb0850d958fd88e4952a0b5d08c13ec53d1acb4f7717fc29037ee3ec6855648b",
+              "target_text_sha256": "fb0850d958fd88e4952a0b5d08c13ec53d1acb4f7717fc29037ee3ec6855648b",
+              "citation_paragraph": "p-6969e039a5cf7a48-1",
+              "citation_href": "/theoria/#delo/T060/sr/p-6969e039a5cf7a48-1",
+              "citation_excerpt": "На оружје!\nСрбин је јунак, јунак је гром\nСмрскаће теме душману свом!\nНа оружје, на оружје",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "4f975eb4d0adeec83e2ea715f9ab36481b90740cc33148835c9019788185ff7b",
+              "note_sr": "Исти стихови се понављају; означено је прво одговарајуће место.",
+              "note_en": "The verses recur; first corresponding occurrence marked.",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "а Ђура Јакшић је тиртејски певао:",
+              "critical_discussion_href": "/theoria/#delo/T060/sr/p-ccf2d1f0955516da-1"
+            }
+          ]
         }
       ],
       "PW-ws-60883": [
@@ -4547,6 +4754,27 @@
               "citation_paragraph": "p-eab4c2723c2e95dc-1",
               "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
               "citation_excerpt": "Ни бацати о гвоздене куке —\nДруге сада вас чекају муке !\nДруге руке други отров праве\nЗа вас, браћо, тамо преко Саве"
+            },
+            {
+              "version": "PV-PW-exp-4753d8078240-8d1e72e53d5a4828",
+              "lines": [
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l707",
+                "PV-PW-exp-4753d8078240-8d1e72e53d5a4828-l708"
+              ],
+              "texts": [
+                "И шешира бечки и фракова,",
+                "Панталона и крути кроглова,"
+              ],
+              "source_sha256": "8d1e72e53d5a48280b3e42e3713a8a5babac9c7cebb0c6c9689c2e76e717c832",
+              "target_text_sha256": "8d1e72e53d5a48280b3e42e3713a8a5babac9c7cebb0c6c9689c2e76e717c832",
+              "citation_paragraph": "p-eab4c2723c2e95dc-1",
+              "citation_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1",
+              "citation_excerpt": "И шешира бечки и фракова\nПанталона и крути кроглова",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "04cea13e01f969f271ba054dbce46a952e14682b225c02970208d7eb9466c3e5",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "Симболична су она три магарета што у\nСрбију носе",
+              "critical_discussion_href": "/theoria/#delo/T184/sr/p-eab4c2723c2e95dc-1"
             }
           ]
         },
@@ -5508,6 +5736,51 @@
               "citation_paragraph": "p-93b1a0b513a542d6-1",
               "citation_href": "/theoria/#delo/T371/sr/p-93b1a0b513a542d6-1",
               "citation_excerpt": "И сад, у позне дане, кад ветрић таласе нија"
+            }
+          ]
+        }
+      ],
+      "PW-ws-17419": [
+        {
+          "id": "T278",
+          "section": "theoria",
+          "title": "Јован Јовановић Змај и његови Ђулићи",
+          "author": "Павле Поповић",
+          "kind": "quotation",
+          "excerpt": "Листај, горо, листала\nТужнима рад лека!\nБлистај, зоро, блистала",
+          "paragraph": "p-fe80d9de9c32f296-1",
+          "sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+          "source_path": "corpus/sr/T278.txt",
+          "href": "/theoria/#delo/T278/sr/p-fe80d9de9c32f296-1",
+          "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/Поповић-Павле-1938-Из-књижевности-4.pdf",
+          "edition": "Из књижевности, 1938; PDF pages 116–165",
+          "rights": "Original author died 1939; original author text, before URAA date under life+50; edition/editorial material excluded",
+          "target_title": "[Листај, горо, листала]",
+          "target_href": "/poesia/#pesma/PW-ws-17419",
+          "source_status": "Whole work; PDF text not independently collated",
+          "anchors": [
+            {
+              "version": "PV-17419-fc09a5e1dabf787a",
+              "lines": [
+                "PV-17419-fc09a5e1dabf787a-l001",
+                "PV-17419-fc09a5e1dabf787a-l002",
+                "PV-17419-fc09a5e1dabf787a-l003"
+              ],
+              "texts": [
+                "Листај, горо, листала",
+                "Тужнима рад лека!",
+                "Блистај, зоро, блистала"
+              ],
+              "source_sha256": "fc09a5e1dabf787a9832eef870820e8a3738f5a8e82634b459eedd888a504092",
+              "target_text_sha256": "fc09a5e1dabf787a9832eef870820e8a3738f5a8e82634b459eedd888a504092",
+              "citation_paragraph": "p-fe80d9de9c32f296-1",
+              "citation_href": "/theoria/#delo/T278/sr/p-fe80d9de9c32f296-1",
+              "citation_excerpt": "Листај, горо, листала\nТужнима рад лека!\nБлистај, зоро, блистала",
+              "citation_excerpt_kind": "quoted_verse",
+              "citation_source_sha256": "dbc029618e2ffbca63d0dc7b860af88ad9e6e94da79312ce10af4764300534ef",
+              "verification": "Exact consecutive word match in both hosted witnesses; source paragraph and source hash verified. Historical edition or OCR status retained.",
+              "critical_excerpt": "Она је само искрена а проста; простија не може\nбити. Таква по осећају, таква по облику.",
+              "critical_discussion_href": "/theoria/#delo/T278/sr/p-fe80d9de9c32f296-1"
             }
           ]
         }
