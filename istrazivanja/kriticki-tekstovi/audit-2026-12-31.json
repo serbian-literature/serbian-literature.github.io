@@ -4,37 +4,37 @@
   "scope": "Published repository data; direct browser deployment not independently verified. Sources are bibliographic records, not necessarily complete works.",
   "hub": {
     "url": "https://serbian-literature.github.io/istrazivanja/kriticki-tekstovi/",
-    "unique_records": 1319,
+    "unique_records": 1320,
     "hosted_complete": 131,
     "hosted_working_ocr": 43,
     "bibliographic": 973,
-    "external_open_access": 112,
+    "external_open_access": 113,
     "source_links": 33,
     "institutional_references": 5,
     "abstract": 1,
     "other_statuses": 24,
-    "with_corpus_targets": 164,
-    "reference_links": 9405
+    "with_corpus_targets": 166,
+    "reference_links": 9989
   },
   "anchored": {
-    "conservative_distinct_groups": 2865,
-    "exact_source_excerpt_groups": 1831,
+    "conservative_distinct_groups": 3098,
+    "exact_source_excerpt_groups": 2064,
     "without_exact_excerpt": 1034,
-    "section_work_identities": 747,
+    "section_work_identities": 750,
     "by_section": {
       "gens": {
-        "raw_runtime_groups": 2532,
-        "conservative_groups": 2522,
-        "poems": 592,
-        "studies": 65,
-        "exact_excerpts": 1509,
-        "primary_verse_quotes": 1413,
+        "raw_runtime_groups": 2765,
+        "conservative_groups": 2755,
+        "poems": 595,
+        "studies": 66,
+        "exact_excerpts": 1742,
+        "primary_verse_quotes": 1646,
         "explicit_scholarly_context": 48,
         "prior_untyped_critical_quotes": 26,
         "lexicon_context": 22,
         "without_exact_raw": 1016,
-        "raw_exact_excerpts": 1516,
-        "raw_primary_verse_quotes": 1420,
+        "raw_exact_excerpts": 1749,
+        "raw_primary_verse_quotes": 1653,
         "schubert": {
           "raw_runtime_groups": 33,
           "distinct_contiguous_groups": 26,
@@ -75,6 +75,18 @@
             "4362": 11
           },
           "source_evidence": "Three Balcanica publisher PDFs. Explicit Vuk volume/item references and unique exact normalized historical primary verses; connected quoted passages grouped; variants assigned to other collections and repeated/homonymous lines excluded. No modern scholarly prose copied."
+        },
+        "evening_fourth_batch": {
+          "distinct_new_groups": 233,
+          "newly_annotated_poems": 3,
+          "source_studies": 1,
+          "poems_cited": 110,
+          "lines_anchored": 679,
+          "source": "Мирјана Д. Стефановић, „Грађа за каталог биља у народним епским песмама“, Фолклористика 7/1 (2022), 127–168",
+          "source_url": "https://folkloristics.org/pdf/2022/Stefanovic%20Folkloristika%207-1-2022.pdf",
+          "source_policy": "https://folkloristics.org/uredjivacka-politika.php",
+          "source_evidence": "Exact Vuk verse lines, cited in the paper’s explicit 1845/1846/1862 volume, poem and printed line range; same-study intersecting groups and repeated or ambiguous lines excluded. The paper is a catalogue of material, not a critical interpretation: annotations describe it accurately and quote only historical primary verse from the current corpus. No modern prose reproduced.",
+          "scholarly_prose_quoted": 0
         }
       },
       "poesia": {
@@ -150,12 +162,12 @@
   },
   "verification": {
     "gens_current_data_blob": "9ad3fdd884159520676f65b545500d63415e3098",
-    "gens_legacy_blob": "d0d0eacb8e5ff1c9305cb3fcdd4b70f65c9d206e",
-    "gens_reader_blob": "05b4f47891f546b58ee1cfc4f0cbaeedc5ef79d3",
+    "gens_legacy_blob": "f4721462be5fa7db3cab46fbcde1912a655a8f0c",
+    "gens_reader_blob": "33ddc559d09b6dc414cb002057ca266ee29affd7",
     "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
-    "gens_sources": "592 annotated current poem identities, exact verse hashes, independent original publisher PDFs (Faculty of Philology, Folkloristika, Oral Tradition, Balcanica). Historical primary excerpt evidence is not modern authorial prose.",
-    "hub": "Second evening data and public audit propagated; third evening commit verified in repository, Pages pending.",
-    "gens_evening_studies_blob": "c47989ba0ab9e678de4318413a861303fb0e8f38",
-    "gens_evening_commit": "17fd389709419e327234c9f61383bce302dcf5a1"
+    "gens_sources": "595 annotated current poem identities; exact edition SHA-256 and primary verse matching against independent original publisher PDFs (Faculty of Philology, Folkloristika, Oral Tradition, Balcanica). Primary evidence is distinguished from modern scholarly prose.",
+    "hub": "Second evening direct public dataset and audit verified; third and fourth commits confirmed in repository; public propagation being verified.",
+    "gens_evening_studies_blob": "2bd237fcadf260d7a98d6d4bc0a533aac59fea0d",
+    "gens_evening_commit": "8d051d7549ffd0bc5478c3d1275984d11840f2fe"
   }
 }
