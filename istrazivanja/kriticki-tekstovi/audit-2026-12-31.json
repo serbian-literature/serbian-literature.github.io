@@ -1,7 +1,7 @@
 {
   "schema": "serbian-literature-critical-apparatus-audit-v1",
   "date": "2026-12-31",
-  "scope": "Published repository data; direct browser deployment not independently verified. Sources are bibliographic records, not necessarily complete works.",
+  "scope": "Published repository and public Pages data verified; browser reader and critical catalogue independently sampled. Sources are bibliographic records, not necessarily complete works.",
   "hub": {
     "url": "https://serbian-literature.github.io/istrazivanja/kriticki-tekstovi/",
     "unique_records": 1320,
@@ -162,12 +162,13 @@
   },
   "verification": {
     "gens_current_data_blob": "9ad3fdd884159520676f65b545500d63415e3098",
-    "gens_legacy_blob": "f4721462be5fa7db3cab46fbcde1912a655a8f0c",
-    "gens_reader_blob": "33ddc559d09b6dc414cb002057ca266ee29affd7",
+    "gens_legacy_blob": "d638a781d37e07885117e14ae53434c74de20383",
+    "gens_reader_blob": "c6f93ba94f21e8360599995dadae566e93afdb7e",
     "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
     "gens_sources": "595 annotated current poem identities; exact edition SHA-256 and primary verse matching against independent original publisher PDFs (Faculty of Philology, Folkloristika, Oral Tradition, Balcanica). Primary evidence is distinguished from modern scholarly prose.",
-    "hub": "Second evening direct public dataset and audit verified; third and fourth commits confirmed in repository; public propagation being verified.",
+    "hub": "Public Pages JSON returned HTTP 200 and 3,098 groups / 2,064 exact excerpts / 1,320 catalogued studies. Browser catalogue showed 1,320 works, 131 complete hosted, 43 working transcripts; Stefanović card had 110 linked poems. GENS reader hover for vuk-3-073/160 showed grouped verses 159–165, source printed p.129 and exact PDF page 3 link. Runtime audit: all 318 third- and fourth-batch legacy notes match actual reader lines and original source hashes; four rows in Vuk II no.16 corrected to account for blank stanza rows and validated on public Pages.",
     "gens_evening_studies_blob": "2bd237fcadf260d7a98d6d4bc0a533aac59fea0d",
-    "gens_evening_commit": "8d051d7549ffd0bc5478c3d1275984d11840f2fe"
+    "gens_evening_commit": "2fb943c6425ac2c2e04a21d16eb9c9c4dae62d5d",
+    "last_public_revision": "20261231-evening5"
   }
 }
