@@ -739,3 +739,15 @@ html.sk.sk.sk[data-sk=sve] main #results>.sk-card[data-skc=acta]:is(:nth-child(1
 html.sk.sk.sk.sk[data-sk=sve] main #results>.sk-card:is(:nth-child(14n+1),:nth-child(14n+10))>.sk-win{background-size:auto,auto max(106%,720px)}
 html.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk.sk-al.sk-text main .sk-al-box .sk-al-slot label:has(select){flex:1 0 100%!important;grid-template-columns:minmax(120px,auto) minmax(0,1fr)!important}
 html.sk.sk.sk.sk .sl-back-top{width:44px!important;height:44px!important;box-sizing:border-box!important;padding:0 0 0 16px!important;right:0!important;font-size:16px!important;line-height:44px!important;overflow:hidden!important;white-space:nowrap!important;text-align:left!important;letter-spacing:14px!important}
+
+/* Critical apparatus: black source marks in every reading section; high-contrast dark mode. */
+html:not(.sl-reader-dark) body main :is(.critical-verse-ref,.critical-note-toggle,.sl-critical-marker,.med-note.critical){color:#000!important;text-decoration-color:#000!important}
+html:not(.sl-reader-dark) body main :is(.critical-verse-ref,.sl-critical-marker,.med-note.critical):is(:hover,:focus-visible,:active,:visited){color:#000!important;text-decoration-color:#000!important}
+html:not(.sl-reader-dark) body main :is(.critical-verse-ref,.med-note.critical){text-decoration-line:underline!important;text-decoration-style:dotted!important;text-decoration-color:#000!important}
+html:not(.sl-reader-dark) body main :is(.sl-critical-marker,.sl-critical-group){border-color:#000!important}
+html:not(.sl-reader-dark) body main :is(.critical-notes-card:not(.recording-reader-card) .critical-card-links a,.critical-popup-note a,.critical-popup-note strong){color:#000!important;text-decoration-color:#000!important}
+html.sl-reader-dark body main :is(.critical-verse-ref,.critical-note-toggle,.sl-critical-marker,.med-note.critical){color:#f1f1f1!important;text-decoration-color:#f1f1f1!important}
+html.sl-reader-dark body main :is(.critical-verse-ref,.sl-critical-marker,.med-note.critical):is(:hover,:focus-visible,:active,:visited){color:#f1f1f1!important;text-decoration-color:#f1f1f1!important}
+html.sl-reader-dark body main :is(.critical-verse-ref,.med-note.critical){text-decoration-line:underline!important;text-decoration-style:dotted!important;text-decoration-color:#f1f1f1!important}
+html.sl-reader-dark body main :is(.sl-critical-marker,.sl-critical-group){border-color:#f1f1f1!important}
+html.sl-reader-dark body main :is(.critical-notes-card:not(.recording-reader-card) .critical-card-links a,.critical-note-popup .critical-popup-note a,.critical-note-popup .critical-popup-note strong){color:#f1f1f1!important;text-decoration-color:#f1f1f1!important}
