@@ -1,0 +1,111 @@
+{
+  "schema": "serbian-literature-critical-apparatus-audit-v1",
+  "date": "2026-12-31",
+  "scope": "Published repository data; direct browser deployment not independently verified. Sources are bibliographic records, not necessarily complete works.",
+  "hub": {
+    "url": "https://serbian-literature.github.io/istrazivanja/kriticki-tekstovi/",
+    "unique_records": 1309,
+    "hosted_complete": 131,
+    "hosted_working_ocr": 43,
+    "bibliographic": 973,
+    "external_open_access": 102,
+    "source_links": 33,
+    "institutional_references": 5,
+    "abstract": 1,
+    "other_statuses": 24,
+    "with_corpus_targets": 154,
+    "reference_links": 9063
+  },
+  "anchored": {
+    "conservative_distinct_groups": 2593,
+    "exact_source_excerpt_groups": 1509,
+    "without_exact_excerpt": 1084,
+    "section_work_identities": 718,
+    "by_section": {
+      "gens": {
+        "raw_runtime_groups": 2253,
+        "conservative_groups": 2250,
+        "poems": 563,
+        "studies": 54,
+        "exact_excerpts": 1187,
+        "primary_verse_quotes": 1091,
+        "explicit_scholarly_context": 48,
+        "prior_untyped_critical_quotes": 26,
+        "lexicon_context": 22,
+        "without_exact_raw": 1066
+      },
+      "poesia": {
+        "groups": 149,
+        "poems": 81,
+        "exact_excerpts": 149
+      },
+      "fabula": {
+        "groups": 13,
+        "works": 5,
+        "exact_excerpts": 13
+      },
+      "drama": {
+        "groups": 13,
+        "works": 5,
+        "exact_excerpts": 13
+      },
+      "theoria": {
+        "groups": 12,
+        "works": 4,
+        "exact_excerpts": 12
+      },
+      "vita": {
+        "groups": 59,
+        "works": 7,
+        "exact_excerpts": 59
+      },
+      "epistulae": {
+        "groups": 22,
+        "letters": 16,
+        "exact_excerpts": 22
+      },
+      "mediaevalia": {
+        "groups": 75,
+        "works": 37,
+        "exact_excerpts": 54
+      },
+      "acta": {
+        "groups": 0,
+        "reason": "No independent exact citation found among 51 retrievable complete source files; duplicate canonical Theoria/Poesia records and reversed quotations excluded."
+      }
+    }
+  },
+  "method": "Conservative grouping of contiguous verses in the same work and source; cross-edition Poesia duplicates excluded. Count distinct anchored groups, not bibliography relations, raw verse anchors or duplicate occurrences. Verbatim excerpt can be an explicitly labeled cited primary text, not necessarily a critical scholarly statement. No inference of a scholarly claim from an index citation.",
+  "remaining_gens": {
+    "epski_gradovi": {
+      "without_quote": 629,
+      "total_runtime": 1077,
+      "source": "https://gradovi.balkaninstitut.com/"
+    },
+    "prakosovo": {
+      "without_quote": 132,
+      "total_runtime": 143,
+      "reason": "Exact original pages not accessible from authorized source. English summary not substituted."
+    },
+    "urok_i_nevesta": {
+      "without_quote": 97,
+      "total_runtime": 726,
+      "source": "https://mirjanadetelic.com/docs/Mirjana%20Detelic%20-%20Urok%20i%20nevesta.pdf",
+      "reason": "Author-hosted scan omits printed pp.214–215; unmatched OCR citations kept as references."
+    },
+    "schubert_sestra_leke_kapetana": {
+      "without_quote": 33
+    },
+    "mitski_prostor_i_epika": {
+      "reason": "Author PDF returned verification wall; no workaround used."
+    }
+  },
+  "verification": {
+    "gens_current_data_blob": "4713ced37cd7c5038feccd6f921f62037506e498",
+    "gens_legacy_blob": "6f3c8fed739aa381ef2791a66ffc5a6a578e75b3",
+    "gens_reader_blob": "647a5880ff6ba3e0981d7375d3b87384ff00250d",
+    "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
+    "gens_sources": "563 exact current poem data files and verse hashes; normal direct official source pages and author-provided PDF text/OCR matched. Public-domain primary verse text only; scholarly context distinct.",
+    "hub": "Current app data-load simulation returned zero errors; GitHub repository values confirmed. No direct deployment claim."
+  }
+}
