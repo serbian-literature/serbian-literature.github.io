@@ -4,42 +4,50 @@
   "scope": "Published repository data; direct browser deployment not independently verified. Sources are bibliographic records, not necessarily complete works.",
   "hub": {
     "url": "https://serbian-literature.github.io/istrazivanja/kriticki-tekstovi/",
-    "unique_records": 1309,
+    "unique_records": 1313,
     "hosted_complete": 131,
     "hosted_working_ocr": 43,
     "bibliographic": 973,
-    "external_open_access": 102,
+    "external_open_access": 106,
     "source_links": 33,
     "institutional_references": 5,
     "abstract": 1,
     "other_statuses": 24,
-    "with_corpus_targets": 154,
-    "reference_links": 9063
+    "with_corpus_targets": 158,
+    "reference_links": 9190
   },
   "anchored": {
-    "conservative_distinct_groups": 2586,
-    "exact_source_excerpt_groups": 1535,
+    "conservative_distinct_groups": 2658,
+    "exact_source_excerpt_groups": 1607,
     "without_exact_excerpt": 1051,
-    "section_work_identities": 718,
+    "section_work_identities": 731,
     "by_section": {
       "gens": {
-        "raw_runtime_groups": 2253,
-        "conservative_groups": 2243,
-        "poems": 563,
-        "studies": 54,
-        "exact_excerpts": 1213,
-        "primary_verse_quotes": 1117,
+        "raw_runtime_groups": 2325,
+        "conservative_groups": 2315,
+        "poems": 576,
+        "studies": 58,
+        "exact_excerpts": 1285,
+        "primary_verse_quotes": 1189,
         "explicit_scholarly_context": 48,
         "prior_untyped_critical_quotes": 26,
         "lexicon_context": 22,
         "without_exact_raw": 1033,
-        "raw_exact_excerpts": 1220,
-        "raw_primary_verse_quotes": 1124,
+        "raw_exact_excerpts": 1292,
+        "raw_primary_verse_quotes": 1196,
         "schubert": {
           "raw_runtime_groups": 33,
           "distinct_contiguous_groups": 26,
           "exact_source_excerpt_groups": 26,
           "corrected_legacy_page_pointers": 2
+        },
+        "evening_publisher_pdf": {
+          "distinct_groups": 72,
+          "existing_or_new_poems": 43,
+          "new_annotated_poems": 13,
+          "source_studies": 4,
+          "source_evidence": "Exact historical primary verses checked against independently accessible original publisher PDFs. Compared normalized tokens, preserved current corpus punctuation and source SHA-256, grouped contiguous and near-adjacent lines, excluded ambiguous variant matches and repeated source-line references.",
+          "scholarly_prose_quoted": 0
         }
       },
       "poesia": {
@@ -115,10 +123,12 @@
   },
   "verification": {
     "gens_current_data_blob": "b6f6bb22d8e433cf45092264340a6283bf47859c",
-    "gens_legacy_blob": "d91c4151b8d4018a7cac6eba8644bd820bc0590f",
-    "gens_reader_blob": "647a5880ff6ba3e0981d7375d3b87384ff00250d",
+    "gens_legacy_blob": "b56acd42244499c4a61d2ca11b63fdce238b4a54",
+    "gens_reader_blob": "004714502f8cdb1eab9c66f25f851326b711958e",
     "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
-    "gens_sources": "563 exact current poem data files and verse hashes; normal direct official source pages and author-provided PDF text/OCR matched. Public-domain primary verse text only; scholarly context distinct.",
-    "hub": "Current app data-load simulation returned zero errors; GitHub repository values confirmed. No direct deployment claim."
+    "gens_sources": "576 exact current poem identities and verse hashes. Added four publicly accessible Faculty of Philology publisher PDFs, excluding unclear variant assignments. Public-domain primary verse text only; scholarly context distinguished.",
+    "hub": "Current repository data values confirmed. Existing hub loads Gens bibliography and legacy annotations. Direct deployment not yet confirmed.",
+    "gens_evening_studies_blob": "65e4dddb077ad97a2c7abbd6926811270fff60c5",
+    "gens_evening_commit": "003387ce0d3259ef7578d68861535834bf0e788f"
   }
 }
