@@ -4,37 +4,37 @@
   "scope": "Published repository data; direct browser deployment not independently verified. Sources are bibliographic records, not necessarily complete works.",
   "hub": {
     "url": "https://serbian-literature.github.io/istrazivanja/kriticki-tekstovi/",
-    "unique_records": 1313,
+    "unique_records": 1319,
     "hosted_complete": 131,
     "hosted_working_ocr": 43,
     "bibliographic": 973,
-    "external_open_access": 106,
+    "external_open_access": 112,
     "source_links": 33,
     "institutional_references": 5,
     "abstract": 1,
     "other_statuses": 24,
-    "with_corpus_targets": 158,
-    "reference_links": 9190
+    "with_corpus_targets": 164,
+    "reference_links": 9405
   },
   "anchored": {
-    "conservative_distinct_groups": 2658,
-    "exact_source_excerpt_groups": 1607,
-    "without_exact_excerpt": 1051,
-    "section_work_identities": 731,
+    "conservative_distinct_groups": 2780,
+    "exact_source_excerpt_groups": 1735,
+    "without_exact_excerpt": 1045,
+    "section_work_identities": 744,
     "by_section": {
       "gens": {
-        "raw_runtime_groups": 2325,
-        "conservative_groups": 2315,
-        "poems": 576,
-        "studies": 58,
-        "exact_excerpts": 1285,
-        "primary_verse_quotes": 1189,
+        "raw_runtime_groups": 2447,
+        "conservative_groups": 2437,
+        "poems": 589,
+        "studies": 64,
+        "exact_excerpts": 1413,
+        "primary_verse_quotes": 1317,
         "explicit_scholarly_context": 48,
         "prior_untyped_critical_quotes": 26,
         "lexicon_context": 22,
-        "without_exact_raw": 1033,
-        "raw_exact_excerpts": 1292,
-        "raw_primary_verse_quotes": 1196,
+        "without_exact_raw": 1027,
+        "raw_exact_excerpts": 1420,
+        "raw_primary_verse_quotes": 1324,
         "schubert": {
           "raw_runtime_groups": 33,
           "distinct_contiguous_groups": 26,
@@ -48,6 +48,22 @@
           "source_studies": 4,
           "source_evidence": "Exact historical primary verses checked against independently accessible original publisher PDFs. Compared normalized tokens, preserved current corpus punctuation and source SHA-256, grouped contiguous and near-adjacent lines, excluded ambiguous variant matches and repeated source-line references.",
           "scholarly_prose_quoted": 0
+        },
+        "evening_second_batch": {
+          "distinct_new_groups": 122,
+          "previously_anchored_groups_newly_verified": 6,
+          "newly_annotated_poems": 13,
+          "source_studies": {
+            "doi-10.18485/msc.2024.53.2.ch3": 11,
+            "doi-10.18485/msc.2021.50.2.ch12": 29,
+            "doi-10.18485/msc.2017.46.2.ch35": 17,
+            "doi-10.18485/folk.2026.11.1.1": 2,
+            "oraltradition-1991-bovan-lyric": 18,
+            "oraltradition-1991-dukat-enjambement": 5,
+            "oraltradition-1992-koljevic-repetition": 40
+          },
+          "source_evidence": "Exact historical primary excerpts, including partial formulae only where an explicit Vuk volume, item and line locator matched the actual source phrase. Repeated or uncertain variants excluded; quoted primary evidence distinguished from modern scholarly commentary.",
+          "held_repeated_verse": "Toasting in Epic Poems, vuk-3-029 lines 110–111: repeated words do not prove that the cited passage is this second occurrence; no direct quote attached."
         }
       },
       "poesia": {
@@ -122,13 +138,13 @@
     }
   },
   "verification": {
-    "gens_current_data_blob": "b6f6bb22d8e433cf45092264340a6283bf47859c",
-    "gens_legacy_blob": "b56acd42244499c4a61d2ca11b63fdce238b4a54",
-    "gens_reader_blob": "004714502f8cdb1eab9c66f25f851326b711958e",
+    "gens_current_data_blob": "c69bbb0d09097cac1920285fa13899e8006a4206",
+    "gens_legacy_blob": "ad5b7a5126742422fdc1ef99a75f83c01179d7e3",
+    "gens_reader_blob": "379901abb0e99e6d525c2fc8905b14386bd3a3ce",
     "cross_corpus_blob": "9ae7298943689f210e3a6f57fa1b3b81bd4af26b",
-    "gens_sources": "576 exact current poem identities and verse hashes. Added four publicly accessible Faculty of Philology publisher PDFs, excluding unclear variant assignments. Public-domain primary verse text only; scholarly context distinguished.",
-    "hub": "Current repository data values confirmed. Existing hub loads Gens bibliography and legacy annotations. Direct deployment not yet confirmed.",
-    "gens_evening_studies_blob": "65e4dddb077ad97a2c7abbd6926811270fff60c5",
-    "gens_evening_commit": "003387ce0d3259ef7578d68861535834bf0e788f"
+    "gens_sources": "589 annotated current poem identities, exact verse hashes, and independent original publisher PDFs (Faculty of Philology, Folkloristika, Oral Tradition). Primary historical excerpt evidence is not modern authorial prose.",
+    "hub": "First evening batch propagated on public endpoint; second batch repository data confirmed. Direct browser rendering not independently verified.",
+    "gens_evening_studies_blob": "c47989ba0ab9e678de4318413a861303fb0e8f38",
+    "gens_evening_commit": "d3cd741d565d7aa94205178c8bb4a8655be200e8"
   }
 }
