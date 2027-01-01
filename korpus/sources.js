@@ -7,11 +7,33 @@ const words=s=>(String(s||'').match(/\p{L}+/gu)||[]).length, route=(s,r,id)=>'/'
 let actaPromise,letterPromise,theoriaPromise,routePromise,serialIndex=null;
 const actaRoutes=()=>routePromise??=Promise.all([load('/acta/data/reading-routes.json').catch(()=>({})),load('/autori/work-links.json').catch(()=>({}))]).then(([a,b])=>({...a.acta,...b.acta}));
 const theoria=()=>theoriaPromise??=Promise.all([load("/theoria/corpus/catalogue.json"),load("/theoria/corpus/external-works.json")]);
-const acta=()=>actaPromise??=Promise.all([load('/acta/data/contributions.json'),actaRoutes()]).then(([rows,routes])=>{serialIndex=SLSerials.build(rows,routes);return rows;});
+// The section owns its catalogue; consume the published manifest, including all accession shards.
+async function actaRows(){
+ const m=await load('/acta/data/catalog-shards.json');
+ const path=p=>{if(typeof p!=='string'||!/^data\/[a-z0-9-]+\.json$/i.test(p))throw Error('Invalid ACTA shard path');return '/acta/'+p};
+ const rows=await load(path(m.base.path));if(rows.length!==m.base.count)throw Error('ACTA base count mismatch');
+ const shards=await bounded(m.shards,async sh=>({sh,data:await load(path(sh.path))}),4);
+ const ids=new Set(rows.map(r=>r.id));
+ for(const {sh,data} of shards){
+  if(!Array.isArray(sh.fields)||data.rows.length!==sh.count)throw Error('ACTA shard count mismatch');
+  const issues=new Map((data.issues||[]).map(x=>[x.id,x]));
+  for(const values of data.rows){
+   const r=Object.fromEntries(sh.fields.map((k,i)=>[k,values[i]]));if(!r.id||!r.title||ids.has(r.id))throw Error('Duplicate/invalid ACTA record: '+r.id);ids.add(r.id);
+   const issue=issues.get(r.issue_id)||{},historical=sh.kind.startsWith('historical-'),author=historical?null:r.author;
+   let source=r.source_url||r.url||(r.doi?'https://doi.org/'+r.doi:null);
+   if(!source&&sh.kind==='historical-skg'&&data.source&&r.source_leaf)source=data.source+'/page/n'+r.source_leaf+'/mode/1up';
+   if(!source&&sh.kind==='historical-letopis'&&r.source_leaf)source='https://www.digitale-sammlungen.de/en/view/bsb11799404?page='+r.source_leaf;
+   rows.push({...r,journal:r.journal||sh.journal||issue.journal,year:r.year||issue.year||issue.date?.slice(0,4),type:'bibliographic',author,printed_attribution:r.author||r.printed_attribution,source_url:source,text_status:'source-only',source_url_precision:historical?'OCR-derived historical bibliographic index; uncollated':'publisher bibliographic metadata',expanded_bibliographic:true});
+  }
+ }
+ if(rows.length!==m.total)throw Error('ACTA catalogue total mismatch');
+ return rows;
+}
+const acta=()=>actaPromise??=Promise.all([actaRows(),actaRoutes()]).then(([rows,routes])=>{serialIndex=SLSerials.build(rows,routes);return rows;});
 const genres={"poesia": ["skg-1901-02-03-073", "skg-1901-03-01-125", "skg-1901-04-04-216", "skg-1901-04-04-217", "skg-1901-04-06-235"], "fabula": ["skg-1901-01-01-002", "skg-1901-01-02-012", "skg-1901-01-03-024", "skg-1901-01-04-034", "skg-1901-01-04-040", "skg-1901-02-01-049", "skg-1901-02-01-050", "skg-1901-02-02-061", "skg-1901-02-03-072", "skg-1901-02-04-084", "skg-1901-02-04-088", "skg-1901-02-05-095", "skg-1901-02-05-100", "skg-1901-02-06-109", "skg-1901-03-01-121", "skg-1901-03-01-124", "skg-1901-03-02-134", "skg-1901-03-02-136", "skg-1901-03-02-139", "skg-1901-03-03-145", "skg-1901-03-03-148", "skg-1901-03-04-155", "skg-1901-03-04-156", "skg-1901-03-05-165", "skg-1901-03-05-166", "skg-1901-03-06-176", "skg-1901-03-06-177", "skg-1901-04-01-185", "skg-1901-04-01-186", "skg-1901-04-02-195", "skg-1901-04-02-196", "skg-1901-04-03-204", "skg-1901-04-04-214", "skg-1901-04-05-225", "skg-1901-04-06-233"]};
 const pressGenre=r=>r.type==="poetry"||genres.poesia.includes(r.id)?"poesia":r.type==="prose"||genres.fabula.includes(r.id)?"fabula":null;
-const pressTypes={poetry:'Песма у периодици',prose:'Проза у периодици',essay:'Оглед',criticism:'Критика',theatre:'Позориште',art:'Ликовна уметност',science:'Наука',translation:'Превод',notes:'Белешке'};
-function press(r,s,target){return rec(r.id,r.title,(r.original_author||r.author||r.printed_attribution),r.year||String(r.issue_id||'').match(/(?:^|-)\d{4}(?:-|$)/)?.[0].replace(/-/g,'')||'1901',r.type==='translation'&&s!=='acta'?(s==='poesia'?'Преведена песма':'Преведена проза'):pressTypes[r.type]||r.type,0,target?['hosted','linked'].includes(target.status):!!r.sr_path,target?.url||(s==='acta'?route(s,'prilog',r.id):'/'+s+'/periodika.html?id='+encodeURIComponent(r.id)),{origin:s==='acta'?null:'acta',title_en:r.title_en,serial:serialIndex?.byId.get(r.id)?.key,serialCount:serialIndex?.byId.get(r.id)?.count,availability:target?({hosted:'local',linked:'linked',external:'external',bibliographic:'bibliographic'}[target.status]):r.sr_path?'local':/ocr/i.test(r.source_url_precision||'')&&/index|contents/i.test(r.source_url_precision||'')?'bibliographic':r.source_url?'external':'bibliographic'})}
+const pressTypes={bibliographic:'Библиографски запис',poetry:'Песма у периодици',prose:'Проза у периодици',essay:'Оглед',criticism:'Критика',theatre:'Позориште',art:'Ликовна уметност',science:'Наука',translation:'Превод',notes:'Белешке'};
+function press(r,s,target){return rec(r.id,r.title,(r.original_author||r.author||r.printed_attribution),r.year||String(r.issue_id||'').match(/(?:^|-)\d{4}(?:-|$)/)?.[0].replace(/-/g,'')||'1901',r.type==='translation'&&s!=='acta'?(s==='poesia'?'Преведена песма':'Преведена проза'):pressTypes[r.type]||r.type,0,target?['hosted','linked'].includes(target.status):!!r.sr_path,target?.url||(s==='acta'?route(s,'prilog',r.id):'/'+s+'/periodika.html?id='+encodeURIComponent(r.id)),{origin:s==='acta'?null:'acta',title_en:r.title_en,serial:serialIndex?.byId.get(r.id)?.key,serialCount:serialIndex?.byId.get(r.id)?.count,availability:r.expanded_bibliographic?'bibliographic':target?({hosted:'local',linked:'linked',external:'external',bibliographic:'bibliographic'}[target.status]):r.sr_path?'local':/ocr/i.test(r.source_url_precision||'')&&/index|contents/i.test(r.source_url_precision||'')?'bibliographic':r.source_url?'external':'bibliographic'})}
 async function letters(){if(letterPromise)return letterPromise;letterPromise=(async()=>{const [m,supp,access]=await Promise.all([load('/epistulae/data/letter-batches.json'),load('/epistulae/data/supplement.json'),load('/epistulae/data/accessions.json')]);const batches=await bounded(m.batches,x=>readBatch('/epistulae/'+x.path),6),rows=batches.flat().concat(supp);for(const r of access.records){let a=access.agents;rows.push({...r[13],id:r[0],sender_name_sr:a[r[2]]?.[0]||r[2]||'',recipient_name_sr:a[r[3]]?.[0]||r[3]||'',date:r[4],title:r[7],place_sr:r[5]})}let seen=new Set();return rows.filter(x=>!seen.has(x.id)&&(seen.add(x.id),true));})();return letterPromise}
 async function section(s,progress=()=>{}){
  if(s==='mediaevalia'){let a=await load('/mediaevalia/catalog.json');return a.map(x=>rec(x.id,x.title_sr,x.author_sr,x.date,x.category,x.words,x.status==='hosted',x.canonical_url||route(s,'delo',x.id),{...(x.canonical_id?{shared_id:'epistulae:'+x.canonical_id}:{}),availability:x.status==='hosted'?'local':x.status==='external'?'external':'bibliographic'}))}
