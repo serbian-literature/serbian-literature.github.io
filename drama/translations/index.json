@@ -2445,5 +2445,26 @@
     "source_nonblank_rows": 1863,
     "translation_nonblank_rows": 1863,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "bib-0644c11e0eda8": {
+    "path": "translations/bib-0644c11e0eda8.en.txt",
+    "source_path": "bib-0644c11e0eda8.txt",
+    "source_sha256": "8f8cfb3bc2fe2d4232e7391ad9d767ef9929e5bc6386752d82dd2b991f509b0d",
+    "translation_sha256": "d3d5b3af9f121e922e7c5cf80ca9ee5b697da742bb7fcc22dd0468ae7c4de777",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_EA6E290E24F5407FAD96808E3BC0A454",
+    "source_license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "edition": "Сабрана дела, књ. 24, 1935.",
+    "source_review": "Complete hosted source coverage (all 2,341 rows). Provisional NBS OCR; obvious transcription defects interpreted contextually and non-text scan artifacts marked; not independently collated.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 2341,
+    "words": 12171,
+    "source_words": 10739,
+    "source_rows": 2341,
+    "translation_rows": 2341,
+    "source_nonblank_rows": 2003,
+    "translation_nonblank_rows": 2003,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
