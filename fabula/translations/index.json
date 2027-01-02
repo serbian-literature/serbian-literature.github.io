@@ -1238,5 +1238,28 @@
     "source_nonblank_rows": 80,
     "translation_nonblank_rows": 80,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-exp-c6a117087060392a": {
+    "path": "translations/wiki-exp-c6a117087060392a.en.txt",
+    "source_path": "texts/wiki-exp-c6a117087060392a.txt",
+    "source_sha256": "709845defcc6917d0c39b8d07c51d778068c6ac4092fbf76d95ab35862a82391",
+    "translation_sha256": "accf1ebf1fa42a4afd77f1fc7c8fa20fba956036245f1d6f22b9a3659336b72d",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%B3%D0%BE%D0%BC%D0%BE%D1%99%D0%B0%D1%86&oldid=128126",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription, contributors credited in pinned revision history); authorial historical prose in public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Библиотека српских писаца, Светолик П. Ранковић, целокупна дела, књига друга, стр. 23-37, ИП \"Народна просвета\", Београд",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 163,
+    "words": 4285,
+    "source_words": 3721,
+    "source_rows": 163,
+    "translation_rows": 163,
+    "source_nonblank_rows": 82,
+    "translation_nonblank_rows": 82,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
