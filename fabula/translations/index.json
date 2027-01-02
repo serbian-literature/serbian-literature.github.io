@@ -1284,5 +1284,28 @@
     "source_nonblank_rows": 94,
     "translation_nonblank_rows": 94,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-glisic-50a19128aabf": {
+    "path": "translations/wiki-glisic-50a19128aabf.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-glisic-50a19128aabf.txt",
+    "source_sha256": "b02d80f5a35af550b25fb6c233ba4fb6b359fb08f27fa0f28dba1cf5e96a5bba",
+    "translation_sha256": "7d3444e65bf76f2ed24e014846f964d1ab9c6a7a977c1d3b5214ee0cf66ce902",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A8%D0%B8%D0%BB%D0%BE_%D0%B7%D0%B0_%D0%BE%D0%B3%D1%9A%D0%B8%D0%BB%D0%BE&oldid=146946",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Викизворник, пун текст у списку ауторових приповедака; прво издање није наведено.",
+    "source_review": "Complete hosted source coverage; preserves the historical work’s period terminology and caricature; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 467,
+    "words": 4329,
+    "source_words": 3852,
+    "source_rows": 467,
+    "translation_rows": 467,
+    "source_nonblank_rows": 234,
+    "translation_nonblank_rows": 234,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
