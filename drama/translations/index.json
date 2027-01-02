@@ -2203,5 +2203,27 @@
     "source_nonblank_rows": 542,
     "translation_nonblank_rows": 542,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "bib-f4ee0f120f4df": {
+    "path": "translations/bib-f4ee0f120f4df.en.txt",
+    "source_path": "bib-f4ee0f120f4df.txt",
+    "source_sha256": "59c2c89cd7f7546260410a73b7061a5188fcc83319a0d9b3c91f25f27fd0187d",
+    "translation_sha256": "6eaa888934a856283ef57841a528b159736b22d75c05b5e2c7645782e8821583",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B8C6B298060A1BC11613E36F8D323102",
+    "source_license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "license": "Machine translation of the cited public-domain historical authorial text",
+    "edition": "Бранислав Нушић, Сабрана дела, књ. IV: Мале сцене, Београд: Геца Кон, 1931.",
+    "source_review": "Complete hosted source coverage. Historical transcription contains significant OCR errors and broken row ordering, marked or translated by contextual reading; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 554,
+    "words": 2932,
+    "source_words": 2508,
+    "source_rows": 554,
+    "translation_rows": 554,
+    "source_nonblank_rows": 488,
+    "translation_nonblank_rows": 488,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
