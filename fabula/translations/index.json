@@ -1330,5 +1330,28 @@
     "source_nonblank_rows": 124,
     "translation_nonblank_rows": 124,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-domanovic-bf2da771f44a": {
+    "path": "translations/wiki-domanovic-bf2da771f44a.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-domanovic-bf2da771f44a.txt",
+    "source_sha256": "029f60b933b9976fda57b9f5d00d3dd3ef8a85db508f87a9a406e196a05cd28f",
+    "translation_sha256": "29b123bb573a26d517d17d70a1728455d558c11e782ab12dd65ba608c6c21e7c",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%BC%D0%B0_%D0%BF%D0%B5%D0%BD%D0%B7%D0%B8%D0%BE%D0%BDa%D1%80&oldid=144579",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Сима пензионaр (1902)",
+    "source_review": "Complete hosted source coverage; no independent print collation. Preserves period terminology and fictional characters’ speech.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 279,
+    "words": 4488,
+    "source_words": 3883,
+    "source_rows": 279,
+    "translation_rows": 279,
+    "source_nonblank_rows": 140,
+    "translation_nonblank_rows": 140,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
