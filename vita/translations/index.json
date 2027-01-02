@@ -2202,5 +2202,24 @@
     "source_review": "Целовит текст свих 12 одељака, укључене ауторске напомене. Сравњена текстуална подлога скена са три OCR излаза (два српска и вишејезички); визуелно проверени наслов, примерни пасуси и грчки/латински наводи на одабраним страницама. Медijана слагања два српска OCR модела 99,56% по речима (77 страница), није мера апсолутне тачности. Радни препис; није свака реч сравњена са факсимилом, могуће преостале словне грешке, преломи и губитак типографских нагласака.",
     "lines": 487,
     "status": "complete"
+  },
+  "vita-jelena-dimitrijevic-pisma-iz-soluna": {
+    "path": "translations/vita-jelena-dimitrijevic-pisma-iz-soluna.en.txt",
+    "source_path": "vita-jelena-dimitrijevic-pisma-iz-soluna-01.txt",
+    "source_sha256": "0dd4f3bcbcec47d3b559bc3f215e83ef0565ed1a93eee2f6954b3e59a8c9f66b",
+    "translation_sha256": "9b045841a05d68dc417fc64225d562c5cd5701cf1d8835081034dc9bed53ad45",
+    "source_url": "https://pretraziva.rs/prikaz/srpski-knjizevni-glasnik/1908-07-01/824",
+    "license": "Јавни домен — Јелена Ј. Димитријевић (1862–1945), ауторски текст из 1908–1909.",
+    "method": "ChatGPT direct English translation",
+    "review_status": "Complete source coverage; not human reviewed; source transcription not fully collated with print. Original historical ethnic and gender stereotypes reflect the author’s and interviewees’ views, not the project’s. Unclear OCR expressions explicitly marked.",
+    "source_review": "Целовито прво часописно издање свих десет писама; свих 75 страна наведених у библиографији (https://doi.fil.bg.ac.rs/pdf/eb_book/2018/jdimitrijevic/jdimitrijevic-2018-ch8.pdf) преузето је из претраживог текста дигиталних снимака. Сва писма имају почетак, датум и завршни ауторски потпис. Уклоњени текући наслови, бројеви страна и стране ознаке; задржана напомена уредништва. Упоредно проверени и исправљани датуми, стране речи, наслови, појединачне словне грешке помоћу два српска и једног вишејезичног OCR преписа књишког издања из 1918. године. Издања могу имати текстуалне разлике. Није критичко издање нити потпуно слово-по-слово сравњен препис; могуће су заостале OCR грешке, посебно у турским и страним изразима.",
+    "lines": 444,
+    "status": "complete",
+    "source_paths": [
+      "vita-jelena-dimitrijevic-pisma-iz-soluna-01.txt",
+      "vita-jelena-dimitrijevic-pisma-iz-soluna-02.txt",
+      "vita-jelena-dimitrijevic-pisma-iz-soluna-03.txt"
+    ],
+    "source_hash_basis": "SHA-256 of the three published source files concatenated byte-for-byte in the listed order"
   }
 }
