@@ -2765,10 +2765,17 @@
     "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%80%D0%B5%D1%9B%D0%B0_(%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=144644",
     "edition": "Срећа (Босанска Вила, 1903, бр. 3—5; Приповетке С. К. Задруга бр. 97, 1905.)",
     "license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
-    "words": 3299,
+    "words": 3347,
     "analysis_only": false,
     "source": "Wikisource",
-    "text": "/stilus/texts/v2/wiki-domanovic-edf18471d7d6.txt"
+    "text": "texts/wiki-domanovic-edf18471d7d6.txt",
+    "source_text_sha256": "34a95734db5dc6e529fe9feedf8d5a9c7b18e06325e27e40d0a0fa00257afff9",
+    "source_revision": 144644,
+    "transcription_status": "Pinned Wikisource body with omitted centered verses and six section markers restored; whitespace normalized; not independently collated against print.",
+    "source_review": "Целовит текст према наведеној верзији Викизворника (враћени изостављени стихови и шест знакова одељка); није сравњен са штампаним издањем.",
+    "source_review_en": "Complete according to the cited Wikisource transcription; formerly omitted verses and six section separators restored, not independently collated against print.",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "completeness": "complete"
   },
   {
     "id": "wiki-corovic-ea698e5be431",
