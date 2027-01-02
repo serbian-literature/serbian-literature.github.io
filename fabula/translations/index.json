@@ -755,5 +755,28 @@
     "source_nonblank_rows": 47,
     "translation_nonblank_rows": 47,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-exp-63671c9047b77c14": {
+    "path": "translations/wiki-exp-63671c9047b77c14.en.txt",
+    "source_path": "texts/wiki-exp-63671c9047b77c14.txt",
+    "source_sha256": "a0a962832fcc016da89170c345b4b6ea56757d127ac53da18b9c4702b0733b13",
+    "translation_sha256": "4a07685d017e818ab19c96eefc99442e25eb2bc385f370440663a7ef231fe7d4",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D1%99%D0%B5%D0%B4%D1%9A%D0%B8_%D0%BF%D0%BE%D1%99%D1%83%D0%B1%D0%B0%D1%86&oldid=56640",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription, contributors credited in pinned revision history); authorial historical prose in public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Луча, 1895, бр. 3",
+    "source_review": "Complete source coverage; not independently collated against print.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 221,
+    "words": 2729,
+    "source_words": 2372,
+    "source_rows": 221,
+    "translation_rows": 221,
+    "source_nonblank_rows": 111,
+    "translation_nonblank_rows": 111,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
