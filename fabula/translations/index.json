@@ -1307,5 +1307,28 @@
     "source_nonblank_rows": 234,
     "translation_nonblank_rows": 234,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-corovic-7c0f6becb878": {
+    "path": "translations/wiki-corovic-7c0f6becb878.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-corovic-7c0f6becb878.txt",
+    "source_sha256": "48f3dcf8cf613cee658614a165afbaf6e2115d73e5963de9be2949c6019f6020",
+    "translation_sha256": "d495e2cb14ae4b5937ce83d3384c8c65089282d9f6368b9ad0f49edaa1482eda",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%BE%D1%9F%D0%B0_%D0%A1%D0%B0%D0%BB%D0%B8%D1%85&oldid=128078",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Викизворник, пун текст у списку ауторових приповедака; прво издање није наведено.",
+    "source_review": "Complete hosted source coverage; ending verified against pinned Wikisource revision 128078 (Celokupna dela, vol. 2, pp. 67–83). No independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 124,
+    "words": 4510,
+    "source_words": 3870,
+    "source_rows": 124,
+    "translation_rows": 124,
+    "source_nonblank_rows": 124,
+    "translation_nonblank_rows": 124,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
