@@ -2423,5 +2423,27 @@
     "source_nonblank_rows": 709,
     "translation_nonblank_rows": 709,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "d2-bfb4e5c9e1d37": {
+    "path": "translations/d2-bfb4e5c9e1d37.en.txt",
+    "source_path": "d2-bfb4e5c9e1d37.txt",
+    "source_sha256": "a0332b1d046fd631e29246c80080a8276297d38326df0b33409f9db3464269de",
+    "translation_sha256": "f616048e21c34d589a2759d48dc046f235f7d388dfdcea63aa13a33a37df6678",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=62785",
+    "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Milutin Bojić, Slepi despot; Serbian Wikisource, cited revision and linked scenes",
+    "source_review": "Complete hosted source coverage. Digital transcription not collated against printed edition; OCR corruptions interpreted contextually.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 1863,
+    "words": 10561,
+    "source_words": 8909,
+    "source_rows": 1863,
+    "translation_rows": 1863,
+    "source_nonblank_rows": 1863,
+    "translation_nonblank_rows": 1863,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
