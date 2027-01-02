@@ -1376,5 +1376,28 @@
     "source_nonblank_rows": 116,
     "translation_nonblank_rows": 116,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-exp-804ee8ad6bb830fe": {
+    "path": "translations/wiki-exp-804ee8ad6bb830fe.en.txt",
+    "source_path": "texts/wiki-exp-804ee8ad6bb830fe.txt",
+    "source_sha256": "47f99ac900710182ca6dba1397029c47dfe62caaf5c266f2bafe59eb351f1893",
+    "translation_sha256": "f36598e8470c15cbd0a63be1ba4ad067c327bd3c55199f8b76266fc0d33597d6",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D1%92%D0%B0_%D0%BA%D1%80%D0%B2&oldid=128289",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription, contributors credited in pinned revision history); authorial historical prose in public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Милорад П. Шапчанин: Целокупна дела, Књига четврта, страна 73-89. Библиотека српских писаца, Народна просвета.",
+    "source_review": "Complete hosted source coverage; no independent print collation. Preserves the historical fictional dialogue.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 271,
+    "words": 4884,
+    "source_words": 3944,
+    "source_rows": 271,
+    "translation_rows": 271,
+    "source_nonblank_rows": 136,
+    "translation_nonblank_rows": 136,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
