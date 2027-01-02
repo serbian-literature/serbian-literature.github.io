@@ -1353,5 +1353,28 @@
     "source_nonblank_rows": 140,
     "translation_nonblank_rows": 140,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-domanovic-77a05cd515c1": {
+    "path": "translations/wiki-domanovic-77a05cd515c1.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-domanovic-77a05cd515c1.txt",
+    "source_sha256": "ed73f47e6e33ec7b5f3a6c5114559b37b0056a8b0069e482900a71ea650a35f4",
+    "translation_sha256": "e4afd8050eac03855d38e717701c6fcb3ff5016a45bbd9fe5c1d10cdbc477c16",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%BE%D1%92%D0%B0&oldid=148238",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Вођа (Звезда, 1901, бр. 1; Краљевић Марко по други пут међу Србима, Данга, Вођа, Београд 1901; Приповетке I, Београд 1924.)",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 231,
+    "words": 4631,
+    "source_words": 3884,
+    "source_rows": 231,
+    "translation_rows": 231,
+    "source_nonblank_rows": 116,
+    "translation_nonblank_rows": 116,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
