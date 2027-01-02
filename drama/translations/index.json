@@ -2401,5 +2401,27 @@
     "source_nonblank_rows": 402,
     "translation_nonblank_rows": 402,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "d2-198af31331f58": {
+    "path": "translations/d2-198af31331f58.en.txt",
+    "source_path": "d2-198af31331f58.txt",
+    "source_sha256": "d3e4f253ec72c2a41770935283f45fac4f0aae5d23a0634009897e38fc52e4b1",
+    "translation_sha256": "16e5f74e2b4bfb32a80da150a83d8459bf73da89f035e8a1de08f7176ef49153",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=62937",
+    "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Svetozar Ćorović, Ajiša (1907); Serbian Wikisource, revision 62937 and linked scenes",
+    "source_review": "Complete hosted source coverage. Digital transcription, not collated against the printed edition.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 709,
+    "words": 9693,
+    "source_words": 8078,
+    "source_rows": 709,
+    "translation_rows": 709,
+    "source_nonblank_rows": 709,
+    "translation_nonblank_rows": 709,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
