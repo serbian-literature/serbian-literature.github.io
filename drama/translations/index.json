@@ -2335,5 +2335,27 @@
     "source_nonblank_rows": 614,
     "translation_nonblank_rows": 614,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "d2-75dd01806653c": {
+    "path": "translations/d2-75dd01806653c.en.txt",
+    "source_path": "d2-75dd01806653c.txt",
+    "source_sha256": "6eabd382fa82687a3a511f5f3742e5d4966d0d5ea849a24627b817a9b15a44fe",
+    "translation_sha256": "de41045a24dc3cb697ef77d959e4955c00ac9af9e21dfea358dc97b64d2e5538",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=47792",
+    "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Vojislav Ilić, Amor na selu (1893); Serbian Wikisource, revision 47792",
+    "source_review": "Complete hosted source coverage; comic epic, not a dramatic adaptation. No independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 520,
+    "words": 5310,
+    "source_words": 4133,
+    "source_rows": 520,
+    "translation_rows": 520,
+    "source_nonblank_rows": 520,
+    "translation_nonblank_rows": 520,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
