@@ -11,7 +11,13 @@
     "words": 43579,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18520.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "01bc443e9d1f783989d8d376eafa2b7c08aede3d77b5a8004f43b27ececd423f",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18590",
@@ -25,7 +31,13 @@
     "words": 96866,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18590.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "30a87b7d94c247cf65ccd588a514046caeb4aa6de4b0cf8aa3f54a4558aed3be",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18620",
@@ -39,7 +51,13 @@
     "words": 21011,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18620.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "58dee9d4f93b98cac42c959432e2726e703c7f8fc5be2f800fcefe179eb1ab03",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18630",
@@ -53,7 +71,13 @@
     "words": 88013,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18630.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "81acaf748f9a7ea0fb5f89dbaf74bb945f263ddbfdb977fbda20cdc482f45d1c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18631",
@@ -67,7 +91,13 @@
     "words": 65502,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18631.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "4c3d01fb98c4a9ef6fd7b79d32e8e45385cba32d2d4825655882bc75b0913ee4",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18730",
@@ -81,7 +111,13 @@
     "words": 63707,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18730.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "563a3cd052e150934f2b5f736414d4dc36b26d8b57298392712fd4e02a295edf",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18740",
@@ -95,7 +131,13 @@
     "words": 14393,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18740.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "47111d8809a176bde24659631cd24d9812862bc7fb435528e4dcd821b476b6f3",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18750",
@@ -109,7 +151,13 @@
     "words": 48626,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18750.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "e92e84257bf67c05584925f1c19654d5def6cea4d8127800cea11a6e21448871",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18751",
@@ -123,7 +171,13 @@
     "words": 11048,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18751.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "16686a7c8188078567303b25061e649225cd7e31f438210378086312f3cfe636",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18760",
@@ -137,7 +191,13 @@
     "words": 29861,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18760.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "701ea6a4b7b838222441244bd0db00ab179c0e21af6f830ef4457570b3ba3516",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18780",
@@ -151,7 +211,13 @@
     "words": 56959,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18780.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7711a0df140528c4604dca5286e0b81fb7ae495cc027568ac48089602b27cc77",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18790",
@@ -165,7 +231,13 @@
     "words": 16371,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18790.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "587f896f99f3a24fc94cf73fa0141bcf365bc39fb265c469dafdb5153d77e223",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18800",
@@ -179,7 +251,13 @@
     "words": 50662,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18800.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "fa4bf69e66b7fa2dc447c74f973480bec9b6b141acd1015ee96f1eb68059f5ea",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18860",
@@ -193,7 +271,13 @@
     "words": 32824,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18860.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "fa31ac25af5b7d4386c98b54b612e01021db5bb3601d3955085f79a4f5e5dbca",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18870",
@@ -207,7 +291,13 @@
     "words": 19105,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18870.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "dc5a2a8d0bcc2b62ace5bde755d5333bfba344051b86897a4ac5cafdecadda90",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18871",
@@ -221,7 +311,13 @@
     "words": 62452,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18871.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "f00b5dfbefb365226aea1b9a07e4089afa0a38c8bad80de8d27028d3f9418876",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18880",
@@ -235,7 +331,13 @@
     "words": 44513,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18880.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "b04da2b36dea9d1b63fdc5b0c586c00a5c67cdf5089e6ea35c3a90966b80c9bf",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18881",
@@ -249,7 +351,13 @@
     "words": 34859,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18881.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "a20e63b7d420c32f641fa078f5f402c25387e6c815320686d9213b9510c391b3",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18890",
@@ -263,7 +371,13 @@
     "words": 50638,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18890.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "289cd8a41c37030c391f95aafbe4a2df2425e94f2c707d3e020c7d7456ad6081",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18892",
@@ -277,7 +391,13 @@
     "words": 138994,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18892.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "d2fe0dd56382caed90246e190bc3219931ba0487868deda67165a3bf818cbaa2",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18910",
@@ -291,7 +411,13 @@
     "words": 23539,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18910.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "4541aac480266276041abdbcaed8ccc73c57a7eaa78ce08bde6a56a4e2db97c1",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18911",
@@ -305,7 +431,13 @@
     "words": 33390,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18911.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "8b0fc37e661681510151ca9a2a9d549c7faf4b73ff59551b70966e954985f4f1",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18922",
@@ -319,7 +451,13 @@
     "words": 55350,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18922.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "a4f49d3ce99d43e2c4446046f18254b91aeb97d7ebf9da2684636f7b6b863429",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18930",
@@ -333,7 +471,13 @@
     "words": 36600,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18930.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "12524eb40cbfc8f8d14b66a6b3fa8dcfdc0de617284b66af571594aff168def8",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18932",
@@ -347,7 +491,13 @@
     "words": 40478,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18932.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "b112a8abb8cecf44d28f542c8e747dbc11d821ed97599e8860a4a480aa41f6d1",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18933",
@@ -361,7 +511,13 @@
     "words": 78266,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18933.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "472039dcb283365a3647c943ca7f0d84e48cbeff0d427883923822862b2e7522",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18934",
@@ -375,7 +531,13 @@
     "words": 36261,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18934.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7f94f42211a700adeaf3f41c126d96d986fe8d39c019f95ee192559b22cfaf91",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18940",
@@ -389,7 +551,13 @@
     "words": 39815,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18940.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "441891bc9b816e279f33e474361b0807ae88f384cf9cf3929b8be27042901d94",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18941",
@@ -403,7 +571,13 @@
     "words": 93906,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18941.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "c6f167d1f9cf4e6051d43fccfc8ef26290b0f6857c3c5306a098865c7cca2655",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18950",
@@ -417,7 +591,13 @@
     "words": 42720,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18950.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "1ab6a8e949ec23f10017ba1b0593de4914696a890abd9930d3d4be2f3c92771c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18963",
@@ -431,7 +611,13 @@
     "words": 93427,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18963.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "59fea4608ab7240adb348e23da4e319ce315dd45779678f263a17fb10ec0ab29",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18964",
@@ -445,7 +631,13 @@
     "words": 51132,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18964.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "25e3a361ec8cace86fcc54248f0a3e9f25af3017a69ffc8be0b8a02ab9093ac6",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18965",
@@ -459,7 +651,13 @@
     "words": 54974,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18965.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "3998b101823de0fc66588a1ef628ac6a6a82a1fbe9c819755949e50f1e894397",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18971",
@@ -473,7 +671,13 @@
     "words": 64984,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18971.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "01fb5c476304a8cd0452b60a4b1d1cc38aa3186d30202ae307326c1fbb9fd3d0",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18980",
@@ -487,7 +691,13 @@
     "words": 13575,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18980.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "3b5b4fb75723ce179deccfadcfca0d9fcdc44c7d2e77590638a4e26cf0a46bbe",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18990",
@@ -501,7 +711,13 @@
     "words": 44997,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18990.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "45ddb61954befc13a08b8420fe978985f445baa6281c8154e5d75f6e5b1c9f86",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18991",
@@ -515,7 +731,13 @@
     "words": 10045,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18991.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "93e7475ff3459f0fada8a3b96dc05f5acacf664dea449b09444de8f04dab5066",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18993",
@@ -529,7 +751,13 @@
     "words": 58843,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18993.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "de4e79c9837747b961879d12769acc9d97bc839fdaf96e3ac26d1421b4f73c43",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19000",
@@ -543,7 +771,13 @@
     "words": 57387,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19000.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "54eb4ac158c04746eb1ef361e10467ae08edc8093aea283b210615d089d9a96d",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19011",
@@ -557,7 +791,13 @@
     "words": 24680,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19011.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7b5187caa67d5666ba31c36b5650543ca619ca4a5a8e2a360bd32c2a9380955c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19012",
@@ -572,7 +812,13 @@
     "analysis_only": false,
     "source": "ELTeC-srp",
     "tei": true,
-    "catalog_author_form": "Јелена Димитријевић"
+    "catalog_author_form": "Јелена Димитријевић",
+    "local_tei": "tei/SRP19012.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "32206dcf1d31ef262d0091ec4cbbdf949dad4622be6aeee634f278f1f060fe57",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19021",
@@ -586,7 +832,13 @@
     "words": 63058,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19021.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "fe09cf89cfb0177345f816a94112b5afbe1b1dffeb0f83c268cf5debb16abeb0",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19030",
@@ -600,7 +852,13 @@
     "words": 37704,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19030.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "c8f5d2dbba0819e8078d54abeaccf263b12cb666498dc8bf24404dcfdfe2881d",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19031",
@@ -614,7 +872,13 @@
     "words": 54627,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19031.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "5a79e20c7b094104e8851df4724a166ae8ef558a196b9e73e04ae60a1b6e5ec2",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19040",
@@ -628,7 +892,13 @@
     "words": 52799,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19040.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "572cdc41658058a381c519eb62ff9d58415dfbd0bf5d939f8e17c40127f13725",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19041",
@@ -642,7 +912,13 @@
     "words": 53356,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19041.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "6856f05b01543595794836bf9048aa48d05c4eae5898688655be26b4edb70619",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19051",
@@ -656,7 +932,13 @@
     "words": 23971,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19051.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "72e4894163ababffbfb0dd55c69b458fb462d1c6afb79665162d16a04f9a97f6",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19060",
@@ -670,7 +952,13 @@
     "words": 80529,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19060.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "5b25c072be9edb6862dafca4aff52da573ee6c357799aec78224400b8ebaba00",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19061",
@@ -684,7 +972,13 @@
     "words": 61521,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19061.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7751f9c97188c8958191bc594421d954b4f7d11c5924525c7fb22c0bbd913828",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19062",
@@ -698,7 +992,13 @@
     "words": 39933,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19062.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "491e84c0340833a23a67842ab3d5ade363cb41045f12c0157d45e76ce6e78382",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19070",
@@ -713,7 +1013,13 @@
     "analysis_only": false,
     "source": "ELTeC-srp",
     "tei": true,
-    "catalog_author_form": "Јелена Димитријевић"
+    "catalog_author_form": "Јелена Димитријевић",
+    "local_tei": "tei/SRP19070.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0b89021f9791b14a75e5fdca2fb7f4c194d603d98a7c9e47daf8e6acddf016b5",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19071",
@@ -727,7 +1033,13 @@
     "words": 51015,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19071.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "caf9dde166af8683a55a591b88f4e3a0bad277067bbd1815391d0b324c9bdec3",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19090",
@@ -741,7 +1053,13 @@
     "words": 41956,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19090.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7ca6ee1e82372c2f830417352c373e3c00579a27495e21eaab0c58a1d1da1685",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19091",
@@ -755,7 +1073,13 @@
     "words": 33789,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19091.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "c386bb2142cadde548553a25cb6629ad8449902347f250431a1eb0348b13adba",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19100",
@@ -769,7 +1093,13 @@
     "words": 81419,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19100.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "fb8cc8b464c055c239893e7dca2ff780fefd12ff3cef0aae5ff403966c24f3cd",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19101",
@@ -783,7 +1113,13 @@
     "words": 67241,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19101.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "a8179cd6af1459e1821410ccd96528a093222c7f44a9a259d66f6b2249d86a2d",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19120",
@@ -798,7 +1134,13 @@
     "analysis_only": false,
     "source": "ELTeC-srp",
     "tei": true,
-    "catalog_author_form": "Јелена Димитријевић"
+    "catalog_author_form": "Јелена Димитријевић",
+    "local_tei": "tei/SRP19120.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "8f6a29045220442666e0bafd3b3b6e2e043046284d846c93020a93989e05099d",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19121",
@@ -812,7 +1154,13 @@
     "words": 21118,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19121.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "c2ff0648f6fbabcb7adf6feded1ca7eb0371e5a6bf1f0aea0585ee16a3101af1",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19130",
@@ -826,7 +1174,13 @@
     "words": 60112,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19130.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "ed12005552c013dfee32c421644655bb145f0d51e165585eebd2f7144b997667",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19131",
@@ -840,7 +1194,13 @@
     "words": 29237,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19131.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0a6108d8959ae0d990fb11836daa930eb3822888e8f03f8c130138f99c9d1395",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19132",
@@ -854,7 +1214,13 @@
     "words": 47547,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19132.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "5e8c9af969b7ca2e77a5160ca0f601ed53cca069d7619bdc3febeec01ed719f0",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19140",
@@ -868,7 +1234,13 @@
     "words": 53131,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19140.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "68c03e2114fac32124715c90c54cea541a92f586abfdad210cb7f52fcd50796e",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19180",
@@ -882,7 +1254,13 @@
     "words": 32407,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19180.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "1c44fc9860549775b12221be12f2671859a464e6214a5ddd2415c695b0f41271",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19192",
@@ -896,7 +1274,13 @@
     "words": 38608,
     "analysis_only": false,
     "source": "ELTeC-srp",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19192.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "d9907d9e72893dd88a410da7bf8fdc50a241ca926b45febf7cef4bfd97cfb84b",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18810",
@@ -910,7 +1294,13 @@
     "words": 9592,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18810.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "132c0e8a2030624c17817cb58515275bc80073165552a69167eeeaf2e2b7cdf0",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18821",
@@ -924,7 +1314,13 @@
     "words": 10942,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18821.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "75a65e299eec804647a466d374ba3b23574ac3e0c537072eff835817d0b51378",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18920",
@@ -938,7 +1334,13 @@
     "words": 41201,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18920.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "d69bde4ca5131c067e8a6e3a8de7e6ae4c10587257f359de573aaece4ff9d670",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18960",
@@ -952,7 +1354,13 @@
     "words": 29484,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18960.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "69e76273e57373e3b115b8bd07326b467df03303035631a0159134bd4a21a190",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19022",
@@ -966,7 +1374,13 @@
     "words": 10068,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19022.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "76a4ed9a7ace92875ba52f5f49d9b5d56b856c52f874d1168037b883db48834e",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19110",
@@ -980,7 +1394,13 @@
     "words": 11965,
     "analysis_only": false,
     "source": "ELTeC-srp-ext",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19110.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0e97277e7cdb7258ad76ffbeb8d87f187e53aebdba26a7a30a05758ae92d6087",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0, exact pinned TEI header publicationStmt/availability. ELTeC-srp repository; see source TEI titleStmt for full contributor attribution.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18680",
