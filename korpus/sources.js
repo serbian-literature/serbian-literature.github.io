@@ -11,8 +11,8 @@ const theoria=()=>theoriaPromise??=Promise.all([load("/theoria/corpus/catalogue.
 async function actaRows(){
  const m=await load('/acta/data/catalog-shards.json');
  const path=p=>{if(typeof p!=='string'||!/^data\/[a-z0-9-]+\.json$/i.test(p))throw Error('Invalid ACTA shard path');return '/acta/'+p};
- const rows=await load(path(m.base.path));if(rows.length!==m.base.count)throw Error('ACTA base count mismatch');
- const shards=await bounded(m.shards,async sh=>({sh,data:await load(path(sh.path))}),4);
+ const baseRows=await load(path(m.base.path));if(baseRows.length!==m.base.count)throw Error('ACTA base count mismatch');const baseIssues=new Map((await load('/acta/data/issues.json')).map(i=>[i.id,i]));const historicalEntry=(r,issue={})=>{const year=Number(String(r.year||issue.year||issue.date||'').slice(0,4));return !/^(?:cr|polja)-[0-9a-f]{10,}/i.test(String(r.id))&&(!year||year<=1945)};const rows=baseRows.filter(r=>historicalEntry(r,baseIssues.get(r.issue_id)));
+ const historicalShards=m.shards.filter(sh=>typeof sh.kind==='string'&&sh.kind.startsWith('historical-'));const shards=await bounded(historicalShards,async sh=>({sh,data:await load(path(sh.path))}),4);
  const ids=new Set(rows.map(r=>r.id));
  for(const {sh,data} of shards){
   if(!Array.isArray(sh.fields)||data.rows.length!==sh.count)throw Error('ACTA shard count mismatch');
@@ -23,10 +23,10 @@ async function actaRows(){
    let source=r.source_url||r.url||(r.doi?'https://doi.org/'+r.doi:null);
    if(!source&&sh.kind==='historical-skg'&&data.source&&r.source_leaf)source=data.source+'/page/n'+r.source_leaf+'/mode/1up';
    if(!source&&sh.kind==='historical-letopis'&&r.source_leaf)source='https://www.digitale-sammlungen.de/en/view/bsb11799404?page='+r.source_leaf;
-   rows.push({...r,journal:r.journal||sh.journal||issue.journal,year:r.year||issue.year||issue.date?.slice(0,4),type:'bibliographic',author,printed_attribution:r.author||r.printed_attribution,source_url:source,text_status:'source-only',source_url_precision:historical?'OCR-derived historical bibliographic index; uncollated':'publisher bibliographic metadata',expanded_bibliographic:true});
+   if(!historicalEntry(r,issue))continue;rows.push({...r,journal:r.journal||sh.journal||issue.journal,year:r.year||issue.year||issue.date?.slice(0,4),type:'bibliographic',author,printed_attribution:r.author||r.printed_attribution,source_url:source,text_status:'source-only',source_url_precision:historical?'OCR-derived historical bibliographic index; uncollated':'publisher bibliographic metadata',expanded_bibliographic:true});
   }
  }
- if(rows.length!==m.total)throw Error('ACTA catalogue total mismatch');
+ if(rows.length>m.base.count+historicalShards.reduce((n,sh)=>n+sh.count,0))throw Error('ACTA historical catalogue total mismatch');
  return rows;
 }
 const acta=()=>actaPromise??=Promise.all([actaRows(),actaRoutes()]).then(([rows,routes])=>{serialIndex=SLSerials.build(rows,routes);return rows;});
