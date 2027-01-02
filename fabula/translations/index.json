@@ -1192,5 +1192,28 @@
     "source_nonblank_rows": 154,
     "translation_nonblank_rows": 154,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-domanovic-f9b979e3135e": {
+    "path": "translations/wiki-domanovic-f9b979e3135e.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-domanovic-f9b979e3135e.txt",
+    "source_sha256": "08bd2b144bbe0e6a02ba801efdef94e0ab1d96421e222bf143b6cccb081ff648",
+    "translation_sha256": "6378d3f2ff9c5750c41158f62c60db8eabd2c2b657c2c39f695f4497ee3c9160",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%BE%D1%80%D0%B5%D0%BD%D0%B0_%D1%81%D1%80%D0%B5%D1%9B%D0%B0&oldid=144624",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Разорена срећа (Полицијски Гласник, 1899, бр. 2.)",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 145,
+    "words": 4165,
+    "source_words": 3652,
+    "source_rows": 145,
+    "translation_rows": 145,
+    "source_nonblank_rows": 73,
+    "translation_nonblank_rows": 73,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
