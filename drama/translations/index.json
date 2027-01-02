@@ -2379,5 +2379,27 @@
     "source_nonblank_rows": 756,
     "translation_nonblank_rows": 756,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "d2-680f6c96f228a": {
+    "path": "translations/d2-680f6c96f228a.en.txt",
+    "source_path": "d2-680f6c96f228a.txt",
+    "source_sha256": "8b0df1e423363107ec79cd0ca84d2234d2f37b706e8c47eca0bb2a565004b77d",
+    "translation_sha256": "f6901ee8111142aa993abb322af18ad7a56acdcdfd4d1f893c680802efa16746",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=57323",
+    "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Milutin J. Ilić, Dva veselja; Serbian Wikisource, revision 57323 and linked scenes",
+    "source_review": "Complete hosted source coverage. Digital transcription, not collated against the printed edition.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 402,
+    "words": 9595,
+    "source_words": 8076,
+    "source_rows": 402,
+    "translation_rows": 402,
+    "source_nonblank_rows": 402,
+    "translation_nonblank_rows": 402,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
