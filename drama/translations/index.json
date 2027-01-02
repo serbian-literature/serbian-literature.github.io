@@ -2225,5 +2225,27 @@
     "source_nonblank_rows": 488,
     "translation_nonblank_rows": 488,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "bib-610509949a182": {
+    "path": "translations/bib-610509949a182.en.txt",
+    "source_path": "bib-610509949a182.txt",
+    "source_sha256": "b7ef08a571b4640951323b4e24828e9813f7168383d200561c6a5877f0793f95",
+    "translation_sha256": "663ac541f99fb2174d331e1b0910ee0620ceb7915992908d5ce7d15006eeffdf",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:ND_0E292A82696F26243A2BC06C099C4955",
+    "source_license": "Јавно власништво (оригинални текст); услови употребе дигиталног објекта НБС",
+    "license": "Machine translation of the cited public-domain historical authorial text",
+    "edition": "Нушићево дечје позориште, књ. 1, 1935.",
+    "source_review": "Complete hosted source coverage. Historical transcription contains significant OCR errors and broken row ordering, marked or translated by contextual reading; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 510,
+    "words": 2963,
+    "source_words": 2575,
+    "source_rows": 510,
+    "translation_rows": 510,
+    "source_nonblank_rows": 467,
+    "translation_nonblank_rows": 467,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
