@@ -2357,5 +2357,27 @@
     "source_nonblank_rows": 520,
     "translation_nonblank_rows": 520,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "d2-3e03ecb0a334e": {
+    "path": "translations/d2-3e03ecb0a334e.en.txt",
+    "source_path": "d2-3e03ecb0a334e.txt",
+    "source_sha256": "aa56da3c42a924a133c3b76b6e313cd3f6b79ce47f2ba98cca99ae732e883dd0",
+    "translation_sha256": "744280b27323beece75b29106e99db37743486f31d6cccb7bf2dbce5018bbb01",
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=62807",
+    "source_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Milutin Bojić, Despotova kruna: Pakao; Serbian Wikisource, revision 62807 and linked scenes",
+    "source_review": "Complete hosted source coverage. Digital transcription, not collated against the printed edition.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 756,
+    "words": 5657,
+    "source_words": 4604,
+    "source_rows": 756,
+    "translation_rows": 756,
+    "source_nonblank_rows": 756,
+    "translation_nonblank_rows": 756,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
