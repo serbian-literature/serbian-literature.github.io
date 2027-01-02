@@ -1414,7 +1414,13 @@
     "words": 18984,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18680.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "a4c0d662f3e851cbec966405ffac9f86a50a77e0c710281d53a6e9acf5a10519",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18691",
@@ -1428,7 +1434,13 @@
     "words": 31397,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18691.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "6aeb6d4f0a2277df996d286fb4dbc1cfab2d2af8705d31a7f721f7b7d92bdf6d",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18741",
@@ -1442,7 +1454,13 @@
     "words": 11123,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18741.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "5ee8d057953665249116f9ebc90548b157ec96a7642fb65e42a060b914c2633e",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18793",
@@ -1456,7 +1474,13 @@
     "words": 10166,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18793.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0622f777b2bd43f7923be90aa59dae82fd4230e60c66825cda0b387ff773f0c7",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18882",
@@ -1470,7 +1494,13 @@
     "words": 61921,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18882.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "e5184137625a38938c2366b299238d4e47e85a3c445fd4ccfcfefe71f96e0be6",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18883",
@@ -1484,7 +1514,13 @@
     "words": 113498,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18883.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "f6ecf650256a5713c445f03478bada9e82d426dbd09ce54755fa4c5f3a97b150",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18935",
@@ -1498,7 +1534,13 @@
     "words": 28444,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18935.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "477d4cb225206b45f1cd3bd2ac0ee1c35875e94e59cf54abdeaf52339a2b6574",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18966",
@@ -1512,7 +1554,13 @@
     "words": 73743,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18966.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "ddb66aacea8ecc4326bb56b1104b2cbb2ad71db4ecb0024ab66e2266569cbf74",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19063",
@@ -1526,7 +1574,13 @@
     "words": 53785,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19063.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "57a0630409a4d7a71e0a204264b016020d256604d545c2b0f2a5c270c0bb9f3e",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19080",
@@ -1540,7 +1594,13 @@
     "words": 64625,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19080.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0b6c0d1adab781e62704f6f50aa86a516c8e25eb958e6164130bd9b47326170c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19102",
@@ -1554,7 +1614,13 @@
     "words": 120020,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19102.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "2d2544b2a16e100bbb2b6abd15c855687f232a1f09ca4ee157fcd7c1a7ddbdd8",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19203",
@@ -1568,7 +1634,13 @@
     "words": 155512,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19203.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "b8fa0b7a6e19be2c43933326b530fdb28cac60eba65101c3d4e6d2af36ff8bd9",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18781",
@@ -1582,7 +1654,13 @@
     "words": 8541,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18781.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "9274af1ea9c85f6be33728c59f0d652be18f9e99567b63c6e0a54301b0c9a2ec",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18801",
@@ -1596,7 +1674,13 @@
     "words": 12615,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18801.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "7316b2effe48010a1346c96a83ae51cf79f2b52b3d61ad77d8cbd6d6b13adee8",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18811",
@@ -1610,7 +1694,13 @@
     "words": 14038,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18811.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "630233515aea8be3cb621659458712216afc8600187b2d04967fe8b6aaf17ffb",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18822",
@@ -1624,7 +1714,13 @@
     "words": 15002,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18822.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "99fa186ce413f4b3cd2d58f91ddcdd80fe5811e406a2ebb6a560f57e5fff631a",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18931",
@@ -1638,7 +1734,13 @@
     "words": 12557,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP18931.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "18b3dc1c49fb85dd944bfcc16a1e82fa367c973d139f2813f5575a0a63c23f86",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19020",
@@ -1652,7 +1754,13 @@
     "words": 46412,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19020.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0127acc5d6059bfde490af7982b14b60fd8bd864eef1c5e32f958c5bd0357432",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP1918a",
@@ -1667,7 +1775,13 @@
     "analysis_only": false,
     "source": "eltec",
     "tei": true,
-    "catalog_author_form": "Јелена Димитријевић"
+    "catalog_author_form": "Јелена Димитријевић",
+    "local_tei": "tei/SRP1918a.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "f1ac282a5e9ed6295ef08253a5ead55534680728e518c9ed7e9b3b248e5febd5",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19191",
@@ -1681,7 +1795,13 @@
     "words": 23534,
     "analysis_only": false,
     "source": "eltec",
-    "tei": true
+    "tei": true,
+    "local_tei": "tei/SRP19191.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "08ea8e6fca9ed20062bf4d4822bec37254d5ecbb2d8e420789d9047d252dc99e",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP1892b",
@@ -5712,10 +5832,16 @@
     "year": 1879,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18791_KostaB_PastirKralj.xml",
     "edition": "Митровица, Константин Трумић, 1879; COBISS 43399687. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 32191,
     "analysis_only": false,
-    "source": "ELTeC-srp"
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP18791.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "0a90792148c5d49ff4ece1634e8540e920b25199839285ba62921a197137ac7c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18951",
@@ -5725,10 +5851,16 @@
     "year": 1895,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP18951_VladimirS_KaznjenoNeverstvo.xml",
     "edition": "Крагујевац, П. П. Зорић, 1895; COBISS 269326087. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 71667,
     "analysis_only": false,
-    "source": "ELTeC-srp"
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP18951.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "8204087ac2bddebe89b5f0ffdae6728b6e206de16716583d53988887f52e63b5",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP18961",
@@ -5789,10 +5921,16 @@
     "year": 1900,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19001_MilanovoSkolovanje.xml",
     "edition": "Београд, Државна штампарија Краљевине Србије, 1900; COBISS 190892807. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 69176,
     "analysis_only": false,
-    "source": "ELTeC-srp"
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP19001.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "9301c0fc6be1303933074d4077c14f302ac368ed0705e8cc9bdbcc83c975c292",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19002",
@@ -5802,10 +5940,16 @@
     "year": 1900,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19002_KrvaviZlocin.xml",
     "edition": "Београд, А. П. Ђорђевић, 1900; COBISS 36812039. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 20313,
     "analysis_only": false,
-    "source": "ELTeC-srp"
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP19002.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "e16603cdb79e67723840e11f7a4bf32da39cc251d81def93634e957eb27028c0",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19202",
@@ -5815,10 +5959,16 @@
     "year": 1920,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP19202_MilanMN_Sonja.xml",
     "edition": "Београд, С. Б. Цвијановић, 1920; COBISS 45028103. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI digital reuse license not explicit; source-linked analysis only",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 20129,
-    "analysis_only": true,
-    "source": "ELTeC-srp"
+    "analysis_only": false,
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP19202.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "603499ea995740349cc6bb088de5b8e2df1189b611245d13b15c764a304d2de2",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19024",
@@ -5845,10 +5995,16 @@
     "year": 1918,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp/355cea8f2e9f47e16b207d8fae1a6a22409231a4/level1/SRP19181_DragomirSP_VojnikStojan.xml",
     "edition": "Женева, Штампарија Уједињења, 1918; COBISS 89586183. ELTeC-srp, 2021, CC BY 4.0.",
-    "license": "Exact source-provider facsimile PDM; ELTeC TEI CC BY 4.0 (item or TextGrid republication metadata)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 49980,
     "analysis_only": false,
-    "source": "ELTeC-srp"
+    "source": "ELTeC-srp",
+    "local_tei": "tei/SRP19181.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "60d4d7fd83d499dc6af5e1badf6ac1c38aab7ce0569e1e1f1a43e8c54d1db456",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP19200",
@@ -5909,10 +6065,16 @@
     "year": 1905,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP19050_LazarK_Prosioci.xml",
     "edition": "Комарчић, Лазар Просиоци : роман Београд Задужбина Илије М. Коларца 1905 https://sr.wikipedia.org/wiki/Лазар_Комарчић 130736903",
-    "license": "Underlying historical prose; digital encoding reuse terms not specified",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 22624,
-    "analysis_only": true,
-    "source": "ELTeC-srp-ext"
+    "analysis_only": false,
+    "source": "ELTeC-srp-ext",
+    "local_tei": "tei/SRP19050.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "1b051f824815ed7ade60335756dae6b3630d4973e7322ec6f6556e211b85f33a",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP1919a",
@@ -5922,10 +6084,16 @@
     "year": 1919,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP1919a_MilicaJ_KaludjerIzRusije.xml",
     "edition": "Јанковић, Милица Калуђер из Русије И. Ђ. Ђурђевић 1919 https://sr.wikipedia.org/sr-ec/Милица_Јанковић 1954054",
-    "license": "Historical print public domain; digital TEI reuse unspecified",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 7089,
-    "analysis_only": true,
-    "source": "ELTeC-srp-ext"
+    "analysis_only": false,
+    "source": "ELTeC-srp-ext",
+    "local_tei": "tei/SRP1919a.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "bfc2a791776e6c533198b2a0c17e1fda148672499cb69118ff17666a5bb766b9",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "SRP1919b",
@@ -5935,10 +6103,16 @@
     "year": 1919,
     "source_url": "https://raw.githubusercontent.com/COST-ELTeC/ELTeC-srp-ext/a05307ddedcf31022e6bcf9cc594562762d4f96b/level1/SRP1919b_MilicaJ_NeznaniJunaci.xml",
     "edition": "Јанковић, Милица Незнани јунаци Издање С. Б. Цвијановића Београд 1919 24987911",
-    "license": "Historical print public domain; digital TEI reuse unspecified",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "words": 16465,
-    "analysis_only": true,
-    "source": "ELTeC-srp-ext"
+    "analysis_only": false,
+    "source": "ELTeC-srp-ext",
+    "local_tei": "tei/SRP1919b.xml.gz",
+    "completeness": "complete",
+    "source_sha256": "ce4591c0f587fb697577ecdf55e853dbf23e020f18efc006d0b075c299a4fc6c",
+    "source_review": "Целовит текст из наведеног TEI издања; прегледана је структура текста, лиценца званичног издања и подударност са каталогом. Илустрације нису део текстуалног приказа.",
+    "rights_evidence": "CC BY 4.0; official JeRTeH license for all SrpELTeC versions https://jerteh.github.io/srpELTeC/ and precise named file verified in the CC BY 4.0 120-novel data release https://huggingface.co/datasets/jerteh/SrpELTeC (SrpELTeC.jsonl/SrpELTeC-plus.jsonl). Pinned XML from same project; historical original text and TEI encoder attribution preserved.",
+    "source_attribution": "ELTeC-srp — European Literary Text Collection (COST Action CA16204). Collection editor: Cvetana Krstev (JeRTeH and University of Belgrade); contributors listed in exact source TEI titleStmt. Source preserved without modification, gzip container only."
   },
   {
     "id": "wiki-ignjatovic-veciti-mladozenja-1878",
