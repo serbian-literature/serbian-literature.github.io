@@ -870,5 +870,28 @@
     "source_nonblank_rows": 32,
     "translation_nonblank_rows": 32,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-lazarevic-cb1f59eba808": {
+    "path": "translations/wiki-lazarevic-cb1f59eba808.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-lazarevic-cb1f59eba808.txt",
+    "source_sha256": "19a8d323504287a0f7a7f2802f18f8d8457f6174657c465f38307094b2a67591",
+    "translation_sha256": "41630fcacb7487871d447e8ff86f4da349ecc84137594670922f856e23e547e7",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%B4%D0%BE%D0%B1%D1%80%D0%B8_%D1%87%D0%B0%D1%81_%D1%85%D0%B0%D1%98%D0%B4%D1%83%D1%86%D0%B8!&oldid=143979",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "У добри час хајдуци! (»Отаџбина«, 1880 ; Шест приповедака; С. К. 3., 46; Дела, 1912)",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 139,
+    "words": 3544,
+    "source_words": 2949,
+    "source_rows": 139,
+    "translation_rows": 139,
+    "source_nonblank_rows": 136,
+    "translation_nonblank_rows": 136,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
