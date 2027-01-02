@@ -1261,5 +1261,28 @@
     "source_nonblank_rows": 82,
     "translation_nonblank_rows": 82,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-exp-af23b3dd087cf789": {
+    "path": "translations/wiki-exp-af23b3dd087cf789.en.txt",
+    "source_path": "texts/wiki-exp-af23b3dd087cf789.txt",
+    "source_sha256": "35fbf3a4703300554a41f4441ca86280ac6cd28402feb82a940e804e6f84475a",
+    "translation_sha256": "20f7e1c24c486b7b136b852431ac9499b027742abc2c6153e3268e19da85a8e9",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D1%80%D1%83%D0%B3_(%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B)&oldid=56642",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription, contributors credited in pinned revision history); authorial historical prose in public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Зора, 1900, бр. 11",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 187,
+    "words": 4355,
+    "source_words": 3753,
+    "source_rows": 187,
+    "translation_rows": 187,
+    "source_nonblank_rows": 94,
+    "translation_nonblank_rows": 94,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
