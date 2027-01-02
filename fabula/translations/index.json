@@ -1445,5 +1445,28 @@
     "source_nonblank_rows": 61,
     "translation_nonblank_rows": 61,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-cipiko-3623c9c8a2d4": {
+    "path": "translations/wiki-cipiko-3623c9c8a2d4.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-cipiko-3623c9c8a2d4.txt",
+    "source_sha256": "00758b823ff9f8d2486f81fd86c4d1cd5af5bd4d91576998f5ea3b93a34d0d50",
+    "translation_sha256": "130366ddd6f24051fe6bbe38bffb0b4cd42364687bce90bd8fb3802e58d9bd3a",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D1%83%D0%BC_%D0%9A%D0%B5%D0%BA%D0%BE&oldid=128058",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Викизворник, пун текст у списку ауторових приповедака; прво издање није наведено.",
+    "source_review": "Complete hosted source coverage; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 169,
+    "words": 4848,
+    "source_words": 3995,
+    "source_rows": 169,
+    "translation_rows": 169,
+    "source_nonblank_rows": 169,
+    "translation_nonblank_rows": 169,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
