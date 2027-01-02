@@ -824,5 +824,28 @@
     "source_nonblank_rows": 79,
     "translation_nonblank_rows": 79,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-corovic-ae834b8b53f1": {
+    "path": "translations/wiki-corovic-ae834b8b53f1.en.txt",
+    "source_path": "texts/wiki-corovic-ae834b8b53f1.txt",
+    "source_sha256": "6148d723ad2c7c912e780d811c873cac221f2ad47e49e075e8a6041b2d6577c9",
+    "translation_sha256": "f845d3f7cee709a515f2a6ac5ed40325304c9622ac6c36250b0faed250720811",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B1%D0%B8%D1%98%D0%B5%D0%BB%D0%BE%D0%BC%D0%B5_%D1%85%D1%99%D0%B5%D0%B1%D1%83&oldid=128097",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription, contributors credited in pinned revision history); authorial historical prose in public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Светозар Ћоровић: Сабрана дјела, књига 7, страна 13-19 , \"Свјетлост\", издавачко предузеће Сарајево, 1967.",
+    "source_review": "Complete hosted source coverage. Historical transcription contains significant OCR errors; restored intended readings where context is clear; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 89,
+    "words": 2077,
+    "source_words": 1806,
+    "source_rows": 89,
+    "translation_rows": 89,
+    "source_nonblank_rows": 45,
+    "translation_nonblank_rows": 45,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
