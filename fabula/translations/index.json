@@ -1215,5 +1215,28 @@
     "source_nonblank_rows": 73,
     "translation_nonblank_rows": 73,
     "declared_word_count_convention": "whitespace_tokens"
+  },
+  "wiki-corovic-6311a7641a38": {
+    "path": "translations/wiki-corovic-6311a7641a38.en.txt",
+    "source_path": "/stilus/texts/v2/wiki-corovic-6311a7641a38.txt",
+    "source_sha256": "8d309515a088944673090b3a84740bf19eef21cff51bb4af1bddda403246ffdf",
+    "translation_sha256": "75eab2f190ed593f219710b794d28b3cf8cf1b52b126f847e348b9c2b68d5145",
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BF_%D0%A2%D0%B0%D0%BD%D0%B4%D1%80%D0%BA%D0%B0%D0%BB%D0%BE&oldid=128080",
+    "source_license": "CC BY-SA 4.0 (Wikisource transcription); underlying historical prose public domain",
+    "license": "CC BY-SA 4.0, English translation adapted from pinned Wikisource transcription",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edition": "Викизворник, пун текст у списку ауторових приповедака; прво издање није наведено.",
+    "source_review": "Complete hosted source coverage including interspersed verse; no independent print collation.",
+    "method": "ChatGPT",
+    "review_status": "Machine translation; complete source coverage; not independently human reviewed.",
+    "status": "complete",
+    "lines": 84,
+    "words": 4323,
+    "source_words": 3708,
+    "source_rows": 84,
+    "translation_rows": 84,
+    "source_nonblank_rows": 80,
+    "translation_nonblank_rows": 80,
+    "declared_word_count_convention": "whitespace_tokens"
   }
 }
